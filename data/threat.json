@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:02:03.171514Z",
+  "generated_at": "2026-11-29T01:27:11.940865Z",
   "model_version": "0.1-experimental",
   "label": "Experimental Conflict Threat Level",
   "regional": {
@@ -13,18 +13,18 @@
       "trend": "STABLE",
       "confidence": "HIGH",
       "assessment_status": "ASSESSED",
-      "events_7d": 16,
-      "events_30d": 71,
+      "events_7d": 15,
+      "events_30d": 70,
       "baseline_7d_equivalent": 16.7,
-      "tempo_ratio": 0.96,
+      "tempo_ratio": 0.9,
       "drivers": [
-        "16 fused candidate event(s) in 7 days",
-        "4 JNIM/IS Sahel-linked event(s)",
-        "14 significant/major event(s)",
+        "15 fused candidate event(s) in 7 days",
+        "3 JNIM/IS Sahel-linked event(s)",
+        "12 significant/major event(s)",
         "1 civilian-threat indicator(s)",
-        "activity across 7 named locations"
+        "activity across 8 named locations"
       ],
-      "independent_domains_7d": 9
+      "independent_domains_7d": 8
     },
     "Burkina Faso": {
       "score": 0,
@@ -42,22 +42,23 @@
       "independent_domains_7d": 0
     },
     "Niger": {
-      "score": 60,
-      "level": "MEDIUM",
+      "score": 67,
+      "level": "HIGH",
       "trend": "DETERIORATING",
       "confidence": "HIGH",
       "assessment_status": "ASSESSED",
-      "events_7d": 6,
-      "events_30d": 17,
-      "baseline_7d_equivalent": 3.3,
-      "tempo_ratio": 1.61,
+      "events_7d": 8,
+      "events_30d": 18,
+      "baseline_7d_equivalent": 3.0,
+      "tempo_ratio": 2.23,
       "drivers": [
-        "6 fused candidate event(s) in 7 days",
-        "3 significant/major event(s)",
+        "8 fused candidate event(s) in 7 days",
+        "1 JNIM/IS Sahel-linked event(s)",
+        "4 significant/major event(s)",
         "activity across 3 named locations",
         "7-day tempo above recent country baseline"
       ],
-      "independent_domains_7d": 7
+      "independent_domains_7d": 9
     }
   },
   "method_note": "Experimental research indicator derived from fused candidate events, recent country-relative tempo, significance, militant activity, civilian-threat signals, geographic spread and corroboration. It is not a travel advisory, verified incident count, or forecast. Collection gaps reduce confidence rather than automatically reducing threat."
