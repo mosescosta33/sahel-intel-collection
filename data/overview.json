@@ -1,17 +1,17 @@
 {
   "status": "LIVE",
   "site_patch_version": "3.3.5",
-  "status_detail": "Last automated GitHub collection completed 2026-11-29T13:35:54.248538Z; 156/184 sources yielded a direct or indexed discovery path.",
-  "last_collection": "2026-11-29T13:35:54.248538Z",
-  "reports_24h": 17,
-  "distinct_sources_24h": 13,
+  "status_detail": "Last automated GitHub collection completed 2026-11-29T22:48:54.374608Z; 155/184 sources yielded a direct or indexed discovery path.",
+  "last_collection": "2026-11-29T22:48:54.374608Z",
+  "reports_24h": 14,
+  "distinct_sources_24h": 11,
   "candidate_events_24h": 1,
   "mapped_events_24h": 1,
   "mapped_locations_24h": 2,
   "sources_configured": 184,
   "sources_live": 139,
-  "sources_degraded": 17,
-  "sources_failed": 28,
+  "sources_degraded": 16,
+  "sources_failed": 29,
   "source_onboarding": {
     "candidate_total": 300,
     "verified_or_active": 167,
@@ -31,11 +31,11 @@
   "language_coverage": {
     "fr": {
       "configured_sources": 63,
-      "archive_reports": 1466,
-      "reports_30d": 604,
+      "archive_reports": 1470,
+      "reports_30d": 600,
       "distinct_sources_30d": 43,
-      "candidate_event_reports_30d": 142,
-      "translations_success_archive": 1466,
+      "candidate_event_reports_30d": 139,
+      "translations_success_archive": 1470,
       "translations_pending_or_failed": 0
     },
     "en": {
@@ -50,8 +50,8 @@
     "ar": {
       "configured_sources": 34,
       "archive_reports": 89,
-      "reports_30d": 31,
-      "distinct_sources_30d": 16,
+      "reports_30d": 28,
+      "distinct_sources_30d": 15,
       "candidate_event_reports_30d": 3,
       "translations_success_archive": 89,
       "translations_pending_or_failed": 0
@@ -67,8 +67,8 @@
     }
   },
   "source_type_coverage": {
-    "international_media": 606,
-    "local_media": 915,
+    "local_media": 918,
+    "international_media": 607,
     "research": 64,
     "aggregator": 104,
     "wire": 19,
@@ -83,7 +83,7 @@
     "unspecified": 1
   },
   "threat": {
-    "generated_at": "2026-11-29T13:35:54.163749Z",
+    "generated_at": "2026-11-29T22:48:54.309018Z",
     "model_version": "0.1-experimental",
     "label": "Experimental Conflict Threat Level",
     "regional": {
@@ -148,7 +148,7 @@
     "method_note": "Experimental research indicator derived from fused candidate events, recent country-relative tempo, significance, militant activity, civilian-threat signals, geographic spread and corroboration. It is not a travel advisory, verified incident count, or forecast. Collection gaps reduce confidence rather than automatically reducing threat."
   },
   "data_quality": {
-    "generated_at": "2026-11-29T13:35:54.246659Z",
+    "generated_at": "2026-11-29T22:48:54.373109Z",
     "events_30d": 99,
     "date_resolution_pct": 87,
     "precise_geography_pct": 72,
@@ -159,42 +159,42 @@
     ],
     "collection_status": "DEGRADED",
     "language_reports_30d": {
-      "fr": 604,
+      "fr": 600,
       "en": 68,
-      "ar": 31
+      "ar": 28
     },
     "note": "Quality percentages describe fields present in Sahel Intel fused candidate events; they are not accuracy estimates."
   },
   "last_run": {
-    "started_at": "2026-11-29T13:28:03.439087Z",
-    "finished_at": "2026-11-29T13:35:54.248538Z",
+    "started_at": "2026-11-29T22:42:27.897826Z",
+    "finished_at": "2026-11-29T22:48:54.374608Z",
     "status": "complete",
     "site_patch_version": "3.3.5",
     "sources_total": 184,
-    "sources_success": 156,
-    "sources_failed": 28,
-    "documents_discovered": 12206,
-    "documents_selected": 70,
-    "prefetch_skipped": 11757,
-    "rejected_cache_skipped": 479,
-    "known_url_skipped": 192,
-    "duplicate_url_skipped": 165,
-    "title_duplicates_skipped": 22,
+    "sources_success": 155,
+    "sources_failed": 29,
+    "documents_discovered": 12639,
+    "documents_selected": 67,
+    "prefetch_skipped": 12175,
+    "rejected_cache_skipped": 513,
+    "known_url_skipped": 200,
+    "duplicate_url_skipped": 171,
+    "title_duplicates_skipped": 26,
     "source_cap_skipped": 0,
-    "documents_retained": 9,
-    "new_reports": 9,
+    "documents_retained": 4,
+    "new_reports": 4,
     "postfetch_duplicates": 1,
     "report_target": 100,
-    "report_target_progress": 9,
+    "report_target_progress": 4,
     "report_target_met": false,
     "country_report_floor": 20,
     "retained_cycle_by_country": {
-      "Mali": 2,
-      "Burkina Faso": 1,
-      "Niger": 6
+      "Mali": 3,
+      "Burkina Faso": 0,
+      "Niger": 1
     },
     "collection_waves": 1,
-    "fetch_candidates_attempted": 70,
+    "fetch_candidates_attempted": 67,
     "targeted_sources_queried": 36,
     "targeted_links_discovered": 0,
     "dynamic_sources_loaded": 110,
@@ -204,18 +204,18 @@
     "archive_rejected_by_precision_rules": 0,
     "archive_rescreened": 0,
     "archive_duplicates_removed": 0,
-    "translations_attempted": 7,
-    "translations": 7,
+    "translations_attempted": 4,
+    "translations": 4,
     "translation_failures": 0,
-    "archive_reports": 1952,
+    "archive_reports": 1956,
     "candidate_events_archive": 292,
     "candidate_events_7d": 26,
     "candidate_events_30d": 102,
-    "reports_30d": 694,
-    "sources_30d": 84,
-    "events_added": 3,
+    "reports_30d": 687,
+    "sources_30d": 83,
+    "events_added": 0,
     "events_removed": 0,
-    "event_changes": 3,
+    "event_changes": 0,
     "indexed_context_archive": 37,
     "research_leads_archive": 209,
     "analytical_context_archive": 35,
@@ -227,21 +227,21 @@
     "reports_missing_collection_timestamp": 0,
     "funnel_unaccounted": 0,
     "selected_by_language": {
-      "fr": 56,
-      "en": 11,
-      "ar": 3,
+      "fr": 57,
+      "en": 6,
+      "ar": 4,
       "other": 0
     },
     "retained_cycle_by_language": {
-      "fr": 7,
-      "en": 2,
+      "fr": 4,
+      "en": 0,
       "ar": 0,
       "other": 0
     },
     "precision_rejects_by_language": {
-      "fr": 40,
-      "en": 3,
-      "ar": 3,
+      "fr": 42,
+      "en": 1,
+      "ar": 4,
       "other": 0
     }
   }

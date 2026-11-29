@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29T13:35:53.941527Z",
+  "generated_at": "2026-11-29T22:48:54.138683Z",
   "window_days": 30,
   "cutoff": "2026-10-30",
-  "reports": 694,
-  "incident_reports": 150,
+  "reports": 687,
+  "incident_reports": 147,
   "candidate_events": 102,
   "corroborated_events": 21,
   "mapped_events": 72,
   "mapped_locations": 125,
-  "distinct_sources": 84,
+  "distinct_sources": 83,
   "by_actor": {
     "State": 62,
     "Other": 24,
@@ -35,9 +35,9 @@
     "ambush": 1
   },
   "by_language": {
-    "fr": 597,
+    "fr": 593,
     "en": 67,
-    "ar": 30
+    "ar": 27
   },
   "by_confidence": {
     "moderate": 49,
@@ -63,7 +63,7 @@
     {
       "source_code": "SRC-0075",
       "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "count": 41
+      "count": 40
     },
     {
       "source_code": "SRC-0092",
@@ -78,7 +78,7 @@
     {
       "source_code": "SRC-0014",
       "source": "Agence Nigérienne de Presse",
-      "count": 26
+      "count": 27
     },
     {
       "source_code": "SRC-0001",
@@ -304,7 +304,7 @@
     },
     {
       "date": "2026-11-29",
-      "reports": 9,
+      "reports": 13,
       "events": 0
     }
   ],
@@ -3655,6 +3655,78 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2026-11-29T19:33:39Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-11-29T22:47:07.010101Z",
+      "discovered_at": "2026-11-29T22:47:07.010101Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Sévaré",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "CENTRAL PCIAT: Colonel Major Boubacar Yassanry SANOGOH officially assumes command",
+      "url": "https://bamada.net/pciat-centre-le-colonel-major-boubacar-yassanry-sanogoh-prend-officiellement-le-commandement"
+    },
+    {
+      "published_at": "2026-11-29T17:20:42Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-11-29T22:47:08.481926Z",
+      "discovered_at": "2026-11-29T22:47:08.481926Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0085",
+      "source": "Seneweb",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Mali: Authorities warn against the use of firecrackers",
+      "url": "https://www.seneweb.com/fr/news/Afrique/mali-les-autorites-mettent-en-garde-face-lutilisation-des-petards_n_999005013.html"
+    },
+    {
+      "published_at": "2026-11-29T16:55:41Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-11-29T22:47:07.569914Z",
+      "discovered_at": "2026-11-29T22:47:07.569914Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0014",
+      "source": "Agence Nigérienne de Presse",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "clash",
+      "candidate_event": false,
+      "title": "Niger: ADRODEV reaffirms its support for the authorities and calls for the strengthening of national cohesion",
+      "url": "https://anp.ne/niger-ladrodev-reaffirme-son-soutien-aux-autorites-et-appelle-au-renforcement-de-la-cohesion-nationale/"
+    },
+    {
+      "published_at": "2026-11-29T14:54:05Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-11-29T22:47:05.779614Z",
+      "discovered_at": "2026-11-29T22:47:05.779614Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Fuel: A convoy of 621 tanker trucks arrives in Bamako",
+      "url": "https://malijet.com/actualite_economique_du_mali/313026-carburant-un-convoi-de-621-camions-citernes-arrive-a-bamak.html"
+    },
+    {
       "published_at": "2026-11-29T11:25:40Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4301,78 +4373,6 @@
       "candidate_event": false,
       "title": "Burkina Faso: 181 drones and other military equipment seized at Ouagadougou Airport",
       "url": "https://lindependant.ml/article/burkina-faso-181-drones-et-dautres-equipements-militaires-saisis-a-laeroport-de-ouagadougou"
-    },
-    {
-      "published_at": "2026-11-27T12:08:54Z",
-      "published_date_source": "opengraph",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-27T14:00:17.328152Z",
-      "discovered_at": "2026-11-27T14:00:17.328152Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0121",
-      "source": "AllAfrica (English Edition)",
-      "language": "en",
-      "actor": "Africa Corps/Wagner",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: Mali Remains Strategic for Russia Despite Heavy Losses, Investigator Says",
-      "url": "https://allafrica.com/stories/202611270334.html"
-    },
-    {
-      "published_at": "2026-11-27T11:34:08Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-27T14:00:19.630729Z",
-      "discovered_at": "2026-11-27T14:00:19.630729Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0001",
-      "source": "RFI Afrique",
-      "language": "en",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": "Timbuktu",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "MALI: An ka Tonka duguden dɔ lamɛn JNIM ka kankarimada kan, u bɛ ka fɔ ko dugudenw ka dugu in bila",
-      "url": "https://www.rfi.fr/ma/farafinna/20261127-mali-an-ka-tonka-duguden-d%C9%94-lam%C9%9Bn-jnim-ka-kankarimada-kan-u-b%C9%9B-ka-f%C9%94-ko-dugudenw-ka-dugu-in-bila"
-    },
-    {
-      "published_at": "2026-11-27T11:21:36Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-27T14:00:09.287761Z",
-      "discovered_at": "2026-11-27T14:00:09.287761Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Kayes",
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Securing the territory: several terrorists neutralised and equipment seized during FAMa operations",
-      "url": "https://bamada.net/securisation-du-territoire-plusieurs-terroristes-neutralises-et-du-materiel-saisi-lors-doperations-des-fama"
-    },
-    {
-      "published_at": "2026-11-27T11:12:54Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-27T14:00:09.228000Z",
-      "discovered_at": "2026-11-27T14:00:09.228000Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Kayes",
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Mali: The army announces strikes against terrorist groups in several regions",
-      "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313005-mali-larmee-annonce-des-frappes-contre-des-groupes-terror.html"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
