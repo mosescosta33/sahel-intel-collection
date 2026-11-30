@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-11-29T22:48:54.138683Z",
+  "generated_at": "2026-11-30T08:41:08.536280Z",
   "window_days": 30,
-  "cutoff": "2026-10-30",
-  "reports": 687,
+  "cutoff": "2026-10-31",
+  "reports": 693,
   "incident_reports": 147,
-  "candidate_events": 102,
+  "candidate_events": 99,
   "corroborated_events": 21,
-  "mapped_events": 72,
-  "mapped_locations": 125,
+  "mapped_events": 71,
+  "mapped_locations": 124,
   "distinct_sources": 83,
   "by_actor": {
-    "State": 62,
-    "Other": 24,
+    "State": 60,
+    "Other": 23,
     "JNIM": 12,
     "Africa Corps/Wagner": 2,
     "IS Sahel": 2
   },
   "by_country": {
-    "Mali": 73,
-    "Niger": 21,
+    "Mali": 71,
+    "Niger": 20,
     "Burkina Faso": 8
   },
   "by_event_type": {
-    "security operation": 47,
+    "security operation": 46,
     "attack": 21,
-    "offensive/campaign": 8,
     "kidnapping": 7,
-    "clash": 6,
+    "offensive/campaign": 7,
+    "clash": 5,
     "raid": 4,
     "territorial seizure/blockade": 3,
     "IED/explosion": 2,
@@ -35,30 +35,30 @@
     "ambush": 1
   },
   "by_language": {
-    "fr": 593,
+    "fr": 599,
     "en": 67,
     "ar": 27
   },
   "by_confidence": {
-    "moderate": 49,
-    "low": 47,
+    "moderate": 47,
+    "low": 46,
     "moderate-high": 6
   },
   "top_sources": [
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 75
+      "count": 80
     },
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 64
+      "count": 62
     },
     {
       "source_code": "SRC-0005",
       "source": "Maliweb",
-      "count": 57
+      "count": 59
     },
     {
       "source_code": "SRC-0075",
@@ -71,14 +71,14 @@
       "count": 33
     },
     {
-      "source_code": "SRC-0011",
-      "source": "LeFaso.net",
-      "count": 27
-    },
-    {
       "source_code": "SRC-0014",
       "source": "Agence Nigérienne de Presse",
       "count": 27
+    },
+    {
+      "source_code": "SRC-0011",
+      "source": "LeFaso.net",
+      "count": 26
     },
     {
       "source_code": "SRC-0001",
@@ -98,7 +98,7 @@
     {
       "source_code": "SRC-0038",
       "source": "APAnews (FR)",
-      "count": 20
+      "count": 21
     },
     {
       "source_code": "SRC-0015",
@@ -113,11 +113,11 @@
     },
     {
       "location": "Mali",
-      "count": 20
+      "count": 19
     },
     {
       "location": "Niono",
-      "count": 17
+      "count": 16
     },
     {
       "location": "Bamako",
@@ -141,7 +141,7 @@
     },
     {
       "location": "Niger",
-      "count": 6
+      "count": 5
     },
     {
       "location": "Nioro du Sahel",
@@ -157,11 +157,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-10-31",
-      "reports": 17,
-      "events": 1
-    },
     {
       "date": "2026-11-01",
       "reports": 14,
@@ -305,6 +300,11 @@
     {
       "date": "2026-11-29",
       "reports": 13,
+      "events": 0
+    },
+    {
+      "date": "2026-11-30",
+      "reports": 10,
       "events": 0
     }
   ],
@@ -3655,6 +3655,186 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2026-11-30T09:38:00Z",
+      "published_date_source": "html:time",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-11-30T08:38:11.407540Z",
+      "discovered_at": "2026-11-30T08:38:11.407540Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0017",
+      "source": "Le Sahel",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "General mobilisation for the defence of the homeland: COMOG raises awareness among veterans about their role in defending the homeland",
+      "url": "https://www.lesahel.org/mobilisation-generale-pour-la-defense-de-la-patrie-la-comog-sensibilise-les-anciens-combattants-sur-leur-role-dans-la-defense-de-la-patrie/"
+    },
+    {
+      "published_at": "2026-11-30T07:47:17Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-11-30T08:38:06.233084Z",
+      "discovered_at": "2026-11-30T08:38:06.233084Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Kidal",
+      "event_type": "kidnapping",
+      "candidate_event": false,
+      "title": "Flash News: The 24 released soldiers of the Malian Armed Forces reaffirm their commitment to serving their country",
+      "url": "https://bamada.net/flash-fama-les-24-militaires-liberes-reaffirment-leur-engagement-au-service-de-la-patrie"
+    },
+    {
+      "published_at": "2026-11-30T07:45:19Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-11-30T08:38:11.340249Z",
+      "discovered_at": "2026-11-30T08:38:11.340249Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Koulouba: The Defence Council sets a new course",
+      "url": "https://bamada.net/koulouba-le-conseil-de-defense-fixe-le-nouveau-cap"
+    },
+    {
+      "published_at": "2026-11-30T07:41:28Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-11-30T08:38:06.394190Z",
+      "discovered_at": "2026-11-30T08:38:06.394190Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Kayes",
+      "event_type": "offensive/campaign",
+      "candidate_event": false,
+      "title": "Operation Dougoukoloko: Intensification of operations from Kayes to Tinzaouatène",
+      "url": "https://bamada.net/operations-dougoukoloko-intensification-des-operations-de-kayes-a-tinzaouatene"
+    },
+    {
+      "published_at": "2026-11-30T07:37:29Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-11-30T08:38:06.345087Z",
+      "discovered_at": "2026-11-30T08:38:06.345087Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "JNIM",
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Terrorism in northern Mali: A denunciation from Algiers",
+      "url": "https://bamada.net/terrorisme-au-nord-du-mali-une-denonciation-venue-dalger"
+    },
+    {
+      "published_at": "2026-11-30T03:53:58Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-11-30T08:38:11.013533Z",
+      "discovered_at": "2026-11-30T08:38:11.013533Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0038",
+      "source": "APAnews (FR)",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Mali: 2,882 fuel tankers received in Bamako in November",
+      "url": "https://fr.apanews.net/security/mali-2-882-camions-citernes-de-carburant-receptionnes-a-bamako-en-novembre/"
+    },
+    {
+      "published_at": "2026-11-30T03:19:39Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-11-30T08:38:10.720028Z",
+      "discovered_at": "2026-11-30T08:38:10.720028Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Togo repatriates 176 nationals from Mali...",
+      "url": "https://www.maliweb.net/international/le-togo-rapatrie-du-mali-176-ressortissants-ayant-quitte-la-guinee-3122069.html"
+    },
+    {
+      "published_at": "2026-11-30T01:55:02Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-11-30T08:38:07.482912Z",
+      "discovered_at": "2026-11-30T08:38:07.482912Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": "JNIM",
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Terrorism in northern Mali: A denunciation...",
+      "url": "https://www.maliweb.net/insecurite/terrorisme-au-nord-du-mali-une-denonciation-venue-dalger-3122045.html"
+    },
+    {
+      "published_at": "2026-11-30T01:32:14Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-11-30T08:38:07.336681Z",
+      "discovered_at": "2026-11-30T08:38:07.336681Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": null,
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "General Laurent Mariko: Mali mourns the passing of a general officer",
+      "url": "https://bamada.net/general-laurent-mariko-le-mali-pleure-la-disparition-dun-officier-general"
+    },
+    {
+      "published_at": "2026-11-30T01:13:28Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-11-30T08:38:07.162654Z",
+      "discovered_at": "2026-11-30T08:38:07.162654Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "MALI BOTS CHALLENGE: Young people are harnessing their technological ingenuity to support the Malian Armed Forces",
+      "url": "https://bamada.net/mali-bots-challenge-la-jeunesse-mobilise-son-genie-technologique-au-profit-des-forces-armees-maliennes"
+    },
+    {
       "published_at": "2026-11-29T19:33:39Z",
       "published_date_source": "feed",
       "published_time_precision": "datetime",
@@ -4193,186 +4373,6 @@
       "candidate_event": true,
       "title": "13 Nigerien soldiers killed, 20 wounded in attack on military position in Sanam",
       "url": "https://www.thecable.ng/13-nigerien-soldiers-killed-20-wounded-in-attack-on-military-position-in-sanam/"
-    },
-    {
-      "published_at": "2026-11-27T17:37:32Z",
-      "published_date_source": "opengraph",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-29T01:25:14.742597Z",
-      "discovered_at": "2026-11-29T01:25:14.742597Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0090",
-      "source": "AllAfrica (Édition Française)",
-      "language": "fr",
-      "actor": "Other",
-      "country": "Niger",
-      "city": "Diffa",
-      "event_type": "attack",
-      "candidate_event": true,
-      "title": "Niger: Deadly attack in the country",
-      "url": "https://fr.allafrica.com/stories/202611270568.html"
-    },
-    {
-      "published_at": "2026-11-27T17:28:24Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-28T00:10:05.377128Z",
-      "discovered_at": "2026-11-28T00:10:05.377128Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0178",
-      "source": "Studio Yafa",
-      "language": "fr",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Burkina Faso: Women driven out of their villages following accusations of witchcraft",
-      "url": "https://www.studioyafa.bf/21790-burkina-faso-des-femmes-chassees-de-leurs-villages-apres-des-accusations-de-sorcellerie"
-    },
-    {
-      "published_at": "2026-11-27T15:41:27Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-28T00:10:02.161488Z",
-      "discovered_at": "2026-11-28T00:10:02.161488Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0085",
-      "source": "Seneweb",
-      "language": "fr",
-      "actor": "Other",
-      "country": "Niger",
-      "city": "Tillabéri",
-      "event_type": "attack",
-      "candidate_event": true,
-      "title": "Niger: 13 National Guard soldiers killed in a terrorist attack in Sanam (Tillabéri)",
-      "url": "https://www.seneweb.com/fr/news/Afrique/niger-13-soldats-de-la-garde-nationale-tues-dans-une-attaque-terroriste-a-sanam-tillaberi_n_999004835.html"
-    },
-    {
-      "published_at": "2026-11-27T15:05:22Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-28T17:00:05.874059Z",
-      "discovered_at": "2026-11-28T17:00:05.874059Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0005",
-      "source": "Maliweb",
-      "language": "fr",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: Algeria deems the rapprochement between the FLA and terrorist groups \"unacceptable\"",
-      "url": "https://www.maliweb.net/la-situation-politique-et-securitaire-au-nord/mali-lalgerie-juge-inacceptable-le-rapprochement-entre-le-fla-et-les-3122003.html"
-    },
-    {
-      "published_at": "2026-11-27T14:31:00Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-28T17:00:08.078743Z",
-      "discovered_at": "2026-11-28T17:00:08.078743Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0020",
-      "source": "Associated Press Africa",
-      "language": "en",
-      "actor": "Other",
-      "country": "Niger",
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Armed group kills 13 soldiers in western Niger attack, defense ministry says",
-      "url": "https://apnews.com/article/niger-soldiers-killed-attack-fab7f1520d4fab4ec10b2575ddfdab03"
-    },
-    {
-      "published_at": "2026-11-27T14:10:00Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-28T00:10:08.930929Z",
-      "discovered_at": "2026-11-28T00:10:08.930929Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0086",
-      "source": "Dakaractu",
-      "language": "fr",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: Algiers denounces the \"alliance\" between the FLA separatists and the \"terrorists\" of JNIM",
-      "url": "https://www.dakaractu.com/Mali-Alger-denonce-l-alliance-des-independantistes-du-FLA-avec-les-terroristes-du-Jnim_a278645.html"
-    },
-    {
-      "published_at": "2026-11-27T12:56:07Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-27T14:00:15.468165Z",
-      "discovered_at": "2026-11-27T14:00:15.468165Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0001",
-      "source": "RFI Afrique",
-      "language": "fr",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: Algiers denounces the \"alliance\" between the FLA separatists and the \"terrorists\" of JNIM",
-      "url": "https://www.rfi.fr/fr/afrique/20261127-mali-alger-d%C3%A9nonce-l-alliance-des-ind%C3%A9pendantistes-du-fla-avec-les-terroristes-du-jnim"
-    },
-    {
-      "published_at": "2026-11-27T12:33:09Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-27T14:00:13.584795Z",
-      "discovered_at": "2026-11-27T14:00:13.584795Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Bamako confronts Ukraine's interference alongside armed groups in the Sahel",
-      "url": "https://bamada.net/bamako-face-a-l-ingerence-de-lukraine-aux-cotes-des-groupes-armes-du-sahel"
-    },
-    {
-      "published_at": "2026-11-27T12:26:03Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-27T14:00:12.350778Z",
-      "discovered_at": "2026-11-27T14:00:12.350778Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0005",
-      "source": "Maliweb",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Kayes",
-      "event_type": "offensive/campaign",
-      "candidate_event": false,
-      "title": "Mali: The FAMa are intensifying their offensives...",
-      "url": "https://www.maliweb.net/insecurite/mali-les-fama-intensifient-leurs-offensives-a-kayes-et-autour-de-3121993.html"
-    },
-    {
-      "published_at": "2026-11-27T12:22:40Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-27T14:00:17.043291Z",
-      "discovered_at": "2026-11-27T14:00:17.043291Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0080",
-      "source": "L'Indépendant (Mali)",
-      "language": "fr",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Burkina Faso: 181 drones and other military equipment seized at Ouagadougou Airport",
-      "url": "https://lindependant.ml/article/burkina-faso-181-drones-et-dautres-equipements-militaires-saisis-a-laeroport-de-ouagadougou"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
