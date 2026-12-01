@@ -1,5 +1,224 @@
 [
   {
+    "id": "048521f0014c125acd6bcf7dfbe3c55e1a49c486",
+    "event_date": "2026-11-29",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-11-30T11:47:23Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-01T02:24:14.172172Z",
+    "actor": "JNIM",
+    "perpetrator": "JNIM",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "JNIM"
+    ],
+    "parent_report_id": null,
+    "event_type": "territorial seizure/blockade",
+    "country": "Mali",
+    "city": "Timbuktu",
+    "lat": 16.7666,
+    "lng": -3.0026,
+    "locations": [
+      {
+        "name": "Timbuktu",
+        "country": "Mali",
+        "lat": 16.7666,
+        "lng": -3.0026,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Mali: JNIM jihadists begin blockade of Tonka, near Timbuktu",
+    "summary": "In Mali, the Group for the Support of Islam and Muslims (Jnim, linked to Al-Qaeda) is carrying out its threat: after issuing an ultimatum to the inhabitants of Tonka a week ago, the jihadist group began to implement the blockade of this town in the Timbuktu region over the weekend. Several incidents have been reported. The market on Sunday, 29 November, could not take place, and the army detachment in the town came under fire.",
+    "sources": [
+      "RFI Afrique",
+      "Cridem (Carrefour de la République Democratique)"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 2,
+    "report_urls": [
+      "https://www.rfi.fr/fr/afrique/20261130-mali-les-jihadistes-du-jnim-amorcent-le-blocus-de-tonka-pr%C3%A8s-de-tombouctou",
+      "https://cridem.org/C_Info.php?article=798958"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.rfi.fr/fr/afrique/20261130-mali-les-jihadistes-du-jnim-amorcent-le-blocus-de-tonka-pr%C3%A8s-de-tombouctou",
+        "source": "RFI Afrique",
+        "title": "Mali: JNIM jihadists begin blockade of Tonka, near Timbuktu",
+        "summary": "In Mali, the Group for the Support of Islam and Muslims (Jnim, linked to Al-Qaeda) is carrying out its threat: after issuing an ultimatum to the inhabitants of Tonka a week ago, the jihadist group began to implement the blockade of this town in the Timbuktu region over the weekend. Several incidents have been reported. The market on Sunday, 29 November, could not take place, and the army detachment in the town came under fire.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      },
+      {
+        "url": "https://cridem.org/C_Info.php?article=798958",
+        "source": "Cridem (Carrefour de la République Democratique)",
+        "title": "30/11/2026 12:36 - Mali: JNIM jihadists begin blockade of Tonka, near Timbuktu",
+        "summary": "30-11-2026 12:36 - Mali: JNIM jihadists begin blockade of Tonka, near Timbuktu RFI-Afrique -- In Mali, the Group for the Support of Islam and Muslims (JNIM, linked to al-Qaeda) is carrying out its threat: after issuing an ultimatum to the inhabitants of Tonka a week ago, the jihadist group began to implement the blockade of this town in the Timbuktu region over the weekend.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-01T02:24:14.172172Z",
+    "updated_at": "2026-12-01T02:24:25.602355Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "civilian",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-01T02:24:14.172172Z",
+        "type": "event_created",
+        "source": "RFI Afrique"
+      },
+      {
+        "at": "2026-12-01T02:24:25.602355Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Cridem (Carrefour de la République Democratique)"
+      }
+    ],
+    "corroboration": "limited corroboration",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "rfi.fr",
+      "cridem.org"
+    ],
+    "independent_source_count": 2,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern"
+    ]
+  },
+  {
+    "id": "dfec7ac7d560c44c62ad1fb85c38202359517dcc",
+    "event_date": "2026-11-29",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "relative-yesterday",
+    "published_at": "2026-11-30T15:14:09Z",
+    "published_date_source": "feed",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-01T02:24:22.227396Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": "State",
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "attack",
+    "country": "Mali",
+    "city": null,
+    "lat": null,
+    "lng": null,
+    "locations": [],
+    "title": "Attack repelled in Koutiala: General Harouna Samaké visits the troops on the San axis",
+    "summary": "KOUTIALA: GOVERNOR VISITS CHECKPOINT ON THE ROAD TO SAN, FOLLOWING A TERRORIST ATTACK The Governor of the Koutiala Region, Brigadier General Harouna SAMAKE, visited the checkpoint on the road to San this morning, which was the target of a terrorist attack last night. . This visit took place the day after the attack, which was vigorously repelled by the Malian Armed Forces (FAMa), with no incidents reported among the ranks of the defence and security forces.",
+    "sources": [
+      "Bamada"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://bamada.net/attaque-repoussee-a-koutiala-le-general-harouna-samake-au-chevet-des-troupes-sur-laxe-de-san"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://bamada.net/attaque-repoussee-a-koutiala-le-general-harouna-samake-au-chevet-des-troupes-sur-laxe-de-san",
+        "source": "Bamada",
+        "title": "Attack repelled in Koutiala: General Harouna Samaké visits the troops on the San axis",
+        "summary": "KOUTIALA: GOVERNOR VISITS CHECKPOINT ON THE ROAD TO SAN, FOLLOWING A TERRORIST ATTACK The Governor of the Koutiala Region, Brigadier General Harouna SAMAKE, visited the checkpoint on the road to San this morning, which was the target of a terrorist attack last night. . This visit took place the day after the attack, which was vigorously repelled by the Malian Armed Forces (FAMa), with no incidents reported among the ranks of the defence and security forces.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-01T02:24:22.227396Z",
+    "updated_at": "2026-12-01T02:24:22.227396Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "security_force",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-01T02:24:22.227396Z",
+        "type": "event_created",
+        "source": "Bamada"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "bamada.net"
+    ],
+    "independent_source_count": 1,
+    "significance": "SIGNIFICANT",
+    "significance_reasons": [
+      "operational security event"
+    ]
+  },
+  {
     "id": "bf1f894f5d93981a6726c90f1580073a22ca4335",
     "event_date": "2026-11-28",
     "event_date_confidence": "explicit-text",
@@ -99,6 +318,121 @@
     "independent_source_count": 1,
     "significance": "MAJOR",
     "significance_reasons": [
+      "multi-location activity"
+    ]
+  },
+  {
+    "id": "1ed028d9f68da3ac9a498957c687af11e0b2478d",
+    "event_date": "2026-11-27",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-11-30T13:12:00Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-01T02:24:15.002507Z",
+    "actor": "JNIM",
+    "perpetrator": "JNIM",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "JNIM"
+    ],
+    "parent_report_id": null,
+    "event_type": "territorial seizure/blockade",
+    "country": "Mali",
+    "city": "Timbuktu",
+    "lat": 16.7666,
+    "lng": -3.0026,
+    "locations": [
+      {
+        "name": "Timbuktu",
+        "country": "Mali",
+        "lat": 16.7666,
+        "lng": -3.0026,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Diré",
+        "country": "Mali",
+        "lat": 16.2833,
+        "lng": -3.4167,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Goundam",
+        "country": "Mali",
+        "lat": 16.4167,
+        "lng": -3.6667,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Mali: Jnim jihadists begin blockade of Tonka, near Timbuktu",
+    "summary": "The ultimatum expired on the evening of Friday, 27 November. The jihadists did not wait any longer before blocking access to Tonka. Over the weekend, several vehicles were blown up by homemade mines placed on the outskirts of the town: a coach with no passengers, a three-wheeled van, and motorcycles.",
+    "sources": [
+      "Dakaractu"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://www.dakaractu.com/Mali-les-jihadistes-du-Jnim-amorcent-le-blocus-de-Tonka-pres-de-Tombouctou_a278717.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.dakaractu.com/Mali-les-jihadistes-du-Jnim-amorcent-le-blocus-de-Tonka-pres-de-Tombouctou_a278717.html",
+        "source": "Dakaractu",
+        "title": "Mali: Jnim jihadists begin blockade of Tonka, near Timbuktu",
+        "summary": "The ultimatum expired on the evening of Friday, 27 November. The jihadists did not wait any longer before blocking access to Tonka. Over the weekend, several vehicles were blown up by homemade mines placed on the outskirts of the town: a coach with no passengers, a three-wheeled van, and motorcycles.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-01T02:24:15.002507Z",
+    "updated_at": "2026-12-01T02:24:15.002507Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "civilian",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-01T02:24:15.002507Z",
+        "type": "event_created",
+        "source": "Dakaractu"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "dakaractu.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern",
       "multi-location activity"
     ]
   },
@@ -555,6 +889,104 @@
     "significance": "SIGNIFICANT",
     "significance_reasons": [
       "operational security event"
+    ]
+  },
+  {
+    "id": "0c45c1deee4913157ed761fa8106261ffe60f4fa",
+    "event_date": "2026-11-26",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-11-30T17:26:10Z",
+    "published_date_source": "feed",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-01T02:24:13.934121Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Kayes",
+    "lat": 14.4469,
+    "lng": -11.4445,
+    "locations": [
+      {
+        "name": "Kayes",
+        "country": "Mali",
+        "lat": 14.4469,
+        "lng": -11.4445,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "COUNTER-TERRORISM IN KAYES AND DANDOUGOU: OVER 20 TERRORISTS NEUTRALISED AND 4 VEHICLES DESTROYED IN 2 DAYS",
+    "summary": "The Malian Armed Forces (FAMa) achieved several operational successes on 25 and 26 November 2023, following ground and air offensive operations conducted in various sectors of the national territory. . The report issued by the General Staff of the Armed Forces states (…) By Mahamane TOURE – NOUVEL HORIZON READ THE REST OF YOUR ARTICLE IN NOUVEL HORIZON OF FRIDAY, 27 NOVEMBER 2020 Follow us on Facebook, Telegram and WhatsApp to stay up to date with all the latest news from Mali Follow us on Facebook, Telegram and WhatsApp to stay up to date with all the latest news from Mali",
+    "sources": [
+      "Bamada"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://bamada.net/lutte-contre-le-terrorisme-a-kayes-et-a-dandougou-plus-de-20-terroristes-neutralises-et-4-vehicules-detruits-en-2-jours"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://bamada.net/lutte-contre-le-terrorisme-a-kayes-et-a-dandougou-plus-de-20-terroristes-neutralises-et-4-vehicules-detruits-en-2-jours",
+        "source": "Bamada",
+        "title": "COUNTER-TERRORISM IN KAYES AND DANDOUGOU: OVER 20 TERRORISTS NEUTRALISED AND 4 VEHICLES DESTROYED IN 2 DAYS",
+        "summary": "The Malian Armed Forces (FAMa) achieved several operational successes on 25 and 26 November 2023, following ground and air offensive operations conducted in various sectors of the national territory. . The report issued by the General Staff of the Armed Forces states (…) By Mahamane TOURE – NOUVEL HORIZON READ THE REST OF YOUR ARTICLE IN NOUVEL HORIZON OF FRIDAY, 27 NOVEMBER 2020 Follow us on Facebook, Telegram and WhatsApp to stay up to date with all the latest news from Mali Follow us on Facebook, Telegram and WhatsApp to stay up to date with all the latest news from Mali",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-01T02:24:13.934121Z",
+    "updated_at": "2026-12-01T02:24:13.934121Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-01T02:24:13.934121Z",
+        "type": "event_created",
+        "source": "Bamada"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "bamada.net"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern"
     ]
   },
   {
