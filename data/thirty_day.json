@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-04T14:00:19.565873Z",
+  "generated_at": "2026-12-04T21:19:44.460908Z",
   "window_days": 30,
   "cutoff": "2026-11-04",
-  "reports": 674,
-  "incident_reports": 146,
-  "candidate_events": 111,
+  "reports": 675,
+  "incident_reports": 149,
+  "candidate_events": 114,
   "corroborated_events": 24,
-  "mapped_events": 84,
-  "mapped_locations": 141,
+  "mapped_events": 87,
+  "mapped_locations": 147,
   "distinct_sources": 85,
   "by_actor": {
-    "State": 70,
-    "Other": 19,
-    "JNIM": 17,
+    "State": 71,
+    "Other": 20,
+    "JNIM": 18,
     "Africa Corps/Wagner": 3,
     "IS Sahel": 2
   },
   "by_country": {
-    "Mali": 87,
+    "Mali": 90,
     "Niger": 18,
     "Burkina Faso": 6
   },
   "by_event_type": {
-    "security operation": 53,
+    "security operation": 54,
     "attack": 23,
     "offensive/campaign": 9,
     "territorial seizure/blockade": 7,
     "clash": 5,
     "raid": 5,
+    "IED/explosion": 3,
     "civilian targeting": 3,
     "kidnapping": 3,
-    "IED/explosion": 1,
     "air/drone strike": 1,
     "ambush": 1
   },
   "by_language": {
-    "fr": 583,
+    "fr": 582,
     "en": 62,
-    "ar": 29
+    "ar": 31
   },
   "by_confidence": {
     "moderate": 55,
-    "low": 49,
+    "low": 52,
     "moderate-high": 6,
     "high": 1
   },
@@ -54,7 +54,7 @@
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 61
+      "count": 60
     },
     {
       "source_code": "SRC-0005",
@@ -69,7 +69,7 @@
     {
       "source_code": "SRC-0092",
       "source": "La Nouvelle Tribune (Bénin)",
-      "count": 28
+      "count": 27
     },
     {
       "source_code": "SRC-0001",
@@ -94,7 +94,7 @@
     {
       "source_code": "SRC-0038",
       "source": "APAnews (FR)",
-      "count": 19
+      "count": 18
     },
     {
       "source_code": "SRC-0015",
@@ -102,8 +102,8 @@
       "count": 16
     },
     {
-      "source_code": "SRC-0010",
-      "source": "Burkina24",
+      "source_code": "SRC-0004",
+      "source": "Studio Tamani",
       "count": 15
     }
   ],
@@ -122,11 +122,11 @@
     },
     {
       "location": "Bamako",
-      "count": 14
+      "count": 16
     },
     {
       "location": "Timbuktu",
-      "count": 12
+      "count": 14
     },
     {
       "location": "Tillabéri",
@@ -149,11 +149,11 @@
       "count": 5
     },
     {
-      "location": "Niger",
-      "count": 4
+      "location": "Ségou",
+      "count": 5
     },
     {
-      "location": "Sikasso",
+      "location": "Niger",
       "count": 4
     }
   ],
@@ -276,7 +276,7 @@
     {
       "date": "2026-11-28",
       "reports": 14,
-      "events": 2
+      "events": 3
     },
     {
       "date": "2026-11-29",
@@ -301,15 +301,111 @@
     {
       "date": "2026-12-03",
       "reports": 11,
-      "events": 3
+      "events": 4
     },
     {
       "date": "2026-12-04",
-      "reports": 14,
-      "events": 1
+      "reports": 24,
+      "events": 2
     }
   ],
   "latest_events": [
+    {
+      "id": "418f68f5e1d59946684405d185208f57923dd55a",
+      "event_date": "2026-12-04",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "relative-weekday",
+      "published_at": "2026-12-04T17:52:35Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T21:16:38.657558Z",
+      "actor": "State",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": "Ségou",
+      "lat": 13.4317,
+      "lng": -6.2157,
+      "locations": [
+        {
+          "name": "Ségou",
+          "country": "Mali",
+          "lat": 13.4317,
+          "lng": -6.2157,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "مالي.. ضربات جوية للجيش وسط البلاد ضمن عملية “دوغوكولوكو”",
+      "summary": "أعلنت الجيش المالي، تنفيذ ضربات جوية يومي الثاني والثالث من ديسمبر الجاري، استهدفت عناصر وصفها بالإرهابية ومواقع لتجمع المقاتلين ومعداتهم في منطقتي سوغوها ماركا ونِيونو، في إقليم سيغو وسط البلاد. وأوضح في بيان الجمعة، أن معلومات استخباراتية دقيقة مكّنت من رصد مركبة تقل أربعة مسلحين، في سوغوها ماركا، قبل استهدافها، فيما طالت ضربة أخرى تجمعات مسلحة على بعد 23 كيلومترا شمال غربي نِيونو.",
+      "sources": [
+        "Sahara Medias (صحراء ميديا)"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "source_count": 1,
+      "report_urls": [
+        "https://saharamedias.net/269810/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://saharamedias.net/269810/",
+          "source": "Sahara Medias (صحراء ميديا)",
+          "title": "مالي.. ضربات جوية للجيش وسط البلاد ضمن عملية “دوغوكولوكو”",
+          "summary": "أعلنت الجيش المالي، تنفيذ ضربات جوية يومي الثاني والثالث من ديسمبر الجاري، استهدفت عناصر وصفها بالإرهابية ومواقع لتجمع المقاتلين ومعداتهم في منطقتي سوغوها ماركا ونِيونو، في إقليم سيغو وسط البلاد. وأوضح في بيان الجمعة، أن معلومات استخباراتية دقيقة مكّنت من رصد مركبة تقل أربعة مسلحين، في سوغوها ماركا، قبل استهدافها، فيما طالت ضربة أخرى تجمعات مسلحة على بعد 23 كيلومترا شمال غربي نِيونو.",
+          "summary_basis": "source-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-04T21:16:38.657558Z",
+      "updated_at": "2026-12-04T21:16:38.657558Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-04T21:16:38.657558Z",
+          "type": "event_created",
+          "source": "Sahara Medias (صحراء ميديا)"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "saharamedias.net"
+      ],
+      "independent_source_count": 1,
+      "significance": "ROUTINE",
+      "significance_reasons": [
+        "limited currently observed significance"
+      ]
+    },
     {
       "id": "e9d06bede2992218a503560a924e40cd8419347f",
       "event_date": "2026-12-04",
@@ -406,6 +502,117 @@
       "significance": "ROUTINE",
       "significance_reasons": [
         "limited currently observed significance"
+      ]
+    },
+    {
+      "id": "26769437deb509e8c88fb6589f8ece43460221ff",
+      "event_date": "2026-12-03",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-04T16:40:40Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T21:16:38.558498Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "IED/explosion",
+      "country": "Mali",
+      "city": "Goundam",
+      "lat": 16.4167,
+      "lng": -3.6667,
+      "locations": [
+        {
+          "name": "Goundam",
+          "country": "Mali",
+          "lat": 16.4167,
+          "lng": -3.6667,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Timbuktu",
+          "country": "Mali",
+          "lat": 16.7666,
+          "lng": -3.0026,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Bamako",
+          "country": "Mali",
+          "lat": 12.6392,
+          "lng": -8.0029,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Tonka-Goundam road: eight passengers killed in an explosive device blast",
+      "summary": "Eight people, including two women and two children, were killed when an explosive device detonated as their vehicle passed between Tonka and Goundam, in the Timbuktu region. The tragedy occurred on Thursday, 3 December. The victims, who had left Bamako for Timbuktu, were buried on the evening of the same day.",
+      "sources": [
+        "Studio Tamani"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "source_count": 1,
+      "report_urls": [
+        "https://www.studiotamani.org/211139-axe-tonka-goundam-huit-passagers-tues-dans-lexplosion-dun-engin"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.studiotamani.org/211139-axe-tonka-goundam-huit-passagers-tues-dans-lexplosion-dun-engin",
+          "source": "Studio Tamani",
+          "title": "Tonka-Goundam road: eight passengers killed in an explosive device blast",
+          "summary": "Eight people, including two women and two children, were killed when an explosive device detonated as their vehicle passed between Tonka and Goundam, in the Timbuktu region. The tragedy occurred on Thursday, 3 December. The victims, who had left Bamako for Timbuktu, were buried on the evening of the same day.",
+          "summary_basis": "translated-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-04T21:16:38.558498Z",
+      "updated_at": "2026-12-04T21:16:38.558498Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-04T21:16:38.558498Z",
+          "type": "event_created",
+          "source": "Studio Tamani"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "studiotamani.org"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern",
+        "multi-location activity"
       ]
     },
     {
@@ -1820,7 +2027,7 @@
           "confidence": "explicit-place"
         }
       ],
-      "title": "Mali : 35 djihadistes neutralisés, des sacs d’argent découverts après les frappes",
+      "title": "Mali: 35 jihadists neutralised, bags of money discovered after strikes",
       "summary": "Trois jours de frappes aériennes ont permis aux Forces armées maliennes de revendiquer la neutralisation d’au moins 35 combattants dans plusieurs secteurs du pays. De plus, les opérations ont également abouti à la destruction d’armes, de munitions et de réserves de carburant, tandis que des sacs contenant une importante somme d’argent ont été retrouvés sur les sites ciblés.",
       "sources": [
         "La Nouvelle Tribune (Bénin)"
@@ -1836,7 +2043,7 @@
         {
           "url": "https://lanouvelletribune.info/2026/12/mali-35-djihadistes-neutralises-des-sacs-dargent-decouverts-apres-les-frappes/",
           "source": "La Nouvelle Tribune (Bénin)",
-          "title": "Mali : 35 djihadistes neutralisés, des sacs d’argent découverts après les frappes",
+          "title": "Mali: 35 jihadists neutralised, bags of money discovered after strikes",
           "summary": "Trois jours de frappes aériennes ont permis aux Forces armées maliennes de revendiquer la neutralisation d’au moins 35 combattants dans plusieurs secteurs du pays. De plus, les opérations ont également abouti à la destruction d’armes, de munitions et de réserves de carburant, tandis que des sacs contenant une importante somme d’argent ont été retrouvés sur les sites ciblés.",
           "summary_basis": "source-excerpt",
           "fatalities_min": null,
@@ -2350,6 +2557,114 @@
       ]
     },
     {
+      "id": "230a2d17eb87cb44fcd9624612457125897acb73",
+      "event_date": "2026-11-28",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2026-12-04T18:43:22Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T21:16:38.270692Z",
+      "actor": "JNIM",
+      "perpetrator": null,
+      "target": "JNIM",
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "JNIM"
+      ],
+      "parent_report_id": null,
+      "event_type": "IED/explosion",
+      "country": "Mali",
+      "city": "Timbuktu",
+      "lat": 16.7666,
+      "lng": -3.0026,
+      "locations": [
+        {
+          "name": "Timbuktu",
+          "country": "Mali",
+          "lat": 16.7666,
+          "lng": -3.0026,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Bamako",
+          "country": "Mali",
+          "lat": 12.6392,
+          "lng": -8.0029,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Mali: Civilians killed by an improvised explosive device planted by armed men near Tonka",
+      "summary": "Eight to nine civilians, including two infants and two women, were killed when an improvised explosive device planted by militants from the Al-Qaeda-linked Group for the Support of Islam and Muslims exploded near the town of Tonka in the Timbuktu region of northern Mali. Radio France Internationale reported on Friday that the victims were in a car coming from Bamako and heading to Timbuktu to attend a wedding, before an improvised explosive device detonated near Tonka.",
+      "sources": [
+        "Sahara Medias (صحراء ميديا)"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "source_count": 1,
+      "report_urls": [
+        "https://saharamedias.net/269819/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://saharamedias.net/269819/",
+          "source": "Sahara Medias (صحراء ميديا)",
+          "title": "Mali: Civilians killed by an improvised explosive device planted by armed men near Tonka",
+          "summary": "Eight to nine civilians, including two infants and two women, were killed when an improvised explosive device planted by militants from the Al-Qaeda-linked Group for the Support of Islam and Muslims exploded near the town of Tonka in the Timbuktu region of northern Mali. Radio France Internationale reported on Friday that the victims were in a car coming from Bamako and heading to Timbuktu to attend a wedding, before an improvised explosive device detonated near Tonka.",
+          "summary_basis": "translated-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": true,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-04T21:16:38.270692Z",
+      "updated_at": "2026-12-04T21:16:38.270692Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian",
+        "armed_group"
+      ],
+      "civilian_targeting_flag": true,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-04T21:16:38.270692Z",
+          "type": "event_created",
+          "source": "Sahara Medias (صحراء ميديا)"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "saharamedias.net"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern",
+        "multi-location activity"
+      ]
+    },
+    {
       "id": "90d0587d9422e08c6003cfbe209a26f4fdda0bce",
       "event_date": "2026-11-28",
       "event_date_confidence": "explicit-text",
@@ -2383,8 +2698,8 @@
           "confidence": "explicit-place"
         }
       ],
-      "title": "Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim et par l'armée",
-      "summary": "Au Mali, la localité de Tonka, dans la région de Tombouctou, est sous blocus du Jnim, lié à al Qaïda, depuis le 28 novembre. Les jihadistes ont miné les abords de la ville pour en empêcher l'accès. Jeudi, un véhicule civil a explosé et tous ses passagers ont été tués.",
+      "title": "Mali: In Tonka under jihadist blockade, at least 19 civilians killed by JNIM and the army",
+      "summary": "Mali: In Tonka, under jihadist blockade, at least 19 civilians killed by JNIM and the army In Mali, the town of Tonka, in the Timbuktu region, has been under blockade by JNIM, linked to al-Qaeda, since 28 November. The jihadists have mined the outskirts of the town to prevent access. On Thursday, a civilian vehicle exploded and all its passengers were killed.",
       "sources": [
         "RFI Afrique"
       ],
@@ -2399,9 +2714,9 @@
         {
           "url": "https://www.rfi.fr/fr/afrique/20261204-mali-%C3%A0-tonka-sous-blocus-jihadiste-au-moins-19-civils-tu%C3%A9s-par-le-jnim-et-par-l-arm%C3%A9e",
           "source": "RFI Afrique",
-          "title": "Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim et par l'armée",
-          "summary": "Au Mali, la localité de Tonka, dans la région de Tombouctou, est sous blocus du Jnim, lié à al Qaïda, depuis le 28 novembre. Les jihadistes ont miné les abords de la ville pour en empêcher l'accès. Jeudi, un véhicule civil a explosé et tous ses passagers ont été tués.",
-          "summary_basis": "source-excerpt",
+          "title": "Mali: In Tonka under jihadist blockade, at least 19 civilians killed by JNIM and the army",
+          "summary": "Mali: In Tonka, under jihadist blockade, at least 19 civilians killed by JNIM and the army In Mali, the town of Tonka, in the Timbuktu region, has been under blockade by JNIM, linked to al-Qaeda, since 28 November. The jihadists have mined the outskirts of the town to prevent access. On Thursday, a civilian vehicle exploded and all its passengers were killed.",
+          "summary_basis": "translated-excerpt",
           "fatalities_min": 19,
           "fatalities_max": 19,
           "injured_min": null,
@@ -2409,17 +2724,18 @@
           "abducted_min": null,
           "abducted_max": null,
           "victim_categories": [
-            "civilian"
+            "civilian",
+            "armed_group"
           ],
           "civilian_targeting_flag": true,
           "casualty_claims": [
             {
               "kind": "fatalities",
               "count": 19,
-              "victim_text": "civils",
+              "victim_text": "civilians",
               "claimant": "state/official source",
               "status": "reported",
-              "evidence": "Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim et par l'armée Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim"
+              "evidence": "Mali: In Tonka under jihadist blockade, at least 19 civilians killed by JNIM and the army Mali: In Tonka, under jihadist blockade, at least 19 civilians killed by JNIM"
             }
           ]
         }
@@ -2428,17 +2744,18 @@
       "updated_at": "2026-12-04T13:58:42.854234Z",
       "extraction_confidence": "moderate",
       "victim_categories": [
-        "civilian"
+        "civilian",
+        "armed_group"
       ],
       "civilian_targeting_flag": true,
       "casualty_claims": [
         {
           "kind": "fatalities",
           "count": 19,
-          "victim_text": "civils",
+          "victim_text": "civilians",
           "claimant": "state/official source",
           "status": "reported",
-          "evidence": "Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim et par l'armée Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim",
+          "evidence": "Mali: In Tonka under jihadist blockade, at least 19 civilians killed by JNIM and the army Mali: In Tonka, under jihadist blockade, at least 19 civilians killed by JNIM",
           "source": "RFI Afrique"
         }
       ],
@@ -2463,9 +2780,9 @@
         "rfi.fr"
       ],
       "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
+      "significance": "MAJOR",
       "significance_reasons": [
-        "operational security event"
+        "strategic/severe event pattern"
       ]
     },
     {
@@ -3300,320 +3617,171 @@
       "significance_reasons": [
         "operational security event"
       ]
-    },
-    {
-      "id": "0c45c1deee4913157ed761fa8106261ffe60f4fa",
-      "event_date": "2026-11-26",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-11-30T17:26:10Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-01T02:24:13.934121Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": "Kayes",
-      "lat": 14.4469,
-      "lng": -11.4445,
-      "locations": [
-        {
-          "name": "Kayes",
-          "country": "Mali",
-          "lat": 14.4469,
-          "lng": -11.4445,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "COUNTER-TERRORISM IN KAYES AND DANDOUGOU: OVER 20 TERRORISTS NEUTRALISED AND 4 VEHICLES DESTROYED IN 2 DAYS",
-      "summary": "The Malian Armed Forces (FAMa) achieved several operational successes on 25 and 26 November 2023, following ground and air offensive operations conducted in various sectors of the national territory. . The report issued by the General Staff of the Armed Forces states (…) By Mahamane TOURE – NOUVEL HORIZON READ THE REST OF YOUR ARTICLE IN NOUVEL HORIZON OF FRIDAY, 27 NOVEMBER 2020 Follow us on Facebook, Telegram and WhatsApp to stay up to date with all the latest news from Mali Follow us on Facebook, Telegram and WhatsApp to stay up to date with all the latest news from Mali",
-      "sources": [
-        "Bamada"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "source_count": 1,
-      "report_urls": [
-        "https://bamada.net/lutte-contre-le-terrorisme-a-kayes-et-a-dandougou-plus-de-20-terroristes-neutralises-et-4-vehicules-detruits-en-2-jours"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://bamada.net/lutte-contre-le-terrorisme-a-kayes-et-a-dandougou-plus-de-20-terroristes-neutralises-et-4-vehicules-detruits-en-2-jours",
-          "source": "Bamada",
-          "title": "COUNTER-TERRORISM IN KAYES AND DANDOUGOU: OVER 20 TERRORISTS NEUTRALISED AND 4 VEHICLES DESTROYED IN 2 DAYS",
-          "summary": "The Malian Armed Forces (FAMa) achieved several operational successes on 25 and 26 November 2023, following ground and air offensive operations conducted in various sectors of the national territory. . The report issued by the General Staff of the Armed Forces states (…) By Mahamane TOURE – NOUVEL HORIZON READ THE REST OF YOUR ARTICLE IN NOUVEL HORIZON OF FRIDAY, 27 NOVEMBER 2020 Follow us on Facebook, Telegram and WhatsApp to stay up to date with all the latest news from Mali Follow us on Facebook, Telegram and WhatsApp to stay up to date with all the latest news from Mali",
-          "summary_basis": "translated-excerpt",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-01T02:24:13.934121Z",
-      "updated_at": "2026-12-01T02:24:13.934121Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-01T02:24:13.934121Z",
-          "type": "event_created",
-          "source": "Bamada"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "bamada.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern"
-      ]
-    },
-    {
-      "id": "71a6917e907e80d567297f50158610d4d0c5b8d1",
-      "event_date": "2026-11-26",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "relative-weekday",
-      "published_at": "2026-11-27T18:33:36Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-29T13:33:24.200971Z",
-      "actor": "State",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "attack",
-      "country": "Niger",
-      "city": "Tillabéri",
-      "lat": 14.2071,
-      "lng": 1.4542,
-      "locations": [
-        {
-          "name": "Tillabéri",
-          "country": "Niger",
-          "lat": 14.2071,
-          "lng": 1.4542,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "13 Nigerien soldiers killed, 20 wounded in attack on military position in Sanam",
-      "summary": "At least 13 Nigerian soldiers have been killed and 20 others wounded after armed assailants attacked a national guard position in Sanam, Western Niger Republic. Niger’s ministry of national defence confirmed the casualties in a statement broadcast on state television on Thursday. The ministry said the national guard position in Sanam, located in the Abala Department of the Tillabéri Region, came under attack by a large group of heavily armed assailants.",
-      "sources": [
-        "The Cable (Nigeria)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "source_count": 1,
-      "report_urls": [
-        "https://www.thecable.ng/13-nigerien-soldiers-killed-20-wounded-in-attack-on-military-position-in-sanam/"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.thecable.ng/13-nigerien-soldiers-killed-20-wounded-in-attack-on-military-position-in-sanam/",
-          "source": "The Cable (Nigeria)",
-          "title": "13 Nigerien soldiers killed, 20 wounded in attack on military position in Sanam",
-          "summary": "At least 13 Nigerian soldiers have been killed and 20 others wounded after armed assailants attacked a national guard position in Sanam, Western Niger Republic. Niger’s ministry of national defence confirmed the casualties in a statement broadcast on state television on Thursday. The ministry said the national guard position in Sanam, located in the Abala Department of the Tillabéri Region, came under attack by a large group of heavily armed assailants.",
-          "summary_basis": "source-excerpt",
-          "fatalities_min": 13,
-          "fatalities_max": 13,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": [
-            {
-              "kind": "fatalities",
-              "count": 13,
-              "victim_text": "soldiers",
-              "claimant": "state/official source",
-              "status": "reported",
-              "evidence": "on the attackers. The ministry said the provisional casualty figure on the military’s side stood at 13 soldiers killed and 20 wounded, adding that personnel with serious injuries had been evacuated for further medical"
-            }
-          ]
-        }
-      ],
-      "created_at": "2026-11-29T13:33:24.200971Z",
-      "updated_at": "2026-11-29T13:33:24.200971Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "security_force"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [
-        {
-          "kind": "fatalities",
-          "count": 13,
-          "victim_text": "soldiers",
-          "claimant": "state/official source",
-          "status": "reported",
-          "evidence": "on the attackers. The ministry said the provisional casualty figure on the military’s side stood at 13 soldiers killed and 20 wounded, adding that personnel with serious injuries had been evacuated for further medical",
-          "source": "The Cable (Nigeria)"
-        }
-      ],
-      "fatalities_min": 13,
-      "fatalities_max": 13,
-      "fatalities_best": 13,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-11-29T13:33:24.200971Z",
-          "type": "event_created",
-          "source": "The Cable (Nigeria)"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "thecable.ng"
-      ],
-      "independent_source_count": 1,
-      "significance": "ROUTINE",
-      "significance_reasons": [
-        "limited currently observed significance"
-      ]
-    },
-    {
-      "id": "6fc9af9305e32f6d02dbd5299103efb0c5c983a8",
-      "event_date": "2026-11-26",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "relative-weekday",
-      "published_at": "2026-11-27T17:37:32Z",
-      "published_date_source": "opengraph",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-29T01:25:14.742597Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "attack",
-      "country": "Niger",
-      "city": "Diffa",
-      "lat": 13.3154,
-      "lng": 12.6113,
-      "locations": [
-        {
-          "name": "Diffa",
-          "country": "Niger",
-          "lat": 13.3154,
-          "lng": 12.6113,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Niger: Deadly attack in the country",
-      "summary": "Niger is suffering one setback after another. On Thursday, an attack on a National Guard post in Sanam, in the department of Abala, left 13 dead and 20 injured among the army's ranks, according to the Ministry of Defence. The attackers, who were \"heavily armed\" and came in large numbers, were described as \"terrorists\" by the Ministry, which did not name any group.",
-      "sources": [
-        "AllAfrica (Édition Française)"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "source_count": 1,
-      "report_urls": [
-        "https://fr.allafrica.com/stories/202611270568.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://fr.allafrica.com/stories/202611270568.html",
-          "source": "AllAfrica (Édition Française)",
-          "title": "Niger: Deadly attack in the country",
-          "summary": "Niger is suffering one setback after another. On Thursday, an attack on a National Guard post in Sanam, in the department of Abala, left 13 dead and 20 injured among the army's ranks, according to the Ministry of Defence. The attackers, who were \"heavily armed\" and came in large numbers, were described as \"terrorists\" by the Ministry, which did not name any group.",
-          "summary_basis": "translated-excerpt",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-11-29T01:25:14.742597Z",
-      "updated_at": "2026-11-29T01:25:14.742597Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "security_force",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-11-29T01:25:14.742597Z",
-          "type": "event_created",
-          "source": "AllAfrica (Édition Française)"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "fr.allafrica.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "ROUTINE",
-      "significance_reasons": [
-        "limited currently observed significance"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-04T20:30:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T21:16:44.732330Z",
+      "discovered_at": "2026-12-04T21:16:44.732330Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0096",
+      "source": "Le Figaro (Section Afrique)",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Diré",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "“I have nothing to reproach myself for, except for telling the truth”: Sepideh Gholian, the Iranian activist who refuses to be silenced",
+      "url": "https://www.lefigaro.fr/international/je-n-ai-rien-a-me-reprocher-a-part-dire-la-verite-sepideh-gholian-la-militante-iranienne-qui-refuse-le-silence-20261204"
+    },
+    {
+      "published_at": "2026-12-04T19:18:16Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T21:16:42.800176Z",
+      "discovered_at": "2026-12-04T21:16:42.800176Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0085",
+      "source": "Seneweb",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Nioro du Sahel",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Nioro du Rip : Plusieurs vols de bétail déjoués par la gendarmerie en une semaine",
+      "url": "https://www.seneweb.com/fr/news/Societe/nioro-du-rip-plusieurs-vols-de-betail-dejoues-par-la-gendarmerie-en-une-semaine_n_999005543.html"
+    },
+    {
+      "published_at": "2026-12-04T18:43:22Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T21:16:38.270692Z",
+      "discovered_at": "2026-12-04T21:16:38.270692Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0160",
+      "source": "Sahara Medias (صحراء ميديا)",
+      "language": "ar",
+      "actor": "JNIM",
+      "country": "Mali",
+      "city": "Timbuktu",
+      "event_type": "IED/explosion",
+      "candidate_event": true,
+      "title": "Mali: Civilians killed by an improvised explosive device planted by armed men near Tonka",
+      "url": "https://saharamedias.net/269819/"
+    },
+    {
+      "published_at": "2026-12-04T18:09:54Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T21:16:38.405067Z",
+      "discovered_at": "2026-12-04T21:16:38.405067Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0014",
+      "source": "Agence Nigérienne de Presse",
+      "language": "fr",
+      "actor": "State",
+      "country": "Niger",
+      "city": "Agadez",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Agadez: The Prime Minister attends the closing ceremony of the Tahajara de l'Aïr",
+      "url": "https://anp.ne/agadez-le-premier-ministre-prend-part-a-la-cloture-de-la-tahajara-de-lair/"
+    },
+    {
+      "published_at": "2026-12-04T17:52:35Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T21:16:38.657558Z",
+      "discovered_at": "2026-12-04T21:16:38.657558Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0160",
+      "source": "Sahara Medias (صحراء ميديا)",
+      "language": "ar",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Ségou",
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "مالي.. ضربات جوية للجيش وسط البلاد ضمن عملية “دوغوكولوكو”",
+      "url": "https://saharamedias.net/269810/"
+    },
+    {
+      "published_at": "2026-12-04T17:23:15Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T21:16:40.092995Z",
+      "discovered_at": "2026-12-04T21:16:40.092995Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0075",
+      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Mali: The Prefect of Kéniéba bans mechanised gold mining in villages",
+      "url": "https://amap.ml/2026/12/04/mali-le-prefet-de-kenieba-interdit-lorpaillage-mecanise-dans-les-villages/"
+    },
+    {
+      "published_at": "2026-12-04T16:40:40Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T21:16:38.558498Z",
+      "discovered_at": "2026-12-04T21:16:38.558498Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0004",
+      "source": "Studio Tamani",
+      "language": "fr",
+      "actor": "Other",
+      "country": "Mali",
+      "city": "Goundam",
+      "event_type": "IED/explosion",
+      "candidate_event": true,
+      "title": "Tonka-Goundam road: eight passengers killed in an explosive device blast",
+      "url": "https://www.studiotamani.org/211139-axe-tonka-goundam-huit-passagers-tues-dans-lexplosion-dun-engin"
+    },
+    {
+      "published_at": "2026-12-04T15:00:40Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T21:16:46.508513Z",
+      "discovered_at": "2026-12-04T21:16:46.508513Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0062",
+      "source": "Al Mayadeen Arabic",
+      "language": "ar",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Timbuktu",
+      "event_type": "territorial seizure/blockade",
+      "candidate_event": false,
+      "title": "Mali: At least 19 civilians killed amid armed group sieges and army operations near Timbuktu",
+      "url": "https://www.almayadeen.net/news/politics/%D9%85%D8%A7%D9%84%D9%8A-%D9%85%D9%82%D8%AA%D9%84-19-%D9%85%D8%AF%D9%86%D9%8A%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%82%D9%84-%D8%A8%D9%8A%D9%86-%D8%AD%D8%B5%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD%D8%A9-%D9%88%D8%B9%D9%85%D9%84%D9%8A"
+    },
+    {
+      "published_at": "2026-12-04T13:57:41Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T21:16:38.448632Z",
+      "discovered_at": "2026-12-04T21:16:38.448632Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0004",
+      "source": "Studio Tamani",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Ségou",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Ségou: Displaced persons from Bagadadji Sud at the centre of discussions on security",
+      "url": "https://www.studiotamani.org/211113-segou-les-deplaces-de-bagadadji-sud-au-coeur-des-echanges-sur-la-securite"
+    },
     {
       "published_at": "2026-12-04T12:43:24Z",
       "published_date_source": "jsonld:datePublished",
@@ -3629,7 +3797,7 @@
       "city": "Timbuktu",
       "event_type": "civilian targeting",
       "candidate_event": true,
-      "title": "Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim et par l'armée",
+      "title": "Mali: In Tonka under jihadist blockade, at least 19 civilians killed by JNIM and the army",
       "url": "https://www.rfi.fr/fr/afrique/20261204-mali-%C3%A0-tonka-sous-blocus-jihadiste-au-moins-19-civils-tu%C3%A9s-par-le-jnim-et-par-l-arm%C3%A9e"
     },
     {
@@ -3832,6 +4000,24 @@
     },
     {
       "published_at": "2026-12-04T00:00:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T21:16:39.344920Z",
+      "discovered_at": "2026-12-04T21:16:39.344920Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0025",
+      "source": "ReliefWeb",
+      "language": "en",
+      "actor": null,
+      "country": "Mali",
+      "city": "Diré",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Syrian Arab Republic : Humanitarian Advocacy Update (Last Updated 4 December 2026)",
+      "url": "https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-humanitarian-advocacy-update-last-updated-4-december-2026"
+    },
+    {
+      "published_at": "2026-12-04T00:00:00Z",
       "published_date_source": "visible-publication-label",
       "published_time_precision": "date-only",
       "collected_at": "2026-12-04T13:58:46.627429Z",
@@ -3845,7 +4031,7 @@
       "city": null,
       "event_type": "kidnapping",
       "candidate_event": false,
-      "title": "Avis de recrutement d’ Un(e) (01) Coursier (H/F)",
+      "title": "Vacancy Notice for One (01) Courier (M/F)",
       "url": "https://lefaso.net/spip.php?article151270="
     },
     {
@@ -3971,7 +4157,7 @@
       "city": "Kati",
       "event_type": null,
       "candidate_event": false,
-      "title": "Kati: Coup d’envoi de l’opération de libération des voies publiques",
+      "title": "Kati: Launch of the operation to clear public thoroughfares",
       "url": "https://amap.ml/2026/12/03/kati-coup-denvoie-de-loperation-de-liberation-des-voies-publiques/"
     },
     {
@@ -4061,7 +4247,7 @@
       "city": null,
       "event_type": null,
       "candidate_event": false,
-      "title": "Togolais expulsés de la Guinée : 168 ressortissants rapatriés du Burkina Faso le 1er décembre 2026",
+      "title": "Togolese expelled from Guinea: 168 nationals repatriated from Burkina Faso on 1 December 2023",
       "url": "https://lefaso.net/spip.php?article151228="
     },
     {
@@ -4153,186 +4339,6 @@
       "candidate_event": false,
       "title": "Leak of sensitive documents: The Senegalese army speaks out following RFI's investigation",
       "url": "https://www.senenews.com/actualites/societe/securite-2/fuite-de-documents-sensibles-larmee-senegalaise-prend-la-parole-apres-lenquete-de-la-rfi_608405.html"
-    },
-    {
-      "published_at": "2026-12-02T13:50:20Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:35.747216Z",
-      "discovered_at": "2026-12-02T21:43:35.747216Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0014",
-      "source": "Agence Nigérienne de Presse",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Meeting of the tripartite commission comprising Niger, Mali and UNHCR: The conditions for the voluntary repatriation of Malian refugees living in Niger at the centre of discussions",
-      "url": "https://anp.ne/reunion-de-la-commission-tripartite-niger-mali-et-hcr-les-conditions-du-rapatriement-volontaire-des-refugies-maliens-vivant-au-niger-au-centre-des-echanges/"
-    },
-    {
-      "published_at": "2026-12-02T13:34:55Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:39.718888Z",
-      "discovered_at": "2026-12-02T21:43:39.718888Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0005",
-      "source": "Maliweb",
-      "language": "fr",
-      "actor": "State",
-      "country": "Niger",
-      "city": "Diffa",
-      "event_type": "law enforcement",
-      "candidate_event": false,
-      "title": "The Nigerien armed forces are leading...",
-      "url": "https://www.maliweb.net/international/les-forces-armees-nigeriennes-menent-plusieurs-operations-3122186.html"
-    },
-    {
-      "published_at": "2026-12-02T13:29:07Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:34.650775Z",
-      "discovered_at": "2026-12-02T21:43:34.650775Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0092",
-      "source": "La Nouvelle Tribune (Bénin)",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Kayes",
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Mali : 35 djihadistes neutralisés, des sacs d’argent découverts après les frappes",
-      "url": "https://lanouvelletribune.info/2026/12/mali-35-djihadistes-neutralises-des-sacs-dargent-decouverts-apres-les-frappes/"
-    },
-    {
-      "published_at": "2026-12-02T13:24:36Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:36.379316Z",
-      "discovered_at": "2026-12-02T21:43:36.379316Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0075",
-      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Bourem",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Bourem: Residents discover a dead hippopotamus",
-      "url": "https://amap.ml/2026/12/02/bourem-les-habitants-decouvrent-un-hippotame-mort/"
-    },
-    {
-      "published_at": "2026-12-02T12:08:24Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:34.330671Z",
-      "discovered_at": "2026-12-02T21:43:34.330671Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Mali: The army announces 35 fighters killed in several strikes",
-      "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313075-mali-larmee-annonce-35-combattants-tues-dans-plusieurs-fr.html"
-    },
-    {
-      "published_at": "2026-12-02T12:01:47Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:35.769248Z",
-      "discovered_at": "2026-12-02T21:43:35.769248Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0004",
-      "source": "Studio Tamani",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Bourem",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Bourem: A hippopotamus found dead",
-      "url": "https://www.studiotamani.org/210999-bourem-un-hippopotame-retrouve-mort"
-    },
-    {
-      "published_at": "2026-12-02T11:57:35Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:34.379247Z",
-      "discovered_at": "2026-12-02T21:43:34.379247Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Strikes against armed groups: at least 35 terrorists neutralised and significant equipment destroyed near Sandaré, Boni and Tonka",
-      "url": "https://bamada.net/frappes-contre-des-groupes-armes-au-moins-35-terroristes-neutralises-et-dimportants-equipements-detruits-pres-de-sandare-boni-et-tonka"
-    },
-    {
-      "published_at": "2026-12-02T11:34:23Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:35.624142Z",
-      "discovered_at": "2026-12-02T21:43:35.624142Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0014",
-      "source": "Agence Nigérienne de Presse",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Agadez",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Agadez: Regional Security Council meeting focused on ensuring the security of the 18th edition of the Festival of the Aïr",
-      "url": "https://anp.ne/agadez-reunion-du-conseil-regional-de-securite-axee-sur-la-securisation-de-la-18e-edition-du-festival-de-lair/"
-    },
-    {
-      "published_at": "2026-12-02T11:11:47Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:36.084167Z",
-      "discovered_at": "2026-12-02T21:43:36.084167Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0075",
-      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Gao",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Gao: Change of command in the 1st Military Region",
-      "url": "https://amap.ml/2026/12/02/gao-passation-de-commandement-a-la-1ere-region-militaire/"
-    },
-    {
-      "published_at": "2026-12-02T10:40:38Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:34.352959Z",
-      "discovered_at": "2026-12-02T21:43:34.352959Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": "Other",
-      "country": "Mali",
-      "city": "Djenné",
-      "event_type": "attack",
-      "candidate_event": true,
-      "title": "ATTACK REPELLED AGAINST THE MAF AT THE DJENNÉ CROSSROADS: THE RESURGENCE OF ATTACKS REKINDLES CONCERNS ABOUT THE SECURITY SITUATION",
-      "url": "https://bamada.net/attaque-repoussee-contre-les-fama-au-carrefour-de-djenne-la-recrudescence-des-attaques-ravive-les-inquietudes-sur-la-situation-securitaire"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
