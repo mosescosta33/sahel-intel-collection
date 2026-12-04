@@ -1,88 +1,79 @@
 {
-  "generated_at": "2026-12-02T21:46:34.440589Z",
+  "generated_at": "2026-12-04T10:51:22.344327Z",
   "window_days": 30,
-  "cutoff": "2026-11-02",
-  "reports": 702,
-  "incident_reports": 155,
-  "candidate_events": 112,
-  "corroborated_events": 25,
-  "mapped_events": 81,
-  "mapped_locations": 142,
-  "distinct_sources": 86,
+  "cutoff": "2026-11-04",
+  "reports": 673,
+  "incident_reports": 146,
+  "candidate_events": 109,
+  "corroborated_events": 24,
+  "mapped_events": 82,
+  "mapped_locations": 139,
+  "distinct_sources": 85,
   "by_actor": {
-    "State": 68,
-    "Other": 24,
+    "State": 69,
+    "Other": 19,
     "JNIM": 16,
-    "Africa Corps/Wagner": 2,
+    "Africa Corps/Wagner": 3,
     "IS Sahel": 2
   },
   "by_country": {
-    "Mali": 86,
+    "Mali": 85,
     "Niger": 18,
-    "Burkina Faso": 8
+    "Burkina Faso": 6
   },
   "by_event_type": {
     "security operation": 52,
-    "attack": 24,
-    "kidnapping": 7,
-    "offensive/campaign": 7,
-    "territorial seizure/blockade": 6,
+    "attack": 23,
+    "offensive/campaign": 9,
+    "territorial seizure/blockade": 7,
     "clash": 5,
     "raid": 5,
-    "IED/explosion": 2,
+    "kidnapping": 3,
     "civilian targeting": 2,
+    "IED/explosion": 1,
     "air/drone strike": 1,
     "ambush": 1
   },
   "by_language": {
-    "fr": 606,
-    "en": 67,
+    "fr": 581,
+    "en": 63,
     "ar": 29
   },
   "by_confidence": {
-    "moderate": 58,
+    "moderate": 55,
     "low": 48,
-    "moderate-high": 6
+    "moderate-high": 5,
+    "high": 1
   },
   "top_sources": [
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 90
+      "count": 88
     },
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 64
+      "count": 62
     },
     {
       "source_code": "SRC-0005",
       "source": "Maliweb",
-      "count": 57
+      "count": 56
     },
     {
       "source_code": "SRC-0075",
       "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "count": 44
+      "count": 41
     },
     {
       "source_code": "SRC-0092",
       "source": "La Nouvelle Tribune (Bénin)",
-      "count": 29
+      "count": 27
     },
     {
       "source_code": "SRC-0001",
       "source": "RFI Afrique",
-      "count": 26
-    },
-    {
-      "source_code": "SRC-0079",
-      "source": "L'Essor",
-      "count": 25
-    },
-    {
-      "source_code": "SRC-0011",
-      "source": "LeFaso.net",
       "count": 24
     },
     {
@@ -91,19 +82,29 @@
       "count": 24
     },
     {
-      "source_code": "SRC-0090",
-      "source": "AllAfrica (Édition Française)",
-      "count": 20
+      "source_code": "SRC-0011",
+      "source": "LeFaso.net",
+      "count": 22
     },
     {
-      "source_code": "SRC-0015",
-      "source": "ActuNiger",
-      "count": 18
+      "source_code": "SRC-0079",
+      "source": "L'Essor",
+      "count": 22
     },
     {
       "source_code": "SRC-0038",
       "source": "APAnews (FR)",
-      "count": 18
+      "count": 19
+    },
+    {
+      "source_code": "SRC-0015",
+      "source": "ActuNiger",
+      "count": 16
+    },
+    {
+      "source_code": "SRC-0090",
+      "source": "AllAfrica (Édition Française)",
+      "count": 16
     }
   ],
   "top_locations": [
@@ -113,7 +114,7 @@
     },
     {
       "location": "Mali",
-      "count": 23
+      "count": 21
     },
     {
       "location": "Niono",
@@ -125,7 +126,7 @@
     },
     {
       "location": "Timbuktu",
-      "count": 10
+      "count": 11
     },
     {
       "location": "Tillabéri",
@@ -136,6 +137,10 @@
       "count": 6
     },
     {
+      "location": "Kayes",
+      "count": 5
+    },
+    {
       "location": "Niamey",
       "count": 5
     },
@@ -144,29 +149,15 @@
       "count": 5
     },
     {
-      "location": "Tessalit",
-      "count": 5
-    },
-    {
-      "location": "Burkina Faso",
+      "location": "Niger",
       "count": 4
     },
     {
-      "location": "Douentza",
+      "location": "Sikasso",
       "count": 4
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-03",
-      "reports": 30,
-      "events": 5
-    },
-    {
-      "date": "2026-11-04",
-      "reports": 31,
-      "events": 3
-    },
     {
       "date": "2026-11-05",
       "reports": 28,
@@ -265,7 +256,7 @@
     {
       "date": "2026-11-24",
       "reports": 19,
-      "events": 7
+      "events": 8
     },
     {
       "date": "2026-11-25",
@@ -300,15 +291,541 @@
     {
       "date": "2026-12-01",
       "reports": 29,
-      "events": 2
+      "events": 3
     },
     {
       "date": "2026-12-02",
-      "reports": 20,
+      "reports": 21,
+      "events": 3
+    },
+    {
+      "date": "2026-12-03",
+      "reports": 9,
+      "events": 2
+    },
+    {
+      "date": "2026-12-04",
+      "reports": 8,
       "events": 1
     }
   ],
   "latest_events": [
+    {
+      "id": "e9d06bede2992218a503560a924e40cd8419347f",
+      "event_date": "2026-12-04",
+      "event_date_confidence": "publication-proxy",
+      "event_date_source": "jsonld:datePublished",
+      "published_at": "2026-12-04T08:29:24Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:13.377148Z",
+      "actor": "Africa Corps/Wagner",
+      "perpetrator": "Africa Corps/Wagner",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "Africa Corps/Wagner"
+      ],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": "Kayes",
+      "lat": 14.4469,
+      "lng": -11.4445,
+      "locations": [
+        {
+          "name": "Kayes",
+          "country": "Mali",
+          "lat": 14.4469,
+          "lng": -11.4445,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Kayes: Africa Corps claims to have destroyed a major terrorist camp",
+      "summary": "The Russian paramilitary group Africa Corps claims to have destroyed one of the largest terrorist camps in the Kayes region in an airstrike. According to Africa Corps, its scouts subsequently inspected the site. They say they found bodies there, as well as a large quantity of weapons, ammunition, explosive devices, drones, vehicles, motorbikes, fuel and communication equipment.",
+      "sources": [
+        "Malijet"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "source_count": 1,
+      "report_urls": [
+        "https://malijet.com/flash-info/313118-kayes-africa-corps-affirme-avoir-detruit-un-important-camp.html"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://malijet.com/flash-info/313118-kayes-africa-corps-affirme-avoir-detruit-un-important-camp.html",
+          "source": "Malijet",
+          "title": "Kayes: Africa Corps claims to have destroyed a major terrorist camp",
+          "summary": "The Russian paramilitary group Africa Corps claims to have destroyed one of the largest terrorist camps in the Kayes region in an airstrike. According to Africa Corps, its scouts subsequently inspected the site. They say they found bodies there, as well as a large quantity of weapons, ammunition, explosive devices, drones, vehicles, motorbikes, fuel and communication equipment.",
+          "summary_basis": "translated-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-04T10:48:13.377148Z",
+      "updated_at": "2026-12-04T10:48:13.377148Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-04T10:48:13.377148Z",
+          "type": "event_created",
+          "source": "Malijet"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "malijet.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "ROUTINE",
+      "significance_reasons": [
+        "limited currently observed significance"
+      ]
+    },
+    {
+      "id": "4054c1887361964a884d855703c01cd1a950f563",
+      "event_date": "2026-12-03",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-04T09:30:34Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:16.107504Z",
+      "actor": "State",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "clash",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Counter-terrorism: Mali is now combining repression with prevention",
+      "summary": "Counter-terrorism: Mali is now combining prevention with repression On Thursday, 3 December, the Transitional President, Assimi Goïta, presided over the formal opening of the courts and tribunals for the 2026–2027 judicial year. The chosen theme was: \"From communities to courtrooms: the judiciary and customary and religious authorities in the prevention and suppression of terrorism in the AES area\" .",
+      "sources": [
+        "Maliweb"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "source_count": 1,
+      "report_urls": [
+        "https://www.maliweb.net/societe/justice/lutte-contre-le-terrorisme-a-la-repression-le-mali-associe-desormais-3122271.html"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.maliweb.net/societe/justice/lutte-contre-le-terrorisme-a-la-repression-le-mali-associe-desormais-3122271.html",
+          "source": "Maliweb",
+          "title": "Counter-terrorism: Mali is now combining repression with prevention",
+          "summary": "Counter-terrorism: Mali is now combining prevention with repression On Thursday, 3 December, the Transitional President, Assimi Goïta, presided over the formal opening of the courts and tribunals for the 2026–2027 judicial year. The chosen theme was: \"From communities to courtrooms: the judiciary and customary and religious authorities in the prevention and suppression of terrorism in the AES area\" .",
+          "summary_basis": "translated-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "security_force",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-04T10:48:16.107504Z",
+      "updated_at": "2026-12-04T10:48:16.107504Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "security_force",
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-04T10:48:16.107504Z",
+          "type": "event_created",
+          "source": "Maliweb"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "maliweb.net"
+      ],
+      "independent_source_count": 1,
+      "significance": "ROUTINE",
+      "significance_reasons": [
+        "limited currently observed significance"
+      ]
+    },
+    {
+      "id": "8840b3f4d5e1ec4638cc86f00fe235ab83069843",
+      "event_date": "2026-12-03",
+      "event_date_confidence": "publication-proxy",
+      "event_date_source": "jsonld:datePublished",
+      "published_at": "2026-12-03T18:25:27Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:15.294308Z",
+      "actor": "JNIM",
+      "perpetrator": null,
+      "target": "JNIM",
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "JNIM"
+      ],
+      "parent_report_id": null,
+      "event_type": "territorial seizure/blockade",
+      "country": "Mali",
+      "city": "Timbuktu",
+      "lat": 16.7666,
+      "lng": -3.0026,
+      "locations": [
+        {
+          "name": "Timbuktu",
+          "country": "Mali",
+          "lat": 16.7666,
+          "lng": -3.0026,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "In northern Mali, jihadists impose a blockade on the town of Tonka",
+      "summary": "This is the fate reserved for \"traitors\". And it should serve as a lesson to others. Since this week, fighters from the Group for the Support of Islam and Muslims (Jnim, in Arabic), the leading armed Islamist group in the Sahel, have been imposing a blockade on the town of Tonka, with its 53,000 inhabitants, a trading hub located in northern Mali, just a stone's throw from Timbuktu.",
+      "sources": [
+        "La Croix (Afrique)"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "source_count": 1,
+      "report_urls": [
+        "https://www.la-croix.com/international/dans-le-nord-du-mali-les-djihadistes-imposent-un-blocus-sur-la-ville-de-tonka-20261203"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.la-croix.com/international/dans-le-nord-du-mali-les-djihadistes-imposent-un-blocus-sur-la-ville-de-tonka-20261203",
+          "source": "La Croix (Afrique)",
+          "title": "In northern Mali, jihadists impose a blockade on the town of Tonka",
+          "summary": "This is the fate reserved for \"traitors\". And it should serve as a lesson to others. Since this week, fighters from the Group for the Support of Islam and Muslims (Jnim, in Arabic), the leading armed Islamist group in the Sahel, have been imposing a blockade on the town of Tonka, with its 53,000 inhabitants, a trading hub located in northern Mali, just a stone's throw from Timbuktu.",
+          "summary_basis": "translated-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-04T10:48:15.294308Z",
+      "updated_at": "2026-12-04T10:48:15.294308Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-04T10:48:15.294308Z",
+          "type": "event_created",
+          "source": "La Croix (Afrique)"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "la-croix.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern"
+      ]
+    },
+    {
+      "id": "394a594d1abc07d10979ef4614036fe20cfb2b4d",
+      "event_date": "2026-12-02",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-02T16:17:49Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:32.460703Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": "Bamako",
+      "lat": 12.6392,
+      "lng": -8.0029,
+      "locations": [
+        {
+          "name": "Bamako",
+          "country": "Mali",
+          "lat": 12.6392,
+          "lng": -8.0029,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Operation Dougoukoloko: 35 terrorists neutralised in three days by the FAMa",
+      "summary": "The Malian Armed Forces (FAMa) are continuing their offensive operations as part of Operation Dougoukoloko . According to the report published on 2 December 2023 by the General Staff of the Armed Forces, the strikes carried out between 29 November and 1 December in the Sandaré, Boni and Tonka sectors neutralised at least 35 terrorists and destroyed or recovered a significant quantity of weapons, ammunition and logistical equipment.",
+      "sources": [
+        "Maliweb"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "source_count": 1,
+      "report_urls": [
+        "https://www.maliweb.net/insecurite/operation-dougoukoloko-35-terroristes-neutralises-en-trois-jours-par-3122197.html"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.maliweb.net/insecurite/operation-dougoukoloko-35-terroristes-neutralises-en-trois-jours-par-3122197.html",
+          "source": "Maliweb",
+          "title": "Operation Dougoukoloko: 35 terrorists neutralised in three days by the FAMa",
+          "summary": "The Malian Armed Forces (FAMa) are continuing their offensive operations as part of Operation Dougoukoloko . According to the report published on 2 December 2023 by the General Staff of the Armed Forces, the strikes carried out between 29 November and 1 December in the Sandaré, Boni and Tonka sectors neutralised at least 35 terrorists and destroyed or recovered a significant quantity of weapons, ammunition and logistical equipment.",
+          "summary_basis": "translated-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-04T10:48:32.460703Z",
+      "updated_at": "2026-12-04T10:48:32.460703Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-04T10:48:32.460703Z",
+          "type": "event_created",
+          "source": "Maliweb"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "maliweb.net"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern"
+      ]
+    },
+    {
+      "id": "a05ac67d6e40aabb69ce63e2c7da31875951059d",
+      "event_date": "2026-12-02",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-04T09:25:48Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:13.122756Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": "Niono",
+      "lat": 14.25,
+      "lng": -5.9833,
+      "locations": [
+        {
+          "name": "Niono",
+          "country": "Mali",
+          "lat": 14.25,
+          "lng": -5.9833,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Bamako",
+          "country": "Mali",
+          "lat": 12.6392,
+          "lng": -8.0029,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Mali: The army announces strikes near Niono and Soungha-Marka",
+      "summary": "Les Forces armées maliennes (FAMa) ont mené, les 2 et 3 décembre 2026, des frappes contre des cibles terroristes dans les secteurs de Soungha-Marka et de Niono, dans le cadre de la poursuite de l’opération Dougoukoloko, a annoncé l’État-Major général des Armées. Selon un communiqué publié vendredi 4 décembre à Bamako, une première opération, conduite le 2 décembre dans le secteur de Soungha-Marka, a permis de neutraliser un véhicule transportant quatre individus présentés comme des terroristes, après une phase de filature rendue possible par l’exploitation de renseignements.",
+      "sources": [
+        "Malijet",
+        "APAnews (FR)"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "source_count": 2,
+      "report_urls": [
+        "https://malijet.com/actualte_dans_les_regions_du_mali/313121-mali-larmee-annonce-des-frappes-pres-de-niono-et-de-soung.html",
+        "https://fr.apanews.net/security/mali-les-fama-frappent-des-positions-terroristes-a-soungha-marka-et-niono/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313121-mali-larmee-annonce-des-frappes-pres-de-niono-et-de-soung.html",
+          "source": "Malijet",
+          "title": "Mali: The army announces strikes near Niono and Soungha-Marka",
+          "summary": "The Malian army says it carried out strikes on Wednesday and Thursday against terrorist groups in the Soungha-Marka and Niono areas. The information comes from a statement issued by the General Staff of the Armed Forces. According to the army, on Wednesday, 2 December, a vehicle carrying four fighters was spotted thanks to intelligence in the Soungha-Marka area.",
+          "summary_basis": "translated-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://fr.apanews.net/security/mali-les-fama-frappent-des-positions-terroristes-a-soungha-marka-et-niono/",
+          "source": "APAnews (FR)",
+          "title": "Mali : les FAMa frappent des positions terroristes à Soungha-Marka et Niono",
+          "summary": "Les Forces armées maliennes (FAMa) ont mené, les 2 et 3 décembre 2026, des frappes contre des cibles terroristes dans les secteurs de Soungha-Marka et de Niono, dans le cadre de la poursuite de l’opération Dougoukoloko, a annoncé l’État-Major général des Armées. Selon un communiqué publié vendredi 4 décembre à Bamako, une première opération, conduite le 2 décembre dans le secteur de Soungha-Marka, a permis de neutraliser un véhicule transportant quatre individus présentés comme des terroristes, après une phase de filature rendue possible par l’exploitation de renseignements.",
+          "summary_basis": "source-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-04T10:48:13.122756Z",
+      "updated_at": "2026-12-04T10:48:13.520104Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-04T10:48:13.122756Z",
+          "type": "event_created",
+          "source": "Malijet"
+        },
+        {
+          "at": "2026-12-04T10:48:13.520104Z",
+          "type": "corroboration_or_geography_update",
+          "source": "APAnews (FR)"
+        }
+      ],
+      "corroboration": "limited corroboration",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "malijet.com",
+        "fr.apanews.net"
+      ],
+      "independent_source_count": 2,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern",
+        "multi-location activity"
+      ]
+    },
     {
       "id": "bae082eda4df0fa1518a2568b9205d93bdf39407",
       "event_date": "2026-12-02",
@@ -412,6 +929,96 @@
       "significance": "MAJOR",
       "significance_reasons": [
         "multi-location activity"
+      ]
+    },
+    {
+      "id": "b0ffd40f67532afc9f42b26de26a2a123fc0e6ba",
+      "event_date": "2026-12-01",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": null,
+      "published_date_source": "unresolved",
+      "published_time_precision": "unresolved",
+      "collected_at": "2026-12-04T10:48:14.366916Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "offensive/campaign",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Operation Dougoukoloko: The FAMa deal a decisive blow to terrorist armed groups in Sandaré, Boni and Tonka",
+      "summary": "Dougoukoloko led to the dismantling of several terrorist strongholds between 29 November and 1 December 2026. Three days of targeted offensive and formidable effectiveness Bamada.net - Far from easing the pressure on obscurantist networks, the Malian army, supported by its strategic partners, is maintaining constant surveillance and close control over all sensitive areas of the country.",
+      "sources": [
+        "Bamada"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "source_count": 1,
+      "report_urls": [
+        "https://bamada.net/operation-dougoukoloko-les-fama-portent-un-coup-decisif-aux-groupes-armes-terroristes-a-sandare-boni-et-tonka"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://bamada.net/operation-dougoukoloko-les-fama-portent-un-coup-decisif-aux-groupes-armes-terroristes-a-sandare-boni-et-tonka",
+          "source": "Bamada",
+          "title": "Operation Dougoukoloko: The FAMa deal a decisive blow to terrorist armed groups in Sandaré, Boni and Tonka",
+          "summary": "Dougoukoloko led to the dismantling of several terrorist strongholds between 29 November and 1 December 2026. Three days of targeted offensive and formidable effectiveness Bamada.net - Far from easing the pressure on obscurantist networks, the Malian army, supported by its strategic partners, is maintaining constant surveillance and close control over all sensitive areas of the country.",
+          "summary_basis": "translated-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-04T10:48:14.366916Z",
+      "updated_at": "2026-12-04T10:48:14.366916Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-04T10:48:14.366916Z",
+          "type": "event_created",
+          "source": "Bamada"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "bamada.net"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern"
       ]
     },
     {
@@ -1731,11 +2338,12 @@
       "collected_at": "2026-12-01T02:24:15.002507Z",
       "actor": "JNIM",
       "perpetrator": "JNIM",
-      "target": null,
+      "target": "JNIM",
       "claimant": null,
       "supporting_force": null,
       "mentioned_actors": [
-        "JNIM"
+        "JNIM",
+        "State"
       ],
       "parent_report_id": null,
       "event_type": "territorial seizure/blockade",
@@ -1767,19 +2375,21 @@
         }
       ],
       "title": "Mali: Jnim jihadists begin blockade of Tonka, near Timbuktu",
-      "summary": "Mali: \"Support for Islam and Muslims\" begins a siege of the town of Tonka near Timbuktu. Armed individuals are planting mines on the roads leading to Tonka, preventing traders and boats from reaching the town, and targeting a position of the Malian army and Russian forces, amid government airstrikes in the area.",
+      "summary": "In Mali, the situation remains tense in the town of Tonka, in the Timbuktu region, where some residents have stayed put, despite the blockade that the Group for the Support of Islam and Muslims (JNIM) has imposed on the town since last Friday. The Malian army, which is present in the town, claims, for its part, to have the situation under control and is calling on residents to remain calm.",
       "sources": [
         "Dakaractu",
-        "Al Mayadeen Arabic"
+        "Al Mayadeen Arabic",
+        "DW Afrique (FR)"
       ],
       "languages": [
         "fr",
         "ar"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "report_urls": [
         "https://www.dakaractu.com/Mali-les-jihadistes-du-Jnim-amorcent-le-blocus-de-Tonka-pres-de-Tombouctou_a278717.html",
-        "https://instance1.almayadeen.net/news/politics/%D9%85%D8%A7%D9%84%D9%8A-%D9%86%D8%B5%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85%D9%8A%D9%86-%D8%AA%D8%A8%D8%AF%D8%A3-%D9%81%D8%B1%D8%B6-%D8%AD%D8%B5%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D8%A8%D9%84%D8%AF%D8%A9-%D8%AA%D9%88%D9%86%D9%83%D8%A7-%D9%82%D8%B1%D8%A8"
+        "https://instance1.almayadeen.net/news/politics/%D9%85%D8%A7%D9%84%D9%8A-%D9%86%D8%B5%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85%D9%8A%D9%86-%D8%AA%D8%A8%D8%AF%D8%A3-%D9%81%D8%B1%D8%B6-%D8%AD%D8%B5%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D8%A8%D9%84%D8%AF%D8%A9-%D8%AA%D9%88%D9%86%D9%83%D8%A7-%D9%82%D8%B1%D8%A8",
+        "https://www.dw.com/fr/tonka-blocus-djihadiste/a-80135374"
       ],
       "report_summaries": [
         {
@@ -1819,10 +2429,29 @@
           ],
           "civilian_targeting_flag": false,
           "casualty_claims": []
+        },
+        {
+          "url": "https://www.dw.com/fr/tonka-blocus-djihadiste/a-80135374",
+          "source": "DW Afrique (FR)",
+          "title": "In Tonka, Mali, the strategy of blockades imposed by jihadists",
+          "summary": "In Mali, the situation remains tense in the town of Tonka, in the Timbuktu region, where some residents have stayed put, despite the blockade that the Group for the Support of Islam and Muslims (JNIM) has imposed on the town since last Friday. The Malian army, which is present in the town, claims, for its part, to have the situation under control and is calling on residents to remain calm.",
+          "summary_basis": "translated-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
         }
       ],
       "created_at": "2026-12-01T02:24:15.002507Z",
-      "updated_at": "2026-12-01T22:49:44.957894Z",
+      "updated_at": "2026-12-04T10:48:14.778265Z",
       "extraction_confidence": "moderate",
       "victim_categories": [
         "civilian",
@@ -1848,18 +2477,25 @@
           "at": "2026-12-01T22:49:44.957894Z",
           "type": "corroboration_or_geography_update",
           "source": "Al Mayadeen Arabic"
+        },
+        {
+          "at": "2026-12-04T10:48:14.778265Z",
+          "type": "corroboration_or_geography_update",
+          "source": "DW Afrique (FR)"
         }
       ],
-      "corroboration": "limited corroboration",
-      "confidence": "moderate",
+      "corroboration": "multi-source, multilingual",
+      "confidence": "high",
       "independent_source_domains": [
         "dakaractu.com",
-        "instance1.almayadeen.net"
+        "instance1.almayadeen.net",
+        "dw.com"
       ],
-      "independent_source_count": 2,
+      "independent_source_count": 3,
       "significance": "MAJOR",
       "significance_reasons": [
         "strategic/severe event pattern",
+        "multi-source corroboration",
         "multi-location activity"
       ]
     },
@@ -3069,601 +3705,315 @@
       "significance_reasons": [
         "operational security event"
       ]
-    },
-    {
-      "id": "d112ed77a6b9b00c78cbe4bafd02ecaf728a2c6b",
-      "event_date": "2026-11-26",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "relative-weekday",
-      "published_at": "2026-11-27T23:25:10Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-28T00:10:14.577179Z",
-      "actor": "State",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "attack",
-      "country": "Niger",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "13 killed and 20 injured... An ISIS attack exacerbates the losses of the Nigerien army",
-      "summary": "In a new blow to the Nigerien army, 13 soldiers were killed and 20 others were injured in an ISIS attack targeting a National Guard post in the southwest of the country. On Friday, Niger's Ministry of Defence stated that 13 soldiers were killed and 20 others were injured in an attack targeting a National Guard post in the southwest of the country on Thursday.",
-      "sources": [
-        "Al-Ain Arabic"
-      ],
-      "languages": [
-        "ar"
-      ],
-      "source_count": 1,
-      "report_urls": [
-        "https://al-ain.com/article/niger-isis-the-rule-army"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://al-ain.com/article/niger-isis-the-rule-army",
-          "source": "Al-Ain Arabic",
-          "title": "13 killed and 20 injured... An ISIS attack exacerbates the losses of the Nigerien army",
-          "summary": "In a new blow to the Nigerien army, 13 soldiers were killed and 20 others were injured in an ISIS attack targeting a National Guard post in the southwest of the country. On Friday, Niger's Ministry of Defence stated that 13 soldiers were killed and 20 others were injured in an attack targeting a National Guard post in the southwest of the country on Thursday.",
-          "summary_basis": "translated-excerpt",
-          "fatalities_min": 13,
-          "fatalities_max": 13,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": [
-            {
-              "kind": "fatalities",
-              "count": 13,
-              "victim_text": "soldiers",
-              "claimant": "state/official source",
-              "status": "reported",
-              "evidence": "d... An ISIS attack exacerbates the losses of the Nigerien army In a new blow to the Nigerien army, 13 soldiers were killed and 20 others were injured in an ISIS attack targeting a National Guard post in the southwest of th"
-            }
-          ]
-        }
-      ],
-      "created_at": "2026-11-28T00:10:14.577179Z",
-      "updated_at": "2026-11-28T00:10:14.577179Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "security_force",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [
-        {
-          "kind": "fatalities",
-          "count": 13,
-          "victim_text": "soldiers",
-          "claimant": "state/official source",
-          "status": "reported",
-          "evidence": "d... An ISIS attack exacerbates the losses of the Nigerien army In a new blow to the Nigerien army, 13 soldiers were killed and 20 others were injured in an ISIS attack targeting a National Guard post in the southwest of th",
-          "source": "Al-Ain Arabic"
-        }
-      ],
-      "fatalities_min": 13,
-      "fatalities_max": 13,
-      "fatalities_best": 13,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-11-28T00:10:14.577179Z",
-          "type": "event_created",
-          "source": "Al-Ain Arabic"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "al-ain.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "ROUTINE",
-      "significance_reasons": [
-        "limited currently observed significance"
-      ]
-    },
-    {
-      "id": "2b7a86dfd1d6d66c264ea2226c44a4b89ed6e99d",
-      "event_date": "2026-11-26",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "relative-weekday",
-      "published_at": "2026-11-27T04:06:52Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-27T14:00:11.625153Z",
-      "actor": "State",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "attack",
-      "country": "Niger",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "At least 13 Niger soldiers killed in Sanam armed attack",
-      "summary": "At least 13 members of Niger’s National Guard have been killed and 20 wounded in an attack on their compound in Sanam, in the west of the country, the Defence Ministry has said. In a statement read on state television, the ministry said the attack on Thursday was carried out by “numerous heavily armed assailants”, referring to the incident as a “terrorist attack”.",
-      "sources": [
-        "Al Jazeera English"
-      ],
-      "languages": [
-        "en"
-      ],
-      "source_count": 1,
-      "report_urls": [
-        "https://www.aljazeera.com/news/2026/11/27/at-least-13-niger-soldiers-killed-in-sanam-armed-attack"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/11/27/at-least-13-niger-soldiers-killed-in-sanam-armed-attack",
-          "source": "Al Jazeera English",
-          "title": "At least 13 Niger soldiers killed in Sanam armed attack",
-          "summary": "At least 13 members of Niger’s National Guard have been killed and 20 wounded in an attack on their compound in Sanam, in the west of the country, the Defence Ministry has said. In a statement read on state television, the ministry said the attack on Thursday was carried out by “numerous heavily armed assailants”, referring to the incident as a “terrorist attack”.",
-          "summary_basis": "source-excerpt",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-11-27T14:00:11.625153Z",
-      "updated_at": "2026-11-27T14:00:11.625153Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "security_force",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-11-27T14:00:11.625153Z",
-          "type": "event_created",
-          "source": "Al Jazeera English"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "aljazeera.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
-    },
-    {
-      "id": "0fbd0068dc36e727b0a595794f21f284a5e18cab",
-      "event_date": "2026-11-26",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-11-27T07:02:05Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-27T14:00:10.033038Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": "State",
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "attack",
-      "country": "Niger",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Image Published on 27 November 2026 Niger, Africa: The Ministry of Defence announces the deaths of 13 guards in a terrorist attack At least 13 Nigerien guards were killed and twenty others injured on Thursday, 26 November, in a “terrorist attack” targeting their position in…",
-      "summary": "At least 13 Nigerien guards were killed and twenty others injured on Thursday, 26 November, in a \"terrorist attack\" targeting their position in Sanam, in the west of the country, the Ministry of Defence announced in a statement. Nigerien police officers take part in a special US programme, 13 April 2018. Stock photo.",
-      "sources": [
-        "TV5MONDE Afrique"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "source_count": 1,
-      "report_urls": [
-        "https://information.tv5monde.com/afrique/niger-le-ministere-de-la-defense-annonce-la-mort-de-13-gardes-dans-une-attaque-terroriste-2847211"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://information.tv5monde.com/afrique/niger-le-ministere-de-la-defense-annonce-la-mort-de-13-gardes-dans-une-attaque-terroriste-2847211",
-          "source": "TV5MONDE Afrique",
-          "title": "Image Published on 27 November 2026 Niger, Africa: The Ministry of Defence announces the deaths of 13 guards in a terrorist attack At least 13 Nigerien guards were killed and twenty others injured on Thursday, 26 November, in a “terrorist attack” targeting their position in…",
-          "summary": "At least 13 Nigerien guards were killed and twenty others injured on Thursday, 26 November, in a \"terrorist attack\" targeting their position in Sanam, in the west of the country, the Ministry of Defence announced in a statement. Nigerien police officers take part in a special US programme, 13 April 2018. Stock photo.",
-          "summary_basis": "translated-excerpt",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-11-27T14:00:10.033038Z",
-      "updated_at": "2026-11-27T14:00:10.033038Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "security_force",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-11-27T14:00:10.033038Z",
-          "type": "event_created",
-          "source": "TV5MONDE Afrique"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "information.tv5monde.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "ROUTINE",
-      "significance_reasons": [
-        "limited currently observed significance"
-      ]
-    },
-    {
-      "id": "2922369e590b33a72af932988221b75549d4b9b4",
-      "event_date": "2026-11-26",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "relative-weekday",
-      "published_at": "2026-11-27T08:30:22Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-27T14:00:09.588644Z",
-      "actor": "State",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "attack",
-      "country": "Niger",
-      "city": "Tillabéri",
-      "lat": 14.2071,
-      "lng": 1.4542,
-      "locations": [
-        {
-          "name": "Tillabéri",
-          "country": "Niger",
-          "lat": 14.2071,
-          "lng": 1.4542,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Armed men kill 13 guards in 'terrorist attack' in western Niger",
-      "summary": "Armed men on Thursday killed at least 13 Nigerien guards in an attack in the restive Tillaberi region in western Niger, the defence ministry said in a statement. The Nigerien National Guard was targeted \"by a terrorist attack carried out by a large group of heavily armed assailants,\" the ministry said in a statement read on public television. Niger, ruled by a military junta since a 2023 coup, is battling violence by jihadists linked to Al-Qaeda and the Islamic State group, with thousands killed over the last decade.",
-      "sources": [
-        "Africanews"
-      ],
-      "languages": [
-        "en"
-      ],
-      "source_count": 1,
-      "report_urls": [
-        "https://www.africanews.com/2026/11/27/armed-men-kill-13-guards-in-terrorist-attack-in-western-niger/"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.africanews.com/2026/11/27/armed-men-kill-13-guards-in-terrorist-attack-in-western-niger/",
-          "source": "Africanews",
-          "title": "Armed men kill 13 guards in 'terrorist attack' in western Niger",
-          "summary": "Armed men on Thursday killed at least 13 Nigerien guards in an attack in the restive Tillaberi region in western Niger, the defence ministry said in a statement. The Nigerien National Guard was targeted \"by a terrorist attack carried out by a large group of heavily armed assailants,\" the ministry said in a statement read on public television. Niger, ruled by a military junta since a 2023 coup, is battling violence by jihadists linked to Al-Qaeda and the Islamic State group, with thousands killed over the last decade.",
-          "summary_basis": "source-excerpt",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "civilian",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-11-27T14:00:09.588644Z",
-      "updated_at": "2026-11-27T14:00:09.588644Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "civilian",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-11-27T14:00:09.588644Z",
-          "type": "event_created",
-          "source": "Africanews"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "africanews.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
-    },
-    {
-      "id": "dfd48ebc47c396635b3df61b52e11447eab17e2e",
-      "event_date": "2026-11-26",
-      "event_date_confidence": "publication-proxy",
-      "event_date_source": "jsonld:datePublished",
-      "published_at": "2026-11-26T09:58:41Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-26T14:02:14.209926Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": "Kidal",
-      "lat": 18.4411,
-      "lng": 1.4078,
-      "locations": [
-        {
-          "name": "Kidal",
-          "country": "Mali",
-          "lat": 18.4411,
-          "lng": 1.4078,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Niono",
-          "country": "Mali",
-          "lat": 14.25,
-          "lng": -5.9833,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Tinzaouatène, Kidal, Niono and Sofara: The FAMa intensify strikes against armed terrorist groups",
-      "summary": "Supported by their partners, the Malian Armed Forces (FAMa) targeted both the logistical and financial networks and the armed terrorist groups involved in recent attacks, neutralising several dozen fighters and destroying significant material resources.",
-      "sources": [
-        "L'Essor"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "source_count": 1,
-      "report_urls": [
-        "https://www.lessor.ml/posts/tinzaouatene-kidal-niono-et-sofara-les-fama-intensifient-les-frappes-contre-les-groupes-armes-terroristes-6b0802d180521"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.lessor.ml/posts/tinzaouatene-kidal-niono-et-sofara-les-fama-intensifient-les-frappes-contre-les-groupes-armes-terroristes-6b0802d180521",
-          "source": "L'Essor",
-          "title": "Tinzaouatène, Kidal, Niono and Sofara: The FAMa intensify strikes against armed terrorist groups",
-          "summary": "Supported by their partners, the Malian Armed Forces (FAMa) targeted both the logistical and financial networks and the armed terrorist groups involved in recent attacks, neutralising several dozen fighters and destroying significant material resources.",
-          "summary_basis": "translated-excerpt",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-11-26T14:02:14.209926Z",
-      "updated_at": "2026-11-26T14:02:14.209926Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-11-26T14:02:14.209926Z",
-          "type": "event_created",
-          "source": "L'Essor"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "lessor.ml"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "multi-location activity"
-      ]
-    },
-    {
-      "id": "80f8ca36ea507313614cc6b94a86f90db6e5bd23",
-      "event_date": "2026-11-25",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": "2026-11-27T11:21:36Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-27T14:00:09.287761Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": "Kayes",
-      "lat": 14.4469,
-      "lng": -11.4445,
-      "locations": [
-        {
-          "name": "Kayes",
-          "country": "Mali",
-          "lat": 14.4469,
-          "lng": -11.4445,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Securing the territory: several terrorists neutralised and equipment seized during FAMa operations",
-      "summary": "The General Staff of the Armed Forces informs the nation that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. On Wednesday, 25 November 2026, the FAMa carried out ground and air offensive operations in several areas of the national territory.",
-      "sources": [
-        "Bamada"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "source_count": 1,
-      "report_urls": [
-        "https://bamada.net/securisation-du-territoire-plusieurs-terroristes-neutralises-et-du-materiel-saisi-lors-doperations-des-fama"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://bamada.net/securisation-du-territoire-plusieurs-terroristes-neutralises-et-du-materiel-saisi-lors-doperations-des-fama",
-          "source": "Bamada",
-          "title": "Securing the territory: several terrorists neutralised and equipment seized during FAMa operations",
-          "summary": "The General Staff of the Armed Forces informs the nation that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. On Wednesday, 25 November 2026, the FAMa carried out ground and air offensive operations in several areas of the national territory.",
-          "summary_basis": "translated-excerpt",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-11-27T14:00:09.287761Z",
-      "updated_at": "2026-11-27T14:00:09.287761Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-11-27T14:00:09.287761Z",
-          "type": "event_created",
-          "source": "Bamada"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "bamada.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-04T09:34:14Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:13.520104Z",
+      "discovered_at": "2026-12-04T10:48:13.520104Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0038",
+      "source": "APAnews (FR)",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Niono",
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Mali : les FAMa frappent des positions terroristes à Soungha-Marka et Niono",
+      "url": "https://fr.apanews.net/security/mali-les-fama-frappent-des-positions-terroristes-a-soungha-marka-et-niono/"
+    },
+    {
+      "published_at": "2026-12-04T09:30:34Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:16.107504Z",
+      "discovered_at": "2026-12-04T10:48:16.107504Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": "clash",
+      "candidate_event": true,
+      "title": "Counter-terrorism: Mali is now combining repression with prevention",
+      "url": "https://www.maliweb.net/societe/justice/lutte-contre-le-terrorisme-a-la-repression-le-mali-associe-desormais-3122271.html"
+    },
+    {
+      "published_at": "2026-12-04T09:25:48Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:13.122756Z",
+      "discovered_at": "2026-12-04T10:48:13.122756Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Niono",
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Mali: The army announces strikes near Niono and Soungha-Marka",
+      "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313121-mali-larmee-annonce-des-frappes-pres-de-niono-et-de-soung.html"
+    },
+    {
+      "published_at": "2026-12-04T08:33:19Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:15.356858Z",
+      "discovered_at": "2026-12-04T10:48:15.356858Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Kati",
+      "event_type": "law enforcement",
+      "candidate_event": false,
+      "title": "Kati: Two young men arrested for illegal possession of weapons and military uniforms",
+      "url": "https://malijet.com/les_faits_divers_au_mali/313119-kati-deux-jeunes-arretes-pour-port-illegal-darmes-et-de-t.html"
+    },
+    {
+      "published_at": "2026-12-04T08:29:24Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:13.377148Z",
+      "discovered_at": "2026-12-04T10:48:13.377148Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": "Africa Corps/Wagner",
+      "country": "Mali",
+      "city": "Kayes",
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Kayes: Africa Corps claims to have destroyed a major terrorist camp",
+      "url": "https://malijet.com/flash-info/313118-kayes-africa-corps-affirme-avoir-detruit-un-important-camp.html"
+    },
+    {
+      "published_at": "2026-12-04T07:52:57Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:13.069587Z",
+      "discovered_at": "2026-12-04T10:48:13.069587Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "CITIZENS' INITIATIVE: The AJPM makes a contribution of CFAF 1,681,000 to the Malian Armed Forces",
+      "url": "https://bamada.net/initiative-citoyenne-lajpm-apporte-une-contribution-de-1-681-000-fcfa-aux-forces-armees-maliennes"
+    },
+    {
+      "published_at": "2026-12-04T07:48:56Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:23.564640Z",
+      "discovered_at": "2026-12-04T10:48:23.564640Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Justice and traditions: The Head of State places the formal sitting for 2026–2027 under the banner of the fight against terrorism in the AES region",
+      "url": "https://bamada.net/justice-et-traditions-le-chef-de-letat-place-laudience-solennelle-2026-2027-sous-le-signe-de-la-lutte-antiterroriste-dans-lespace-aes"
+    },
+    {
+      "published_at": "2026-12-04T06:27:43Z",
+      "published_date_source": "html:time",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:13.618608Z",
+      "discovered_at": "2026-12-04T10:48:13.618608Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0012",
+      "source": "Sidwaya",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "IED/explosion",
+      "candidate_event": false,
+      "title": "SidwayaFlash Daily Newspaper",
+      "url": "https://www.sidwaya.info/2026/12/04/flash-98/"
+    },
+    {
+      "published_at": "2026-12-03T18:25:27Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:15.294308Z",
+      "discovered_at": "2026-12-04T10:48:15.294308Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0099",
+      "source": "La Croix (Afrique)",
+      "language": "fr",
+      "actor": "JNIM",
+      "country": "Mali",
+      "city": "Timbuktu",
+      "event_type": "territorial seizure/blockade",
+      "candidate_event": true,
+      "title": "In northern Mali, jihadists impose a blockade on the town of Tonka",
+      "url": "https://www.la-croix.com/international/dans-le-nord-du-mali-les-djihadistes-imposent-un-blocus-sur-la-ville-de-tonka-20261203"
+    },
+    {
+      "published_at": "2026-12-03T18:17:09Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:24.396434Z",
+      "discovered_at": "2026-12-04T10:48:24.396434Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0010",
+      "source": "Burkina24",
+      "language": "fr",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Military tribute ceremony: The Ministry of Health presides over the 14th event and contributes CFAF 17,150,000 to the 'Ma brique pour Sankara' ('My brick for Sankara') initiative",
+      "url": "https://burkina24.com/2026/12/03/ceremonial-dhommage-militaire-le-ministere-de-la-sante-preside-le-14e-acte-et-contribue-a-hauteur-de-17-150-000-f-cfa-a-linitiative-ma-brique-pour-sankara/"
+    },
+    {
+      "published_at": "2026-12-03T18:08:32.550000Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:14.778265Z",
+      "discovered_at": "2026-12-04T10:48:14.778265Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0035",
+      "source": "DW Afrique (FR)",
+      "language": "fr",
+      "actor": "JNIM",
+      "country": "Mali",
+      "city": "Timbuktu",
+      "event_type": "territorial seizure/blockade",
+      "candidate_event": true,
+      "title": "In Tonka, Mali, the strategy of blockades imposed by jihadists",
+      "url": "https://www.dw.com/fr/tonka-blocus-djihadiste/a-80135374"
+    },
+    {
+      "published_at": "2026-12-03T16:11:25Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:13.324270Z",
+      "discovered_at": "2026-12-04T10:48:13.324270Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Timbuktu",
+      "event_type": "IED/explosion",
+      "candidate_event": false,
+      "title": "Timbuktu: A vehicle hits a mine near Tonka, with around ten people killed according to local sources",
+      "url": "https://malijet.com/les_faits_divers_au_mali/313093-tombouctou-un-vehicule-saute-sur-une-mine-pres-de-tonka-u.html"
+    },
+    {
+      "published_at": "2026-12-03T13:17:01Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:14.136521Z",
+      "discovered_at": "2026-12-04T10:48:14.136521Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0047",
+      "source": "The Africa Report",
+      "language": "en",
+      "actor": "State",
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Niger: How Abdourahamane Tiani is securing Niamey, and his grip on power",
+      "url": "https://www.theafricareport.com/438494/niger-how-abdourahamane-tiani-is-securing-niamey-and-his-grip-on-power/"
+    },
+    {
+      "published_at": "2026-12-03T09:22:18Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:15.476332Z",
+      "discovered_at": "2026-12-04T10:48:15.476332Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0079",
+      "source": "L'Essor",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Gao",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Gao: Change of command in the 1st Military Region",
+      "url": "https://www.lessor.ml/posts/gao-passation-de-commandement-a-la-1ere-region-militaire-6b1134cabb6ab"
+    },
+    {
+      "published_at": "2026-12-03T09:18:03Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:27.069875Z",
+      "discovered_at": "2026-12-04T10:48:27.069875Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0079",
+      "source": "L'Essor",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Koulikoro",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Gold mining: Mercury alert for rivers and waterways",
+      "url": "https://www.lessor.ml/posts/orpaillage-alerte-au-mercure-pour-les-fleuves-et-cours-deau-6b1133caef959"
+    },
+    {
+      "published_at": "2026-12-03T06:00:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:17.745066Z",
+      "discovered_at": "2026-12-04T10:48:17.745066Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0047",
+      "source": "The Africa Report",
+      "language": "en",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Mali, Burkina Faso, Niger: How strong are the Sahelian armies?",
+      "url": "https://www.theafricareport.com/438193/mali-burkina-faso-niger-how-strong-are-the-sahelian-armies/"
+    },
+    {
+      "published_at": "2026-12-03T04:24:26Z",
+      "published_date_source": "html:time",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:24.231490Z",
+      "discovered_at": "2026-12-04T10:48:24.231490Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0012",
+      "source": "Sidwaya",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Mobile money scam: over 100 victims and an estimated financial loss of more than CFAF 44 million",
+      "url": "https://www.sidwaya.info/2026/12/03/arnaque-via-mobile-money-plus-de-100-victimes-et-un-prejudice-financier-estime-a-plus-de-44-millions-f-cfa/"
+    },
     {
       "published_at": "2026-12-02T20:47:12Z",
       "published_date_source": "feed",
@@ -3699,6 +4049,24 @@
       "candidate_event": false,
       "title": "Bamako: Two suspects in armed robberies arrested in Sans Fil",
       "url": "https://malijet.com/les_faits_divers_au_mali/313079-bamako-deux-suspects-de-braquages-a-main-armee-arretes-a-s.html"
+    },
+    {
+      "published_at": "2026-12-02T16:17:49Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T10:48:32.460703Z",
+      "discovered_at": "2026-12-04T10:48:32.460703Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Operation Dougoukoloko: 35 terrorists neutralised in three days by the FAMa",
+      "url": "https://www.maliweb.net/insecurite/operation-dougoukoloko-35-terroristes-neutralises-en-trois-jours-par-3122197.html"
     },
     {
       "published_at": "2026-12-02T15:31:00Z",
@@ -4059,330 +4427,6 @@
       "candidate_event": false,
       "title": "Niger : plus de 300 organisations et journalistes africains demandent la fin de la disparition forcée de Moussa Kaka",
       "url": "https://www.actuniger.com/societe/niger-plus-de-300-organisations-et-journalistes-africains-demandent-la-fin-de-la-disparition-forcee-de-moussa-kaka.html"
-    },
-    {
-      "published_at": "2026-12-01T22:59:43Z",
-      "published_date_source": "html:time",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:34.279236Z",
-      "discovered_at": "2026-12-02T21:43:34.279236Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0012",
-      "source": "Sidwaya",
-      "language": "fr",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Staff College Diploma: 38 graduates receive their certificates",
-      "url": "https://www.sidwaya.info/2026/12/01/diplome-detat-major-38-impetrants-valident-leur-parchemin/"
-    },
-    {
-      "published_at": "2026-12-01T21:39:33Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-01T22:49:31.575573Z",
-      "discovered_at": "2026-12-01T22:49:31.575573Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": null,
-      "country": null,
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Koutiala : une attaque repoussée contre un poste de sécurité",
-      "url": "https://bamada.net/koutiala-une-attaque-repoussee-contre-un-poste-de-securite"
-    },
-    {
-      "published_at": "2026-12-01T20:20:45Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-01T22:49:19.962778Z",
-      "discovered_at": "2026-12-01T22:49:19.962778Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Benghazi: When the Russian-Ukrainian war affects strategic interests",
-      "url": "https://bamada.net/bengazi-quand-la-guerre-russo-ukrainienne-touche-les-interets-strategiques"
-    },
-    {
-      "published_at": "2026-12-01T20:03:02Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-01T22:49:19.755559Z",
-      "discovered_at": "2026-12-01T22:49:19.755559Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0064",
-      "source": "Africa Defense Forum (ADF Magazine)",
-      "language": "en",
-      "actor": "State",
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Algeria Takes ‘Extraordinary Step’ With Troops in Niger",
-      "url": "https://adf-magazine.com/2026/12/algeria-takes-extraordinary-step-with-troops-in-niger/"
-    },
-    {
-      "published_at": "2026-12-01T18:20:31Z",
-      "published_date_source": "opengraph",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-01T22:49:28.161620Z",
-      "discovered_at": "2026-12-01T22:49:28.161620Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0058",
-      "source": "Independent Arabia",
-      "language": "ar",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": "Timbuktu",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "إرهابيو مالي يحاصرون تونكا ردا على انتشار الجيش فيها",
-      "url": "https://www.independentarabia.com/node/664191/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9/%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A7%D8%AA/%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A%D9%88-%D9%85%D8%A7%D9%84%D9%8A-%D9%8A%D8%AD%D8%A7%D8%B5%D8%B1%D9%88%D9%86-%D8%AA%D9%88%D9%86%D9%83%D8%A7-%D8%B1%D8%AF%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%81%D9%8A%D9%87%D8%A7"
-    },
-    {
-      "published_at": "2026-12-01T17:18:08Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-01T22:49:24.150986Z",
-      "discovered_at": "2026-12-01T22:49:24.150986Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Crisis management: The European Union trains Malian police officers",
-      "url": "https://malijet.com/actualite-politique-au-mali/313063-gestion-de-crise-lunion-europeenne-forme-des-policiers-ma.html"
-    },
-    {
-      "published_at": "2026-12-01T16:43:52Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-01T22:49:31.195589Z",
-      "discovered_at": "2026-12-01T22:49:31.195589Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0059",
-      "source": "Al-Ain Arabic",
-      "language": "ar",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": "Timbuktu",
-      "event_type": "territorial seizure/blockade",
-      "candidate_event": true,
-      "title": "Al-Qaeda is strangling northern Mali... Tonka is caught between siege and hunger",
-      "url": "https://al-ain.com/article/terrorism-tonka-mali-siege"
-    },
-    {
-      "published_at": "2026-12-01T16:42:11Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-01T22:49:20.060406Z",
-      "discovered_at": "2026-12-01T22:49:20.060406Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0005",
-      "source": "Maliweb",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Douentza",
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Operation Dougoukoloko: The FAMa strike...",
-      "url": "https://www.maliweb.net/insecurite/operation-dougoukoloko-les-fama-frappent-des-positions-terroristes-3122139.html"
-    },
-    {
-      "published_at": "2026-12-01T16:41:30Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-01T22:49:20.852186Z",
-      "discovered_at": "2026-12-01T22:49:20.852186Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0013",
-      "source": "Wakat Sera",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Mali: Terrorists neutralised and their military equipment destroyed",
-      "url": "https://www.wakatsera.com/mali-des-terroristes-neutralises-et-leurs-materiels-de-guerre-detruits/"
-    },
-    {
-      "published_at": "2026-12-01T15:25:14Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-01T22:49:21.508339Z",
-      "discovered_at": "2026-12-01T22:49:21.508339Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0013",
-      "source": "Wakat Sera",
-      "language": "fr",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": "Bobo-Dioulasso",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Burkina Faso: Minors arrested while on their way to gold panning sites",
-      "url": "https://www.wakatsera.com/burkina-interpellation-de-mineurs-en-partance-pour-des-sites-dorpaillage/"
-    },
-    {
-      "published_at": "2026-12-01T15:11:19Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-01T22:49:30.323811Z",
-      "discovered_at": "2026-12-01T22:49:30.323811Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0030",
-      "source": "France 24 Arabic",
-      "language": "ar",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "جهاديون يحاصرون مدينة تونكا في شمال مالي",
-      "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261201-%D8%AC%D9%87%D8%A7%D8%AF%D9%8A%D9%88%D9%86-%D9%8A%D8%AD%D8%A7%D8%B5%D8%B1%D9%88%D9%86-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%AA%D9%88%D9%86%D9%83%D8%A7-%D9%81%D9%8A-%D8%B4%D9%85%D8%A7%D9%84-%D9%85%D8%A7%D9%84%D9%8A"
-    },
-    {
-      "published_at": "2026-12-01T14:05:17Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-01T22:49:21.186751Z",
-      "discovered_at": "2026-12-01T22:49:21.186751Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0014",
-      "source": "Agence Nigérienne de Presse",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Niamey: Opening of the Dr Agga Alhatt International Forum on Memory, Justice and Reparations related to Slavery",
-      "url": "https://anp.ne/niamey-ouverture-du-forum-international-dr-agga-alhatt-sur-la-memoire-la-justice-et-les-reparations-liees-a-lesclavage/"
-    },
-    {
-      "published_at": "2026-12-01T12:52:57Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-01T22:49:19.895570Z",
-      "discovered_at": "2026-12-01T22:49:19.895570Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0001",
-      "source": "RFI Afrique",
-      "language": "fr",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": "Djenné",
-      "event_type": "raid",
-      "candidate_event": true,
-      "title": "Mali: Series of jihadist attacks against the army and at the home of Youssouf Toloba, Dozo military leader",
-      "url": "https://www.rfi.fr/fr/afrique/20261201-mali-s%C3%A9rie-d-attaques-jihadistes-contre-l-arm%C3%A9e-et-au-domicile-de-youssouf-toloba-chef-militaire-dozo"
-    },
-    {
-      "published_at": "2026-12-01T12:45:50Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-01T22:49:21.554565Z",
-      "discovered_at": "2026-12-01T22:49:21.554565Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0075",
-      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Tessalit",
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Operation Dougoukoloko: Four terrorists neutralised in Tédié and enemy positions struck near Tessalit",
-      "url": "https://amap.ml/2026/12/01/operation-dougoukoloko-quatre-terroristes-neutralises-a-tedie-et-des-positions-ennemies-frappees-pres-de-tessalit/"
-    },
-    {
-      "published_at": "2026-12-01T11:47:19Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-01T22:49:19.922365Z",
-      "discovered_at": "2026-12-01T22:49:19.922365Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0004",
-      "source": "Studio Tamani",
-      "language": "fr",
-      "actor": null,
-      "country": null,
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Koutiala : une attaque repoussée contre un poste de sécurité",
-      "url": "https://www.studiotamani.org/210949-koutiala-une-attaque-repoussee-contre-un-poste-de-securite"
-    },
-    {
-      "published_at": "2026-12-01T10:46:40Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-01T22:49:20.212754Z",
-      "discovered_at": "2026-12-01T22:49:20.212754Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali : Alger critique l’alliance FLA-JNIM et écarte toute médiation",
-      "url": "https://bamada.net/mali-alger-critique-lalliance-fla-jnim-et-ecarte-toute-mediation"
-    },
-    {
-      "published_at": "2026-12-01T10:34:09Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-01T22:49:20.254880Z",
-      "discovered_at": "2026-12-01T22:49:20.254880Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Douentza",
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Douentza, Tessalit, Tonka: Security operations continue on the ground",
-      "url": "https://bamada.net/douentza-tessalit-tonka-les-operations-de-securisation-se-poursuivent-sur-le-terrain"
-    },
-    {
-      "published_at": "2026-12-01T10:29:40Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-01T22:49:19.828094Z",
-      "discovered_at": "2026-12-01T22:49:19.828094Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Douentza",
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "From Douentza to Tessalit: the army struck on three fronts",
-      "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313058-de-douentza-a-tessalit-larmee-a-frappe-sur-trois-fronts.html"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
