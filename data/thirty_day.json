@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-04T12:35:47.423089Z",
+  "generated_at": "2026-12-04T14:00:19.565873Z",
   "window_days": 30,
   "cutoff": "2026-11-04",
-  "reports": 673,
+  "reports": 674,
   "incident_reports": 146,
-  "candidate_events": 110,
+  "candidate_events": 111,
   "corroborated_events": 24,
-  "mapped_events": 83,
-  "mapped_locations": 140,
+  "mapped_events": 84,
+  "mapped_locations": 141,
   "distinct_sources": 85,
   "by_actor": {
     "State": 70,
     "Other": 19,
-    "JNIM": 16,
+    "JNIM": 17,
     "Africa Corps/Wagner": 3,
     "IS Sahel": 2
   },
   "by_country": {
-    "Mali": 86,
+    "Mali": 87,
     "Niger": 18,
     "Burkina Faso": 6
   },
@@ -28,19 +28,19 @@
     "territorial seizure/blockade": 7,
     "clash": 5,
     "raid": 5,
+    "civilian targeting": 3,
     "kidnapping": 3,
-    "civilian targeting": 2,
     "IED/explosion": 1,
     "air/drone strike": 1,
     "ambush": 1
   },
   "by_language": {
-    "fr": 581,
-    "en": 63,
+    "fr": 583,
+    "en": 62,
     "ar": 29
   },
   "by_confidence": {
-    "moderate": 54,
+    "moderate": 55,
     "low": 49,
     "moderate-high": 6,
     "high": 1
@@ -54,7 +54,7 @@
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 62
+      "count": 61
     },
     {
       "source_code": "SRC-0005",
@@ -74,17 +74,17 @@
     {
       "source_code": "SRC-0001",
       "source": "RFI Afrique",
+      "count": 25
+    },
+    {
+      "source_code": "SRC-0011",
+      "source": "LeFaso.net",
       "count": 24
     },
     {
       "source_code": "SRC-0014",
       "source": "Agence Nigérienne de Presse",
       "count": 24
-    },
-    {
-      "source_code": "SRC-0011",
-      "source": "LeFaso.net",
-      "count": 22
     },
     {
       "source_code": "SRC-0079",
@@ -126,7 +126,7 @@
     },
     {
       "location": "Timbuktu",
-      "count": 11
+      "count": 12
     },
     {
       "location": "Tillabéri",
@@ -276,7 +276,7 @@
     {
       "date": "2026-11-28",
       "reports": 14,
-      "events": 1
+      "events": 2
     },
     {
       "date": "2026-11-29",
@@ -300,12 +300,12 @@
     },
     {
       "date": "2026-12-03",
-      "reports": 9,
+      "reports": 11,
       "events": 3
     },
     {
       "date": "2026-12-04",
-      "reports": 12,
+      "reports": 14,
       "events": 1
     }
   ],
@@ -2350,6 +2350,125 @@
       ]
     },
     {
+      "id": "90d0587d9422e08c6003cfbe209a26f4fdda0bce",
+      "event_date": "2026-11-28",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-04T12:43:24Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T13:58:42.854234Z",
+      "actor": "JNIM",
+      "perpetrator": null,
+      "target": "JNIM",
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "JNIM",
+        "State",
+        "Africa Corps/Wagner"
+      ],
+      "parent_report_id": null,
+      "event_type": "civilian targeting",
+      "country": "Mali",
+      "city": "Timbuktu",
+      "lat": 16.7666,
+      "lng": -3.0026,
+      "locations": [
+        {
+          "name": "Timbuktu",
+          "country": "Mali",
+          "lat": 16.7666,
+          "lng": -3.0026,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim et par l'armée",
+      "summary": "Au Mali, la localité de Tonka, dans la région de Tombouctou, est sous blocus du Jnim, lié à al Qaïda, depuis le 28 novembre. Les jihadistes ont miné les abords de la ville pour en empêcher l'accès. Jeudi, un véhicule civil a explosé et tous ses passagers ont été tués.",
+      "sources": [
+        "RFI Afrique"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "source_count": 1,
+      "report_urls": [
+        "https://www.rfi.fr/fr/afrique/20261204-mali-%C3%A0-tonka-sous-blocus-jihadiste-au-moins-19-civils-tu%C3%A9s-par-le-jnim-et-par-l-arm%C3%A9e"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.rfi.fr/fr/afrique/20261204-mali-%C3%A0-tonka-sous-blocus-jihadiste-au-moins-19-civils-tu%C3%A9s-par-le-jnim-et-par-l-arm%C3%A9e",
+          "source": "RFI Afrique",
+          "title": "Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim et par l'armée",
+          "summary": "Au Mali, la localité de Tonka, dans la région de Tombouctou, est sous blocus du Jnim, lié à al Qaïda, depuis le 28 novembre. Les jihadistes ont miné les abords de la ville pour en empêcher l'accès. Jeudi, un véhicule civil a explosé et tous ses passagers ont été tués.",
+          "summary_basis": "source-excerpt",
+          "fatalities_min": 19,
+          "fatalities_max": 19,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian"
+          ],
+          "civilian_targeting_flag": true,
+          "casualty_claims": [
+            {
+              "kind": "fatalities",
+              "count": 19,
+              "victim_text": "civils",
+              "claimant": "state/official source",
+              "status": "reported",
+              "evidence": "Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim et par l'armée Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-04T13:58:42.854234Z",
+      "updated_at": "2026-12-04T13:58:42.854234Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "civilian"
+      ],
+      "civilian_targeting_flag": true,
+      "casualty_claims": [
+        {
+          "kind": "fatalities",
+          "count": 19,
+          "victim_text": "civils",
+          "claimant": "state/official source",
+          "status": "reported",
+          "evidence": "Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim et par l'armée Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim",
+          "source": "RFI Afrique"
+        }
+      ],
+      "fatalities_min": 19,
+      "fatalities_max": 19,
+      "fatalities_best": 19,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-04T13:58:42.854234Z",
+          "type": "event_created",
+          "source": "RFI Afrique"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "rfi.fr"
+      ],
+      "independent_source_count": 1,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
+      ]
+    },
+    {
       "id": "bf1f894f5d93981a6726c90f1580073a22ca4335",
       "event_date": "2026-11-28",
       "event_date_confidence": "explicit-text",
@@ -3492,228 +3611,27 @@
       "significance_reasons": [
         "limited currently observed significance"
       ]
-    },
-    {
-      "id": "1739e1c9b88712558a2405e66c31ab13d2e989c9",
-      "event_date": "2026-11-26",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-11-27T01:14:53Z",
-      "published_date_source": "jsonld:dateCreated",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-27T14:00:09.710785Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": "State",
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "attack",
-      "country": "Niger",
-      "city": "Tillabéri",
-      "lat": 14.2071,
-      "lng": 1.4542,
-      "locations": [
-        {
-          "name": "Tillabéri",
-          "country": "Niger",
-          "lat": 14.2071,
-          "lng": 1.4542,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Niamey",
-          "country": "Niger",
-          "lat": 13.5116,
-          "lng": 2.1254,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Niger: 13 soldiers killed in a new terrorist attack in Sanam (Tillabéri)",
-      "summary": "On Thursday, 26 November 2020, the Niger National Guard (GNN) position in Sanam, in the department of Abala (Tillabéri region), was the target of a terrorist attack carried out by \"numerous heavily armed attackers\", the Ministry of National Defence announced in a statement issued in the evening. According to the same source, the provisional toll stands at 13 soldiers killed and 20 injured, including several serious cases who were evacuated for medical treatment.",
-      "sources": [
-        "ActuNiger",
-        "Agence Nigérienne de Presse",
-        "Seneweb"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "source_count": 3,
-      "report_urls": [
-        "https://www.actuniger.com/societe/niger-13-soldats-tues-dans-une-nouvelle-attaque-terroriste-a-sanam-tillaberi.html",
-        "https://anp.ne/sanam-tillaberi-une-attaque-terroriste-contre-la-garde-nationale-fait-13-morts-et-plusieurs-assaillants-neutralises/",
-        "https://www.seneweb.com/fr/news/Afrique/niger-13-soldats-de-la-garde-nationale-tues-dans-une-attaque-terroriste-a-sanam-tillaberi_n_999004835.html",
-        "https://www.actuniger.com/politique/niger-lalgerie-condamne-lattaque-terroriste-de-sanam-et-assure-son-soutien-aux-autorites.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.actuniger.com/societe/niger-13-soldats-tues-dans-une-nouvelle-attaque-terroriste-a-sanam-tillaberi.html",
-          "source": "ActuNiger",
-          "title": "Niger: 13 soldiers killed in a new terrorist attack in Sanam (Tillabéri)",
-          "summary": "On Thursday, 26 November 2020, the Niger National Guard (GNN) position in Sanam, in the department of Abala (Tillabéri region), was the target of a terrorist attack carried out by \"numerous heavily armed attackers\", the Ministry of National Defence announced in a statement issued in the evening. According to the same source, the provisional toll stands at 13 soldiers killed and 20 injured, including several serious cases who were evacuated for medical treatment.",
-          "summary_basis": "translated-excerpt",
-          "fatalities_min": 13,
-          "fatalities_max": 13,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": [
-            {
-              "kind": "fatalities",
-              "count": 13,
-              "victim_text": "soldiers",
-              "claimant": "ActuNiger",
-              "status": "reported",
-              "evidence": "Niger: 13 soldiers killed in a new terrorist attack in Sanam (Tillabéri) On Thursday, 26 November 2020, the Niger National Gu"
-            }
-          ]
-        },
-        {
-          "url": "https://anp.ne/sanam-tillaberi-une-attaque-terroriste-contre-la-garde-nationale-fait-13-morts-et-plusieurs-assaillants-neutralises/",
-          "source": "Agence Nigérienne de Presse",
-          "title": "Sanam (Tillabéri): A terrorist attack on the National Guard leaves 13 dead and several attackers neutralised",
-          "summary": "Niamey, 26 November (ANP) – The Niger National Guard (GNN) post in Sanam, in the department of Abala (Tillabéri), was the target on Thursday, 26 November 2020, of a terrorist attack carried out by numerous heavily armed assailants, according to a statement from the Ministry of National Defence published on Thursday evening. This attack resulted in heavy casualties among the ranks of the Defence and Security Forces (DSF).",
-          "summary_basis": "translated-excerpt",
-          "fatalities_min": 13,
-          "fatalities_max": 13,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": [
-            {
-              "kind": "fatalities",
-              "count": 13,
-              "victim_text": "soldiers",
-              "claimant": "Agence Nigérienne de Presse",
-              "status": "reported",
-              "evidence": "casualties among the ranks of the Defence and Security Forces (DSF). The provisional toll stands at 13 soldiers killed and 20 others injured, several of them seriously, according to the same source. The injured were ev"
-            }
-          ]
-        },
-        {
-          "url": "https://www.seneweb.com/fr/news/Afrique/niger-13-soldats-de-la-garde-nationale-tues-dans-une-attaque-terroriste-a-sanam-tillaberi_n_999004835.html",
-          "source": "Seneweb",
-          "title": "Niger: 13 National Guard soldiers killed in a terrorist attack in Sanam (Tillabéri)",
-          "summary": "Niger : 13 soldats de la Garde nationale tués dans une attaque terroriste à Sanam (Tillaberi) Au Niger, les terroristes ont attaqué hier jeudi 26 novembre, une position de la Garde nationale à Sanam, une localité du département d’Abala dans le Tillaberi. Selon un communiqué du ministère nigérien de la Défense nationale, l’agression a été menée par plusieurs assaillants lourdement armés.",
-          "summary_basis": "source-excerpt",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        },
-        {
-          "url": "https://www.actuniger.com/politique/niger-lalgerie-condamne-lattaque-terroriste-de-sanam-et-assure-son-soutien-aux-autorites.html",
-          "source": "ActuNiger",
-          "title": "Niger: Algeria condemns the terrorist attack in Sanam and pledges its support to the authorities",
-          "summary": "In a statement issued on Saturday, Algeria condemned, \"in the strongest possible terms\", the terrorist attack that targeted the Niger National Guard (GNN) camp in Sanam, in the Tillabéri region, on Thursday 26 November. The attack, which was claimed yesterday, Friday, by ISWAP (formerly ISGS), resulted in the deaths of thirteen (13) soldiers and left 20 others injured.",
-          "summary_basis": "translated-excerpt",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-11-27T14:00:09.710785Z",
-      "updated_at": "2026-11-29T01:25:10.076935Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "security_force",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [
-        {
-          "kind": "fatalities",
-          "count": 13,
-          "victim_text": "soldiers",
-          "claimant": "ActuNiger",
-          "status": "reported",
-          "evidence": "Niger: 13 soldiers killed in a new terrorist attack in Sanam (Tillabéri) On Thursday, 26 November 2020, the Niger National Gu",
-          "source": "ActuNiger"
-        },
-        {
-          "kind": "fatalities",
-          "count": 13,
-          "victim_text": "soldiers",
-          "claimant": "Agence Nigérienne de Presse",
-          "status": "reported",
-          "evidence": "casualties among the ranks of the Defence and Security Forces (DSF). The provisional toll stands at 13 soldiers killed and 20 others injured, several of them seriously, according to the same source. The injured were ev",
-          "source": "Agence Nigérienne de Presse"
-        }
-      ],
-      "fatalities_min": 13,
-      "fatalities_max": 13,
-      "fatalities_best": 13,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-11-27T14:00:09.710785Z",
-          "type": "event_created",
-          "source": "ActuNiger"
-        },
-        {
-          "at": "2026-11-27T14:00:11.340542Z",
-          "type": "corroboration_or_geography_update",
-          "source": "Agence Nigérienne de Presse"
-        },
-        {
-          "at": "2026-11-28T00:10:02.161488Z",
-          "type": "corroboration_or_geography_update",
-          "source": "Seneweb"
-        }
-      ],
-      "corroboration": "multi-source",
-      "confidence": "moderate-high",
-      "independent_source_domains": [
-        "actuniger.com",
-        "anp.ne",
-        "seneweb.com"
-      ],
-      "independent_source_count": 3,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "multi-source corroboration",
-        "multi-location activity"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-04T12:43:24Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T13:58:42.854234Z",
+      "discovered_at": "2026-12-04T13:58:42.854234Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0001",
+      "source": "RFI Afrique",
+      "language": "fr",
+      "actor": "JNIM",
+      "country": "Mali",
+      "city": "Timbuktu",
+      "event_type": "civilian targeting",
+      "candidate_event": true,
+      "title": "Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim et par l'armée",
+      "url": "https://www.rfi.fr/fr/afrique/20261204-mali-%C3%A0-tonka-sous-blocus-jihadiste-au-moins-19-civils-tu%C3%A9s-par-le-jnim-et-par-l-arm%C3%A9e"
+    },
     {
       "published_at": "2026-12-04T12:16:58Z",
       "published_date_source": "jsonld:datePublished",
@@ -3914,6 +3832,24 @@
     },
     {
       "published_at": "2026-12-04T00:00:00Z",
+      "published_date_source": "visible-publication-label",
+      "published_time_precision": "date-only",
+      "collected_at": "2026-12-04T13:58:46.627429Z",
+      "discovered_at": "2026-12-04T13:58:46.627429Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0011",
+      "source": "LeFaso.net",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": null,
+      "event_type": "kidnapping",
+      "candidate_event": false,
+      "title": "Avis de recrutement d’ Un(e) (01) Coursier (H/F)",
+      "url": "https://lefaso.net/spip.php?article151270="
+    },
+    {
+      "published_at": "2026-12-04T00:00:00Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
       "collected_at": "2026-12-04T12:31:45.785101Z",
@@ -4021,6 +3957,24 @@
       "url": "https://www.theafricareport.com/438494/niger-how-abdourahamane-tiani-is-securing-niamey-and-his-grip-on-power/"
     },
     {
+      "published_at": "2026-12-03T11:02:02Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T13:58:45.573246Z",
+      "discovered_at": "2026-12-04T13:58:45.573246Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0075",
+      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Kati",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Kati: Coup d’envoi de l’opération de libération des voies publiques",
+      "url": "https://amap.ml/2026/12/03/kati-coup-denvoie-de-loperation-de-liberation-des-voies-publiques/"
+    },
+    {
       "published_at": "2026-12-03T09:22:18Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4091,6 +4045,24 @@
       "candidate_event": false,
       "title": "Mobile money scam: over 100 victims and an estimated financial loss of more than CFAF 44 million",
       "url": "https://www.sidwaya.info/2026/12/03/arnaque-via-mobile-money-plus-de-100-victimes-et-un-prejudice-financier-estime-a-plus-de-44-millions-f-cfa/"
+    },
+    {
+      "published_at": "2026-12-03T00:00:00Z",
+      "published_date_source": "visible-publication-label",
+      "published_time_precision": "date-only",
+      "collected_at": "2026-12-04T13:58:45.947641Z",
+      "discovered_at": "2026-12-04T13:58:45.947641Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0011",
+      "source": "LeFaso.net",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Togolais expulsés de la Guinée : 168 ressortissants rapatriés du Burkina Faso le 1er décembre 2026",
+      "url": "https://lefaso.net/spip.php?article151228="
     },
     {
       "published_at": "2026-12-02T20:47:12Z",
@@ -4361,78 +4333,6 @@
       "candidate_event": true,
       "title": "ATTACK REPELLED AGAINST THE MAF AT THE DJENNÉ CROSSROADS: THE RESURGENCE OF ATTACKS REKINDLES CONCERNS ABOUT THE SECURITY SITUATION",
       "url": "https://bamada.net/attaque-repoussee-contre-les-fama-au-carrefour-de-djenne-la-recrudescence-des-attaques-ravive-les-inquietudes-sur-la-situation-securitaire"
-    },
-    {
-      "published_at": "2026-12-02T10:32:50Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:34.962277Z",
-      "discovered_at": "2026-12-02T21:43:34.962277Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0080",
-      "source": "L'Indépendant (Mali)",
-      "language": "fr",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: Algiers denounces the “alliance” between the FLA and JNIM",
-      "url": "https://lindependant.ml/article/le-chef-de-la-diplomatie-algerienne-ahmed-attaf-a-fait-des-declarations-fortes-ce-jeudi-26-novembre-2026-sur-le-conf"
-    },
-    {
-      "published_at": "2026-12-02T10:32:31Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:36.420337Z",
-      "discovered_at": "2026-12-02T21:43:36.420337Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0080",
-      "source": "L'Indépendant (Mali)",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Mali: Assimi Goïta at the funeral of his Chief of Staff",
-      "url": "https://lindependant.ml/article/mali-assimi-goita-aux-obseques-de-son-chef-detat-major-particulier"
-    },
-    {
-      "published_at": "2026-12-02T10:32:09Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:41.627556Z",
-      "discovered_at": "2026-12-02T21:43:41.627556Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0080",
-      "source": "L'Indépendant (Mali)",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: New measures in response to the dispersal of gold miners deported from Guinea",
-      "url": "https://lindependant.ml/article/mali-de-nouvelles-mesures-face-a-la-dispersion-des-orpailleurs-refoules-de-la-guinee"
-    },
-    {
-      "published_at": "2026-12-02T10:31:53Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:34.760919Z",
-      "discovered_at": "2026-12-02T21:43:34.760919Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0080",
-      "source": "L'Indépendant (Mali)",
-      "language": "fr",
-      "actor": "Other",
-      "country": "Mali",
-      "city": "Djenné",
-      "event_type": "attack",
-      "candidate_event": true,
-      "title": "Koutiala: Attack on a Security Post Repelled by FAMa",
-      "url": "https://lindependant.ml/article/koutiala-lattaque-dun-poste-de-securite-repoussee-par-les-fama"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
