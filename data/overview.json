@@ -1,16 +1,16 @@
 {
   "status": "LIVE",
   "site_patch_version": "3.3.5",
-  "status_detail": "Last automated GitHub collection completed 2026-12-04T21:19:44.711680Z; 156/184 sources yielded a direct or indexed discovery path.",
-  "last_collection": "2026-12-04T21:19:44.711680Z",
-  "reports_24h": 24,
+  "status_detail": "Last automated GitHub collection completed 2026-12-04T23:25:51.639828Z; 156/184 sources yielded a direct or indexed discovery path.",
+  "last_collection": "2026-12-04T23:25:51.639828Z",
+  "reports_24h": 26,
   "distinct_sources_24h": 16,
   "candidate_events_24h": 6,
   "mapped_events_24h": 5,
-  "mapped_locations_24h": 7,
+  "mapped_locations_24h": 8,
   "sources_configured": 184,
-  "sources_live": 141,
-  "sources_degraded": 15,
+  "sources_live": 143,
+  "sources_degraded": 13,
   "sources_failed": 28,
   "source_onboarding": {
     "candidate_total": 300,
@@ -31,12 +31,12 @@
   "language_coverage": {
     "fr": {
       "configured_sources": 63,
-      "archive_reports": 1577,
-      "reports_30d": 589,
+      "archive_reports": 1579,
+      "reports_30d": 591,
       "distinct_sources_30d": 44,
       "candidate_event_reports_30d": 141,
-      "translations_success_archive": 1568,
-      "translations_pending_or_failed": 9
+      "translations_success_archive": 1579,
+      "translations_pending_or_failed": 0
     },
     "en": {
       "configured_sources": 87,
@@ -53,8 +53,8 @@
       "reports_30d": 32,
       "distinct_sources_30d": 17,
       "candidate_event_reports_30d": 7,
-      "translations_success_archive": 93,
-      "translations_pending_or_failed": 5
+      "translations_success_archive": 98,
+      "translations_pending_or_failed": 0
     },
     "other": {
       "configured_sources": 0,
@@ -67,8 +67,8 @@
     }
   },
   "source_type_coverage": {
+    "local_media": 998,
     "international_media": 634,
-    "local_media": 996,
     "official": 114,
     "regional_media": 76,
     "humanitarian": 12,
@@ -83,7 +83,7 @@
     "unspecified": 1
   },
   "threat": {
-    "generated_at": "2026-12-04T21:19:44.640931Z",
+    "generated_at": "2026-12-04T23:25:51.544111Z",
     "model_version": "0.1-experimental",
     "label": "Experimental Conflict Threat Level",
     "regional": {
@@ -104,7 +104,7 @@
         "drivers": [
           "23 fused candidate event(s) in 7 days",
           "6 JNIM/IS Sahel-linked event(s)",
-          "16 significant/major event(s)",
+          "17 significant/major event(s)",
           "2 civilian-threat indicator(s)",
           "activity across 11 named locations"
         ],
@@ -146,7 +146,7 @@
     "method_note": "Experimental research indicator derived from fused candidate events, recent country-relative tempo, significance, militant activity, civilian-threat signals, geographic spread and corroboration. It is not a travel advisory, verified incident count, or forecast. Collection gaps reduce confidence rather than automatically reducing threat."
   },
   "data_quality": {
-    "generated_at": "2026-12-04T21:19:44.709826Z",
+    "generated_at": "2026-12-04T23:25:51.638437Z",
     "events_30d": 111,
     "date_resolution_pct": 88,
     "precise_geography_pct": 77,
@@ -157,42 +157,42 @@
     ],
     "collection_status": "DEGRADED",
     "language_reports_30d": {
-      "fr": 589,
+      "fr": 591,
       "en": 63,
       "ar": 32
     },
     "note": "Quality percentages describe fields present in Sahel Intel fused candidate events; they are not accuracy estimates."
   },
   "last_run": {
-    "started_at": "2026-12-04T21:11:49.361038Z",
-    "finished_at": "2026-12-04T21:19:44.711680Z",
+    "started_at": "2026-12-04T23:17:56.271148Z",
+    "finished_at": "2026-12-04T23:25:51.639828Z",
     "status": "complete",
     "site_patch_version": "3.3.5",
     "sources_total": 184,
     "sources_success": 156,
     "sources_failed": 28,
-    "documents_discovered": 12917,
-    "documents_selected": 107,
-    "prefetch_skipped": 12456,
-    "rejected_cache_skipped": 462,
-    "known_url_skipped": 166,
-    "duplicate_url_skipped": 173,
-    "title_duplicates_skipped": 15,
+    "documents_discovered": 13212,
+    "documents_selected": 50,
+    "prefetch_skipped": 12833,
+    "rejected_cache_skipped": 546,
+    "known_url_skipped": 171,
+    "duplicate_url_skipped": 142,
+    "title_duplicates_skipped": 16,
     "source_cap_skipped": 0,
-    "documents_retained": 10,
-    "new_reports": 10,
+    "documents_retained": 2,
+    "new_reports": 2,
     "postfetch_duplicates": 1,
     "report_target": 100,
-    "report_target_progress": 10,
+    "report_target_progress": 2,
     "report_target_met": false,
     "country_report_floor": 20,
     "retained_cycle_by_country": {
-      "Mali": 9,
+      "Mali": 2,
       "Burkina Faso": 0,
-      "Niger": 1
+      "Niger": 0
     },
     "collection_waves": 2,
-    "fetch_candidates_attempted": 107,
+    "fetch_candidates_attempted": 50,
     "targeted_sources_queried": 36,
     "targeted_links_discovered": 2,
     "dynamic_sources_loaded": 110,
@@ -202,18 +202,18 @@
     "archive_rejected_by_precision_rules": 0,
     "archive_rescreened": 0,
     "archive_duplicates_removed": 0,
-    "translations_attempted": 24,
+    "translations_attempted": 16,
     "translations": 16,
-    "translation_failures": 8,
-    "archive_reports": 2078,
+    "translation_failures": 0,
+    "archive_reports": 2080,
     "candidate_events_archive": 320,
     "candidate_events_7d": 24,
     "candidate_events_30d": 114,
-    "reports_30d": 675,
+    "reports_30d": 677,
     "sources_30d": 85,
-    "events_added": 3,
-    "events_removed": 0,
-    "event_changes": 3,
+    "events_added": 1,
+    "events_removed": 1,
+    "event_changes": 2,
     "indexed_context_archive": 37,
     "research_leads_archive": 211,
     "analytical_context_archive": 35,
@@ -225,21 +225,21 @@
     "reports_missing_collection_timestamp": 0,
     "funnel_unaccounted": 0,
     "selected_by_language": {
-      "fr": 91,
-      "en": 10,
-      "ar": 6,
+      "fr": 48,
+      "en": 0,
+      "ar": 2,
       "other": 0
     },
     "retained_cycle_by_language": {
-      "fr": 6,
-      "en": 1,
-      "ar": 3,
+      "fr": 2,
+      "en": 0,
+      "ar": 0,
       "other": 0
     },
     "precision_rejects_by_language": {
-      "fr": 75,
-      "en": 4,
-      "ar": 3,
+      "fr": 42,
+      "en": 0,
+      "ar": 2,
       "other": 0
     }
   }

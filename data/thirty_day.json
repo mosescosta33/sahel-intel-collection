@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T21:19:44.460908Z",
+  "generated_at": "2026-12-04T23:25:51.303523Z",
   "window_days": 30,
   "cutoff": "2026-11-04",
-  "reports": 675,
+  "reports": 677,
   "incident_reports": 149,
   "candidate_events": 114,
   "corroborated_events": 24,
   "mapped_events": 87,
-  "mapped_locations": 147,
+  "mapped_locations": 148,
   "distinct_sources": 85,
   "by_actor": {
     "State": 71,
@@ -35,7 +35,7 @@
     "ambush": 1
   },
   "by_language": {
-    "fr": 582,
+    "fr": 584,
     "en": 62,
     "ar": 31
   },
@@ -49,7 +49,7 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 88
+      "count": 89
     },
     {
       "source_code": "SRC-0006",
@@ -97,14 +97,14 @@
       "count": 18
     },
     {
-      "source_code": "SRC-0015",
-      "source": "ActuNiger",
+      "source_code": "SRC-0004",
+      "source": "Studio Tamani",
       "count": 16
     },
     {
-      "source_code": "SRC-0004",
-      "source": "Studio Tamani",
-      "count": 15
+      "source_code": "SRC-0015",
+      "source": "ActuNiger",
+      "count": 16
     }
   ],
   "top_locations": [
@@ -118,7 +118,7 @@
     },
     {
       "location": "Niono",
-      "count": 17
+      "count": 18
     },
     {
       "location": "Bamako",
@@ -301,111 +301,15 @@
     {
       "date": "2026-12-03",
       "reports": 11,
-      "events": 4
+      "events": 5
     },
     {
       "date": "2026-12-04",
-      "reports": 24,
-      "events": 2
+      "reports": 26,
+      "events": 1
     }
   ],
   "latest_events": [
-    {
-      "id": "418f68f5e1d59946684405d185208f57923dd55a",
-      "event_date": "2026-12-04",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "relative-weekday",
-      "published_at": "2026-12-04T17:52:35Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-04T21:16:38.657558Z",
-      "actor": "State",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": "Ségou",
-      "lat": 13.4317,
-      "lng": -6.2157,
-      "locations": [
-        {
-          "name": "Ségou",
-          "country": "Mali",
-          "lat": 13.4317,
-          "lng": -6.2157,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "مالي.. ضربات جوية للجيش وسط البلاد ضمن عملية “دوغوكولوكو”",
-      "summary": "أعلنت الجيش المالي، تنفيذ ضربات جوية يومي الثاني والثالث من ديسمبر الجاري، استهدفت عناصر وصفها بالإرهابية ومواقع لتجمع المقاتلين ومعداتهم في منطقتي سوغوها ماركا ونِيونو، في إقليم سيغو وسط البلاد. وأوضح في بيان الجمعة، أن معلومات استخباراتية دقيقة مكّنت من رصد مركبة تقل أربعة مسلحين، في سوغوها ماركا، قبل استهدافها، فيما طالت ضربة أخرى تجمعات مسلحة على بعد 23 كيلومترا شمال غربي نِيونو.",
-      "sources": [
-        "Sahara Medias (صحراء ميديا)"
-      ],
-      "languages": [
-        "ar"
-      ],
-      "source_count": 1,
-      "report_urls": [
-        "https://saharamedias.net/269810/"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://saharamedias.net/269810/",
-          "source": "Sahara Medias (صحراء ميديا)",
-          "title": "مالي.. ضربات جوية للجيش وسط البلاد ضمن عملية “دوغوكولوكو”",
-          "summary": "أعلنت الجيش المالي، تنفيذ ضربات جوية يومي الثاني والثالث من ديسمبر الجاري، استهدفت عناصر وصفها بالإرهابية ومواقع لتجمع المقاتلين ومعداتهم في منطقتي سوغوها ماركا ونِيونو، في إقليم سيغو وسط البلاد. وأوضح في بيان الجمعة، أن معلومات استخباراتية دقيقة مكّنت من رصد مركبة تقل أربعة مسلحين، في سوغوها ماركا، قبل استهدافها، فيما طالت ضربة أخرى تجمعات مسلحة على بعد 23 كيلومترا شمال غربي نِيونو.",
-          "summary_basis": "source-excerpt",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-04T21:16:38.657558Z",
-      "updated_at": "2026-12-04T21:16:38.657558Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-04T21:16:38.657558Z",
-          "type": "event_created",
-          "source": "Sahara Medias (صحراء ميديا)"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "saharamedias.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "ROUTINE",
-      "significance_reasons": [
-        "limited currently observed significance"
-      ]
-    },
     {
       "id": "e9d06bede2992218a503560a924e40cd8419347f",
       "event_date": "2026-12-04",
@@ -502,6 +406,109 @@
       "significance": "ROUTINE",
       "significance_reasons": [
         "limited currently observed significance"
+      ]
+    },
+    {
+      "id": "1dd6daceff3ff74df06e56faa87610bb8f3ff627",
+      "event_date": "2026-12-03",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-04T17:52:35Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T21:16:38.657558Z",
+      "actor": "State",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": "Ségou",
+      "lat": 13.4317,
+      "lng": -6.2157,
+      "locations": [
+        {
+          "name": "Ségou",
+          "country": "Mali",
+          "lat": 13.4317,
+          "lng": -6.2157,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Niono",
+          "country": "Mali",
+          "lat": 14.25,
+          "lng": -5.9833,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Mali.. Army airstrikes in the centre of the country as part of Operation \"Dogocoloko\"",
+      "summary": "The Malian Armed Forces announced that they carried out airstrikes on 2 and 3 December, targeting individuals they described as terrorists, as well as locations where fighters and their equipment were gathered in the Sogou Maraka and Niono areas of the Ségou Region in central Mali. In a statement issued on Friday, it was explained that accurate intelligence information enabled the detection of a vehicle carrying four armed individuals in Sogou Maraka before it was targeted, while another strike hit armed groups 23 kilometres northwest of Niono.",
+      "sources": [
+        "Sahara Medias (صحراء ميديا)"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "source_count": 1,
+      "report_urls": [
+        "https://saharamedias.net/269810/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://saharamedias.net/269810/",
+          "source": "Sahara Medias (صحراء ميديا)",
+          "title": "Mali.. Army airstrikes in the centre of the country as part of Operation \"Dogocoloko\"",
+          "summary": "The Malian Armed Forces announced that they carried out airstrikes on 2 and 3 December, targeting individuals they described as terrorists, as well as locations where fighters and their equipment were gathered in the Sogou Maraka and Niono areas of the Ségou Region in central Mali. In a statement issued on Friday, it was explained that accurate intelligence information enabled the detection of a vehicle carrying four armed individuals in Sogou Maraka before it was targeted, while another strike hit armed groups 23 kilometres northwest of Niono.",
+          "summary_basis": "translated-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-04T21:16:38.657558Z",
+      "updated_at": "2026-12-04T21:16:38.657558Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-04T21:16:38.657558Z",
+          "type": "event_created",
+          "source": "Sahara Medias (صحراء ميديا)"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "saharamedias.net"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "multi-location activity"
       ]
     },
     {
@@ -3621,6 +3628,24 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2026-12-04T20:46:43Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T23:22:53.133760Z",
+      "discovered_at": "2026-12-04T23:22:53.133760Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Ségou",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Ségou: Displaced persons from Bagadadji Sud at the centre of discussions on security",
+      "url": "https://bamada.net/segou-les-deplaces-de-bagadadji-sud-au-coeur-des-echanges-sur-la-securite"
+    },
+    {
       "published_at": "2026-12-04T20:30:00Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -3653,7 +3678,7 @@
       "city": "Nioro du Sahel",
       "event_type": null,
       "candidate_event": false,
-      "title": "Nioro du Rip : Plusieurs vols de bétail déjoués par la gendarmerie en une semaine",
+      "title": "Nioro du Rip: Several cattle thefts foiled by the gendarmerie in one week",
       "url": "https://www.seneweb.com/fr/news/Societe/nioro-du-rip-plusieurs-vols-de-betail-dejoues-par-la-gendarmerie-en-une-semaine_n_999005543.html"
     },
     {
@@ -3707,7 +3732,7 @@
       "city": "Ségou",
       "event_type": "security operation",
       "candidate_event": true,
-      "title": "مالي.. ضربات جوية للجيش وسط البلاد ضمن عملية “دوغوكولوكو”",
+      "title": "Mali.. Army airstrikes in the centre of the country as part of Operation \"Dogocoloko\"",
       "url": "https://saharamedias.net/269810/"
     },
     {
@@ -3745,6 +3770,24 @@
       "candidate_event": true,
       "title": "Tonka-Goundam road: eight passengers killed in an explosive device blast",
       "url": "https://www.studiotamani.org/211139-axe-tonka-goundam-huit-passagers-tues-dans-lexplosion-dun-engin"
+    },
+    {
+      "published_at": "2026-12-04T15:32:36Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T23:22:54.982826Z",
+      "discovered_at": "2026-12-04T23:22:54.982826Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0004",
+      "source": "Studio Tamani",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Goundam",
+      "event_type": "IED/explosion",
+      "candidate_event": false,
+      "title": "HEADLINES FROM 4 DECEMBER 2026",
+      "url": "https://www.studiotamani.org/211125-les-titres-du-4-decembre-2026"
     },
     {
       "published_at": "2026-12-04T15:00:40Z",
@@ -4049,7 +4092,7 @@
       "city": "Bamako",
       "event_type": null,
       "candidate_event": false,
-      "title": "Mali : Bulletin Humanitaire (Octobre - Novembre 2026)",
+      "title": "Mali: Humanitarian Bulletin (October–November 2026)",
       "url": "https://reliefweb.int/report/mali/mali-bulletin-humanitaire-octobre-novembre-2026"
     },
     {
@@ -4303,42 +4346,6 @@
       "candidate_event": true,
       "title": "Operation Dougoukoloko: 35 terrorists neutralised in three days by the FAMa",
       "url": "https://www.maliweb.net/insecurite/operation-dougoukoloko-35-terroristes-neutralises-en-trois-jours-par-3122197.html"
-    },
-    {
-      "published_at": "2026-12-02T15:31:00Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:40.321199Z",
-      "discovered_at": "2026-12-02T21:43:40.321199Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0086",
-      "source": "Dakaractu",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Alleged leak of French military documents: The General Staff opens an investigation and dismisses any unsubstantiated accusations against a Senegalese serviceman (DIRPA)",
-      "url": "https://www.dakaractu.com/Fuite-presumee-de-documents-militaires-francais-l-Etat-major-ouvre-une-enquete-et-ecarte-toute-accusation-non-etayee_a278794.html"
-    },
-    {
-      "published_at": "2026-12-02T14:00:20Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:34.455224Z",
-      "discovered_at": "2026-12-02T21:43:34.455224Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0091",
-      "source": "SeneNews",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Leak of sensitive documents: The Senegalese army speaks out following RFI's investigation",
-      "url": "https://www.senenews.com/actualites/societe/securite-2/fuite-de-documents-sensibles-larmee-senegalaise-prend-la-parole-apres-lenquete-de-la-rfi_608405.html"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
