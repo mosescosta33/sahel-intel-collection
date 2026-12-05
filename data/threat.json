@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:25:51.544111Z",
+  "generated_at": "2026-12-05T08:03:17.999492Z",
   "model_version": "0.1-experimental",
   "label": "Experimental Conflict Threat Level",
   "regional": {
@@ -8,21 +8,20 @@
   },
   "countries": {
     "Mali": {
-      "score": 95,
+      "score": 83,
       "level": "HIGH",
       "trend": "STABLE",
       "confidence": "HIGH",
       "assessment_status": "ASSESSED",
-      "events_7d": 23,
-      "events_30d": 89,
-      "baseline_7d_equivalent": 20.1,
-      "tempo_ratio": 1.14,
+      "events_7d": 22,
+      "events_30d": 87,
+      "baseline_7d_equivalent": 19.8,
+      "tempo_ratio": 1.11,
       "drivers": [
-        "23 fused candidate event(s) in 7 days",
-        "6 JNIM/IS Sahel-linked event(s)",
-        "17 significant/major event(s)",
-        "2 civilian-threat indicator(s)",
-        "activity across 11 named locations"
+        "22 fused candidate event(s) in 7 days",
+        "4 JNIM/IS Sahel-linked event(s)",
+        "16 significant/major event(s)",
+        "activity across 12 named locations"
       ],
       "independent_domains_7d": 14
     },
@@ -42,21 +41,19 @@
       "independent_domains_7d": 0
     },
     "Niger": {
-      "score": 19,
+      "score": 0,
       "level": "INSUFFICIENT DATA",
       "trend": "STABLE",
       "confidence": "LOW",
       "assessment_status": "INSUFFICIENT_DATA",
-      "events_7d": 1,
+      "events_7d": 0,
       "events_30d": 18,
-      "baseline_7d_equivalent": 5.2,
-      "tempo_ratio": 0.32,
+      "baseline_7d_equivalent": 5.5,
+      "tempo_ratio": 0.15,
       "drivers": [
-        "1 fused candidate event(s) in 7 days",
-        "1 significant/major event(s)",
-        "activity across 2 named locations"
+        "insufficient fused-event evidence for a current 7-day threat classification"
       ],
-      "independent_domains_7d": 1
+      "independent_domains_7d": 0
     }
   },
   "method_note": "Experimental research indicator derived from fused candidate events, recent country-relative tempo, significance, militant activity, civilian-threat signals, geographic spread and corroboration. It is not a travel advisory, verified incident count, or forecast. Collection gaps reduce confidence rather than automatically reducing threat."

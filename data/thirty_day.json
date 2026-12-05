@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-04T23:25:51.303523Z",
+  "generated_at": "2026-12-05T08:03:17.685668Z",
   "window_days": 30,
-  "cutoff": "2026-11-04",
+  "cutoff": "2026-11-05",
   "reports": 677,
-  "incident_reports": 149,
-  "candidate_events": 114,
-  "corroborated_events": 24,
-  "mapped_events": 87,
-  "mapped_locations": 148,
-  "distinct_sources": 85,
+  "incident_reports": 151,
+  "candidate_events": 112,
+  "corroborated_events": 25,
+  "mapped_events": 86,
+  "mapped_locations": 146,
+  "distinct_sources": 86,
   "by_actor": {
     "State": 71,
     "Other": 20,
-    "JNIM": 18,
+    "JNIM": 16,
     "Africa Corps/Wagner": 3,
     "IS Sahel": 2
   },
   "by_country": {
     "Mali": 90,
     "Niger": 18,
-    "Burkina Faso": 6
+    "Burkina Faso": 4
   },
   "by_event_type": {
-    "security operation": 54,
-    "attack": 23,
+    "security operation": 53,
+    "attack": 22,
     "offensive/campaign": 9,
     "territorial seizure/blockade": 7,
     "clash": 5,
@@ -40,8 +40,8 @@
     "ar": 31
   },
   "by_confidence": {
-    "moderate": 55,
-    "low": 52,
+    "moderate": 56,
+    "low": 49,
     "moderate-high": 6,
     "high": 1
   },
@@ -49,22 +49,22 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 89
+      "count": 88
     },
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 60
+      "count": 61
     },
     {
       "source_code": "SRC-0005",
       "source": "Maliweb",
-      "count": 56
+      "count": 58
     },
     {
       "source_code": "SRC-0075",
       "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "count": 41
+      "count": 40
     },
     {
       "source_code": "SRC-0092",
@@ -77,14 +77,14 @@
       "count": 25
     },
     {
-      "source_code": "SRC-0011",
-      "source": "LeFaso.net",
-      "count": 24
-    },
-    {
       "source_code": "SRC-0014",
       "source": "Agence Nigérienne de Presse",
       "count": 24
+    },
+    {
+      "source_code": "SRC-0011",
+      "source": "LeFaso.net",
+      "count": 23
     },
     {
       "source_code": "SRC-0079",
@@ -118,7 +118,7 @@
     },
     {
       "location": "Niono",
-      "count": 18
+      "count": 17
     },
     {
       "location": "Bamako",
@@ -153,16 +153,11 @@
       "count": 5
     },
     {
-      "location": "Niger",
+      "location": "Douentza",
       "count": 4
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-05",
-      "reports": 28,
-      "events": 3
-    },
     {
       "date": "2026-11-06",
       "reports": 23,
@@ -290,7 +285,7 @@
     },
     {
       "date": "2026-12-01",
-      "reports": 29,
+      "reports": 30,
       "events": 3
     },
     {
@@ -300,13 +295,18 @@
     },
     {
       "date": "2026-12-03",
-      "reports": 11,
-      "events": 5
+      "reports": 12,
+      "events": 6
     },
     {
       "date": "2026-12-04",
       "reports": 26,
       "events": 1
+    },
+    {
+      "date": "2026-12-05",
+      "reports": 3,
+      "events": 0
     }
   ],
   "latest_events": [
@@ -409,6 +409,248 @@
       ]
     },
     {
+      "id": "26769437deb509e8c88fb6589f8ece43460221ff",
+      "event_date": "2026-12-03",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-04T16:40:40Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-04T21:16:38.558498Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "IED/explosion",
+      "country": "Mali",
+      "city": "Goundam",
+      "lat": 16.4167,
+      "lng": -3.6667,
+      "locations": [
+        {
+          "name": "Goundam",
+          "country": "Mali",
+          "lat": 16.4167,
+          "lng": -3.6667,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Timbuktu",
+          "country": "Mali",
+          "lat": 16.7666,
+          "lng": -3.0026,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Bamako",
+          "country": "Mali",
+          "lat": 12.6392,
+          "lng": -8.0029,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Tonka-Goundam road: eight passengers killed in an explosive device blast",
+      "summary": "Eight people, including two women and two children, were killed when an explosive device detonated as their vehicle passed between Tonka and Goundam, in the Timbuktu region. The tragedy occurred on Thursday, 3 December. The victims, who had left Bamako for Timbuktu, were buried on the evening of the same day.",
+      "sources": [
+        "Studio Tamani",
+        "Bamada"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "source_count": 2,
+      "report_urls": [
+        "https://www.studiotamani.org/211139-axe-tonka-goundam-huit-passagers-tues-dans-lexplosion-dun-engin",
+        "https://bamada.net/axe-tonka-goundam-huit-passagers-tues-dans-lexplosion-dun-engin"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.studiotamani.org/211139-axe-tonka-goundam-huit-passagers-tues-dans-lexplosion-dun-engin",
+          "source": "Studio Tamani",
+          "title": "Tonka-Goundam road: eight passengers killed in an explosive device blast",
+          "summary": "Eight people, including two women and two children, were killed when an explosive device detonated as their vehicle passed between Tonka and Goundam, in the Timbuktu region. The tragedy occurred on Thursday, 3 December. The victims, who had left Bamako for Timbuktu, were buried on the evening of the same day.",
+          "summary_basis": "translated-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://bamada.net/axe-tonka-goundam-huit-passagers-tues-dans-lexplosion-dun-engin",
+          "source": "Bamada",
+          "title": "Tonka-Goundam road: eight passengers killed in an explosive device blast",
+          "summary": "Eight people, including two women and two children, were killed when an explosive device detonated as their vehicle passed between Tonka and Goundam, in the Timbuktu region. The tragedy occurred on Thursday, 3 December. The victims, who had left Bamako for Timbuktu, were buried on the evening of the same day.",
+          "summary_basis": "translated-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-04T21:16:38.558498Z",
+      "updated_at": "2026-12-05T08:01:01.201170Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-04T21:16:38.558498Z",
+          "type": "event_created",
+          "source": "Studio Tamani"
+        },
+        {
+          "at": "2026-12-05T08:01:01.201170Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Bamada"
+        }
+      ],
+      "corroboration": "limited corroboration",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "studiotamani.org",
+        "bamada.net"
+      ],
+      "independent_source_count": 2,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern",
+        "multi-location activity"
+      ]
+    },
+    {
+      "id": "b806a9f41cd88b9a9328e717c1af59da594a2cb4",
+      "event_date": "2026-12-03",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-05T07:36:44Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-05T08:01:00.842253Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": "Douentza",
+      "lat": 15.0014,
+      "lng": -2.9519,
+      "locations": [
+        {
+          "name": "Douentza",
+          "country": "Mali",
+          "lat": 15.0014,
+          "lng": -2.9519,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Sévaré",
+          "country": "Mali",
+          "lat": 14.5272,
+          "lng": -4.0934,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Central Mali: The army announces strikes near Douentza and Sévaré",
+      "summary": "The Malian army claims to have struck several groups of terrorist fighters in the centre of the country on Thursday, 3 December. The information comes from the press release issued by the General Staff of the Armed Forces. .",
+      "sources": [
+        "Malijet"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "source_count": 1,
+      "report_urls": [
+        "https://malijet.com/actualte_dans_les_regions_du_mali/313134-centre-du-mali-larmee-annonce-des-frappes-pres-de-douentz.html"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313134-centre-du-mali-larmee-annonce-des-frappes-pres-de-douentz.html",
+          "source": "Malijet",
+          "title": "Central Mali: The army announces strikes near Douentza and Sévaré",
+          "summary": "The Malian army claims to have struck several groups of terrorist fighters in the centre of the country on Thursday, 3 December. The information comes from the press release issued by the General Staff of the Armed Forces. .",
+          "summary_basis": "translated-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-05T08:01:00.842253Z",
+      "updated_at": "2026-12-05T08:01:00.842253Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-05T08:01:00.842253Z",
+          "type": "event_created",
+          "source": "Malijet"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "malijet.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "multi-location activity"
+      ]
+    },
+    {
       "id": "1dd6daceff3ff74df06e56faa87610bb8f3ff627",
       "event_date": "2026-12-03",
       "event_date_confidence": "explicit-text",
@@ -508,117 +750,6 @@
       "independent_source_count": 1,
       "significance": "MAJOR",
       "significance_reasons": [
-        "multi-location activity"
-      ]
-    },
-    {
-      "id": "26769437deb509e8c88fb6589f8ece43460221ff",
-      "event_date": "2026-12-03",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-12-04T16:40:40Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-04T21:16:38.558498Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "IED/explosion",
-      "country": "Mali",
-      "city": "Goundam",
-      "lat": 16.4167,
-      "lng": -3.6667,
-      "locations": [
-        {
-          "name": "Goundam",
-          "country": "Mali",
-          "lat": 16.4167,
-          "lng": -3.6667,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Timbuktu",
-          "country": "Mali",
-          "lat": 16.7666,
-          "lng": -3.0026,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Bamako",
-          "country": "Mali",
-          "lat": 12.6392,
-          "lng": -8.0029,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Tonka-Goundam road: eight passengers killed in an explosive device blast",
-      "summary": "Eight people, including two women and two children, were killed when an explosive device detonated as their vehicle passed between Tonka and Goundam, in the Timbuktu region. The tragedy occurred on Thursday, 3 December. The victims, who had left Bamako for Timbuktu, were buried on the evening of the same day.",
-      "sources": [
-        "Studio Tamani"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "source_count": 1,
-      "report_urls": [
-        "https://www.studiotamani.org/211139-axe-tonka-goundam-huit-passagers-tues-dans-lexplosion-dun-engin"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.studiotamani.org/211139-axe-tonka-goundam-huit-passagers-tues-dans-lexplosion-dun-engin",
-          "source": "Studio Tamani",
-          "title": "Tonka-Goundam road: eight passengers killed in an explosive device blast",
-          "summary": "Eight people, including two women and two children, were killed when an explosive device detonated as their vehicle passed between Tonka and Goundam, in the Timbuktu region. The tragedy occurred on Thursday, 3 December. The victims, who had left Bamako for Timbuktu, were buried on the evening of the same day.",
-          "summary_basis": "translated-excerpt",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "civilian"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-04T21:16:38.558498Z",
-      "updated_at": "2026-12-04T21:16:38.558498Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "civilian"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-04T21:16:38.558498Z",
-          "type": "event_created",
-          "source": "Studio Tamani"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "studiotamani.org"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern",
         "multi-location activity"
       ]
     },
@@ -3524,109 +3655,63 @@
       "significance_reasons": [
         "strategic/severe event pattern"
       ]
-    },
-    {
-      "id": "a976f45aca309e0a4d1c618dcfbfa7e6d2b3f2b7",
-      "event_date": "2026-11-27",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-11-27T11:12:54Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-11-27T14:00:09.228000Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": "Kayes",
-      "lat": 14.4469,
-      "lng": -11.4445,
-      "locations": [
-        {
-          "name": "Kayes",
-          "country": "Mali",
-          "lat": 14.4469,
-          "lng": -11.4445,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Mali: The army announces strikes against terrorist groups in several regions",
-      "summary": "The FAMa (Malian Armed Forces) have announced that they eliminated a large number of terrorists during operations carried out on Wednesday and Thursday across Mali. A statement from the General Staff of the Armed Forces, published on Friday, 27 November, reports this information. .",
-      "sources": [
-        "Malijet"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "source_count": 1,
-      "report_urls": [
-        "https://malijet.com/actualte_dans_les_regions_du_mali/313005-mali-larmee-annonce-des-frappes-contre-des-groupes-terror.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313005-mali-larmee-annonce-des-frappes-contre-des-groupes-terror.html",
-          "source": "Malijet",
-          "title": "Mali: The army announces strikes against terrorist groups in several regions",
-          "summary": "The FAMa (Malian Armed Forces) have announced that they eliminated a large number of terrorists during operations carried out on Wednesday and Thursday across Mali. A statement from the General Staff of the Armed Forces, published on Friday, 27 November, reports this information. .",
-          "summary_basis": "translated-excerpt",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-11-27T14:00:09.228000Z",
-      "updated_at": "2026-11-27T14:00:09.228000Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "security_force",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-11-27T14:00:09.228000Z",
-          "type": "event_created",
-          "source": "Malijet"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "malijet.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-05T07:36:44Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-05T08:01:00.842253Z",
+      "discovered_at": "2026-12-05T08:01:00.842253Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Douentza",
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Central Mali: The army announces strikes near Douentza and Sévaré",
+      "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313134-centre-du-mali-larmee-annonce-des-frappes-pres-de-douentz.html"
+    },
+    {
+      "published_at": "2026-12-05T01:45:02Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-05T08:01:01.577891Z",
+      "discovered_at": "2026-12-05T08:01:01.577891Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Death of the Special Chief of Staff to the Transitional President: Mali pays its last respects...",
+      "url": "https://www.maliweb.net/necrologie/deces-du-chef-detat-major-particulier-du-president-de-la-transition-3122268.html"
+    },
+    {
+      "published_at": "2026-12-05T01:37:31Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-05T08:01:01.201170Z",
+      "discovered_at": "2026-12-05T08:01:01.201170Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "Other",
+      "country": "Mali",
+      "city": "Goundam",
+      "event_type": "IED/explosion",
+      "candidate_event": true,
+      "title": "Tonka-Goundam road: eight passengers killed in an explosive device blast",
+      "url": "https://bamada.net/axe-tonka-goundam-huit-passagers-tues-dans-lexplosion-dun-engin"
+    },
     {
       "published_at": "2026-12-04T20:46:43Z",
       "published_date_source": "feed",
@@ -4276,76 +4361,22 @@
       "url": "https://www.sidwaya.info/2026/12/03/arnaque-via-mobile-money-plus-de-100-victimes-et-un-prejudice-financier-estime-a-plus-de-44-millions-f-cfa/"
     },
     {
-      "published_at": "2026-12-03T00:00:00Z",
-      "published_date_source": "visible-publication-label",
-      "published_time_precision": "date-only",
-      "collected_at": "2026-12-04T13:58:45.947641Z",
-      "discovered_at": "2026-12-04T13:58:45.947641Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0011",
-      "source": "LeFaso.net",
-      "language": "fr",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Togolese expelled from Guinea: 168 nationals repatriated from Burkina Faso on 1 December 2023",
-      "url": "https://lefaso.net/spip.php?article151228="
-    },
-    {
-      "published_at": "2026-12-02T20:47:12Z",
+      "published_at": "2026-12-03T04:20:09Z",
       "published_date_source": "feed",
       "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:34.627394Z",
-      "discovered_at": "2026-12-02T21:43:34.627394Z",
+      "collected_at": "2026-12-05T08:01:06.491285Z",
+      "discovered_at": "2026-12-05T08:01:06.491285Z",
       "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
+      "source_code": "SRC-0095",
+      "source": "Courrier International",
       "language": "fr",
       "actor": null,
       "country": "Mali",
-      "city": "Bourem",
-      "event_type": null,
+      "city": null,
+      "event_type": "clash",
       "candidate_event": false,
-      "title": "Bourem: A hippopotamus found dead",
-      "url": "https://bamada.net/bourem-un-hippopotame-retrouve-mort"
-    },
-    {
-      "published_at": "2026-12-02T17:11:13Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:34.502883Z",
-      "discovered_at": "2026-12-02T21:43:34.502883Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": "law enforcement",
-      "candidate_event": false,
-      "title": "Bamako: Two suspects in armed robberies arrested in Sans Fil",
-      "url": "https://malijet.com/les_faits_divers_au_mali/313079-bamako-deux-suspects-de-braquages-a-main-armee-arretes-a-s.html"
-    },
-    {
-      "published_at": "2026-12-02T16:17:49Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-04T10:48:32.460703Z",
-      "discovered_at": "2026-12-04T10:48:32.460703Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0005",
-      "source": "Maliweb",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Operation Dougoukoloko: 35 terrorists neutralised in three days by the FAMa",
-      "url": "https://www.maliweb.net/insecurite/operation-dougoukoloko-35-terroristes-neutralises-en-trois-jours-par-3122197.html"
+      "title": "In Mali, ten years in prison for Rose Vie Chère: “Initially, her struggle was not political”",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOC04RURHMVhjb3FTMjIzWDhObFA5NDN5SXhjNGVSVVBRd3RmU0pvaHhqNFR5Ty1WdGFwMDZkR3ZLM21IY3VENUJ1V2RCTXJscWsyVy1DNWlGU1JsS3JvWXpYS1YxTE9hWUtFZlhkUks2OWkxTFIwbVBhcHhocUlmVjVzUkVXS0FYQ3FfSVBMSjhQZUNJVE85cUJsQjFQM19aRzJCU1FCM2FPTGR0bFNyUGNMaC1RcmZLQmEyT2d3dzMxSTRucmVRaHdyVFgwT2xrZHlWd2ZQU3ZCZU16NHFKTGxqRm5HZG05NkE?oc=5"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
