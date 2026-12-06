@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T13:42:03.872250Z",
+  "generated_at": "2026-12-06T22:11:28.818489Z",
   "window_days": 30,
   "cutoff": "2026-11-06",
-  "reports": 648,
-  "incident_reports": 146,
+  "reports": 640,
+  "incident_reports": 145,
   "candidate_events": 109,
   "corroborated_events": 25,
   "mapped_events": 86,
@@ -35,7 +35,7 @@
     "ambush": 1
   },
   "by_language": {
-    "fr": 557,
+    "fr": 549,
     "en": 60,
     "ar": 31
   },
@@ -49,7 +49,7 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 87
+      "count": 86
     },
     {
       "source_code": "SRC-0005",
@@ -69,7 +69,12 @@
     {
       "source_code": "SRC-0092",
       "source": "La Nouvelle Tribune (Bénin)",
-      "count": 29
+      "count": 28
+    },
+    {
+      "source_code": "SRC-0011",
+      "source": "LeFaso.net",
+      "count": 24
     },
     {
       "source_code": "SRC-0001",
@@ -77,19 +82,9 @@
       "count": 23
     },
     {
-      "source_code": "SRC-0011",
-      "source": "LeFaso.net",
-      "count": 23
-    },
-    {
       "source_code": "SRC-0014",
       "source": "Agence Nigérienne de Presse",
-      "count": 23
-    },
-    {
-      "source_code": "SRC-0079",
-      "source": "L'Essor",
-      "count": 19
+      "count": 22
     },
     {
       "source_code": "SRC-0038",
@@ -97,13 +92,18 @@
       "count": 18
     },
     {
-      "source_code": "SRC-0004",
-      "source": "Studio Tamani",
-      "count": 16
+      "source_code": "SRC-0079",
+      "source": "L'Essor",
+      "count": 18
     },
     {
-      "source_code": "SRC-0010",
-      "source": "Burkina24",
+      "source_code": "SRC-0004",
+      "source": "Studio Tamani",
+      "count": 15
+    },
+    {
+      "source_code": "SRC-0015",
+      "source": "ActuNiger",
       "count": 15
     }
   ],
@@ -305,7 +305,7 @@
     },
     {
       "date": "2026-12-06",
-      "reports": 3,
+      "reports": 5,
       "events": 0
     }
   ],
@@ -3711,6 +3711,24 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2026-12-06T19:57:49Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-06T22:09:27.854843Z",
+      "discovered_at": "2026-12-06T22:09:27.854843Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": null,
+      "country": null,
+      "city": null,
+      "event_type": "clash",
+      "candidate_event": false,
+      "title": "Doha Forum: Abdoulaye Diop presents the Sahel as a land of opportunity",
+      "url": "https://malijet.com/a_la_une_du_mali/313145-forum-de-doha-abdoulaye-diop-presente-le-sahel-comme-une-t.html"
+    },
+    {
       "published_at": "2026-12-06T13:20:12Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -3725,7 +3743,7 @@
       "city": "Bamako",
       "event_type": "attack",
       "candidate_event": false,
-      "title": "Nigeria : 50 villageois tués dans une attaque des groupes armés, au centre du pays",
+      "title": "Nigeria: 50 villagers killed in an attack by armed groups in the centre of the country",
       "url": "https://amap.ml/2026/12/06/nigeria-50-villageois-tues-dans-une-attaque-des-groupes-armes-au-centre-du-pays/"
     },
     {
@@ -3743,7 +3761,7 @@
       "city": null,
       "event_type": "security operation",
       "candidate_event": false,
-      "title": "De la guerre en Ukraine au Sahel: Kiev frappe les intérêts de la Russie en Afrique en visant la Libye",
+      "title": "From the war in Ukraine to the Sahel: Kyiv strikes at Russia's interests in Africa by targeting Libya",
       "url": "https://information.tv5monde.com/international/de-la-guerre-en-ukraine-au-sahel-kiev-frappe-les-interets-de-la-russie-en-afrique-en-visant-la-libye-2848068"
     },
     {
@@ -3761,8 +3779,26 @@
       "city": null,
       "event_type": null,
       "candidate_event": false,
-      "title": "Kita : Karl Heinz Rohbach, un Allemand inhumé dans le village de son épouse, après sa mort",
+      "title": "Kita: Karl Heinz Rohbach, a German man buried in his wife's village after his death",
       "url": "https://amap.ml/2026/12/06/kita-karl-heinz-rohbach-un-allemand-inhume-dans-le-village-de-son-epouse-apres-sa-mort/"
+    },
+    {
+      "published_at": "2026-12-06T00:00:00Z",
+      "published_date_source": "visible-publication-label",
+      "published_time_precision": "date-only",
+      "collected_at": "2026-12-06T22:09:29.312160Z",
+      "discovered_at": "2026-12-06T22:09:29.312160Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0011",
+      "source": "LeFaso.net",
+      "language": "fr",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": null,
+      "event_type": "law enforcement",
+      "candidate_event": false,
+      "title": "Kénédougou: A drug trafficking network dismantled, with nearly 100 million CFA francs worth of products seized",
+      "url": "https://lefaso.net/spip.php?article151309="
     },
     {
       "published_at": "2026-12-05T22:59:44Z",
@@ -4393,42 +4429,6 @@
       "candidate_event": false,
       "title": "Military tribute ceremony: The Ministry of Health presides over the 14th event and contributes CFAF 17,150,000 to the 'Ma brique pour Sankara' ('My brick for Sankara') initiative",
       "url": "https://burkina24.com/2026/12/03/ceremonial-dhommage-militaire-le-ministere-de-la-sante-preside-le-14e-acte-et-contribue-a-hauteur-de-17-150-000-f-cfa-a-linitiative-ma-brique-pour-sankara/"
-    },
-    {
-      "published_at": "2026-12-03T18:08:32.550000Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-04T10:48:14.778265Z",
-      "discovered_at": "2026-12-04T10:48:14.778265Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0035",
-      "source": "DW Afrique (FR)",
-      "language": "fr",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": "Timbuktu",
-      "event_type": "territorial seizure/blockade",
-      "candidate_event": true,
-      "title": "In Tonka, Mali, the strategy of blockades imposed by jihadists",
-      "url": "https://www.dw.com/fr/tonka-blocus-djihadiste/a-80135374"
-    },
-    {
-      "published_at": "2026-12-03T16:11:25Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-04T10:48:13.324270Z",
-      "discovered_at": "2026-12-04T10:48:13.324270Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Timbuktu",
-      "event_type": "IED/explosion",
-      "candidate_event": false,
-      "title": "Timbuktu: A vehicle hits a mine near Tonka, with around ten people killed according to local sources",
-      "url": "https://malijet.com/les_faits_divers_au_mali/313093-tombouctou-un-vehicule-saute-sur-une-mine-pres-de-tonka-u.html"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
