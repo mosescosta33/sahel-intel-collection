@@ -1,5 +1,116 @@
 [
   {
+    "id": "ceb946a3d67b05ded06460c7579d0c87082966c7",
+    "source_id": "dir-046-la-nouvelle-tribune-benin",
+    "source": "La Nouvelle Tribune (Bénin)",
+    "source_language": "fr",
+    "language": "fr",
+    "url": "https://lanouvelletribune.info/2026/12/mali-larmee-annonce-au-moins-quatre-terroristes-tues-dans-des-frappes-a-niafunke/",
+    "title": "Mali : l'armée annonce au moins quatre « terroristes » tués dans des frappes à Niafunké",
+    "translated_title": "Mali: The army announces that at least four \"terrorists\" were killed in strikes in Niafunké",
+    "excerpt": "L’armée malienne affirme avoir détruit un refuge de groupes armés à Doukou, près de Niafunké, dans la région de Tombouctou, au nord du Mali. Selon un communiqué publié le 6 décembre 2026 à Bamako par l’État-Major Général des Armées, cette frappe a tué au moins quatre combattants. Le même jour, une seconde opération a visé un autre groupe au sud-est de Sofara, dans la région de Mopti, sans bilan chiffré. Deux frappes le même jour « Le dimanche 6 décembre 2026, dans le secteur de Niafunké, l’exploitation de renseignements précis a permis de localiser à Doukou un refuge des groupes armés terroristes. Le site a été frappé avec précision, neutralisant au moins quatre (04) terroristes et détruisant une (01) motocyclette », indique l’état-major. Ensuite, « à trente-huit (38) kilomètres au sud-est de Sofara, un groupe de terroristes dissimulé sous le couvert végétal a été repéré. Après observation et confirmation des informations recueillies, il a été frappé avec précision », ajoute-t-il. Enfin, « les opérations de surveillance et de reconnaissance se poursuivent dans les secteurs concernés ",
+    "translated_excerpt": "The Malian army claims to have destroyed a hideout of armed groups in Doukou, near Niafunké, in the Timbuktu region of northern Mali. According to a statement issued on 6 December 2026 in Bamako by the General Staff of the Armed Forces, this strike killed at least four fighters. On the same day, a second operation targeted another group southeast of Sofara, in the Mopti region, with no casualty figures reported. . Two strikes on the same day \"On Sunday, 6 December 2026, in the Niafunké sector, the use of precise intelligence made it possible to locate a hideout of armed terrorist groups in Doukou. The site was struck with precision, neutralising at least four (04) terrorists and destroying one (01) motorcycle”, stated the General Staff. . Then, \"thirty-eight (38) kilometres southeast of Sofara, a group of terrorists concealed under vegetation was spotted. After observation and confirmation of the information gathered, it was struck with precision,\" he added. Finally, \"surveillance and reconnaissance operations are continuing in the sectors concerned\".",
+    "translation_status": "success",
+    "translation_error": null,
+    "translation_attempts": 3,
+    "published_at": "2026-12-06T22:48:27Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-06T22:53:53.322404Z",
+    "discovered_at": "2026-12-06T22:53:53.322404Z",
+    "collection_timestamp_source": "sahel-intel-ingest",
+    "timestamp_integrity": "complete",
+    "discovery": "rss:/feed/",
+    "fetch_status": "full-text",
+    "retention_class": "candidate_event_report",
+    "classifier_version": "1.9.2-local-geo-gate",
+    "archive_screen_version": "3.3.5-incident-evidence-2",
+    "date_model_version": "2.8-incident-date-1",
+    "geo_model_version": "2.8-gazetteer-1",
+    "relevance_score": 12,
+    "geo_relevance_score": 4,
+    "topic_relevance_score": 8,
+    "relevance_reasons": [
+      "explicit country: Mali (mali)",
+      "state/security force: armée malienne",
+      "headline event signal: security operation (frappes)",
+      "supporting signal casualties: tué"
+    ],
+    "actor_bucket": "State",
+    "actor_relation": "perpetrator/conducted",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "event_type": "security operation",
+    "operational_event": true,
+    "candidate_event": true,
+    "event_confidence": "moderate",
+    "country": "Mali",
+    "city": "Timbuktu",
+    "lat": 16.7666,
+    "lng": -3.0026,
+    "geo_confidence": "explicit-place",
+    "locations": [
+      {
+        "name": "Timbuktu",
+        "country": "Mali",
+        "lat": 16.7666,
+        "lng": -3.0026,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Bamako",
+        "country": "Mali",
+        "lat": 12.6392,
+        "lng": -8.0029,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Mopti",
+        "country": "Mali",
+        "lat": 14.4843,
+        "lng": -4.1829,
+        "confidence": "explicit-place"
+      }
+    ],
+    "article_summary": "The Malian army claims to have destroyed a hideout of armed groups in Doukou, near Niafunké, in the Timbuktu region of northern Mali. According to a statement issued on 6 December 2026 in Bamako by the General Staff of the Armed Forces, this strike killed at least four fighters. On the same day, a second operation targeted another group southeast of Sofara, in the Mopti region, with no casualty figures reported.",
+    "summary_language": "en",
+    "summary_basis": "translated-excerpt",
+    "casualty_claims": [
+      {
+        "kind": "fatalities",
+        "count": 4,
+        "victim_text": "fighters",
+        "claimant": "La Nouvelle Tribune (Bénin)",
+        "status": "reported",
+        "evidence": "statement issued on 6 December 2026 in Bamako by the General Staff of the Armed Forces, this strike killed at least four fighters. On the same day, a second operation targeted another group southeast of Sofara, in the Mopti regio"
+      }
+    ],
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "fatalities_min": 4,
+    "fatalities_max": 4,
+    "fatalities_best": 4,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "source_code": "SRC-0092",
+    "source_type": "international_media",
+    "configured_language": "fr",
+    "analytical_container": false,
+    "event_date": "2026-12-06",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date"
+  },
+  {
     "id": "65dbe3b525e02949e905098f3f7db7cacdd5d0e1",
     "source_id": "malijet",
     "source": "Malijet",
