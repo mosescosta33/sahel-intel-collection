@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T01:49:19.338790Z",
+  "generated_at": "2026-12-06T13:42:03.872250Z",
   "window_days": 30,
   "cutoff": "2026-11-06",
-  "reports": 658,
-  "incident_reports": 148,
+  "reports": 648,
+  "incident_reports": 146,
   "candidate_events": 109,
   "corroborated_events": 25,
   "mapped_events": 86,
@@ -35,8 +35,8 @@
     "ambush": 1
   },
   "by_language": {
-    "fr": 566,
-    "en": 61,
+    "fr": 557,
+    "en": 60,
     "ar": 31
   },
   "by_confidence": {
@@ -49,22 +49,22 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 88
+      "count": 87
     },
     {
       "source_code": "SRC-0005",
       "source": "Maliweb",
-      "count": 56
+      "count": 55
     },
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 56
+      "count": 55
     },
     {
       "source_code": "SRC-0075",
       "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "count": 36
+      "count": 38
     },
     {
       "source_code": "SRC-0092",
@@ -74,12 +74,7 @@
     {
       "source_code": "SRC-0001",
       "source": "RFI Afrique",
-      "count": 25
-    },
-    {
-      "source_code": "SRC-0014",
-      "source": "Agence Nigérienne de Presse",
-      "count": 24
+      "count": 23
     },
     {
       "source_code": "SRC-0011",
@@ -87,9 +82,14 @@
       "count": 23
     },
     {
+      "source_code": "SRC-0014",
+      "source": "Agence Nigérienne de Presse",
+      "count": 23
+    },
+    {
       "source_code": "SRC-0079",
       "source": "L'Essor",
-      "count": 20
+      "count": 19
     },
     {
       "source_code": "SRC-0038",
@@ -305,7 +305,7 @@
     },
     {
       "date": "2026-12-06",
-      "reports": 0,
+      "reports": 3,
       "events": 0
     }
   ],
@@ -3711,6 +3711,60 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2026-12-06T13:20:12Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-06T13:40:57.241368Z",
+      "discovered_at": "2026-12-06T13:40:57.241368Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0075",
+      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Nigeria : 50 villageois tués dans une attaque des groupes armés, au centre du pays",
+      "url": "https://amap.ml/2026/12/06/nigeria-50-villageois-tues-dans-une-attaque-des-groupes-armes-au-centre-du-pays/"
+    },
+    {
+      "published_at": "2026-12-06T12:50:24Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-06T13:40:57.201515Z",
+      "discovered_at": "2026-12-06T13:40:57.201515Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0034",
+      "source": "TV5MONDE Afrique",
+      "language": "fr",
+      "actor": "Africa Corps/Wagner",
+      "country": null,
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "De la guerre en Ukraine au Sahel: Kiev frappe les intérêts de la Russie en Afrique en visant la Libye",
+      "url": "https://information.tv5monde.com/international/de-la-guerre-en-ukraine-au-sahel-kiev-frappe-les-interets-de-la-russie-en-afrique-en-visant-la-libye-2848068"
+    },
+    {
+      "published_at": "2026-12-06T10:41:04Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-06T13:40:57.321606Z",
+      "discovered_at": "2026-12-06T13:40:57.321606Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0075",
+      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Kita : Karl Heinz Rohbach, un Allemand inhumé dans le village de son épouse, après sa mort",
+      "url": "https://amap.ml/2026/12/06/kita-karl-heinz-rohbach-un-allemand-inhume-dans-le-village-de-son-epouse-apres-sa-mort/"
+    },
+    {
       "published_at": "2026-12-05T22:59:44Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4375,60 +4429,6 @@
       "candidate_event": false,
       "title": "Timbuktu: A vehicle hits a mine near Tonka, with around ten people killed according to local sources",
       "url": "https://malijet.com/les_faits_divers_au_mali/313093-tombouctou-un-vehicule-saute-sur-une-mine-pres-de-tonka-u.html"
-    },
-    {
-      "published_at": "2026-12-03T13:17:01Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-04T10:48:14.136521Z",
-      "discovered_at": "2026-12-04T10:48:14.136521Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0047",
-      "source": "The Africa Report",
-      "language": "en",
-      "actor": "State",
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Niger: How Abdourahamane Tiani is securing Niamey, and his grip on power",
-      "url": "https://www.theafricareport.com/438494/niger-how-abdourahamane-tiani-is-securing-niamey-and-his-grip-on-power/"
-    },
-    {
-      "published_at": "2026-12-03T11:02:02Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-04T13:58:45.573246Z",
-      "discovered_at": "2026-12-04T13:58:45.573246Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0075",
-      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Kati",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Kati: Launch of the operation to clear public thoroughfares",
-      "url": "https://amap.ml/2026/12/03/kati-coup-denvoie-de-loperation-de-liberation-des-voies-publiques/"
-    },
-    {
-      "published_at": "2026-12-03T09:22:18Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-04T10:48:15.476332Z",
-      "discovered_at": "2026-12-04T10:48:15.476332Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0079",
-      "source": "L'Essor",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Gao",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Gao: Change of command in the 1st Military Region",
-      "url": "https://www.lessor.ml/posts/gao-passation-de-commandement-a-la-1ere-region-militaire-6b1134cabb6ab"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
