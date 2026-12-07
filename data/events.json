@@ -1,5 +1,95 @@
 [
   {
+    "id": "d1671b1b75c726e5b2aa4cbbdadff0061d3aba85",
+    "event_date": "2026-12-06",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2026-12-07T08:00:33Z",
+    "published_date_source": "feed",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-07T08:28:02.004199Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": null,
+    "lat": null,
+    "lng": null,
+    "locations": [],
+    "title": "Securing the territory: The FAMa carry out new strikes in the Niafunké and Sofara sectors",
+    "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On Sunday, 6 December 2026, in the Niafunké sector, the use of precise intelligence made it possible to locate a hideout of armed terrorist groups in Doukou.",
+    "sources": [
+      "Bamada"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://bamada.net/securisation-du-territoire-les-fama-menent-de-nouvelles-frappes-dans-les-secteurs-de-niafunke-et-sofara"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://bamada.net/securisation-du-territoire-les-fama-menent-de-nouvelles-frappes-dans-les-secteurs-de-niafunke-et-sofara",
+        "source": "Bamada",
+        "title": "Securing the territory: The FAMa carry out new strikes in the Niafunké and Sofara sectors",
+        "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On Sunday, 6 December 2026, in the Niafunké sector, the use of precise intelligence made it possible to locate a hideout of armed terrorist groups in Doukou.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-07T08:28:02.004199Z",
+    "updated_at": "2026-12-07T08:28:02.004199Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-07T08:28:02.004199Z",
+        "type": "event_created",
+        "source": "Bamada"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "bamada.net"
+    ],
+    "independent_source_count": 1,
+    "significance": "ROUTINE",
+    "significance_reasons": [
+      "limited currently observed significance"
+    ]
+  },
+  {
     "id": "ac329776c6ba5f152f61a7d936e4dea243302ebd",
     "event_date": "2026-12-06",
     "event_date_confidence": "explicit-text",
@@ -280,7 +370,8 @@
     "source_count": 2,
     "report_urls": [
       "https://malijet.com/actualte_dans_les_regions_du_mali/313134-centre-du-mali-larmee-annonce-des-frappes-pres-de-douentz.html",
-      "https://bamada.net/les-fama-frappent-des-regroupements-terroristes-a-louest-de-douentza-et-au-sud-est-de-sevare"
+      "https://bamada.net/les-fama-frappent-des-regroupements-terroristes-a-louest-de-douentza-et-au-sud-est-de-sevare",
+      "https://bamada.net/operation-dougoukoloko-les-fama-frappent-a-douentza-et-sevare"
     ],
     "report_summaries": [
       {
@@ -318,10 +409,28 @@
         ],
         "civilian_targeting_flag": false,
         "casualty_claims": []
+      },
+      {
+        "url": "https://bamada.net/operation-dougoukoloko-les-fama-frappent-a-douentza-et-sevare",
+        "source": "Bamada",
+        "title": "Operation Dougoukoloko: FAMa strikes in Douentza and Sévaré",
+        "summary": "OPERATION DOUGOUKOLOKO: THE FAMa STRIKE TERRORIST POSITIONS WITH PRECISION IN THE SECTORS OF DOUENTZA AND SÉVARÉ The Malian Armed Forces (FAMa) continue to strengthen their fight against armed terrorist groups on several fronts. . As part of Operation Dougoukoloko, on Thursday, 3 December 2020, the units involved in monitoring and securing the national territory carried out targeted strikes against several terrorist assembly positions in the Douentza and Sévaré sectors.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
       }
     ],
     "created_at": "2026-12-05T08:01:00.842253Z",
-    "updated_at": "2026-12-05T17:20:42.091535Z",
+    "updated_at": "2026-12-07T08:28:02.039216Z",
     "extraction_confidence": "moderate",
     "victim_categories": [
       "armed_group"
