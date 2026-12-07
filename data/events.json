@@ -1,5 +1,125 @@
 [
   {
+    "id": "018588e5f41203641a94c2550fa535cc290d453e",
+    "event_date": "2026-12-06",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-07T12:11:53Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-07T16:19:40.141626Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": "Africa Corps/Wagner",
+    "mentioned_actors": [
+      "State",
+      "Africa Corps/Wagner"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Ségou",
+    "lat": 13.4317,
+    "lng": -6.2157,
+    "locations": [
+      {
+        "name": "Ségou",
+        "country": "Mali",
+        "lat": 13.4317,
+        "lng": -6.2157,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Mopti",
+        "country": "Mali",
+        "lat": 14.4843,
+        "lng": -4.1829,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Timbuktu",
+        "country": "Mali",
+        "lat": 16.7666,
+        "lng": -3.0026,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Niono",
+        "country": "Mali",
+        "lat": 14.25,
+        "lng": -5.9833,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "The Malian Armed Forces and Africa...",
+    "summary": "The Malian Armed Forces and the Africa Corps of the Russian Ministry of Defence strike terrorist groups in three regions The Malian Armed Forces (FAMa) and the Africa Corps of the Russian Ministry of Defence have carried out a series of strikes against positions of armed groups in the regions of Ségou, Mopti and Timbuktu, as part of Operation \"Doukouloko\". This was announced on 6 December by the General Staff of the FAMa.",
+    "sources": [
+      "Maliweb"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://www.maliweb.net/insecurite/les-forces-armees-maliennes-et-lafrica-corps-du-ministere-russe-de-la-3122383.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.maliweb.net/insecurite/les-forces-armees-maliennes-et-lafrica-corps-du-ministere-russe-de-la-3122383.html",
+        "source": "Maliweb",
+        "title": "The Malian Armed Forces and Africa...",
+        "summary": "The Malian Armed Forces and the Africa Corps of the Russian Ministry of Defence strike terrorist groups in three regions The Malian Armed Forces (FAMa) and the Africa Corps of the Russian Ministry of Defence have carried out a series of strikes against positions of armed groups in the regions of Ségou, Mopti and Timbuktu, as part of Operation \"Doukouloko\". This was announced on 6 December by the General Staff of the FAMa.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-07T16:19:40.141626Z",
+    "updated_at": "2026-12-07T16:19:40.141626Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-07T16:19:40.141626Z",
+        "type": "event_created",
+        "source": "Maliweb"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "maliweb.net"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "multi-location activity"
+    ]
+  },
+  {
     "id": "d1671b1b75c726e5b2aa4cbbdadff0061d3aba85",
     "event_date": "2026-12-06",
     "event_date_confidence": "explicit-text",
@@ -218,6 +338,105 @@
     "significance": "MAJOR",
     "significance_reasons": [
       "strategic/severe event pattern",
+      "multi-location activity"
+    ]
+  },
+  {
+    "id": "d8ad14dacf4c53b8c81cd3ee036cafb20b358f8a",
+    "event_date": "2026-12-05",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-07T13:38:40Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-07T16:19:39.697680Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "IED/explosion",
+    "country": "Mali",
+    "city": "Mopti",
+    "lat": 14.4843,
+    "lng": -4.1829,
+    "locations": [
+      {
+        "name": "Mopti",
+        "country": "Mali",
+        "lat": 14.4843,
+        "lng": -4.1829,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Sévaré",
+        "country": "Mali",
+        "lat": 14.5272,
+        "lng": -4.0934,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Mopti: Ten people killed in truck explosion",
+    "summary": "Ten people lost their lives and another was seriously injured in the explosion of a device on the Hôréguindé-Sévaré road. The incident occurred on Saturday, 5 December. The tragedy occurred while a lorry loaded with gravel was travelling towards Sévaré.",
+    "sources": [
+      "Studio Tamani"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://www.studiotamani.org/211184-mopti-lexplosion-dun-camion-fait-dix-morts"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.studiotamani.org/211184-mopti-lexplosion-dun-camion-fait-dix-morts",
+        "source": "Studio Tamani",
+        "title": "Mopti: Ten people killed in truck explosion",
+        "summary": "Ten people lost their lives and another was seriously injured in the explosion of a device on the Hôréguindé-Sévaré road. The incident occurred on Saturday, 5 December. The tragedy occurred while a lorry loaded with gravel was travelling towards Sévaré.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-07T16:19:39.697680Z",
+    "updated_at": "2026-12-07T16:19:39.697680Z",
+    "extraction_confidence": "low",
+    "victim_categories": [],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-07T16:19:39.697680Z",
+        "type": "event_created",
+        "source": "Studio Tamani"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "studiotamani.org"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
       "multi-location activity"
     ]
   },
