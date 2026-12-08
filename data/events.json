@@ -1,5 +1,110 @@
 [
   {
+    "id": "3ef7610d412d3dbc11d66821d90f687782594a98",
+    "event_date": "2026-12-06",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-07T20:52:53Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-08T02:14:03.376559Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Douentza",
+    "lat": 15.0014,
+    "lng": -2.9519,
+    "locations": [
+      {
+        "name": "Douentza",
+        "country": "Mali",
+        "lat": 15.0014,
+        "lng": -2.9519,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Bandiagara",
+        "country": "Mali",
+        "lat": 14.35,
+        "lng": -3.61,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Mali: The army says it has struck gatherings of several hundred fighters",
+    "summary": ". The Malian army claims to have carried out several strikes on Sunday and Monday against terrorist groups in the centre and west of the country. The information was disseminated this Monday in a statement from the General Staff of the Armed Forces.",
+    "sources": [
+      "Malijet"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://malijet.com/actualte_dans_les_regions_du_mali/313162-mali-larmee-dit-avoir-frappe-des-rassemblements-de-plusie.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313162-mali-larmee-dit-avoir-frappe-des-rassemblements-de-plusie.html",
+        "source": "Malijet",
+        "title": "Mali: The army says it has struck gatherings of several hundred fighters",
+        "summary": ". The Malian army claims to have carried out several strikes on Sunday and Monday against terrorist groups in the centre and west of the country. The information was disseminated this Monday in a statement from the General Staff of the Armed Forces.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-08T02:14:03.376559Z",
+    "updated_at": "2026-12-08T02:14:03.376559Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-08T02:14:03.376559Z",
+        "type": "event_created",
+        "source": "Malijet"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "malijet.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "multi-location activity"
+    ]
+  },
+  {
     "id": "018588e5f41203641a94c2550fa535cc290d453e",
     "event_date": "2026-12-06",
     "event_date_confidence": "explicit-text",
@@ -381,14 +486,16 @@
     "title": "Mopti: Ten people killed in truck explosion",
     "summary": "Ten people lost their lives and another was seriously injured in the explosion of a device on the Hôréguindé-Sévaré road. The incident occurred on Saturday, 5 December. The tragedy occurred while a lorry loaded with gravel was travelling towards Sévaré.",
     "sources": [
-      "Studio Tamani"
+      "Studio Tamani",
+      "Bamada"
     ],
     "languages": [
       "fr"
     ],
-    "source_count": 1,
+    "source_count": 2,
     "report_urls": [
-      "https://www.studiotamani.org/211184-mopti-lexplosion-dun-camion-fait-dix-morts"
+      "https://www.studiotamani.org/211184-mopti-lexplosion-dun-camion-fait-dix-morts",
+      "https://bamada.net/mopti-lexplosion-dun-camion-fait-dix-morts"
     ],
     "report_summaries": [
       {
@@ -406,10 +513,26 @@
         "victim_categories": [],
         "civilian_targeting_flag": false,
         "casualty_claims": []
+      },
+      {
+        "url": "https://bamada.net/mopti-lexplosion-dun-camion-fait-dix-morts",
+        "source": "Bamada",
+        "title": "Mopti: Ten people killed in truck explosion",
+        "summary": "Ten people lost their lives and another was seriously injured when a device exploded on the Hôréguindé–Sévaré road. The incident occurred on Saturday, 5 December. The tragedy occurred while a lorry loaded with gravel was travelling towards Sévaré.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
       }
     ],
     "created_at": "2026-12-07T16:19:39.697680Z",
-    "updated_at": "2026-12-07T16:19:39.697680Z",
+    "updated_at": "2026-12-08T02:14:03.400723Z",
     "extraction_confidence": "low",
     "victim_categories": [],
     "civilian_targeting_flag": false,
@@ -427,14 +550,20 @@
         "at": "2026-12-07T16:19:39.697680Z",
         "type": "event_created",
         "source": "Studio Tamani"
+      },
+      {
+        "at": "2026-12-08T02:14:03.400723Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Bamada"
       }
     ],
-    "corroboration": "single-source",
-    "confidence": "low",
+    "corroboration": "limited corroboration",
+    "confidence": "moderate",
     "independent_source_domains": [
-      "studiotamani.org"
+      "studiotamani.org",
+      "bamada.net"
     ],
-    "independent_source_count": 1,
+    "independent_source_count": 2,
     "significance": "MAJOR",
     "significance_reasons": [
       "multi-location activity"
