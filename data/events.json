@@ -1561,7 +1561,7 @@
     "id": "394a594d1abc07d10979ef4614036fe20cfb2b4d",
     "event_date": "2026-12-02",
     "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
+    "event_date_source": "explicit-date-year-corrected",
     "published_at": "2026-12-02T16:17:49Z",
     "published_date_source": "jsonld:datePublished",
     "published_time_precision": "datetime",
@@ -1952,7 +1952,7 @@
     "id": "c01ee39a090cf8390685e028fb44537db8ab15a3",
     "event_date": "2026-12-01",
     "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
+    "event_date_source": "explicit-date-year-corrected",
     "published_at": "2026-12-01T16:41:30Z",
     "published_date_source": "jsonld:datePublished",
     "published_time_precision": "datetime",
@@ -2249,7 +2249,7 @@
     "id": "d5b224fcf1ea8e0c2e605550f31d339c88130669",
     "event_date": "2026-11-30",
     "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
+    "event_date_source": "explicit-date-year-corrected",
     "published_at": "2026-12-01T16:42:11Z",
     "published_date_source": "jsonld:datePublished",
     "published_time_precision": "datetime",
@@ -2388,7 +2388,7 @@
     "id": "e7b4d25b41ab194e59551dd847cf50dbd9c08b6b",
     "event_date": "2026-11-30",
     "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
+    "event_date_source": "explicit-date-year-corrected",
     "published_at": "2026-12-01T12:52:57Z",
     "published_date_source": "jsonld:datePublished",
     "published_time_precision": "datetime",
@@ -2596,7 +2596,7 @@
     "id": "d0092b8b7dca40622b1e4dddb5ec042df8a3b474",
     "event_date": "2026-11-29",
     "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
+    "event_date_source": "explicit-date-year-corrected",
     "published_at": "2026-12-02T11:57:35Z",
     "published_date_source": "feed",
     "published_time_precision": "datetime",
@@ -3661,6 +3661,111 @@
     ]
   },
   {
+    "id": "9037f28a01fdeb05d2b46eefc69919408690c562",
+    "event_date": "2026-11-27",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "relative-weekday",
+    "published_at": "2026-12-01T10:22:06Z",
+    "published_date_source": "feed",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-01T22:49:32.294241Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": "State",
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "kidnapping",
+    "country": "Mali",
+    "city": "Diré",
+    "lat": 16.2833,
+    "lng": -3.4167,
+    "locations": [
+      {
+        "name": "Diré",
+        "country": "Mali",
+        "lat": 16.2833,
+        "lng": -3.4167,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Kidal",
+        "country": "Mali",
+        "lat": 18.4411,
+        "lng": 1.4078,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Successful operation to free 24 Malian soldiers: When Major General Élysée Jean Dao keeps his promise",
+    "summary": "On Friday, 8 May, during his inaugural speech as the new Chief of the General Staff of the Armed Forces (CEMGA), Major General Élysée Jean Dao, after outlining the main thrust of his new duties, addressed the soldiers taken hostage by the FLA and its allies, saying: \"Our thoughts are constantly and deeply with our comrades who are being held hostage. I would like to tell them that we will never abandon them.",
+    "sources": [
+      "Bamada"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://bamada.net/operation-de-liberation-avec-succes-de-24-militaires-maliens-quand-le-general-de-division-elysee-jean-dao-tient-la-promesse"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://bamada.net/operation-de-liberation-avec-succes-de-24-militaires-maliens-quand-le-general-de-division-elysee-jean-dao-tient-la-promesse",
+        "source": "Bamada",
+        "title": "Successful operation to free 24 Malian soldiers: When Major General Élysée Jean Dao keeps his promise",
+        "summary": "On Friday, 8 May, during his inaugural speech as the new Chief of the General Staff of the Armed Forces (CEMGA), Major General Élysée Jean Dao, after outlining the main thrust of his new duties, addressed the soldiers taken hostage by the FLA and its allies, saying: \"Our thoughts are constantly and deeply with our comrades who are being held hostage. I would like to tell them that we will never abandon them.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-01T22:49:32.294241Z",
+    "updated_at": "2026-12-01T22:49:32.294241Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "security_force"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-01T22:49:32.294241Z",
+        "type": "event_created",
+        "source": "Bamada"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "bamada.net"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "multi-location activity"
+    ]
+  },
+  {
     "id": "929f01fa0cd45c509b03d587e137a1f7b5132287",
     "event_date": "2026-11-27",
     "event_date_confidence": "explicit-text",
@@ -4016,6 +4121,98 @@
     ]
   },
   {
+    "id": "43a0857c9a3df6aa48a1ee5ff312ecb1eb765e78",
+    "event_date": "2026-11-27",
+    "event_date_confidence": "publication-proxy",
+    "event_date_source": "jsonld:datePublished",
+    "published_at": "2026-11-27T07:02:05Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-11-27T14:00:10.033038Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": "State",
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "attack",
+    "country": "Niger",
+    "city": null,
+    "lat": null,
+    "lng": null,
+    "locations": [],
+    "title": "Image Published on 27 November 2026 Niger, Africa: The Ministry of Defence announces the deaths of 13 guards in a terrorist attack At least 13 Nigerien guards were killed and twenty others injured on Thursday, 26 November, in a “terrorist attack” targeting their position in…",
+    "summary": "At least 13 Nigerien guards were killed and twenty others injured on Thursday, 26 November, in a \"terrorist attack\" targeting their position in Sanam, in the west of the country, the Ministry of Defence announced in a statement. Nigerien police officers take part in a special US programme, 13 April 2018. Stock photo.",
+    "sources": [
+      "TV5MONDE Afrique"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://information.tv5monde.com/afrique/niger-le-ministere-de-la-defense-annonce-la-mort-de-13-gardes-dans-une-attaque-terroriste-2847211"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://information.tv5monde.com/afrique/niger-le-ministere-de-la-defense-annonce-la-mort-de-13-gardes-dans-une-attaque-terroriste-2847211",
+        "source": "TV5MONDE Afrique",
+        "title": "Image Published on 27 November 2026 Niger, Africa: The Ministry of Defence announces the deaths of 13 guards in a terrorist attack At least 13 Nigerien guards were killed and twenty others injured on Thursday, 26 November, in a “terrorist attack” targeting their position in…",
+        "summary": "At least 13 Nigerien guards were killed and twenty others injured on Thursday, 26 November, in a \"terrorist attack\" targeting their position in Sanam, in the west of the country, the Ministry of Defence announced in a statement. Nigerien police officers take part in a special US programme, 13 April 2018. Stock photo.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-11-27T14:00:10.033038Z",
+    "updated_at": "2026-11-27T14:00:10.033038Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "security_force",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-11-27T14:00:10.033038Z",
+        "type": "event_created",
+        "source": "TV5MONDE Afrique"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "information.tv5monde.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "ROUTINE",
+    "significance_reasons": [
+      "limited currently observed significance"
+    ]
+  },
+  {
     "id": "a976f45aca309e0a4d1c618dcfbfa7e6d2b3f2b7",
     "event_date": "2026-11-27",
     "event_date_confidence": "explicit-text",
@@ -4119,7 +4316,7 @@
     "id": "0c45c1deee4913157ed761fa8106261ffe60f4fa",
     "event_date": "2026-11-26",
     "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
+    "event_date_source": "explicit-date-year-corrected",
     "published_at": "2026-11-30T17:26:10Z",
     "published_date_source": "feed",
     "published_time_precision": "datetime",
@@ -4430,7 +4627,7 @@
     "id": "1739e1c9b88712558a2405e66c31ab13d2e989c9",
     "event_date": "2026-11-26",
     "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
+    "event_date_source": "explicit-date-year-corrected",
     "published_at": "2026-11-27T01:14:53Z",
     "published_date_source": "jsonld:dateCreated",
     "published_time_precision": "datetime",
@@ -4874,6 +5071,104 @@
     ]
   },
   {
+    "id": "029286d36a2ca3e4c6b538ef264adb5685a992b3",
+    "event_date": "2026-11-26",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-year-corrected",
+    "published_at": "2026-11-27T12:26:03Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-11-27T14:00:12.350778Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "offensive/campaign",
+    "country": "Mali",
+    "city": "Kayes",
+    "lat": 14.4469,
+    "lng": -11.4445,
+    "locations": [
+      {
+        "name": "Kayes",
+        "country": "Mali",
+        "lat": 14.4469,
+        "lng": -11.4445,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Mali: The FAMa are intensifying their offensives...",
+    "summary": "Mali: The FAMa are intensifying their offensives in Kayes and around Dandougou. The Malian Armed Forces (FAMa) are continuing their offensive operations as part of Operation Dougoukoloko. .",
+    "sources": [
+      "Maliweb"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://www.maliweb.net/insecurite/mali-les-fama-intensifient-leurs-offensives-a-kayes-et-autour-de-3121993.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.maliweb.net/insecurite/mali-les-fama-intensifient-leurs-offensives-a-kayes-et-autour-de-3121993.html",
+        "source": "Maliweb",
+        "title": "Mali: The FAMa are intensifying their offensives...",
+        "summary": "Mali: The FAMa are intensifying their offensives in Kayes and around Dandougou. The Malian Armed Forces (FAMa) are continuing their offensive operations as part of Operation Dougoukoloko. .",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-11-27T14:00:12.350778Z",
+    "updated_at": "2026-11-27T14:00:12.350778Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-11-27T14:00:12.350778Z",
+        "type": "event_created",
+        "source": "Maliweb"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "maliweb.net"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern"
+    ]
+  },
+  {
     "id": "2b7a86dfd1d6d66c264ea2226c44a4b89ed6e99d",
     "event_date": "2026-11-26",
     "event_date_confidence": "explicit-text",
@@ -4961,98 +5256,6 @@
     "significance": "SIGNIFICANT",
     "significance_reasons": [
       "operational security event"
-    ]
-  },
-  {
-    "id": "0fbd0068dc36e727b0a595794f21f284a5e18cab",
-    "event_date": "2026-11-26",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
-    "published_at": "2026-11-27T07:02:05Z",
-    "published_date_source": "jsonld:datePublished",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-11-27T14:00:10.033038Z",
-    "actor": "Other",
-    "perpetrator": null,
-    "target": "State",
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [
-      "State"
-    ],
-    "parent_report_id": null,
-    "event_type": "attack",
-    "country": "Niger",
-    "city": null,
-    "lat": null,
-    "lng": null,
-    "locations": [],
-    "title": "Image Published on 27 November 2026 Niger, Africa: The Ministry of Defence announces the deaths of 13 guards in a terrorist attack At least 13 Nigerien guards were killed and twenty others injured on Thursday, 26 November, in a “terrorist attack” targeting their position in…",
-    "summary": "At least 13 Nigerien guards were killed and twenty others injured on Thursday, 26 November, in a \"terrorist attack\" targeting their position in Sanam, in the west of the country, the Ministry of Defence announced in a statement. Nigerien police officers take part in a special US programme, 13 April 2018. Stock photo.",
-    "sources": [
-      "TV5MONDE Afrique"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "source_count": 1,
-    "report_urls": [
-      "https://information.tv5monde.com/afrique/niger-le-ministere-de-la-defense-annonce-la-mort-de-13-gardes-dans-une-attaque-terroriste-2847211"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://information.tv5monde.com/afrique/niger-le-ministere-de-la-defense-annonce-la-mort-de-13-gardes-dans-une-attaque-terroriste-2847211",
-        "source": "TV5MONDE Afrique",
-        "title": "Image Published on 27 November 2026 Niger, Africa: The Ministry of Defence announces the deaths of 13 guards in a terrorist attack At least 13 Nigerien guards were killed and twenty others injured on Thursday, 26 November, in a “terrorist attack” targeting their position in…",
-        "summary": "At least 13 Nigerien guards were killed and twenty others injured on Thursday, 26 November, in a \"terrorist attack\" targeting their position in Sanam, in the west of the country, the Ministry of Defence announced in a statement. Nigerien police officers take part in a special US programme, 13 April 2018. Stock photo.",
-        "summary_basis": "translated-excerpt",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "security_force",
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-11-27T14:00:10.033038Z",
-    "updated_at": "2026-11-27T14:00:10.033038Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "security_force",
-      "armed_group"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-11-27T14:00:10.033038Z",
-        "type": "event_created",
-        "source": "TV5MONDE Afrique"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "information.tv5monde.com"
-    ],
-    "independent_source_count": 1,
-    "significance": "ROUTINE",
-    "significance_reasons": [
-      "limited currently observed significance"
     ]
   },
   {
@@ -6040,7 +6243,7 @@
     "id": "b5ecf45590aa31dd8729ddc2431a7a9a01b511a8",
     "event_date": "2026-11-24",
     "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
+    "event_date_source": "explicit-date-year-corrected",
     "published_at": "2026-11-25T10:49:19Z",
     "published_date_source": "feed",
     "published_time_precision": "datetime",
@@ -6152,7 +6355,7 @@
     "id": "8864ddb4275df8c62a63e9f61eddb3c577bba80f",
     "event_date": "2026-11-24",
     "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
+    "event_date_source": "explicit-date-year-corrected",
     "published_at": "2026-11-25T00:07:00Z",
     "published_date_source": "jsonld:datePublished",
     "published_time_precision": "datetime",
@@ -7372,7 +7575,7 @@
     "id": "50974c81c3309be70342cb9aeb0fddfe1ad01bb9",
     "event_date": "2026-11-21",
     "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
+    "event_date_source": "explicit-date-year-corrected",
     "published_at": "2026-11-22T14:06:14Z",
     "published_date_source": "feed",
     "published_time_precision": "datetime",
@@ -9905,7 +10108,7 @@
     "id": "ebabd845e37e7a29675450547c7b9ffc3bf00fea",
     "event_date": "2026-11-13",
     "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
+    "event_date_source": "explicit-date-year-corrected",
     "published_at": "2026-11-16T08:52:34Z",
     "published_date_source": "jsonld:datePublished",
     "published_time_precision": "datetime",
@@ -10596,7 +10799,7 @@
     "id": "08cfddf53a98df57d12e316923adc5d8a3db827b",
     "event_date": "2026-11-12",
     "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
+    "event_date_source": "explicit-date-year-corrected",
     "published_at": "2026-11-15T17:18:54Z",
     "published_date_source": "jsonld:datePublished",
     "published_time_precision": "datetime",
@@ -12280,7 +12483,7 @@
     "id": "b37b99708fa3c284dd54a86a9b6fed29ff60451b",
     "event_date": "2026-11-06",
     "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
+    "event_date_source": "explicit-date-year-corrected",
     "published_at": "2026-11-13T19:41:21Z",
     "published_date_source": "jsonld:datePublished",
     "published_time_precision": "datetime",
@@ -12687,90 +12890,6 @@
     "significance_reasons": [
       "multi-source corroboration",
       "multi-location activity"
-    ]
-  },
-  {
-    "id": "f239d8d69497cf5763f35887d9f46a3549ef2134",
-    "event_date": "2026-11-06",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-calendar-date",
-    "published_at": "2026-11-06T13:55:15Z",
-    "published_date_source": "jsonld:datePublished",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-11-06T21:37:10.471767Z",
-    "actor": "State",
-    "perpetrator": null,
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [],
-    "parent_report_id": null,
-    "event_type": "offensive/campaign",
-    "country": "Burkina Faso",
-    "city": null,
-    "lat": null,
-    "lng": null,
-    "locations": [],
-    "title": "Burkina Faso: 200 new tractors to accelerate agricultural mechanization",
-    "summary": "To accelerate the mechanization of Burkina Faso's agriculture, the National Office for Major Projects handed over a large batch of agricultural equipment, mainly tractors, to the Ministry of Agriculture on Friday, November 6, 2026. In total, 200 tractors with a power of 40 horses, accompanied in particular by plows and harrows, were handed over to the department in charge of Agriculture .",
-    "sources": [
-      "Burkina24"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "source_count": 1,
-    "report_urls": [
-      "https://burkina24.com/2026/11/06/burkina-faso-200-nouveaux-tracteurs-pour-accelerer-la-mecanisation-agricole/"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://burkina24.com/2026/11/06/burkina-faso-200-nouveaux-tracteurs-pour-accelerer-la-mecanisation-agricole/",
-        "source": "Burkina24",
-        "title": "Burkina Faso: 200 new tractors to accelerate agricultural mechanization",
-        "summary": "To accelerate the mechanization of Burkina Faso's agriculture, the National Office for Major Projects handed over a large batch of agricultural equipment, mainly tractors, to the Ministry of Agriculture on Friday, November 6, 2026. In total, 200 tractors with a power of 40 horses, accompanied in particular by plows and harrows, were handed over to the department in charge of Agriculture .",
-        "summary_basis": "translated-excerpt",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-11-06T21:37:10.471767Z",
-    "updated_at": "2026-11-06T21:37:10.471767Z",
-    "extraction_confidence": "low",
-    "victim_categories": [],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-11-06T21:37:10.471767Z",
-        "type": "event_created",
-        "source": "Burkina24"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "burkina24.com"
-    ],
-    "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "strategic/severe event pattern"
     ]
   },
   {
@@ -14575,6 +14694,104 @@
     "confidence": "low",
     "independent_source_domains": [
       "rfi.fr"
+    ],
+    "independent_source_count": 1,
+    "significance": "SIGNIFICANT",
+    "significance_reasons": [
+      "operational security event"
+    ]
+  },
+  {
+    "id": "001c6cd3367d261616762811241e95d3ccce6ea6",
+    "event_date": "2026-11-01",
+    "event_date_confidence": "publication-proxy",
+    "event_date_source": "jsonld:datePublished",
+    "published_at": "2026-11-01T19:31:11Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-11-01T20:37:30.962680Z",
+    "actor": "State",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "IED/explosion",
+    "country": "Burkina Faso",
+    "city": "Ouahigouya",
+    "lat": 13.5769,
+    "lng": -2.41786,
+    "locations": [
+      {
+        "name": "Ouahigouya",
+        "country": "Burkina Faso",
+        "lat": 13.5769,
+        "lng": -2.41786,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "66th anniversary of the army: \"The military reserve, a strategic instrument for sovereign and inclusive defence\" (Major General Célestin Simporé)",
+    "summary": "The Burkinabe Nation celebrated the 66th anniversary of the creation of its National Armed Forces (FAN). Presided over at the Place de la Révolution by the President of the People's Legislative Assembly (Alp), representing the Head of State, Comrade Captain Ibrahim Traoré, the official ceremony was marked by a take-up of arms, honorary distinctions and a solemn call for citizen mobilization A total of 56 personnel from the armed forces, security forces and civilian auxiliaries were decorated.",
+    "sources": [
+      "Burkina24"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://burkina24.com/2026/11/01/66e-anniversaire-de-larmee-la-reserve-militaire-un-instrument-strategique-pour-une-defense-souveraine-et-inclusive-general-de-division-celestin-simpore/"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://burkina24.com/2026/11/01/66e-anniversaire-de-larmee-la-reserve-militaire-un-instrument-strategique-pour-une-defense-souveraine-et-inclusive-general-de-division-celestin-simpore/",
+        "source": "Burkina24",
+        "title": "66th anniversary of the army: \"The military reserve, a strategic instrument for sovereign and inclusive defence\" (Major General Célestin Simporé)",
+        "summary": "The Burkinabe Nation celebrated the 66th anniversary of the creation of its National Armed Forces (FAN). Presided over at the Place de la Révolution by the President of the People's Legislative Assembly (Alp), representing the Head of State, Comrade Captain Ibrahim Traoré, the official ceremony was marked by a take-up of arms, honorary distinctions and a solemn call for citizen mobilization A total of 56 personnel from the armed forces, security forces and civilian auxiliaries were decorated.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "security_force"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-11-01T20:37:30.962680Z",
+    "updated_at": "2026-11-01T20:37:30.962680Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian",
+      "security_force"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-11-01T20:37:30.962680Z",
+        "type": "event_created",
+        "source": "Burkina24"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "burkina24.com"
     ],
     "independent_source_count": 1,
     "significance": "SIGNIFICANT",
@@ -19828,8 +20045,8 @@
   {
     "id": "ec38653fe6cc61264ae316a08f87a79fa7d51343",
     "event_date": "2026-10-22",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "relative-weekday",
+    "event_date_confidence": "publication-proxy",
+    "event_date_source": "jsonld:datePublished",
     "published_at": "2026-10-22T09:23:21Z",
     "published_date_source": "jsonld:datePublished",
     "published_time_precision": "datetime",
@@ -20225,8 +20442,8 @@
   {
     "id": "7348301dc5223f2c4906a9afd362a128634a2a4b",
     "event_date": "2026-10-22",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "relative-weekday",
+    "event_date_confidence": "publication-proxy",
+    "event_date_source": "jsonld:datePublished",
     "published_at": "2026-10-22T09:23:21Z",
     "published_date_source": "jsonld:datePublished",
     "published_time_precision": "datetime",
@@ -20409,98 +20626,6 @@
     "significance": "MAJOR",
     "significance_reasons": [
       "multi-location activity"
-    ]
-  },
-  {
-    "id": "539658491851ae2bd07705e1e53296dd259f1ce9",
-    "event_date": "2026-10-22",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
-    "published_at": "2026-10-21T23:25:46Z",
-    "published_date_source": "opengraph",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-10-22T05:00:29.603739Z",
-    "actor": "IS Sahel",
-    "perpetrator": null,
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [],
-    "parent_report_id": null,
-    "event_type": "kidnapping",
-    "country": "Niger",
-    "city": "Agadez",
-    "lat": 16.9733,
-    "lng": 7.9911,
-    "locations": [
-      {
-        "name": "Agadez",
-        "country": "Niger",
-        "lat": 16.9733,
-        "lng": 7.9911,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Niger-Libya: Eva Gretzmacher and Claudia Abbt released and arrived in Benghazi",
-    "summary": "Austria's Eva Gretzmacher and Switzerland's Claudia Abbt, kidnapped separately in Agadez in 2025, were released and arrived in Benghazi, eastern Libya, on Wednesday, 21 October. Their submission to the Austrian and Swiss authorities must take place after the completion of the necessary formalities . According to our information, a plane was to leave Benghazi on Thursday, October 22, stop in Vienna to hand over Eva Gretzmacher to the Austrian authorities, then continue to Switzerland with Claudia Abbt.",
-    "sources": [
-      "Aïr Info"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "source_count": 1,
-    "report_urls": [
-      "https://airinfoagadez.com/2026/10/22/niger-libye-eva-gretzmacher-et-claudia-abbt-liberees-et-arrivees-a-benghazi/"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://airinfoagadez.com/2026/10/22/niger-libye-eva-gretzmacher-et-claudia-abbt-liberees-et-arrivees-a-benghazi/",
-        "source": "Aïr Info",
-        "title": "Niger-Libya: Eva Gretzmacher and Claudia Abbt released and arrived in Benghazi",
-        "summary": "Austria's Eva Gretzmacher and Switzerland's Claudia Abbt, kidnapped separately in Agadez in 2025, were released and arrived in Benghazi, eastern Libya, on Wednesday, 21 October. Their submission to the Austrian and Swiss authorities must take place after the completion of the necessary formalities . According to our information, a plane was to leave Benghazi on Thursday, October 22, stop in Vienna to hand over Eva Gretzmacher to the Austrian authorities, then continue to Switzerland with Claudia Abbt.",
-        "summary_basis": "translated-excerpt",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-10-22T05:00:29.603739Z",
-    "updated_at": "2026-10-22T05:00:29.603739Z",
-    "extraction_confidence": "low",
-    "victim_categories": [],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-10-22T05:00:29.603739Z",
-        "type": "event_created",
-        "source": "Aïr Info"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "airinfoagadez.com"
-    ],
-    "independent_source_count": 1,
-    "significance": "SIGNIFICANT",
-    "significance_reasons": [
-      "operational security event"
     ]
   },
   {
@@ -20721,6 +20846,98 @@
       "bamada.net"
     ],
     "independent_source_count": 2,
+    "significance": "SIGNIFICANT",
+    "significance_reasons": [
+      "operational security event"
+    ]
+  },
+  {
+    "id": "d31b45499ca75d08d843fc7b37f690e4d77e748a",
+    "event_date": "2026-10-21",
+    "event_date_confidence": "publication-proxy",
+    "event_date_source": "opengraph",
+    "published_at": "2026-10-21T23:25:46Z",
+    "published_date_source": "opengraph",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-10-22T05:00:29.603739Z",
+    "actor": "IS Sahel",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "kidnapping",
+    "country": "Niger",
+    "city": "Agadez",
+    "lat": 16.9733,
+    "lng": 7.9911,
+    "locations": [
+      {
+        "name": "Agadez",
+        "country": "Niger",
+        "lat": 16.9733,
+        "lng": 7.9911,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Niger-Libya: Eva Gretzmacher and Claudia Abbt released and arrived in Benghazi",
+    "summary": "Austria's Eva Gretzmacher and Switzerland's Claudia Abbt, kidnapped separately in Agadez in 2025, were released and arrived in Benghazi, eastern Libya, on Wednesday, 21 October. Their submission to the Austrian and Swiss authorities must take place after the completion of the necessary formalities . According to our information, a plane was to leave Benghazi on Thursday, October 22, stop in Vienna to hand over Eva Gretzmacher to the Austrian authorities, then continue to Switzerland with Claudia Abbt.",
+    "sources": [
+      "Aïr Info"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://airinfoagadez.com/2026/10/22/niger-libye-eva-gretzmacher-et-claudia-abbt-liberees-et-arrivees-a-benghazi/"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://airinfoagadez.com/2026/10/22/niger-libye-eva-gretzmacher-et-claudia-abbt-liberees-et-arrivees-a-benghazi/",
+        "source": "Aïr Info",
+        "title": "Niger-Libya: Eva Gretzmacher and Claudia Abbt released and arrived in Benghazi",
+        "summary": "Austria's Eva Gretzmacher and Switzerland's Claudia Abbt, kidnapped separately in Agadez in 2025, were released and arrived in Benghazi, eastern Libya, on Wednesday, 21 October. Their submission to the Austrian and Swiss authorities must take place after the completion of the necessary formalities . According to our information, a plane was to leave Benghazi on Thursday, October 22, stop in Vienna to hand over Eva Gretzmacher to the Austrian authorities, then continue to Switzerland with Claudia Abbt.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-10-22T05:00:29.603739Z",
+    "updated_at": "2026-10-22T05:00:29.603739Z",
+    "extraction_confidence": "low",
+    "victim_categories": [],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-10-22T05:00:29.603739Z",
+        "type": "event_created",
+        "source": "Aïr Info"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "airinfoagadez.com"
+    ],
+    "independent_source_count": 1,
     "significance": "SIGNIFICANT",
     "significance_reasons": [
       "operational security event"
@@ -22124,6 +22341,349 @@
     ]
   },
   {
+    "id": "f9d16abf116959f6a813b2b8fa682c88438f33d6",
+    "event_date": "2026-10-19",
+    "event_date_confidence": "publication-proxy",
+    "event_date_source": "jsonld:datePublished",
+    "published_at": "2026-10-19T22:01:31Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-10-20T20:06:21.903092Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "civilian targeting",
+    "country": "Mali",
+    "city": "Ménaka",
+    "lat": 15.9182,
+    "lng": 2.4022,
+    "locations": [
+      {
+        "name": "Ménaka",
+        "country": "Mali",
+        "lat": 15.9182,
+        "lng": 2.4022,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Sikasso",
+        "country": "Mali",
+        "lat": 11.31755,
+        "lng": -5.66654,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Bamako",
+        "country": "Mali",
+        "lat": 12.6392,
+        "lng": -8.0029,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Gao",
+        "country": "Mali",
+        "lat": 16.2717,
+        "lng": -0.0447,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Image Posted on October 19, 2026 Africa Killing in Mali: At least 48 civilians killed Sunday by jihadists At least 48 civilians were killed Sunday in attacks by jihadists in the Ménaka region of northeastern Mali, provoking…",
+    "summary": "Mali : plus d'une quarantaine de civils tués dimanche par des hommes armés More than 40 civilians were killed on Sunday in attacks carried out by armed men in the Ménaka region of northeastern Mali, causing population displacements, several security, local and civil society sources told AFP on Monday. These bloody attacks, carried out by armed men arriving on motorcycles, targeted, according to these sources, several camps belonging mainly to the Daoussahak community, from which the armed movement \"Movement for the Salvation of Azawad\" (MSA), close to the junta in power in Bamako, originates.",
+    "sources": [
+      "TV5MONDE Afrique",
+      "Courrier International",
+      "La Croix (Afrique)",
+      "Seneweb"
+    ],
+    "languages": [
+      "fr",
+      "en"
+    ],
+    "source_count": 4,
+    "report_urls": [
+      "https://information.tv5monde.com/afrique/tuerie-au-mali-au-moins-48-civils-tues-dimanche-par-des-jihadistes-2842368",
+      "https://information.tv5monde.com/afrique/mali-plus-dune-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes-sources-securitaires-et-locales-2842368",
+      "https://www.courrierinternational.com/depeche/mali-plus-d-une-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes-sources-securitaires-et-locales.afp.com.20261019.doc.d3rz863.xml",
+      "https://www.la-croix.com/mali-plus-d-une-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes-sources-securitaires-et-locales-20261019",
+      "https://www.seneweb.com/en/news/Afrique/mali-plus-dune-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes_n_999001222.html",
+      "https://www.seneweb.com/fr/news/Afrique/mali-plus-dune-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes_n_999001222.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://information.tv5monde.com/afrique/tuerie-au-mali-au-moins-48-civils-tues-dimanche-par-des-jihadistes-2842368",
+        "source": "TV5MONDE Afrique",
+        "title": "Image Posted on October 19, 2026 Africa Killing in Mali: At least 48 civilians killed Sunday by jihadists At least 48 civilians were killed Sunday in attacks by jihadists in the Ménaka region of northeastern Mali, provoking…",
+        "summary": "Aerial view of the city of Menaka, November 22, 2020 in Mali At least 48 civilians were killed on Sunday during attacks perpetrated by jihadists in the Menaka region, in northeastern Mali, causing population displacement, according to a new report communicated Tuesday to AFP by concordant sources Since 2012, Mali has been plagued by a deep security crisis fuelled by violence from groups affiliated with Al-Qaeda and the Islamic State (IS) organization, as well as community-based criminal groups and Tuareg independence movements.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": 48,
+        "fatalities_max": 48,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 48,
+            "victim_text": "civilians",
+            "claimant": "TV5MONDE Afrique",
+            "status": "reported",
+            "evidence": "Image Posted on October 19, 2026 Africa Killing in Mali: At least 48 civilians killed Sunday by jihadists At least 48 civilians were killed Sunday in attacks by jihadists in the Ménaka"
+          }
+        ]
+      },
+      {
+        "url": "https://information.tv5monde.com/afrique/mali-plus-dune-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes-sources-securitaires-et-locales-2842368",
+        "source": "TV5MONDE Afrique",
+        "title": "Image Published on October 19, 2026 Africa Mali: More than forty civilians killed Sunday by armed men (security and local sources) More than forty civilians were killed Sunday during attacks perpetrated by armed men in the Menaka region, in northeastern Mali…",
+        "summary": "A burning tanker truck is abandoned in the middle of the road leading to Sikasso, Mali's second largest city, on May 26, 2026 More than 40 civilians were killed Sunday in attacks by armed men in the Menaka region of northeastern Mali, causing population displacement, several security, local and community sources told AFP on Monday.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": 40,
+        "fatalities_max": 40,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 40,
+            "victim_text": "civilians",
+            "claimant": "TV5MONDE Afrique",
+            "status": "reported",
+            "evidence": "Image Published on October 19, 2026 Africa Mali: More than forty civilians killed Sunday by armed men (security and local sources) More than forty civilians were killed Sunday durin"
+          }
+        ]
+      },
+      {
+        "url": "https://www.courrierinternational.com/depeche/mali-plus-d-une-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes-sources-securitaires-et-locales.afp.com.20261019.doc.d3rz863.xml",
+        "source": "Courrier International",
+        "title": "Mali: more than forty civilians killed Sunday by armed men (security and local sources)",
+        "summary": "More than 40 civilians were killed on Sunday in attacks by armed men in the Menaka region of northeastern Mali, causing population displacement, several security, local and associative sources told AFP on Monday. These bloody attacks, carried out by armed men arrived on motorcycles, targeted, according to these sources, several camps belonging mainly to the Daoussahak community, from which the armed movement \"Movement for the Salvation of Azawad\" (MSA), close to the junta in power in Bamako, came.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": 40,
+        "fatalities_max": 40,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 40,
+            "victim_text": "civilians",
+            "claimant": "Courrier International",
+            "status": "reported",
+            "evidence": "Mali: more than forty civilians killed Sunday by armed men (security and local sources) More than 40 civilians were killed on Sunday in at"
+          }
+        ]
+      },
+      {
+        "url": "https://www.la-croix.com/mali-plus-d-une-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes-sources-securitaires-et-locales-20261019",
+        "source": "La Croix (Afrique)",
+        "title": "Mali: more than forty civilians killed Sunday by armed men",
+        "summary": "More than forty civilians were killed on Sunday in attacks by armed men in the Menaka region of northeastern Mali, causing population displacement, several local and associative security sources reported on Monday, October 19. These bloody attacks, carried out by armed men arrived on motorcycles, targeted, according to these sources, several camps belonging mainly to the Daoussahak community, from which the armed movement \"Movement for the Salvation of Azawad\" (MSA), close to the junta in power in Bamako, came.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": 40,
+        "fatalities_max": 40,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 40,
+            "victim_text": "civilians",
+            "claimant": "La Croix (Afrique)",
+            "status": "reported",
+            "evidence": "Mali: more than forty civilians killed Sunday by armed men More than forty civilians were killed on Sunday in attacks by armed men in the"
+          }
+        ]
+      },
+      {
+        "url": "https://www.seneweb.com/en/news/Afrique/mali-plus-dune-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes_n_999001222.html",
+        "source": "Seneweb",
+        "title": "Mali: More than forty civilians killed on Sunday by armed men",
+        "summary": "Mali : plus d'une quarantaine de civils tués dimanche par des hommes armés More than 40 civilians were killed on Sunday in attacks carried out by armed men in the Ménaka region of northeastern Mali, causing population displacements, several security, local and civil society sources told AFP on Monday. These bloody attacks, carried out by armed men arriving on motorcycles, targeted, according to these sources, several camps belonging mainly to the Daoussahak community, from which the armed movement \"Movement for the Salvation of Azawad\" (MSA), close to the junta in power in Bamako, originates.",
+        "summary_basis": "source-excerpt",
+        "fatalities_min": 40,
+        "fatalities_max": 40,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 40,
+            "victim_text": "civilians",
+            "claimant": "Seneweb",
+            "status": "reported",
+            "evidence": "Mali: More than forty civilians killed on Sunday by armed men Mali : plus d'une quarantaine de civils tués dimanche par des hommes armés M"
+          }
+        ]
+      },
+      {
+        "url": "https://www.seneweb.com/fr/news/Afrique/mali-plus-dune-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes_n_999001222.html",
+        "source": "Seneweb",
+        "title": "Mali: more than forty civilians killed Sunday by armed men",
+        "summary": "Mali: more than forty civilians killed on Sunday by armed men More than forty civilians were killed on Sunday during attacks perpetrated by armed men in the Ménaka region, in northeastern Mali, causing population displacements, several security sources, local and associative, told AFP on Monday These bloody attacks, carried out by armed men arrived on motorcycles, targeted, according to these sources, several camps belonging mainly to the Daoussahak community, from which the armed movement \"Movement for the Salvation of Azawad\" (MSA), close to the junta in power in Bamako, came.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": 40,
+        "fatalities_max": 40,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 40,
+            "victim_text": "civilians",
+            "claimant": "Seneweb",
+            "status": "reported",
+            "evidence": "Mali: more than forty civilians killed Sunday by armed men Mali: more than forty civilians killed on Sunday by armed men More than forty c"
+          }
+        ]
+      }
+    ],
+    "created_at": "2026-10-20T20:06:21.903092Z",
+    "updated_at": "2026-10-20T13:39:59.375583Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": true,
+    "casualty_claims": [
+      {
+        "kind": "fatalities",
+        "count": 48,
+        "victim_text": "civilians",
+        "claimant": "TV5MONDE Afrique",
+        "status": "reported",
+        "evidence": "Image Posted on October 19, 2026 Africa Killing in Mali: At least 48 civilians killed Sunday by jihadists At least 48 civilians were killed Sunday in attacks by jihadists in the Ménaka",
+        "source": "TV5MONDE Afrique"
+      },
+      {
+        "kind": "fatalities",
+        "count": 40,
+        "victim_text": "civilians",
+        "claimant": "TV5MONDE Afrique",
+        "status": "reported",
+        "evidence": "Image Published on October 19, 2026 Africa Mali: More than forty civilians killed Sunday by armed men (security and local sources) More than forty civilians were killed Sunday durin",
+        "source": "TV5MONDE Afrique"
+      },
+      {
+        "kind": "fatalities",
+        "count": 40,
+        "victim_text": "civilians",
+        "claimant": "Courrier International",
+        "status": "reported",
+        "evidence": "Mali: more than forty civilians killed Sunday by armed men (security and local sources) More than 40 civilians were killed on Sunday in at",
+        "source": "Courrier International"
+      },
+      {
+        "kind": "fatalities",
+        "count": 40,
+        "victim_text": "civilians",
+        "claimant": "La Croix (Afrique)",
+        "status": "reported",
+        "evidence": "Mali: more than forty civilians killed Sunday by armed men More than forty civilians were killed on Sunday in attacks by armed men in the",
+        "source": "La Croix (Afrique)"
+      },
+      {
+        "kind": "fatalities",
+        "count": 40,
+        "victim_text": "civilians",
+        "claimant": "Seneweb",
+        "status": "reported",
+        "evidence": "Mali: More than forty civilians killed on Sunday by armed men Mali : plus d'une quarantaine de civils tués dimanche par des hommes armés M",
+        "source": "Seneweb"
+      }
+    ],
+    "fatalities_min": 40,
+    "fatalities_max": 48,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": true,
+    "revision_history": [
+      {
+        "at": "2026-10-20T20:06:21.903092Z",
+        "type": "event_created",
+        "source": "TV5MONDE Afrique"
+      },
+      {
+        "at": "2026-10-20T05:00:56.162771Z",
+        "type": "corroboration_or_geography_update",
+        "source": "TV5MONDE Afrique"
+      },
+      {
+        "at": "2026-10-20T05:01:03.695030Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Courrier International"
+      },
+      {
+        "at": "2026-10-20T13:39:59.655851Z",
+        "type": "corroboration_or_geography_update",
+        "source": "La Croix (Afrique)"
+      },
+      {
+        "at": "2026-10-23T13:36:11.381608Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Seneweb"
+      }
+    ],
+    "corroboration": "multi-source, multilingual",
+    "confidence": "high",
+    "independent_source_domains": [
+      "information.tv5monde.com",
+      "courrierinternational.com",
+      "la-croix.com",
+      "seneweb.com"
+    ],
+    "independent_source_count": 4,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern",
+      "multi-source corroboration",
+      "multi-location activity"
+    ]
+  },
+  {
     "id": "6cd56dd5769139d7187a5ecb3ffbe9c8b910490a",
     "event_date": "2026-10-19",
     "event_date_confidence": "explicit-text",
@@ -22227,8 +22787,8 @@
   {
     "id": "efa1069785c94f5ed5debdc2a956417aea669423",
     "event_date": "2026-10-19",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
+    "event_date_confidence": "publication-proxy",
+    "event_date_source": "jsonld:datePublished",
     "published_at": "2026-10-19T14:28:32Z",
     "published_date_source": "jsonld:datePublished",
     "published_time_precision": "datetime",
@@ -22830,6 +23390,225 @@
     ]
   },
   {
+    "id": "706927ec5beb90097b2b441f6d7bb0612353b89c",
+    "event_date": "2026-10-18",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-10-20T00:24:12Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-10-29T03:06:50.519128Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "civilian targeting",
+    "country": "Mali",
+    "city": "Ménaka",
+    "lat": 15.9182,
+    "lng": 2.4022,
+    "locations": [
+      {
+        "name": "Ménaka",
+        "country": "Mali",
+        "lat": 15.9182,
+        "lng": 2.4022,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Bamako",
+        "country": "Mali",
+        "lat": 12.6392,
+        "lng": -8.0029,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Gao",
+        "country": "Mali",
+        "lat": 16.2717,
+        "lng": -0.0447,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "In Mali, more than 40 civilians killed by armed men in the Ménaka region, according to local sources. These bloody attacks targeted camps belonging mainly to the Daoussahak community, from which the armed group Mouvement pour le salut de l 'Azawad, close to the ruling junta in Bamako, came, according to sources interviewed by Agence France-Presse.",
+    "summary": "More than forty civilians were killed on Sunday, October 18, during attacks perpetrated by armed men in the Ménaka region, in northeastern Mali, causing population displacement, several security sources, local and associative, reported Monday to Agence France-Presse (AFP) These bloody attacks, carried out by armed men who arrived on motorcycles, targeted, according to these sources, camps belonging mainly to the Daoussahak community, from which the armed group Mouvement pour le salut de l 'Azawad (MSA), close to the ruling junta in Bamako, came.",
+    "sources": [
+      "Le Monde Afrique",
+      "France 24 Afrique (FR)",
+      "Courrier International"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 3,
+    "report_urls": [
+      "https://www.lemonde.fr/afrique/article/2026/10/20/au-mali-plus-d-une-quarantaine-de-civils-tues-par-des-hommes-armes-dans-la-region-de-menaka-selon-des-sources-locales_6797751_3212.html",
+      "https://www.france24.com/fr/afrique/20261020-mali-plus-de-40-civils-tu%C3%A9s-dans-des-attaques-arm%C3%A9es-dans-le-nord-est-du-pays",
+      "https://www.courrierinternational.com/depeche/mali-plus-d-une-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes-selon-des-sources-securitaires-et-locales.afp.com.20261019.doc.d3rz863.xml"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.lemonde.fr/afrique/article/2026/10/20/au-mali-plus-d-une-quarantaine-de-civils-tues-par-des-hommes-armes-dans-la-region-de-menaka-selon-des-sources-locales_6797751_3212.html",
+        "source": "Le Monde Afrique",
+        "title": "In Mali, more than 40 civilians killed by armed men in the Ménaka region, according to local sources. These bloody attacks targeted camps belonging mainly to the Daoussahak community, from which the armed group Mouvement pour le salut de l 'Azawad, close to the ruling junta in Bamako, came, according to sources interviewed by Agence France-Presse.",
+        "summary": "More than forty civilians were killed on Sunday, October 18, during attacks perpetrated by armed men in the Ménaka region, in northeastern Mali, causing population displacement, several security sources, local and associative, reported Monday to Agence France-Presse (AFP) These bloody attacks, carried out by armed men who arrived on motorcycles, targeted, according to these sources, camps belonging mainly to the Daoussahak community, from which the armed group Mouvement pour le salut de l 'Azawad (MSA), close to the ruling junta in Bamako, came.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": 40,
+        "fatalities_max": 40,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 40,
+            "victim_text": "civilians",
+            "claimant": "Le Monde Afrique",
+            "status": "reported",
+            "evidence": "In Mali, more than 40 civilians killed by armed men in the Ménaka region, according to local sources. These bloody attacks targeted camps"
+          }
+        ]
+      },
+      {
+        "url": "https://www.france24.com/fr/afrique/20261020-mali-plus-de-40-civils-tu%C3%A9s-dans-des-attaques-arm%C3%A9es-dans-le-nord-est-du-pays",
+        "source": "France 24 Afrique (FR)",
+        "title": "Mali: more than 40 civilians killed in armed attacks in the North-East",
+        "summary": "Mali: more than 40 civilians killed in armed attacks in the Northeast On Sunday, armed men on motorcycles targeted several camps belonging mainly to the Daoussahak community, near Menaka, in northeastern Mali.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": 40,
+        "fatalities_max": 40,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 40,
+            "victim_text": "civilians",
+            "claimant": "France 24 Afrique (FR)",
+            "status": "reported",
+            "evidence": "Mali: more than 40 civilians killed in armed attacks in the North-East Mali: more than 40 civilians killed in armed attacks in the Nort"
+          }
+        ]
+      },
+      {
+        "url": "https://www.courrierinternational.com/depeche/mali-plus-d-une-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes-selon-des-sources-securitaires-et-locales.afp.com.20261019.doc.d3rz863.xml",
+        "source": "Courrier International",
+        "title": "Mali: more than forty civilians killed Sunday by armed men, according to security and local sources",
+        "summary": "More than 40 civilians were killed on Sunday in attacks by armed men in the Menaka region of northeastern Mali, causing population displacement, several security, local and associative sources told AFP on Monday. These bloody attacks, carried out by armed men arrived on motorcycles, targeted, according to these sources, several camps belonging mainly to the Daoussahak community, from which the armed movement \"Movement for the Salvation of Azawad\" (MSA), close to the junta in power in Bamako, came.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": 40,
+        "fatalities_max": 40,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 40,
+            "victim_text": "civilians",
+            "claimant": "Courrier International",
+            "status": "reported",
+            "evidence": "Mali: more than forty civilians killed Sunday by armed men, according to security and local sources More than 40 civilians were killed on"
+          }
+        ]
+      }
+    ],
+    "created_at": "2026-10-29T03:06:50.519128Z",
+    "updated_at": "2026-10-23T05:03:25.741638Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian"
+    ],
+    "civilian_targeting_flag": true,
+    "casualty_claims": [
+      {
+        "kind": "fatalities",
+        "count": 40,
+        "victim_text": "civilians",
+        "claimant": "Le Monde Afrique",
+        "status": "reported",
+        "evidence": "In Mali, more than 40 civilians killed by armed men in the Ménaka region, according to local sources. These bloody attacks targeted camps",
+        "source": "Le Monde Afrique"
+      },
+      {
+        "kind": "fatalities",
+        "count": 40,
+        "victim_text": "civilians",
+        "claimant": "France 24 Afrique (FR)",
+        "status": "reported",
+        "evidence": "Mali: more than 40 civilians killed in armed attacks in the North-East Mali: more than 40 civilians killed in armed attacks in the Nort",
+        "source": "France 24 Afrique (FR)"
+      },
+      {
+        "kind": "fatalities",
+        "count": 40,
+        "victim_text": "civilians",
+        "claimant": "Courrier International",
+        "status": "reported",
+        "evidence": "Mali: more than forty civilians killed Sunday by armed men, according to security and local sources More than 40 civilians were killed on",
+        "source": "Courrier International"
+      }
+    ],
+    "fatalities_min": 40,
+    "fatalities_max": 40,
+    "fatalities_best": 40,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-10-29T03:06:50.519128Z",
+        "type": "event_created",
+        "source": "Le Monde Afrique"
+      },
+      {
+        "at": "2026-10-20T13:39:59.954851Z",
+        "type": "corroboration_or_geography_update",
+        "source": "France 24 Afrique (FR)"
+      },
+      {
+        "at": "2026-10-23T05:03:25.741638Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Courrier International"
+      }
+    ],
+    "corroboration": "multi-source",
+    "confidence": "moderate-high",
+    "independent_source_domains": [
+      "lemonde.fr",
+      "france24.com",
+      "courrierinternational.com"
+    ],
+    "independent_source_count": 3,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern",
+      "multi-source corroboration",
+      "multi-location activity"
+    ]
+  },
+  {
     "id": "5a8541abc9724c12880132fbb8b2b70b280b0070",
     "event_date": "2026-10-18",
     "event_date_confidence": "explicit-text",
@@ -23102,36 +23881,23 @@
         "lat": 12.6392,
         "lng": -8.0029,
         "confidence": "explicit-place"
-      },
-      {
-        "name": "Gao",
-        "country": "Mali",
-        "lat": 16.2717,
-        "lng": -0.0447,
-        "confidence": "explicit-place"
       }
     ],
     "title": "Menaka: Idaksahak community reports 48 civilians killed in Tagadayat",
-    "summary": "Mali : plus d'une quarantaine de civils tués dimanche par des hommes armés More than 40 civilians were killed on Sunday in attacks carried out by armed men in the Ménaka region of northeastern Mali, causing population displacements, several security, local and civil society sources told AFP on Monday. These bloody attacks, carried out by armed men arriving on motorcycles, targeted, according to these sources, several camps belonging mainly to the Daoussahak community, from which the armed movement \"Movement for the Salvation of Azawad\" (MSA), close to the junta in power in Bamako, originates.",
+    "summary": "Menaka: the Idaksahak community reports 48 civilians killed in Tagadayat The Idaksahak community reports the death of 48 civilians in an attack attributed to Daesh elements on Sunday, October 18, 2026, in the locality of Tagadayat, in the Menaka region. Injuries are also reported, according to a statement from its executive office issued on October 19 According to this organization, the attackers arrived on motorcycles and the violence caused many families to flee.",
     "sources": [
       "Malijet",
       "Bamada",
-      "Le Figaro (Section Afrique)",
-      "La Croix (Afrique)",
-      "Seneweb"
+      "Le Figaro (Section Afrique)"
     ],
     "languages": [
-      "fr",
-      "en"
+      "fr"
     ],
-    "source_count": 5,
+    "source_count": 3,
     "report_urls": [
       "https://malijet.com/actualte_dans_les_regions_du_mali/312419-menaka-la-communaute-idaksahak-fait-etat-de-48-civils-tues.html",
       "https://bamada.net/menaka-48-civils-tues-dans-des-attaques-de-daesh",
-      "https://www.lefigaro.fr/flash-actu/mali-plus-de-quarante-civils-tues-dimanche-par-des-hommes-armes-20261019",
-      "https://www.la-croix.com/mali-plus-d-une-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes-sources-securitaires-et-locales-20261019",
-      "https://www.seneweb.com/en/news/Afrique/mali-plus-dune-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes_n_999001222.html",
-      "https://www.seneweb.com/fr/news/Afrique/mali-plus-dune-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes_n_999001222.html"
+      "https://www.lefigaro.fr/flash-actu/mali-plus-de-quarante-civils-tues-dimanche-par-des-hommes-armes-20261019"
     ],
     "report_summaries": [
       {
@@ -23214,91 +23980,10 @@
             "evidence": "Mali: more than forty civilians killed Sunday by armed men Mali: more than forty civilians killed Sunday by armed men Several camps belong"
           }
         ]
-      },
-      {
-        "url": "https://www.la-croix.com/mali-plus-d-une-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes-sources-securitaires-et-locales-20261019",
-        "source": "La Croix (Afrique)",
-        "title": "Mali: more than forty civilians killed Sunday by armed men",
-        "summary": "More than forty civilians were killed on Sunday in attacks by armed men in the Menaka region of northeastern Mali, causing population displacement, several local and associative security sources reported on Monday, October 19. These bloody attacks, carried out by armed men arrived on motorcycles, targeted, according to these sources, several camps belonging mainly to the Daoussahak community, from which the armed movement \"Movement for the Salvation of Azawad\" (MSA), close to the junta in power in Bamako, came.",
-        "summary_basis": "translated-excerpt",
-        "fatalities_min": 40,
-        "fatalities_max": 40,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "civilian"
-        ],
-        "civilian_targeting_flag": true,
-        "casualty_claims": [
-          {
-            "kind": "fatalities",
-            "count": 40,
-            "victim_text": "civilians",
-            "claimant": "La Croix (Afrique)",
-            "status": "reported",
-            "evidence": "Mali: more than forty civilians killed Sunday by armed men More than forty civilians were killed on Sunday in attacks by armed men in the"
-          }
-        ]
-      },
-      {
-        "url": "https://www.seneweb.com/en/news/Afrique/mali-plus-dune-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes_n_999001222.html",
-        "source": "Seneweb",
-        "title": "Mali: More than forty civilians killed on Sunday by armed men",
-        "summary": "Mali : plus d'une quarantaine de civils tués dimanche par des hommes armés More than 40 civilians were killed on Sunday in attacks carried out by armed men in the Ménaka region of northeastern Mali, causing population displacements, several security, local and civil society sources told AFP on Monday. These bloody attacks, carried out by armed men arriving on motorcycles, targeted, according to these sources, several camps belonging mainly to the Daoussahak community, from which the armed movement \"Movement for the Salvation of Azawad\" (MSA), close to the junta in power in Bamako, originates.",
-        "summary_basis": "source-excerpt",
-        "fatalities_min": 40,
-        "fatalities_max": 40,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "civilian"
-        ],
-        "civilian_targeting_flag": true,
-        "casualty_claims": [
-          {
-            "kind": "fatalities",
-            "count": 40,
-            "victim_text": "civilians",
-            "claimant": "Seneweb",
-            "status": "reported",
-            "evidence": "Mali: More than forty civilians killed on Sunday by armed men Mali : plus d'une quarantaine de civils tués dimanche par des hommes armés M"
-          }
-        ]
-      },
-      {
-        "url": "https://www.seneweb.com/fr/news/Afrique/mali-plus-dune-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes_n_999001222.html",
-        "source": "Seneweb",
-        "title": "Mali: more than forty civilians killed Sunday by armed men",
-        "summary": "Mali: more than forty civilians killed on Sunday by armed men More than forty civilians were killed on Sunday during attacks perpetrated by armed men in the Ménaka region, in northeastern Mali, causing population displacements, several security sources, local and associative, told AFP on Monday These bloody attacks, carried out by armed men arrived on motorcycles, targeted, according to these sources, several camps belonging mainly to the Daoussahak community, from which the armed movement \"Movement for the Salvation of Azawad\" (MSA), close to the junta in power in Bamako, came.",
-        "summary_basis": "translated-excerpt",
-        "fatalities_min": 40,
-        "fatalities_max": 40,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "civilian"
-        ],
-        "civilian_targeting_flag": true,
-        "casualty_claims": [
-          {
-            "kind": "fatalities",
-            "count": 40,
-            "victim_text": "civilians",
-            "claimant": "Seneweb",
-            "status": "reported",
-            "evidence": "Mali: more than forty civilians killed Sunday by armed men Mali: more than forty civilians killed on Sunday by armed men More than forty c"
-          }
-        ]
       }
     ],
     "created_at": "2026-10-20T13:39:59.176632Z",
-    "updated_at": "2026-10-20T13:39:59.375583Z",
+    "updated_at": "2026-10-19T23:49:56.977933Z",
     "extraction_confidence": "low",
     "victim_categories": [
       "civilian"
@@ -23331,24 +24016,6 @@
         "status": "reported",
         "evidence": "Mali: more than forty civilians killed Sunday by armed men Mali: more than forty civilians killed Sunday by armed men Several camps belong",
         "source": "Le Figaro (Section Afrique)"
-      },
-      {
-        "kind": "fatalities",
-        "count": 40,
-        "victim_text": "civilians",
-        "claimant": "La Croix (Afrique)",
-        "status": "reported",
-        "evidence": "Mali: more than forty civilians killed Sunday by armed men More than forty civilians were killed on Sunday in attacks by armed men in the",
-        "source": "La Croix (Afrique)"
-      },
-      {
-        "kind": "fatalities",
-        "count": 40,
-        "victim_text": "civilians",
-        "claimant": "Seneweb",
-        "status": "reported",
-        "evidence": "Mali: More than forty civilians killed on Sunday by armed men Mali : plus d'une quarantaine de civils tués dimanche par des hommes armés M",
-        "source": "Seneweb"
       }
     ],
     "fatalities_min": 40,
@@ -23374,329 +24041,18 @@
         "at": "2026-10-19T23:49:56.977933Z",
         "type": "corroboration_or_geography_update",
         "source": "Le Figaro (Section Afrique)"
-      },
-      {
-        "at": "2026-10-20T13:39:59.655851Z",
-        "type": "corroboration_or_geography_update",
-        "source": "La Croix (Afrique)"
-      },
-      {
-        "at": "2026-10-23T13:36:11.381608Z",
-        "type": "corroboration_or_geography_update",
-        "source": "Seneweb"
-      }
-    ],
-    "corroboration": "multi-source, multilingual",
-    "confidence": "high",
-    "independent_source_domains": [
-      "malijet.com",
-      "bamada.net",
-      "lefigaro.fr",
-      "la-croix.com",
-      "seneweb.com"
-    ],
-    "independent_source_count": 5,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "strategic/severe event pattern",
-      "multi-source corroboration",
-      "multi-location activity"
-    ]
-  },
-  {
-    "id": "706927ec5beb90097b2b441f6d7bb0612353b89c",
-    "event_date": "2026-10-18",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
-    "published_at": "2026-10-20T00:24:12Z",
-    "published_date_source": "jsonld:datePublished",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-10-29T03:06:50.519128Z",
-    "actor": "Other",
-    "perpetrator": null,
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [],
-    "parent_report_id": null,
-    "event_type": "civilian targeting",
-    "country": "Mali",
-    "city": "Ménaka",
-    "lat": 15.9182,
-    "lng": 2.4022,
-    "locations": [
-      {
-        "name": "Ménaka",
-        "country": "Mali",
-        "lat": 15.9182,
-        "lng": 2.4022,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Bamako",
-        "country": "Mali",
-        "lat": 12.6392,
-        "lng": -8.0029,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Sikasso",
-        "country": "Mali",
-        "lat": 11.31755,
-        "lng": -5.66654,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Gao",
-        "country": "Mali",
-        "lat": 16.2717,
-        "lng": -0.0447,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "In Mali, more than 40 civilians killed by armed men in the Ménaka region, according to local sources. These bloody attacks targeted camps belonging mainly to the Daoussahak community, from which the armed group Mouvement pour le salut de l 'Azawad, close to the ruling junta in Bamako, came, according to sources interviewed by Agence France-Presse.",
-    "summary": "More than forty civilians were killed on Sunday, October 18, during attacks perpetrated by armed men in the Ménaka region, in northeastern Mali, causing population displacement, several security sources, local and associative, reported Monday to Agence France-Presse (AFP) These bloody attacks, carried out by armed men who arrived on motorcycles, targeted, according to these sources, camps belonging mainly to the Daoussahak community, from which the armed group Mouvement pour le salut de l 'Azawad (MSA), close to the ruling junta in Bamako, came.",
-    "sources": [
-      "Le Monde Afrique",
-      "France 24 Afrique (FR)",
-      "TV5MONDE Afrique",
-      "Courrier International"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "source_count": 4,
-    "report_urls": [
-      "https://www.lemonde.fr/afrique/article/2026/10/20/au-mali-plus-d-une-quarantaine-de-civils-tues-par-des-hommes-armes-dans-la-region-de-menaka-selon-des-sources-locales_6797751_3212.html",
-      "https://www.france24.com/fr/afrique/20261020-mali-plus-de-40-civils-tu%C3%A9s-dans-des-attaques-arm%C3%A9es-dans-le-nord-est-du-pays",
-      "https://information.tv5monde.com/afrique/mali-plus-dune-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes-sources-securitaires-et-locales-2842368",
-      "https://www.courrierinternational.com/depeche/mali-plus-d-une-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes-selon-des-sources-securitaires-et-locales.afp.com.20261019.doc.d3rz863.xml",
-      "https://www.courrierinternational.com/depeche/mali-plus-d-une-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes-sources-securitaires-et-locales.afp.com.20261019.doc.d3rz863.xml"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://www.lemonde.fr/afrique/article/2026/10/20/au-mali-plus-d-une-quarantaine-de-civils-tues-par-des-hommes-armes-dans-la-region-de-menaka-selon-des-sources-locales_6797751_3212.html",
-        "source": "Le Monde Afrique",
-        "title": "In Mali, more than 40 civilians killed by armed men in the Ménaka region, according to local sources. These bloody attacks targeted camps belonging mainly to the Daoussahak community, from which the armed group Mouvement pour le salut de l 'Azawad, close to the ruling junta in Bamako, came, according to sources interviewed by Agence France-Presse.",
-        "summary": "More than forty civilians were killed on Sunday, October 18, during attacks perpetrated by armed men in the Ménaka region, in northeastern Mali, causing population displacement, several security sources, local and associative, reported Monday to Agence France-Presse (AFP) These bloody attacks, carried out by armed men who arrived on motorcycles, targeted, according to these sources, camps belonging mainly to the Daoussahak community, from which the armed group Mouvement pour le salut de l 'Azawad (MSA), close to the ruling junta in Bamako, came.",
-        "summary_basis": "translated-excerpt",
-        "fatalities_min": 40,
-        "fatalities_max": 40,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "civilian"
-        ],
-        "civilian_targeting_flag": true,
-        "casualty_claims": [
-          {
-            "kind": "fatalities",
-            "count": 40,
-            "victim_text": "civilians",
-            "claimant": "Le Monde Afrique",
-            "status": "reported",
-            "evidence": "In Mali, more than 40 civilians killed by armed men in the Ménaka region, according to local sources. These bloody attacks targeted camps"
-          }
-        ]
-      },
-      {
-        "url": "https://www.france24.com/fr/afrique/20261020-mali-plus-de-40-civils-tu%C3%A9s-dans-des-attaques-arm%C3%A9es-dans-le-nord-est-du-pays",
-        "source": "France 24 Afrique (FR)",
-        "title": "Mali: more than 40 civilians killed in armed attacks in the North-East",
-        "summary": "Mali: more than 40 civilians killed in armed attacks in the Northeast On Sunday, armed men on motorcycles targeted several camps belonging mainly to the Daoussahak community, near Menaka, in northeastern Mali.",
-        "summary_basis": "translated-excerpt",
-        "fatalities_min": 40,
-        "fatalities_max": 40,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "civilian"
-        ],
-        "civilian_targeting_flag": true,
-        "casualty_claims": [
-          {
-            "kind": "fatalities",
-            "count": 40,
-            "victim_text": "civilians",
-            "claimant": "France 24 Afrique (FR)",
-            "status": "reported",
-            "evidence": "Mali: more than 40 civilians killed in armed attacks in the North-East Mali: more than 40 civilians killed in armed attacks in the Nort"
-          }
-        ]
-      },
-      {
-        "url": "https://information.tv5monde.com/afrique/mali-plus-dune-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes-sources-securitaires-et-locales-2842368",
-        "source": "TV5MONDE Afrique",
-        "title": "Image Published on October 19, 2026 Africa Mali: More than forty civilians killed Sunday by armed men (security and local sources) More than forty civilians were killed Sunday during attacks perpetrated by armed men in the Menaka region, in northeastern Mali…",
-        "summary": "A burning tanker truck is abandoned in the middle of the road leading to Sikasso, Mali's second largest city, on May 26, 2026 More than 40 civilians were killed Sunday in attacks by armed men in the Menaka region of northeastern Mali, causing population displacement, several security, local and community sources told AFP on Monday.",
-        "summary_basis": "translated-excerpt",
-        "fatalities_min": 40,
-        "fatalities_max": 40,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "civilian"
-        ],
-        "civilian_targeting_flag": true,
-        "casualty_claims": [
-          {
-            "kind": "fatalities",
-            "count": 40,
-            "victim_text": "civilians",
-            "claimant": "TV5MONDE Afrique",
-            "status": "reported",
-            "evidence": "Image Published on October 19, 2026 Africa Mali: More than forty civilians killed Sunday by armed men (security and local sources) More than forty civilians were killed Sunday durin"
-          }
-        ]
-      },
-      {
-        "url": "https://www.courrierinternational.com/depeche/mali-plus-d-une-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes-selon-des-sources-securitaires-et-locales.afp.com.20261019.doc.d3rz863.xml",
-        "source": "Courrier International",
-        "title": "Mali: more than forty civilians killed Sunday by armed men, according to security and local sources",
-        "summary": "More than 40 civilians were killed on Sunday in attacks by armed men in the Menaka region of northeastern Mali, causing population displacement, several security, local and associative sources told AFP on Monday. These bloody attacks, carried out by armed men arrived on motorcycles, targeted, according to these sources, several camps belonging mainly to the Daoussahak community, from which the armed movement \"Movement for the Salvation of Azawad\" (MSA), close to the junta in power in Bamako, came.",
-        "summary_basis": "translated-excerpt",
-        "fatalities_min": 40,
-        "fatalities_max": 40,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "civilian"
-        ],
-        "civilian_targeting_flag": true,
-        "casualty_claims": [
-          {
-            "kind": "fatalities",
-            "count": 40,
-            "victim_text": "civilians",
-            "claimant": "Courrier International",
-            "status": "reported",
-            "evidence": "Mali: more than forty civilians killed Sunday by armed men, according to security and local sources More than 40 civilians were killed on"
-          }
-        ]
-      },
-      {
-        "url": "https://www.courrierinternational.com/depeche/mali-plus-d-une-quarantaine-de-civils-tues-dimanche-par-des-hommes-armes-sources-securitaires-et-locales.afp.com.20261019.doc.d3rz863.xml",
-        "source": "Courrier International",
-        "title": "Mali: more than forty civilians killed Sunday by armed men (security and local sources)",
-        "summary": "More than 40 civilians were killed on Sunday in attacks by armed men in the Menaka region of northeastern Mali, causing population displacement, several security, local and associative sources told AFP on Monday. These bloody attacks, carried out by armed men arrived on motorcycles, targeted, according to these sources, several camps belonging mainly to the Daoussahak community, from which the armed movement \"Movement for the Salvation of Azawad\" (MSA), close to the junta in power in Bamako, came.",
-        "summary_basis": "translated-excerpt",
-        "fatalities_min": 40,
-        "fatalities_max": 40,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "civilian"
-        ],
-        "civilian_targeting_flag": true,
-        "casualty_claims": [
-          {
-            "kind": "fatalities",
-            "count": 40,
-            "victim_text": "civilians",
-            "claimant": "Courrier International",
-            "status": "reported",
-            "evidence": "Mali: more than forty civilians killed Sunday by armed men (security and local sources) More than 40 civilians were killed on Sunday in at"
-          }
-        ]
-      }
-    ],
-    "created_at": "2026-10-29T03:06:50.519128Z",
-    "updated_at": "2026-10-20T05:01:03.695030Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "civilian"
-    ],
-    "civilian_targeting_flag": true,
-    "casualty_claims": [
-      {
-        "kind": "fatalities",
-        "count": 40,
-        "victim_text": "civilians",
-        "claimant": "Le Monde Afrique",
-        "status": "reported",
-        "evidence": "In Mali, more than 40 civilians killed by armed men in the Ménaka region, according to local sources. These bloody attacks targeted camps",
-        "source": "Le Monde Afrique"
-      },
-      {
-        "kind": "fatalities",
-        "count": 40,
-        "victim_text": "civilians",
-        "claimant": "France 24 Afrique (FR)",
-        "status": "reported",
-        "evidence": "Mali: more than 40 civilians killed in armed attacks in the North-East Mali: more than 40 civilians killed in armed attacks in the Nort",
-        "source": "France 24 Afrique (FR)"
-      },
-      {
-        "kind": "fatalities",
-        "count": 40,
-        "victim_text": "civilians",
-        "claimant": "TV5MONDE Afrique",
-        "status": "reported",
-        "evidence": "Image Published on October 19, 2026 Africa Mali: More than forty civilians killed Sunday by armed men (security and local sources) More than forty civilians were killed Sunday durin",
-        "source": "TV5MONDE Afrique"
-      },
-      {
-        "kind": "fatalities",
-        "count": 40,
-        "victim_text": "civilians",
-        "claimant": "Courrier International",
-        "status": "reported",
-        "evidence": "Mali: more than forty civilians killed Sunday by armed men, according to security and local sources More than 40 civilians were killed on",
-        "source": "Courrier International"
-      }
-    ],
-    "fatalities_min": 40,
-    "fatalities_max": 40,
-    "fatalities_best": 40,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-10-29T03:06:50.519128Z",
-        "type": "event_created",
-        "source": "Le Monde Afrique"
-      },
-      {
-        "at": "2026-10-20T13:39:59.954851Z",
-        "type": "corroboration_or_geography_update",
-        "source": "France 24 Afrique (FR)"
-      },
-      {
-        "at": "2026-10-20T05:00:56.162771Z",
-        "type": "corroboration_or_geography_update",
-        "source": "TV5MONDE Afrique"
-      },
-      {
-        "at": "2026-10-23T05:03:25.741638Z",
-        "type": "corroboration_or_geography_update",
-        "source": "Courrier International"
       }
     ],
     "corroboration": "multi-source",
     "confidence": "moderate-high",
     "independent_source_domains": [
-      "lemonde.fr",
-      "france24.com",
-      "information.tv5monde.com",
-      "courrierinternational.com"
+      "malijet.com",
+      "bamada.net",
+      "lefigaro.fr"
     ],
-    "independent_source_count": 4,
+    "independent_source_count": 3,
     "significance": "MAJOR",
     "significance_reasons": [
-      "strategic/severe event pattern",
       "multi-source corroboration",
       "multi-location activity"
     ]
@@ -25197,123 +25553,6 @@
     ]
   },
   {
-    "id": "4df04b13698b7949a1376ecc6f29e9307f15f9b2",
-    "event_date": "2026-10-13",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "relative-weekday",
-    "published_at": "2026-10-19T22:01:31Z",
-    "published_date_source": "jsonld:datePublished",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-10-20T20:06:21.903092Z",
-    "actor": "Other",
-    "perpetrator": null,
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [],
-    "parent_report_id": null,
-    "event_type": "civilian targeting",
-    "country": "Mali",
-    "city": "Ménaka",
-    "lat": 15.9182,
-    "lng": 2.4022,
-    "locations": [
-      {
-        "name": "Ménaka",
-        "country": "Mali",
-        "lat": 15.9182,
-        "lng": 2.4022,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Image Posted on October 19, 2026 Africa Killing in Mali: At least 48 civilians killed Sunday by jihadists At least 48 civilians were killed Sunday in attacks by jihadists in the Ménaka region of northeastern Mali, provoking…",
-    "summary": "Aerial view of the city of Menaka, November 22, 2020 in Mali At least 48 civilians were killed on Sunday during attacks perpetrated by jihadists in the Menaka region, in northeastern Mali, causing population displacement, according to a new report communicated Tuesday to AFP by concordant sources Since 2012, Mali has been plagued by a deep security crisis fuelled by violence from groups affiliated with Al-Qaeda and the Islamic State (IS) organization, as well as community-based criminal groups and Tuareg independence movements.",
-    "sources": [
-      "TV5MONDE Afrique"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "source_count": 1,
-    "report_urls": [
-      "https://information.tv5monde.com/afrique/tuerie-au-mali-au-moins-48-civils-tues-dimanche-par-des-jihadistes-2842368"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://information.tv5monde.com/afrique/tuerie-au-mali-au-moins-48-civils-tues-dimanche-par-des-jihadistes-2842368",
-        "source": "TV5MONDE Afrique",
-        "title": "Image Posted on October 19, 2026 Africa Killing in Mali: At least 48 civilians killed Sunday by jihadists At least 48 civilians were killed Sunday in attacks by jihadists in the Ménaka region of northeastern Mali, provoking…",
-        "summary": "Aerial view of the city of Menaka, November 22, 2020 in Mali At least 48 civilians were killed on Sunday during attacks perpetrated by jihadists in the Menaka region, in northeastern Mali, causing population displacement, according to a new report communicated Tuesday to AFP by concordant sources Since 2012, Mali has been plagued by a deep security crisis fuelled by violence from groups affiliated with Al-Qaeda and the Islamic State (IS) organization, as well as community-based criminal groups and Tuareg independence movements.",
-        "summary_basis": "translated-excerpt",
-        "fatalities_min": 48,
-        "fatalities_max": 48,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "civilian",
-          "armed_group"
-        ],
-        "civilian_targeting_flag": true,
-        "casualty_claims": [
-          {
-            "kind": "fatalities",
-            "count": 48,
-            "victim_text": "civilians",
-            "claimant": "TV5MONDE Afrique",
-            "status": "reported",
-            "evidence": "Image Posted on October 19, 2026 Africa Killing in Mali: At least 48 civilians killed Sunday by jihadists At least 48 civilians were killed Sunday in attacks by jihadists in the Ménaka"
-          }
-        ]
-      }
-    ],
-    "created_at": "2026-10-20T20:06:21.903092Z",
-    "updated_at": "2026-10-20T20:06:21.903092Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "civilian",
-      "armed_group"
-    ],
-    "civilian_targeting_flag": true,
-    "casualty_claims": [
-      {
-        "kind": "fatalities",
-        "count": 48,
-        "victim_text": "civilians",
-        "claimant": "TV5MONDE Afrique",
-        "status": "reported",
-        "evidence": "Image Posted on October 19, 2026 Africa Killing in Mali: At least 48 civilians killed Sunday by jihadists At least 48 civilians were killed Sunday in attacks by jihadists in the Ménaka",
-        "source": "TV5MONDE Afrique"
-      }
-    ],
-    "fatalities_min": 48,
-    "fatalities_max": 48,
-    "fatalities_best": 48,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-10-20T20:06:21.903092Z",
-        "type": "event_created",
-        "source": "TV5MONDE Afrique"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "information.tv5monde.com"
-    ],
-    "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "strategic/severe event pattern"
-    ]
-  },
-  {
     "id": "865489849c4adb98184b18a0ffafeed9720335cf",
     "event_date": "2026-10-12",
     "event_date_confidence": "explicit-text",
@@ -26802,6 +27041,101 @@
     ]
   },
   {
+    "id": "45e59d2b47e97ef3619b02542f8a5c7c425e2047",
+    "event_date": "2026-10-09",
+    "event_date_confidence": "publication-proxy",
+    "event_date_source": "jsonld:datePublished",
+    "published_at": "2026-10-09T15:42:13Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-10-09T16:39:44.227937Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State",
+      "Africa Corps/Wagner"
+    ],
+    "parent_report_id": null,
+    "event_type": "offensive/campaign",
+    "country": "Mali",
+    "city": "Kidal",
+    "lat": 18.4411,
+    "lng": 1.4078,
+    "locations": [
+      {
+        "name": "Kidal",
+        "country": "Mali",
+        "lat": 18.4411,
+        "lng": 1.4078,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "In Mali, the recapture of the city of Kidal offers a symbolic victory to the junta and its Russian ally",
+    "summary": "In Mali, the recapture of the city of Kidal offers a symbolic victory to the junta and its DECRYPTING Russian ally - The Malian Armed Forces (FAMa), supported by Russian mercenaries and Tuareg loyalists, have taken over this rebel-held city since a general offensive in April. Skip adWinners didn't repeat the mistake . On November 14, 2023, during the first conquest of Kidal by the Malian army with the support of Wagner, the Russian mercenaries, enlisted by the ruling junta, had raised their black flag with a death's head.",
+    "sources": [
+      "Le Figaro (Section Afrique)"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://www.lefigaro.fr/international/au-mali-la-reprise-de-la-ville-de-kidal-offre-une-victoire-symbolique-a-la-junte-et-a-son-allie-russe-20261009"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.lefigaro.fr/international/au-mali-la-reprise-de-la-ville-de-kidal-offre-une-victoire-symbolique-a-la-junte-et-a-son-allie-russe-20261009",
+        "source": "Le Figaro (Section Afrique)",
+        "title": "In Mali, the recapture of the city of Kidal offers a symbolic victory to the junta and its Russian ally",
+        "summary": "In Mali, the recapture of the city of Kidal offers a symbolic victory to the junta and its DECRYPTING Russian ally - The Malian Armed Forces (FAMa), supported by Russian mercenaries and Tuareg loyalists, have taken over this rebel-held city since a general offensive in April. Skip adWinners didn't repeat the mistake . On November 14, 2023, during the first conquest of Kidal by the Malian army with the support of Wagner, the Russian mercenaries, enlisted by the ruling junta, had raised their black flag with a death's head.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-10-09T16:39:44.227937Z",
+    "updated_at": "2026-10-09T16:39:44.227937Z",
+    "extraction_confidence": "low",
+    "victim_categories": [],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-10-09T16:39:44.227937Z",
+        "type": "event_created",
+        "source": "Le Figaro (Section Afrique)"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "lefigaro.fr"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern"
+    ]
+  },
+  {
     "id": "c40453341e0c08025e2ea593d080a3be9ead2cab",
     "event_date": "2026-10-09",
     "event_date_confidence": "explicit-text",
@@ -27316,6 +27650,110 @@
     ]
   },
   {
+    "id": "341125c02f9cfc6e35352c1b0a634175b8c20e6f",
+    "event_date": "2026-10-07",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2026-10-09T09:00:30Z",
+    "published_date_source": "opengraph",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-10-09T12:43:25.479509Z",
+    "actor": "State",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Kidal",
+    "lat": 18.4411,
+    "lng": 1.4078,
+    "locations": [
+      {
+        "name": "Kidal",
+        "country": "Mali",
+        "lat": 18.4411,
+        "lng": 1.4078,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Tessalit",
+        "country": "Mali",
+        "lat": 20.2,
+        "lng": 1.0,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Talhandak, Kidal and Tessalit: Terrorist Positions Targeted and Accurately Addressed",
+    "summary": "The announcement was made on October 7, 2026 by the General Staff of the Armed Forces which indicates that in the continuity of the offensive launched in the East Theater, the air-land operations conducted today made it possible to precisely target several positions of the armed terrorist groups . On the ground, according to the security source, the responsiveness of the units made it possible to obtain convincing results, in particular in Talhandak, where terrorist elements who had sheltered under a canopy were neutralized and their vehicle completely destroyed .",
+    "sources": [
+      "L'Essor"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://www.lessor.ml/posts/talhandak-kidal-et-tessalit-des-positions-terroristes-ciblees-et-traitees-avec-precision-6ac8ad2ed1cae"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.lessor.ml/posts/talhandak-kidal-et-tessalit-des-positions-terroristes-ciblees-et-traitees-avec-precision-6ac8ad2ed1cae",
+        "source": "L'Essor",
+        "title": "Talhandak, Kidal and Tessalit: Terrorist Positions Targeted and Accurately Addressed",
+        "summary": "The announcement was made on October 7, 2026 by the General Staff of the Armed Forces which indicates that in the continuity of the offensive launched in the East Theater, the air-land operations conducted today made it possible to precisely target several positions of the armed terrorist groups . On the ground, according to the security source, the responsiveness of the units made it possible to obtain convincing results, in particular in Talhandak, where terrorist elements who had sheltered under a canopy were neutralized and their vehicle completely destroyed .",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-10-09T12:43:25.479509Z",
+    "updated_at": "2026-10-09T12:43:25.479509Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-10-09T12:43:25.479509Z",
+        "type": "event_created",
+        "source": "L'Essor"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "lessor.ml"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern",
+      "multi-location activity"
+    ]
+  },
+  {
     "id": "b31da638fa656799b3bfba8326a560831da65325",
     "event_date": "2026-10-07",
     "event_date_confidence": "publication-proxy",
@@ -27694,19 +28132,17 @@
       }
     ],
     "title": "In Mali, why the takeover of Kidal is a bitter-tasting victory for the junta",
-    "summary": "In Mali, the recapture of the city of Kidal offers a symbolic victory to the junta and its DECRYPTING Russian ally - The Malian Armed Forces (FAMa), supported by Russian mercenaries and Tuareg loyalists, have taken over this rebel-held city since a general offensive in April. Skip adWinners didn't repeat the mistake . On November 14, 2023, during the first conquest of Kidal by the Malian army with the support of Wagner, the Russian mercenaries, enlisted by the ruling junta, had raised their black flag with a death's head.",
+    "summary": "It had been several days since a scent of reconquest floated in the air. On the morning of Tuesday, October 6, the Malian Armed Forces (FAMa), supported by Russian elements of Africa Corps, retook the city of Kidal In a statement dated the same day, the Malian military authorities announced that they had engaged in \"large-scale air-land operations in the Kidal region\" with a view to \"neutralizing armed terrorist groups\" and \"destroying their sanctuaries\".",
     "sources": [
       "Le Point Afrique",
-      "Le Figaro (Section Afrique)",
       "Seneweb"
     ],
     "languages": [
       "fr"
     ],
-    "source_count": 3,
+    "source_count": 2,
     "report_urls": [
       "https://www.lepoint.fr/afrique/au-mali-pourquoi-la-reprise-de-kidal-est-une-victoire-au-gout-amer-pour-la-junte-7WFJNHQE5ZEYLLHH55R3WVGTGY/",
-      "https://www.lefigaro.fr/international/au-mali-la-reprise-de-la-ville-de-kidal-offre-une-victoire-symbolique-a-la-junte-et-a-son-allie-russe-20261009",
       "https://www.seneweb.com/fr/news/Afrique/mali-le-drapeau-national-flotte-desormais-dans-le-ciel-de-kidal_n_999000274.html"
     ],
     "report_summaries": [
@@ -27725,22 +28161,6 @@
         "victim_categories": [
           "armed_group"
         ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      },
-      {
-        "url": "https://www.lefigaro.fr/international/au-mali-la-reprise-de-la-ville-de-kidal-offre-une-victoire-symbolique-a-la-junte-et-a-son-allie-russe-20261009",
-        "source": "Le Figaro (Section Afrique)",
-        "title": "In Mali, the recapture of the city of Kidal offers a symbolic victory to the junta and its Russian ally",
-        "summary": "In Mali, the recapture of the city of Kidal offers a symbolic victory to the junta and its DECRYPTING Russian ally - The Malian Armed Forces (FAMa), supported by Russian mercenaries and Tuareg loyalists, have taken over this rebel-held city since a general offensive in April. Skip adWinners didn't repeat the mistake . On November 14, 2023, during the first conquest of Kidal by the Malian army with the support of Wagner, the Russian mercenaries, enlisted by the ruling junta, had raised their black flag with a death's head.",
-        "summary_basis": "translated-excerpt",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [],
         "civilian_targeting_flag": false,
         "casualty_claims": []
       },
@@ -27784,28 +28204,21 @@
         "source": "Le Point Afrique"
       },
       {
-        "at": "2026-10-09T16:39:44.227937Z",
-        "type": "corroboration_or_geography_update",
-        "source": "Le Figaro (Section Afrique)"
-      },
-      {
         "at": "2026-10-10T12:41:32.839175Z",
         "type": "corroboration_or_geography_update",
         "source": "Seneweb"
       }
     ],
-    "corroboration": "multi-source",
-    "confidence": "moderate-high",
+    "corroboration": "limited corroboration",
+    "confidence": "moderate",
     "independent_source_domains": [
       "lepoint.fr",
-      "lefigaro.fr",
       "seneweb.com"
     ],
-    "independent_source_count": 3,
+    "independent_source_count": 2,
     "significance": "MAJOR",
     "significance_reasons": [
       "strategic/severe event pattern",
-      "multi-source corroboration",
       "multi-location activity"
     ]
   },
@@ -29188,8 +29601,8 @@
   {
     "id": "415c6b5c578d62d21b2a5e67ff1972b2e1295cec",
     "event_date": "2026-10-06",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "relative-weekday",
+    "event_date_confidence": "publication-proxy",
+    "event_date_source": "jsonld:datePublished",
     "published_at": "2026-10-06T16:10:49Z",
     "published_date_source": "jsonld:datePublished",
     "published_time_precision": "datetime",
@@ -30776,111 +31189,6 @@
     ]
   },
   {
-    "id": "40539b23373553e468d640c9b63675e6b85004d8",
-    "event_date": "2026-10-01",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
-    "published_at": "2026-11-01T19:31:11Z",
-    "published_date_source": "jsonld:datePublished",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-11-01T20:37:30.962680Z",
-    "actor": "State",
-    "perpetrator": null,
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [],
-    "parent_report_id": null,
-    "event_type": "IED/explosion",
-    "country": "Burkina Faso",
-    "city": "Ouahigouya",
-    "lat": 13.5769,
-    "lng": -2.41786,
-    "locations": [
-      {
-        "name": "Ouahigouya",
-        "country": "Burkina Faso",
-        "lat": 13.5769,
-        "lng": -2.41786,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Titao",
-        "country": "Burkina Faso",
-        "lat": 13.7667,
-        "lng": -2.0667,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "66th anniversary of the army: \"The military reserve, a strategic instrument for sovereign and inclusive defence\" (Major General Célestin Simporé)",
-    "summary": "The Burkinabe Nation celebrated the 66th anniversary of the creation of its National Armed Forces (FAN). Presided over at the Place de la Révolution by the President of the People's Legislative Assembly (Alp), representing the Head of State, Comrade Captain Ibrahim Traoré, the official ceremony was marked by a take-up of arms, honorary distinctions and a solemn call for citizen mobilization A total of 56 personnel from the armed forces, security forces and civilian auxiliaries were decorated.",
-    "sources": [
-      "Burkina24"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "source_count": 1,
-    "report_urls": [
-      "https://burkina24.com/2026/11/01/66e-anniversaire-de-larmee-la-reserve-militaire-un-instrument-strategique-pour-une-defense-souveraine-et-inclusive-general-de-division-celestin-simpore/"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://burkina24.com/2026/11/01/66e-anniversaire-de-larmee-la-reserve-militaire-un-instrument-strategique-pour-une-defense-souveraine-et-inclusive-general-de-division-celestin-simpore/",
-        "source": "Burkina24",
-        "title": "66th anniversary of the army: \"The military reserve, a strategic instrument for sovereign and inclusive defence\" (Major General Célestin Simporé)",
-        "summary": "The Burkinabe Nation celebrated the 66th anniversary of the creation of its National Armed Forces (FAN). Presided over at the Place de la Révolution by the President of the People's Legislative Assembly (Alp), representing the Head of State, Comrade Captain Ibrahim Traoré, the official ceremony was marked by a take-up of arms, honorary distinctions and a solemn call for citizen mobilization A total of 56 personnel from the armed forces, security forces and civilian auxiliaries were decorated.",
-        "summary_basis": "translated-excerpt",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "civilian",
-          "security_force"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-11-01T20:37:30.962680Z",
-    "updated_at": "2026-11-01T20:37:30.962680Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "civilian",
-      "security_force"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-11-01T20:37:30.962680Z",
-        "type": "event_created",
-        "source": "Burkina24"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "burkina24.com"
-    ],
-    "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "multi-location activity"
-    ]
-  },
-  {
     "id": "9293daa62588814d91171870125f7da4f8d10df1",
     "event_date": "2026-09-30",
     "event_date_confidence": "explicit-text",
@@ -30982,7 +31290,7 @@
     "id": "15c9cf00d9b38c3ea13f5ff8fe6c11fd8843a803",
     "event_date": "2026-09-30",
     "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
+    "event_date_source": "explicit-date-year-corrected",
     "published_at": "2026-10-01T02:58:20Z",
     "published_date_source": "jsonld:datePublished",
     "published_time_precision": "datetime",
