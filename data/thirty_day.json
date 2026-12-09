@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-08T17:49:50.661358Z",
+  "generated_at": "2026-12-09T01:59:11.586388Z",
   "window_days": 30,
-  "cutoff": "2026-11-08",
-  "reports": 640,
-  "incident_reports": 152,
-  "candidate_events": 112,
+  "cutoff": "2026-11-09",
+  "reports": 641,
+  "incident_reports": 151,
+  "candidate_events": 111,
   "corroborated_events": 25,
-  "mapped_events": 89,
-  "mapped_locations": 154,
+  "mapped_events": 88,
+  "mapped_locations": 152,
   "distinct_sources": 83,
   "by_actor": {
-    "State": 70,
+    "State": 69,
     "Other": 21,
     "JNIM": 16,
     "Africa Corps/Wagner": 3,
     "IS Sahel": 2
   },
   "by_country": {
-    "Mali": 92,
+    "Mali": 91,
     "Niger": 17,
     "Burkina Faso": 3
   },
   "by_event_type": {
-    "security operation": 53,
+    "security operation": 52,
     "attack": 22,
     "offensive/campaign": 8,
     "territorial seizure/blockade": 7,
@@ -36,11 +36,11 @@
   },
   "by_language": {
     "fr": 550,
-    "en": 63,
+    "en": 64,
     "ar": 27
   },
   "by_confidence": {
-    "moderate": 56,
+    "moderate": 55,
     "low": 49,
     "moderate-high": 6,
     "high": 1
@@ -49,16 +49,16 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 93
-    },
-    {
-      "source_code": "SRC-0005",
-      "source": "Maliweb",
-      "count": 51
+      "count": 92
     },
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
+      "count": 54
+    },
+    {
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
       "count": 51
     },
     {
@@ -84,16 +84,16 @@
     {
       "source_code": "SRC-0011",
       "source": "LeFaso.net",
-      "count": 20
-    },
-    {
-      "source_code": "SRC-0079",
-      "source": "L'Essor",
       "count": 19
     },
     {
       "source_code": "SRC-0038",
       "source": "APAnews (FR)",
+      "count": 18
+    },
+    {
+      "source_code": "SRC-0079",
+      "source": "L'Essor",
       "count": 18
     },
     {
@@ -158,11 +158,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-09",
-      "reports": 17,
-      "events": 1
-    },
     {
       "date": "2026-11-10",
       "reports": 16,
@@ -305,7 +300,12 @@
     },
     {
       "date": "2026-12-08",
-      "reports": 17,
+      "reports": 22,
+      "events": 0
+    },
+    {
+      "date": "2026-12-09",
+      "reports": 0,
       "events": 0
     }
   ],
@@ -3699,6 +3699,96 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2026-12-08T20:48:46Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-09T01:57:56.523183Z",
+      "discovered_at": "2026-12-09T01:57:56.523183Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0085",
+      "source": "Seneweb",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Nioro du Sahel",
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Kaolack : Pour un téléphone, trois vendeurs s’affrontent à coups de pierre et de tesson de bouteille",
+      "url": "https://www.seneweb.com/fr/news/Societe/kaolack-pour-un-telephone-trois-vendeurs-saffrontent-a-coups-de-pierre-et-de-tesson-de-bouteille_n_999005909.html"
+    },
+    {
+      "published_at": "2026-12-08T20:20:48Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-09T01:57:51.237807Z",
+      "discovered_at": "2026-12-09T01:57:51.237807Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Axe Sélingué-Ouéléssébougou : FAMa et dozos arrêtent cinq bandits présumés en tenue militaire",
+      "url": "https://malijet.com/les_faits_divers_au_mali/313185-axe-selingue-ouelessebougou-fama-et-dozos-arretent-cinq-ba.html"
+    },
+    {
+      "published_at": "2026-12-08T18:35:25Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-09T01:57:50.805179Z",
+      "discovered_at": "2026-12-09T01:57:50.805179Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Kidal",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Kidal : les FAMa lèvent les couleurs et restent vigilantes",
+      "url": "https://malijet.com/a_la_une_du_mali/313180-kidal-les-fama-levent-les-couleurs-et-restent-vigilantes.html"
+    },
+    {
+      "published_at": "2026-12-08T17:54:10Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-09T01:57:59.063634Z",
+      "discovered_at": "2026-12-09T01:57:59.063634Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Timbuktu",
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Engins explosifs sur la RN33 : la CNDH demande une enquête",
+      "url": "https://malijet.com/flash-info/313177-engins-explosifs-sur-la-rn33-la-cndh-demande-une-enquete.html"
+    },
+    {
+      "published_at": "2026-12-08T17:52:54Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-09T01:57:50.634793Z",
+      "discovered_at": "2026-12-09T01:57:50.634793Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0064",
+      "source": "Africa Defense Forum (ADF Magazine)",
+      "language": "en",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Côte d’Ivoire Receives Firing Range",
+      "url": "https://adf-magazine.com/2026/12/cote-divoire-receives-firing-range/"
+    },
+    {
       "published_at": "2026-12-08T16:59:22Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4327,96 +4417,6 @@
       "candidate_event": false,
       "title": "General mobilisation: The APD is organising a rally in support of the CNSP and the FDS",
       "url": "https://www.lesahel.org/mobilisation-generale-lapd-organise-un-meeting-de-soutien-au-cnsp-et-aux-fds/"
-    },
-    {
-      "published_at": "2026-12-07T09:28:00Z",
-      "published_date_source": "html:time",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-07T08:28:04.433913Z",
-      "discovered_at": "2026-12-07T08:28:04.433913Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0017",
-      "source": "Le Sahel",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "State Minister's Cup: The Niger Federation of Lifesaving and First Aid resumes its activities through a sports competition",
-      "url": "https://www.lesahel.org/coupe-du-ministre-detat-la-federation-nigerienne-de-sauvetage-et-de-secourisme-relance-ses-activites-a-travers-une-competition-sportive/"
-    },
-    {
-      "published_at": "2026-12-07T09:24:48Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-07T16:19:41.515802Z",
-      "discovered_at": "2026-12-07T16:19:41.515802Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0075",
-      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Morocco: Ten people killed and several injured in a road accident in Sidi Ifni",
-      "url": "https://amap.ml/2026/12/07/maroc-dix-morts-et-plusieurs-blesses-dans-un-accident-de-la-circulation-a-sidi-ifni/"
-    },
-    {
-      "published_at": "2026-12-07T09:15:57Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-07T16:19:40.791139Z",
-      "discovered_at": "2026-12-07T16:19:40.791139Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0079",
-      "source": "L'Essor",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Kidal",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali Kura Taasira 4: The transformation of the FAMa, a huge undertaking in the process of rebuilding NEWS",
-      "url": "https://www.lessor.ml/posts/mali-kura-taasira-4-la-transformation-des-fama-immense-chantier-de-la-refondation-6b16794bd79b4"
-    },
-    {
-      "published_at": "2026-12-07T08:35:27Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-07T16:19:39.663755Z",
-      "discovered_at": "2026-12-07T16:19:39.663755Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "Niafunké: A militant hideout attacked, with at least four dead according to the army",
-      "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313149-niafunke-un-refuge-de-combattants-frappe-au-moins-quatre.html"
-    },
-    {
-      "published_at": "2026-12-07T08:00:33Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-07T08:28:02.004199Z",
-      "discovered_at": "2026-12-07T08:28:02.004199Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Securing the territory: The FAMa carry out new strikes in the Niafunké and Sofara sectors",
-      "url": "https://bamada.net/securisation-du-territoire-les-fama-menent-de-nouvelles-frappes-dans-les-secteurs-de-niafunke-et-sofara"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
