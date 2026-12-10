@@ -1,5 +1,208 @@
 [
   {
+    "id": "f190324716cd19ed3c6f1d5da4e18b41520d6406",
+    "event_date": "2026-12-08",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2026-12-09T19:14:37Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-10T08:57:28.699626Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Anéfis",
+    "lat": 18.0667,
+    "lng": 0.6167,
+    "locations": [
+      {
+        "name": "Anéfis",
+        "country": "Mali",
+        "lat": 18.0667,
+        "lng": 0.6167,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Kidal",
+        "country": "Mali",
+        "lat": 18.4411,
+        "lng": 1.4078,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Operation Dougoukoloko: FAMa announce that 10 terrorists have been neutralised",
+    "summary": "Operation Dougoukoloko: The FAMa announce that 10 terrorists have been neutralised The Malian Armed Forces (FAMa) have published the results of several operations carried out on 7 and 8 December 2026 in the north of the country, as part of Operation Dougoukoloko. On 7 December, an airstrike targeted a terrorist gathering 7 km east of Inafarak. According to the army, 8 terrorists were killed.",
+    "sources": [
+      "Malijet"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://malijet.com/actualte_dans_les_regions_du_mali/313200-operation-dougoukoloko-les-fama-annoncent-10-terroristes-n.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313200-operation-dougoukoloko-les-fama-annoncent-10-terroristes-n.html",
+        "source": "Malijet",
+        "title": "Operation Dougoukoloko: FAMa announce that 10 terrorists have been neutralised",
+        "summary": "Operation Dougoukoloko: The FAMa announce that 10 terrorists have been neutralised The Malian Armed Forces (FAMa) have published the results of several operations carried out on 7 and 8 December 2026 in the north of the country, as part of Operation Dougoukoloko. On 7 December, an airstrike targeted a terrorist gathering 7 km east of Inafarak. According to the army, 8 terrorists were killed.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-10T08:57:28.699626Z",
+    "updated_at": "2026-12-10T08:57:28.699626Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-10T08:57:28.699626Z",
+        "type": "event_created",
+        "source": "Malijet"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "malijet.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "multi-location activity"
+    ]
+  },
+  {
+    "id": "fa8d11bfe918043de8d9a4637c95c83389c7a7fa",
+    "event_date": "2026-12-08",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2026-12-10T00:36:45Z",
+    "published_date_source": "feed",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-10T08:57:28.312698Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Bamako",
+    "lat": 12.6392,
+    "lng": -8.0029,
+    "locations": [
+      {
+        "name": "Bamako",
+        "country": "Mali",
+        "lat": 12.6392,
+        "lng": -8.0029,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "OPERATION DOUGOUKOLOKO: THE FAMa STRIKE SEVERAL TERRORIST POSITIONS AND ACHIEVE FURTHER SUCCESSES ON THE GROUND",
+    "summary": "The Malian Armed Forces are resolutely continuing their missions to monitor, control and secure the national territory. As part of Operation Dougoukoloko, several targeted operations were carried out on 7 and 8 December 2026 in various areas of northern Mali. .",
+    "sources": [
+      "Bamada"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://bamada.net/operation-dougoukoloko-les-fama-frappent-plusieurs-positions-terroristes-et-enregistrent-de-nouveaux-succes-sur-le-terrain"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://bamada.net/operation-dougoukoloko-les-fama-frappent-plusieurs-positions-terroristes-et-enregistrent-de-nouveaux-succes-sur-le-terrain",
+        "source": "Bamada",
+        "title": "OPERATION DOUGOUKOLOKO: THE FAMa STRIKE SEVERAL TERRORIST POSITIONS AND ACHIEVE FURTHER SUCCESSES ON THE GROUND",
+        "summary": "The Malian Armed Forces are resolutely continuing their missions to monitor, control and secure the national territory. As part of Operation Dougoukoloko, several targeted operations were carried out on 7 and 8 December 2026 in various areas of northern Mali. .",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-10T08:57:28.312698Z",
+    "updated_at": "2026-12-10T08:57:28.312698Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-10T08:57:28.312698Z",
+        "type": "event_created",
+        "source": "Bamada"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "bamada.net"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern"
+    ]
+  },
+  {
     "id": "3ef7610d412d3dbc11d66821d90f687782594a98",
     "event_date": "2026-12-06",
     "event_date_confidence": "explicit-text",

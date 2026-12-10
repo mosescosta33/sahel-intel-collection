@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-09T18:07:07.020222Z",
+  "generated_at": "2026-12-10T09:00:30.971122Z",
   "window_days": 30,
-  "cutoff": "2026-11-09",
-  "reports": 636,
+  "cutoff": "2026-11-10",
+  "reports": 640,
   "incident_reports": 150,
-  "candidate_events": 113,
+  "candidate_events": 114,
   "corroborated_events": 25,
-  "mapped_events": 89,
-  "mapped_locations": 153,
-  "distinct_sources": 83,
+  "mapped_events": 90,
+  "mapped_locations": 155,
+  "distinct_sources": 81,
   "by_actor": {
-    "State": 70,
+    "State": 71,
     "Other": 22,
     "JNIM": 16,
     "Africa Corps/Wagner": 3,
     "IS Sahel": 2
   },
   "by_country": {
-    "Mali": 93,
+    "Mali": 94,
     "Niger": 17,
     "Burkina Faso": 3
   },
   "by_event_type": {
-    "security operation": 53,
+    "security operation": 54,
     "attack": 22,
     "offensive/campaign": 8,
     "territorial seizure/blockade": 7,
@@ -35,12 +35,12 @@
     "ambush": 1
   },
   "by_language": {
-    "fr": 547,
-    "en": 62,
+    "fr": 549,
+    "en": 64,
     "ar": 27
   },
   "by_confidence": {
-    "moderate": 55,
+    "moderate": 56,
     "low": 51,
     "moderate-high": 6,
     "high": 1
@@ -49,22 +49,22 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 93
+      "count": 94
     },
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 53
+      "count": 51
     },
     {
       "source_code": "SRC-0005",
       "source": "Maliweb",
-      "count": 50
+      "count": 49
     },
     {
       "source_code": "SRC-0075",
       "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "count": 36
+      "count": 37
     },
     {
       "source_code": "SRC-0092",
@@ -74,7 +74,7 @@
     {
       "source_code": "SRC-0014",
       "source": "Agence Nigérienne de Presse",
-      "count": 24
+      "count": 25
     },
     {
       "source_code": "SRC-0001",
@@ -102,15 +102,15 @@
       "count": 16
     },
     {
-      "source_code": "SRC-0010",
-      "source": "Burkina24",
-      "count": 14
+      "source_code": "SRC-0015",
+      "source": "ActuNiger",
+      "count": 15
     }
   ],
   "top_locations": [
     {
       "location": "Kidal",
-      "count": 22
+      "count": 23
     },
     {
       "location": "Mali",
@@ -122,11 +122,11 @@
     },
     {
       "location": "Bamako",
-      "count": 16
+      "count": 17
     },
     {
       "location": "Timbuktu",
-      "count": 16
+      "count": 15
     },
     {
       "location": "Tillabéri",
@@ -158,11 +158,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-10",
-      "reports": 16,
-      "events": 2
-    },
     {
       "date": "2026-11-11",
       "reports": 29,
@@ -301,15 +296,223 @@
     {
       "date": "2026-12-08",
       "reports": 23,
-      "events": 0
+      "events": 2
     },
     {
       "date": "2026-12-09",
+      "reports": 12,
+      "events": 0
+    },
+    {
+      "date": "2026-12-10",
       "reports": 7,
       "events": 0
     }
   ],
   "latest_events": [
+    {
+      "id": "f190324716cd19ed3c6f1d5da4e18b41520d6406",
+      "event_date": "2026-12-08",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2026-12-09T19:14:37Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-10T08:57:28.699626Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": "Anéfis",
+      "lat": 18.0667,
+      "lng": 0.6167,
+      "locations": [
+        {
+          "name": "Anéfis",
+          "country": "Mali",
+          "lat": 18.0667,
+          "lng": 0.6167,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Kidal",
+          "country": "Mali",
+          "lat": 18.4411,
+          "lng": 1.4078,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Operation Dougoukoloko: FAMa announce that 10 terrorists have been neutralised",
+      "summary": "Operation Dougoukoloko: The FAMa announce that 10 terrorists have been neutralised The Malian Armed Forces (FAMa) have published the results of several operations carried out on 7 and 8 December 2026 in the north of the country, as part of Operation Dougoukoloko. On 7 December, an airstrike targeted a terrorist gathering 7 km east of Inafarak. According to the army, 8 terrorists were killed.",
+      "sources": [
+        "Malijet"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "source_count": 1,
+      "report_urls": [
+        "https://malijet.com/actualte_dans_les_regions_du_mali/313200-operation-dougoukoloko-les-fama-annoncent-10-terroristes-n.html"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313200-operation-dougoukoloko-les-fama-annoncent-10-terroristes-n.html",
+          "source": "Malijet",
+          "title": "Operation Dougoukoloko: FAMa announce that 10 terrorists have been neutralised",
+          "summary": "Operation Dougoukoloko: The FAMa announce that 10 terrorists have been neutralised The Malian Armed Forces (FAMa) have published the results of several operations carried out on 7 and 8 December 2026 in the north of the country, as part of Operation Dougoukoloko. On 7 December, an airstrike targeted a terrorist gathering 7 km east of Inafarak. According to the army, 8 terrorists were killed.",
+          "summary_basis": "translated-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-10T08:57:28.699626Z",
+      "updated_at": "2026-12-10T08:57:28.699626Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-10T08:57:28.699626Z",
+          "type": "event_created",
+          "source": "Malijet"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "malijet.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "multi-location activity"
+      ]
+    },
+    {
+      "id": "fa8d11bfe918043de8d9a4637c95c83389c7a7fa",
+      "event_date": "2026-12-08",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2026-12-10T00:36:45Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-10T08:57:28.312698Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": "Bamako",
+      "lat": 12.6392,
+      "lng": -8.0029,
+      "locations": [
+        {
+          "name": "Bamako",
+          "country": "Mali",
+          "lat": 12.6392,
+          "lng": -8.0029,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "OPERATION DOUGOUKOLOKO: THE FAMa STRIKE SEVERAL TERRORIST POSITIONS AND ACHIEVE FURTHER SUCCESSES ON THE GROUND",
+      "summary": "The Malian Armed Forces are resolutely continuing their missions to monitor, control and secure the national territory. As part of Operation Dougoukoloko, several targeted operations were carried out on 7 and 8 December 2026 in various areas of northern Mali. .",
+      "sources": [
+        "Bamada"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "source_count": 1,
+      "report_urls": [
+        "https://bamada.net/operation-dougoukoloko-les-fama-frappent-plusieurs-positions-terroristes-et-enregistrent-de-nouveaux-succes-sur-le-terrain"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://bamada.net/operation-dougoukoloko-les-fama-frappent-plusieurs-positions-terroristes-et-enregistrent-de-nouveaux-succes-sur-le-terrain",
+          "source": "Bamada",
+          "title": "OPERATION DOUGOUKOLOKO: THE FAMa STRIKE SEVERAL TERRORIST POSITIONS AND ACHIEVE FURTHER SUCCESSES ON THE GROUND",
+          "summary": "The Malian Armed Forces are resolutely continuing their missions to monitor, control and secure the national territory. As part of Operation Dougoukoloko, several targeted operations were carried out on 7 and 8 December 2026 in various areas of northern Mali. .",
+          "summary_basis": "translated-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-10T08:57:28.312698Z",
+      "updated_at": "2026-12-10T08:57:28.312698Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-10T08:57:28.312698Z",
+          "type": "event_created",
+          "source": "Bamada"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "bamada.net"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern"
+      ]
+    },
     {
       "id": "3ef7610d412d3dbc11d66821d90f687782594a98",
       "event_date": "2026-12-06",
@@ -3459,238 +3662,225 @@
       "significance_reasons": [
         "operational security event"
       ]
-    },
-    {
-      "id": "230a2d17eb87cb44fcd9624612457125897acb73",
-      "event_date": "2026-11-28",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": "2026-12-04T18:43:22Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-04T21:16:38.270692Z",
-      "actor": "JNIM",
-      "perpetrator": null,
-      "target": "JNIM",
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "JNIM"
-      ],
-      "parent_report_id": null,
-      "event_type": "IED/explosion",
-      "country": "Mali",
-      "city": "Timbuktu",
-      "lat": 16.7666,
-      "lng": -3.0026,
-      "locations": [
-        {
-          "name": "Timbuktu",
-          "country": "Mali",
-          "lat": 16.7666,
-          "lng": -3.0026,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Bamako",
-          "country": "Mali",
-          "lat": 12.6392,
-          "lng": -8.0029,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Mali: Civilians killed by an improvised explosive device planted by armed men near Tonka",
-      "summary": "Eight to nine civilians, including two infants and two women, were killed when an improvised explosive device planted by militants from the Al-Qaeda-linked Group for the Support of Islam and Muslims exploded near the town of Tonka in the Timbuktu region of northern Mali. Radio France Internationale reported on Friday that the victims were in a car coming from Bamako and heading to Timbuktu to attend a wedding, before an improvised explosive device detonated near Tonka.",
-      "sources": [
-        "Sahara Medias (صحراء ميديا)"
-      ],
-      "languages": [
-        "ar"
-      ],
-      "source_count": 1,
-      "report_urls": [
-        "https://saharamedias.net/269819/"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://saharamedias.net/269819/",
-          "source": "Sahara Medias (صحراء ميديا)",
-          "title": "Mali: Civilians killed by an improvised explosive device planted by armed men near Tonka",
-          "summary": "Eight to nine civilians, including two infants and two women, were killed when an improvised explosive device planted by militants from the Al-Qaeda-linked Group for the Support of Islam and Muslims exploded near the town of Tonka in the Timbuktu region of northern Mali. Radio France Internationale reported on Friday that the victims were in a car coming from Bamako and heading to Timbuktu to attend a wedding, before an improvised explosive device detonated near Tonka.",
-          "summary_basis": "translated-excerpt",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "civilian",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": true,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-04T21:16:38.270692Z",
-      "updated_at": "2026-12-04T21:16:38.270692Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "civilian",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": true,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-04T21:16:38.270692Z",
-          "type": "event_created",
-          "source": "Sahara Medias (صحراء ميديا)"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "saharamedias.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern",
-        "multi-location activity"
-      ]
-    },
-    {
-      "id": "90d0587d9422e08c6003cfbe209a26f4fdda0bce",
-      "event_date": "2026-11-28",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-12-04T12:43:24Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-04T13:58:42.854234Z",
-      "actor": "JNIM",
-      "perpetrator": null,
-      "target": "JNIM",
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "JNIM",
-        "State",
-        "Africa Corps/Wagner"
-      ],
-      "parent_report_id": null,
-      "event_type": "civilian targeting",
-      "country": "Mali",
-      "city": "Timbuktu",
-      "lat": 16.7666,
-      "lng": -3.0026,
-      "locations": [
-        {
-          "name": "Timbuktu",
-          "country": "Mali",
-          "lat": 16.7666,
-          "lng": -3.0026,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Mali: In Tonka under jihadist blockade, at least 19 civilians killed by JNIM and the army",
-      "summary": "Mali: In Tonka, under jihadist blockade, at least 19 civilians killed by JNIM and the army In Mali, the town of Tonka, in the Timbuktu region, has been under blockade by JNIM, linked to al-Qaeda, since 28 November. The jihadists have mined the outskirts of the town to prevent access. On Thursday, a civilian vehicle exploded and all its passengers were killed.",
-      "sources": [
-        "RFI Afrique"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "source_count": 1,
-      "report_urls": [
-        "https://www.rfi.fr/fr/afrique/20261204-mali-%C3%A0-tonka-sous-blocus-jihadiste-au-moins-19-civils-tu%C3%A9s-par-le-jnim-et-par-l-arm%C3%A9e"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.rfi.fr/fr/afrique/20261204-mali-%C3%A0-tonka-sous-blocus-jihadiste-au-moins-19-civils-tu%C3%A9s-par-le-jnim-et-par-l-arm%C3%A9e",
-          "source": "RFI Afrique",
-          "title": "Mali: In Tonka under jihadist blockade, at least 19 civilians killed by JNIM and the army",
-          "summary": "Mali: In Tonka, under jihadist blockade, at least 19 civilians killed by JNIM and the army In Mali, the town of Tonka, in the Timbuktu region, has been under blockade by JNIM, linked to al-Qaeda, since 28 November. The jihadists have mined the outskirts of the town to prevent access. On Thursday, a civilian vehicle exploded and all its passengers were killed.",
-          "summary_basis": "translated-excerpt",
-          "fatalities_min": 19,
-          "fatalities_max": 19,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "civilian",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": true,
-          "casualty_claims": [
-            {
-              "kind": "fatalities",
-              "count": 19,
-              "victim_text": "civilians",
-              "claimant": "state/official source",
-              "status": "reported",
-              "evidence": "Mali: In Tonka under jihadist blockade, at least 19 civilians killed by JNIM and the army Mali: In Tonka, under jihadist blockade, at least 19 civilians killed by JNIM"
-            }
-          ]
-        }
-      ],
-      "created_at": "2026-12-04T13:58:42.854234Z",
-      "updated_at": "2026-12-04T13:58:42.854234Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "civilian",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": true,
-      "casualty_claims": [
-        {
-          "kind": "fatalities",
-          "count": 19,
-          "victim_text": "civilians",
-          "claimant": "state/official source",
-          "status": "reported",
-          "evidence": "Mali: In Tonka under jihadist blockade, at least 19 civilians killed by JNIM and the army Mali: In Tonka, under jihadist blockade, at least 19 civilians killed by JNIM",
-          "source": "RFI Afrique"
-        }
-      ],
-      "fatalities_min": 19,
-      "fatalities_max": 19,
-      "fatalities_best": 19,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-04T13:58:42.854234Z",
-          "type": "event_created",
-          "source": "RFI Afrique"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "rfi.fr"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-10T09:57:00Z",
+      "published_date_source": "html:time",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-10T08:57:41.692088Z",
+      "discovered_at": "2026-12-10T08:57:41.692088Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0017",
+      "source": "Le Sahel",
+      "language": "fr",
+      "actor": null,
+      "country": null,
+      "city": null,
+      "event_type": "clash",
+      "candidate_event": false,
+      "title": "Editorial: The Army in the Fight for Development",
+      "url": "https://www.lesahel.org/editorial-larmee-dans-le-combat-du-developpement/"
+    },
+    {
+      "published_at": "2026-12-10T08:50:35Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-10T08:57:30.114901Z",
+      "discovered_at": "2026-12-10T08:57:30.114901Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0075",
+      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Operation Dougoukoloko: The FAMa announce new results from their security operations",
+      "url": "https://amap.ml/2026/12/10/operation-dougoukoloko-les-fama-annoncent-de-nouveaux-resultats-dans-leurs-operations-de-securisation/"
+    },
+    {
+      "published_at": "2026-12-10T07:23:38Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-10T08:57:32.289320Z",
+      "discovered_at": "2026-12-10T08:57:32.289320Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0117",
+      "source": "Vanguard News (Nigeria)",
+      "language": "en",
+      "actor": null,
+      "country": "Mali",
+      "city": "Léré",
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Mob kills two, burns police vehicle, district head’s palace in Kaduna",
+      "url": "https://www.vanguardngr.com/2026/12/mob-kills-two-burns-police-vehicle-district-heads-palace-in-kaduna/"
+    },
+    {
+      "published_at": "2026-12-10T06:18:23Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-10T08:57:34.447647Z",
+      "discovered_at": "2026-12-10T08:57:34.447647Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0118",
+      "source": "Punch Newspapers (Nigeria)",
+      "language": "en",
+      "actor": null,
+      "country": "Mali",
+      "city": "Léré",
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Two killed as mob burns Kaduna district head’s palace, police vehicle",
+      "url": "https://punchng.com/two-killed-as-mob-burns-kaduna-district-heads-palace-police-vehicle/"
+    },
+    {
+      "published_at": "2026-12-10T05:57:10Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-10T08:57:31.798757Z",
+      "discovered_at": "2026-12-10T08:57:31.798757Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0119",
+      "source": "Daily Trust (Nigeria)",
+      "language": "en",
+      "actor": null,
+      "country": "Mali",
+      "city": "Léré",
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Kaduna: 2 killed as mob attacks police, burns district head’s palace",
+      "url": "https://dailytrust.com/kaduna-2-killed-as-mob-attacks-police-burns-district-heads-palace/"
+    },
+    {
+      "published_at": "2026-12-10T05:16:56Z",
+      "published_date_source": "opengraph",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-10T08:57:28.615732Z",
+      "discovered_at": "2026-12-10T08:57:28.615732Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0012",
+      "source": "Sidwaya",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Tenkodogo",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Tenkodogo: The 61st RIC immortalises its heroes",
+      "url": "https://www.sidwaya.info/2026/12/10/tenkodogo-le-61e-ric-immortalise-ses-heros/"
+    },
+    {
+      "published_at": "2026-12-10T00:36:45Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-10T08:57:28.312698Z",
+      "discovered_at": "2026-12-10T08:57:28.312698Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "OPERATION DOUGOUKOLOKO: THE FAMa STRIKE SEVERAL TERRORIST POSITIONS AND ACHIEVE FURTHER SUCCESSES ON THE GROUND",
+      "url": "https://bamada.net/operation-dougoukoloko-les-fama-frappent-plusieurs-positions-terroristes-et-enregistrent-de-nouveaux-succes-sur-le-terrain"
+    },
+    {
+      "published_at": "2026-12-09T21:56:06Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-10T08:57:34.768510Z",
+      "discovered_at": "2026-12-10T08:57:34.768510Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0085",
+      "source": "Seneweb",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": "law enforcement",
+      "candidate_event": false,
+      "title": "Saraya: A Malian gold panner taken into custody for the illegal sale of 400 Tapentadol tablets",
+      "url": "https://www.seneweb.com/fr/news/Societe/saraya-un-orpailleur-malien-place-en-garde-a-vue-pour-vente-illicite-de-400-comprimes-de-tapentadol_n_999006003.html"
+    },
+    {
+      "published_at": "2026-12-09T20:35:26Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-10T08:57:33.157895Z",
+      "discovered_at": "2026-12-10T08:57:33.157895Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0160",
+      "source": "Sahara Medias (صحراء ميديا)",
+      "language": "ar",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Mali: 10 armed men killed in an army operation in the north of the country",
+      "url": "https://saharamedias.net/270412/"
+    },
+    {
+      "published_at": "2026-12-09T20:15:27Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-10T08:57:33.958087Z",
+      "discovered_at": "2026-12-10T08:57:33.958087Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0014",
+      "source": "Agence Nigérienne de Presse",
+      "language": "fr",
+      "actor": "State",
+      "country": "Niger",
+      "city": "Diffa",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Diffa: From a military career to senior positions, Governor Bagadoma inspires young people with his experience",
+      "url": "https://anp.ne/diffa-du-parcours-militaire-aux-hautes-responsabilites-le-gouverneur-bagadoma-inspire-la-jeunesse-par-son-experience/"
+    },
+    {
+      "published_at": "2026-12-09T19:21:10Z",
+      "published_date_source": "jsonld:dateCreated",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-10T08:57:33.376858Z",
+      "discovered_at": "2026-12-10T08:57:33.376858Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0015",
+      "source": "ActuNiger",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Military cooperation: Marshal Haftar's army provides the joint force with military equipment to secure the Niger-Libya border",
+      "url": "https://www.actuniger.com/politique/cooperation-militaire-larmee-du-marechal-haftar-dote-la-force-conjointe-dequipements-militaires-pour-securiser-la-frontiere-niger-libye.html"
+    },
+    {
+      "published_at": "2026-12-09T19:14:37Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-10T08:57:28.699626Z",
+      "discovered_at": "2026-12-10T08:57:28.699626Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Anéfis",
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Operation Dougoukoloko: FAMa announce that 10 terrorists have been neutralised",
+      "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313200-operation-dougoukoloko-les-fama-annoncent-10-terroristes-n.html"
+    },
     {
       "published_at": "2026-12-09T13:59:21Z",
       "published_date_source": "jsonld:datePublished",
@@ -4194,222 +4384,6 @@
       "candidate_event": false,
       "title": "Rights Group Urges Probe Into Execution of Five Civilians in Mali",
       "url": "https://allafrica.com/view/group/main/main/id/00099086.html"
-    },
-    {
-      "published_at": "2026-12-08T05:05:59Z",
-      "published_date_source": "opengraph",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-08T15:38:39.125276Z",
-      "discovered_at": "2026-12-08T15:38:39.125276Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0121",
-      "source": "AllAfrica (English Edition)",
-      "language": "en",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Koulikoro",
-      "event_type": "law enforcement",
-      "candidate_event": false,
-      "title": "Mali: Military Killed, Mutilated Civilians On Ethnic Basis",
-      "url": "https://allafrica.com/stories/202612080015.html"
-    },
-    {
-      "published_at": "2026-12-08T05:00:00Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-08T15:38:38.810298Z",
-      "discovered_at": "2026-12-08T15:38:38.810298Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0053",
-      "source": "Human Rights Watch Africa",
-      "language": "en",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Koulikoro",
-      "event_type": "law enforcement",
-      "candidate_event": false,
-      "title": "Mali: Military Killed, Mutilated Civilians on Ethnic Basis",
-      "url": "https://www.hrw.org/news/2026/12/08/mali-military-killed-mutilated-civilians-on-ethnic-basis"
-    },
-    {
-      "published_at": "2026-12-07T23:57:56Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-08T02:14:03.400723Z",
-      "discovered_at": "2026-12-08T02:14:03.400723Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": "Other",
-      "country": "Mali",
-      "city": "Mopti",
-      "event_type": "IED/explosion",
-      "candidate_event": true,
-      "title": "Mopti: Ten people killed in truck explosion",
-      "url": "https://bamada.net/mopti-lexplosion-dun-camion-fait-dix-morts"
-    },
-    {
-      "published_at": "2026-12-07T23:00:56Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-08T02:14:03.227665Z",
-      "discovered_at": "2026-12-08T02:14:03.227665Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0016",
-      "source": "Niger Inter",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "law enforcement",
-      "candidate_event": false,
-      "title": "Case of 28 and 29 August 2026: Kalla Ankourao and Kalla Moutari remanded in custody",
-      "url": "https://nigerinter.com/2026/12/08/affaire-du-28-et-29-aout-2026-kalla-ankourao-et-kalla-moutari-places-sous-mandat-de-depot/"
-    },
-    {
-      "published_at": "2026-12-07T22:38:27Z",
-      "published_date_source": "opengraph",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-08T02:14:09.192126Z",
-      "discovered_at": "2026-12-08T02:14:09.192126Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0018",
-      "source": "Aïr Info",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Niger: Inauguration of an aviation medicine centre built in collaboration with Italy",
-      "url": "https://airinfoagadez.com/2026/12/07/niger-inauguration-dun-centre-de-medecine-aeronautique-realise-avec-litalie/"
-    },
-    {
-      "published_at": "2026-12-07T20:52:53Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-08T02:14:03.376559Z",
-      "discovered_at": "2026-12-08T02:14:03.376559Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Douentza",
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Mali: The army says it has struck gatherings of several hundred fighters",
-      "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313162-mali-larmee-dit-avoir-frappe-des-rassemblements-de-plusie.html"
-    },
-    {
-      "published_at": "2026-12-07T20:09:46Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-08T02:14:03.507569Z",
-      "discovered_at": "2026-12-08T02:14:03.507569Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "DIRPA: The traditional flag-raising ceremony, marked by patriotism and unity",
-      "url": "https://bamada.net/dirpa-la-traditionnelle-ceremonie-de-montee-des-couleurs-placee-sous-le-signe-du-patriotisme-et-de-la-cohesion"
-    },
-    {
-      "published_at": "2026-12-07T20:05:12Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-08T02:14:07.944253Z",
-      "discovered_at": "2026-12-08T02:14:07.944253Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0085",
-      "source": "Seneweb",
-      "language": "fr",
-      "actor": null,
-      "country": null,
-      "city": null,
-      "event_type": "kidnapping",
-      "candidate_event": false,
-      "title": "Doha Forum: Abdoulaye Diop presents the other side of the Sahel, the one that offers hope",
-      "url": "https://www.seneweb.com/fr/news/Actualites/forum-de-doha-abdoulaye-diop-montre-lautre-facette-du-sahel-celle-porteuse-despoir_n_999005818.html"
-    },
-    {
-      "published_at": "2026-12-07T17:19:00Z",
-      "published_date_source": "html:time",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-07T16:19:43.223810Z",
-      "discovered_at": "2026-12-07T16:19:43.223810Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0017",
-      "source": "Le Sahel",
-      "language": "fr",
-      "actor": "State",
-      "country": "Niger",
-      "city": "Agadez",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Agadez: Prime Minister Ali Mahaman Lamine Zeine undertakes a 48-hour mission to Iférouane",
-      "url": "https://www.lesahel.org/agadez-le-premier-ministre-ali-mahaman-lamine-zeine-effectue-une-mission-de-48-heures-a-iferouane/"
-    },
-    {
-      "published_at": "2026-12-07T16:53:00Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-08T02:14:09.386041Z",
-      "discovered_at": "2026-12-08T02:14:09.386041Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0130",
-      "source": "Modern Ghana",
-      "language": "en",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": "Timbuktu",
-      "event_type": "territorial seizure/blockade",
-      "candidate_event": false,
-      "title": "Tonka Under Siege: JNIM Tightens Its Grip on a Key Trading Hub in Mali",
-      "url": "https://www.modernghana.com/news/1551346/tonka-under-siege-jnim-tightens-its-grip-on-a.html"
-    },
-    {
-      "published_at": "2026-12-07T15:58:30Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-07T16:19:44.649581Z",
-      "discovered_at": "2026-12-07T16:19:44.649581Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0014",
-      "source": "Agence Nigérienne de Presse",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Agadez",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Third session of the Criminal Division of the Agadez High Court: 13 cases involving various offences submitted for the judges' consideration",
-      "url": "https://anp.ne/3eme-session-de-la-chambre-criminelle-du-tgi-dagadez-13-dossiers-de-diverses-infractions-soumis-a-lexamen-des-juges/"
-    },
-    {
-      "published_at": "2026-12-07T14:08:50Z",
-      "published_date_source": "html:time",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-07T16:19:39.604155Z",
-      "discovered_at": "2026-12-07T16:19:39.604155Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0012",
-      "source": "Sidwaya",
-      "language": "fr",
-      "actor": "State",
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "The Gift of Life: The IPBF expresses its solidarity with the widows and orphans of fallen members of the Defence and Security Forces",
-      "url": "https://www.sidwaya.info/2026/12/07/don-de-vivre-ipbf-manifeste-sa-solidarite-aux-veuves-et-orphelins-de-fds-tombes/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
