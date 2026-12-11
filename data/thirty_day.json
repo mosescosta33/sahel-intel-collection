@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11T00:39:14.962810Z",
+  "generated_at": "2026-12-11T06:03:34.334615Z",
   "window_days": 30,
   "cutoff": "2026-11-11",
-  "reports": 639,
+  "reports": 640,
   "incident_reports": 152,
   "candidate_events": 114,
   "corroborated_events": 24,
   "mapped_events": 90,
   "mapped_locations": 153,
-  "distinct_sources": 80,
+  "distinct_sources": 79,
   "by_actor": {
     "State": 71,
     "Other": 22,
@@ -35,8 +35,8 @@
     "ambush": 1
   },
   "by_language": {
-    "fr": 551,
-    "en": 62,
+    "fr": 553,
+    "en": 61,
     "ar": 26
   },
   "by_confidence": {
@@ -79,7 +79,7 @@
     {
       "source_code": "SRC-0001",
       "source": "RFI Afrique",
-      "count": 22
+      "count": 23
     },
     {
       "source_code": "SRC-0011",
@@ -97,14 +97,14 @@
       "count": 17
     },
     {
-      "source_code": "SRC-0038",
-      "source": "APAnews (FR)",
+      "source_code": "SRC-0010",
+      "source": "Burkina24",
       "count": 16
     },
     {
-      "source_code": "SRC-0010",
-      "source": "Burkina24",
-      "count": 15
+      "source_code": "SRC-0038",
+      "source": "APAnews (FR)",
+      "count": 16
     }
   ],
   "top_locations": [
@@ -290,12 +290,12 @@
     },
     {
       "date": "2026-12-08",
-      "reports": 23,
+      "reports": 24,
       "events": 2
     },
     {
       "date": "2026-12-09",
-      "reports": 12,
+      "reports": 13,
       "events": 0
     },
     {
@@ -305,7 +305,7 @@
     },
     {
       "date": "2026-12-11",
-      "reports": 0,
+      "reports": 1,
       "events": 0
     }
   ],
@@ -3644,6 +3644,24 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2026-12-11T01:28:01Z",
+      "published_date_source": "opengraph",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-11T06:01:36.009771Z",
+      "discovered_at": "2026-12-11T06:01:36.009771Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0018",
+      "source": "Aïr Info",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": null,
+      "event_type": "clash",
+      "candidate_event": false,
+      "title": "Burkina Faso: Ibrahim Traoré calls on every citizen to defend the country and warns states hosting bases that could be used against his country",
+      "url": "https://airinfoagadez.com/2026/12/11/burkina-faso-ibrahim-traore-appelle-chaque-citoyen-a-defendre-le-pays-et-met-en-garde-les-etats-abritant-des-bases-susceptibles-de-servir-contre-son-pays/"
+    },
+    {
       "published_at": "2026-12-10T21:16:42Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4040,6 +4058,24 @@
       "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313200-operation-dougoukoloko-les-fama-annoncent-10-terroristes-n.html"
     },
     {
+      "published_at": "2026-12-09T18:57:46Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-11T06:01:36.938973Z",
+      "discovered_at": "2026-12-11T06:01:36.938973Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0001",
+      "source": "RFI Afrique",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": null,
+      "event_type": "clash",
+      "candidate_event": false,
+      "title": "Mali: Journalist Chahana Takiou has been released from prison, “his fight for freedoms will not end”",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcFROdUdPd0ZYR0Zfc3pyTFppYkdxQ1BTRWRZUVJiZDlsaWJRdXpmNE1BYkxnZ0xERFJpSmdkVEJfenp0c3hYeHNPR0tWbnI3cWlWMEJPb3VTN1FnSjU1VlQ4b3VVeG1CODJVN1ZXY1JqS1d5THhpeVhYbWxqSVB1dEM4QUU1WkFlRUNPcHFHYVNlV2ZhNlBFZFY5bjhldEF4OXRFSjRnRUs1Y0x5LXFCOEpWZHA3TUp5U2gxOUlzVnpoOXpSY1pxVnU4ZGlkaXFNX09LdXNEZlVpeWZ0TUNLZFZfakM?oc=5"
+    },
+    {
       "published_at": "2026-12-09T13:59:21Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4326,42 +4362,6 @@
       "candidate_event": false,
       "title": "KIDAL: The national flag hoisted during the traditional monthly flag-raising ceremony",
       "url": "https://bamada.net/kidal-le-drapeau-national-hisse-a-loccasion-de-la-traditionnelle-ceremonie-mensuelle-de-montee-des-couleurs"
-    },
-    {
-      "published_at": "2026-12-08T14:51:50Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-08T15:38:39.528673Z",
-      "discovered_at": "2026-12-08T15:38:39.528673Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0014",
-      "source": "Agence Nigérienne de Presse",
-      "language": "fr",
-      "actor": "State",
-      "country": "Niger",
-      "city": "Agadez",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "The Urban Municipality of Agadez provides material support to the defence and security forces",
-      "url": "https://anp.ne/la-commune-urbaine-dagadez-apporte-un-appui-materiel-aux-forces-de-defense-et-de-securite/"
-    },
-    {
-      "published_at": "2026-12-08T14:00:26Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-08T15:38:41.858150Z",
-      "discovered_at": "2026-12-08T15:38:41.858150Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0091",
-      "source": "SeneNews",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "SeneNews exclusive: Here are the two soldiers from the 34th Infantry Battalion who were found dead",
-      "url": "https://www.senenews.com/exclusif/exclusivite-senenews-voici-les-deux-militaires-du-34%e1%b5%89-bataillon-dinfanterie-retrouves-morts_608925.html"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."

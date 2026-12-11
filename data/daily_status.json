@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "site_patch_version": "3.3.5",
   "reporting_date": "2026-12-11",
-  "generated_at": "2026-12-11T00:39:17.481947Z",
+  "generated_at": "2026-12-11T06:03:39.966213Z",
   "coverage": [
     "Mali",
     "Burkina Faso",
@@ -14,25 +14,25 @@
     "events_occurring_on_date": 0,
     "records_held_for_review": 0,
     "multi_source_events": 0,
-    "reports_collected_on_date": 0,
+    "reports_collected_on_date": 3,
     "reports_published_on_date": 0,
     "newly_discovered_older_events": 0,
     "events_awaiting_date_verification": 0,
-    "distinct_sources_collected": 0
+    "distinct_sources_collected": 3
   },
-  "executive_assessment": "The desk has too little reporting from 2026-12-11 to give a reliable account of activity in Mali, Burkina Faso, or Niger. There is no basis to infer that the region was quiet.",
+  "executive_assessment": "Reporting collected on 2026-12-11 does not yet support a clear account of a new incident in Mali, Burkina Faso, or Niger. The desk received 3 reports from 3 sources, but the automated incident record needs further review. This is not evidence of calm on the ground.",
   "briefing_sections": [
     {
       "heading": "Assessment",
-      "text": "The desk has too little reporting from 2026-12-11 to give a reliable account of activity in Mali, Burkina Faso, or Niger. There is no basis to infer that the region was quiet."
+      "text": "Reporting collected on 2026-12-11 does not yet support a clear account of a new incident in Mali, Burkina Faso, or Niger. The desk received 3 reports from 3 sources, but the automated incident record needs further review. This is not evidence of calm on the ground."
     },
     {
       "heading": "Mali",
-      "text": "No retained Mali report is recorded for this collection date. 0 fused candidate events currently carry this event date."
+      "text": "1 retained report were collected for Mali. 0 fused candidate events currently carry this reporting date. Mali: Journalist Chahana Takiou has been released from prison, “his fight for freedoms will not end”: Mali: Journalist Chahana Takiou released from prison – “His fight for freedoms will not be extinguished” RFI"
     },
     {
       "heading": "Burkina Faso",
-      "text": "No retained Burkina Faso report is recorded for this collection date. 0 fused candidate events currently carry this event date."
+      "text": "2 retained reports were collected for Burkina Faso. 0 fused candidate events currently carry this reporting date. Burkina Faso: Ibrahim Traoré calls on every citizen to defend the country and warns states hosting bases…: The head of state of Burkina Faso, Captain Ibrahim Traoré, called on every citizen to contribute to the defence of the country and issued a warning to states that, according to him, host foreign military bases aimed at Burkina… Burkina Faso: The army neutralises several terrorists and recovers equipment: Burkina24.com"
     },
     {
       "heading": "Niger",
@@ -49,7 +49,7 @@
   "significant_events": [],
   "what_changed_since_yesterday": [
     "State: -1 same-day fused event(s) versus 2026-12-10 (1 → 0).",
-    "Collection volume: -23 retained report(s) versus 2026-12-10 (23 → 0)."
+    "Collection volume: -20 retained report(s) versus 2026-12-10 (23 → 3)."
   ],
   "emerging_patterns": [
     "JNIM 7-day activity is lower than the preceding 7-day window (2 → 0).",
@@ -69,8 +69,8 @@
     "Niger": 0
   },
   "country_reporting_counts": {
-    "Mali": 0,
-    "Burkina Faso": 0,
+    "Mali": 1,
+    "Burkina Faso": 2,
     "Niger": 0
   },
   "actor_profiles": {
@@ -102,7 +102,7 @@
   "country_profiles": {
     "Mali": {
       "events": 0,
-      "reports_collected": 0,
+      "reports_collected": 1,
       "actor_counts": {
         "JNIM": 0,
         "IS Sahel": 0,
@@ -113,7 +113,7 @@
     },
     "Burkina Faso": {
       "events": 0,
-      "reports_collected": 0,
+      "reports_collected": 2,
       "actor_counts": {
         "JNIM": 0,
         "IS Sahel": 0,
@@ -135,29 +135,62 @@
     }
   },
   "country_article_summaries": {
-    "Mali": [],
-    "Burkina Faso": [],
+    "Mali": [
+      {
+        "id": "f1194d2161ac977cdbe02c0a4b5af47e201cb10e",
+        "source": "RFI Afrique",
+        "title": "Mali: Journalist Chahana Takiou has been released from prison, “his fight for freedoms will not end”",
+        "summary": "Mali: Journalist Chahana Takiou released from prison – “His fight for freedoms will not be extinguished” RFI",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcFROdUdPd0ZYR0Zfc3pyTFppYkdxQ1BTRWRZUVJiZDlsaWJRdXpmNE1BYkxnZ0xERFJpSmdkVEJfenp0c3hYeHNPR0tWbnI3cWlWMEJPb3VTN1FnSjU1VlQ4b3VVeG1CODJVN1ZXY1JqS1d5THhpeVhYbWxqSVB1dEM4QUU1WkFlRUNPcHFHYVNlV2ZhNlBFZFY5bjhldEF4OXRFSjRnRUs1Y0x5LXFCOEpWZHA3TUp5U2gxOUlzVnpoOXpSY1pxVnU4ZGlkaXFNX09LdXNEZlVpeWZ0TUNLZFZfakM?oc=5",
+        "candidate_event": false,
+        "event_date": "2026-12-09"
+      }
+    ],
+    "Burkina Faso": [
+      {
+        "id": "575349a4abaa3709536728a402be6fb93d092484",
+        "source": "Aïr Info",
+        "title": "Burkina Faso: Ibrahim Traoré calls on every citizen to defend the country and warns states hosting bases that could be used against his country",
+        "summary": "The head of state of Burkina Faso, Captain Ibrahim Traoré, called on every citizen to contribute to the defence of the country and issued a warning to states that, according to him, host foreign military bases aimed at Burkina Faso. He spoke on Thursday, 10 December, in an address to the nation, on the eve of the 66th anniversary of Burkina Faso's independence.",
+        "url": "https://airinfoagadez.com/2026/12/11/burkina-faso-ibrahim-traore-appelle-chaque-citoyen-a-defendre-le-pays-et-met-en-garde-les-etats-abritant-des-bases-susceptibles-de-servir-contre-son-pays/",
+        "candidate_event": false,
+        "event_date": "2026-12-10"
+      },
+      {
+        "id": "1a1e3c53b3c59cffe713c4d559c84f9ec01e63d3",
+        "source": "Burkina24",
+        "title": "Burkina Faso: The army neutralises several terrorists and recovers equipment",
+        "summary": "Burkina24.com",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOFRsVDM1c3ZWbzNTdlJTTE84eVNheHFXdUdOWE41NFdmMkJ5aVRiRGlvc3RMOTZBMHhuTmg3QWRrRU8wU3lUOWQ5SERzZW5CRmlEdWJVMm1aR1dkMFNlekRJcmE1UWQ4bGF5WWJkendjOTZfNFA0YVFjSVVfUlQxQXpRblZPRGpnZ2pNY2JLN09uZHhKamw4TXEyM2FkM2dwYlo1TFZ5emFLR1pnTFVF?oc=5",
+        "candidate_event": false,
+        "event_date": "2026-12-08"
+      }
+    ],
     "Niger": []
   },
   "collection_notes": {
-    "sources_total": 0,
-    "sources_success": 0,
-    "sources_failed": 0,
-    "sources_degraded": null,
-    "documents_discovered": 0,
-    "documents_retained": 0,
+    "sources_total": 184,
+    "sources_success": 153,
+    "sources_failed": 31,
+    "sources_degraded": 17,
+    "documents_discovered": 11607,
+    "documents_retained": 3,
     "report_target": 100,
-    "translations_attempted": 0,
-    "translations_success": 0,
+    "translations_attempted": 3,
+    "translations_success": 3,
     "translation_failures": 0,
     "collection_confidence": "LOW",
     "collection_confidence_reasons": [
-      "no completed collection run recorded for this date"
+      "153/184 source paths reached",
+      "31 failed source paths",
+      "17 degraded / 31 failed of 184 configured sources"
     ],
-    "reports_collected": 0,
+    "reports_collected": 3,
     "reports_published": 0,
-    "distinct_sources_collected": 0,
-    "language_counts": {}
+    "distinct_sources_collected": 3,
+    "language_counts": {
+      "fr": 3
+    }
   },
-  "sultana_daily_text": "Good day. This is Sultana Al-Qahtani with the Sahel Desk.\n\nDaily bottom line for 2026-12-11: The desk has too little reporting from 2026-12-11 to give a reliable account of activity in Mali, Burkina Faso, or Niger. There is no basis to infer that the region was quiet.\n\nMali: 0 retained reports. No retained country-specific reports were collected for this desk date.\n\nBurkina Faso: 0 retained reports. No retained country-specific reports were collected for this desk date.\n\nNiger: 0 retained reports. No retained country-specific reports were collected for this desk date.\n\nActor picture: no same-day fused candidate events.\n\nWhat changed: State: -1 same-day fused event(s) versus 2026-12-10 (1 → 0). Collection volume: -23 retained report(s) versus 2026-12-10 (23 → 0).\n\nIntelligence gaps: Collection confidence is low, so absence of reporting should not be interpreted as absence of activity.\n\nCollection confidence: LOW. no completed collection run recorded for this date\n\nAll retained source reports, including reports not promoted to the map, remain individually summarized in the intelligence feed and source records."
+  "sultana_daily_text": "Good day. This is Sultana Al-Qahtani with the Sahel Desk.\n\nDaily bottom line for 2026-12-11: Reporting collected on 2026-12-11 does not yet support a clear account of a new incident in Mali, Burkina Faso, or Niger. The desk received 3 reports from 3 sources, but the automated incident record needs further review. This is not evidence of calm on the ground.\n\nMali: 1 retained report. 1. Mali: Journalist Chahana Takiou has been released from prison, “his fight for freedoms will not end”. Mali: Journalist Chahana Takiou released from prison – “His fight for freedoms will not be extinguished” RFI\n\nBurkina Faso: 2 retained reports. 1. Burkina Faso: Ibrahim Traoré calls on every citizen to defend the country and warns states hosting bases that could be used against his country. The head of state of Burkina Faso, Captain Ibrahim Traoré, called on every citizen to contribute to the defence of the country and issued a warning to states that, according to him, host foreign military bases aimed at Burkina Faso. He spoke on Thursday, 10 December, in an address to the nation, on the eve of the 66th anniversary of Burkina Faso's independence. 2. Burkina Faso: The army neutralises several terrorists and recovers equipment. Burkina24.com\n\nNiger: 0 retained reports. No retained country-specific reports were collected for this desk date.\n\nActor picture: no same-day fused candidate events.\n\nWhat changed: State: -1 same-day fused event(s) versus 2026-12-10 (1 → 0). Collection volume: -20 retained report(s) versus 2026-12-10 (23 → 3).\n\nIntelligence gaps: Collection confidence is low, so absence of reporting should not be interpreted as absence of activity.\n\nCollection confidence: LOW. 153/184 source paths reached 31 failed source paths 17 degraded / 31 failed of 184 configured sources\n\nAll retained source reports, including reports not promoted to the map, remain individually summarized in the intelligence feed and source records."
 }
