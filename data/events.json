@@ -1,5 +1,103 @@
 [
   {
+    "id": "68fa68a19c87a0480ee1dc0603cba33c4539925b",
+    "event_date": "2026-12-10",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2026-12-10T21:16:42Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-11T00:36:29.158479Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Nioro du Sahel",
+    "lat": 15.23,
+    "lng": -9.59,
+    "locations": [
+      {
+        "name": "Nioro du Sahel",
+        "country": "Mali",
+        "lat": 15.23,
+        "lng": -9.59,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Operation Dougoukoloko: FAMa announce a series of strikes within 48 hours",
+    "summary": "Operation Dougoukoloko: The FAMa announce a series of strikes within 48 hours The Malian Armed Forces (FAMa) claim to have carried out several strikes on 9 and 10 December 2026 against armed terrorist groups as part of Operation Dougoukoloko. The General Staff of the Armed Forces announced this in a statement. According to the press release issued on Thursday, 10 December, the FAMa and their partners located a terrorist base hidden in a dense forest, 48 kilometres southeast of Nioro du Sahel, on Wednesday, 9 December.",
+    "sources": [
+      "Malijet"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://malijet.com/actualte_dans_les_regions_du_mali/313221-operation-dougoukoloko-les-fama-annoncent-une-serie-de-fra.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313221-operation-dougoukoloko-les-fama-annoncent-une-serie-de-fra.html",
+        "source": "Malijet",
+        "title": "Operation Dougoukoloko: FAMa announce a series of strikes within 48 hours",
+        "summary": "Operation Dougoukoloko: The FAMa announce a series of strikes within 48 hours The Malian Armed Forces (FAMa) claim to have carried out several strikes on 9 and 10 December 2026 against armed terrorist groups as part of Operation Dougoukoloko. The General Staff of the Armed Forces announced this in a statement. According to the press release issued on Thursday, 10 December, the FAMa and their partners located a terrorist base hidden in a dense forest, 48 kilometres southeast of Nioro du Sahel, on Wednesday, 9 December.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-11T00:36:29.158479Z",
+    "updated_at": "2026-12-11T00:36:29.158479Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-11T00:36:29.158479Z",
+        "type": "event_created",
+        "source": "Malijet"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "malijet.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern"
+    ]
+  },
+  {
     "id": "f190324716cd19ed3c6f1d5da4e18b41520d6406",
     "event_date": "2026-12-08",
     "event_date_confidence": "explicit-text",
@@ -200,6 +298,105 @@
     "significance": "MAJOR",
     "significance_reasons": [
       "strategic/severe event pattern"
+    ]
+  },
+  {
+    "id": "f91b2e2148ae4e984fa0b587bfe8570dc5b2ce1e",
+    "event_date": "2026-12-07",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-year-corrected",
+    "published_at": "2026-12-10T11:21:57Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-11T00:36:29.447604Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": "Africa Corps/Wagner",
+    "mentioned_actors": [
+      "State",
+      "Africa Corps/Wagner"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Kidal",
+    "lat": 18.4411,
+    "lng": 1.4078,
+    "locations": [
+      {
+        "name": "Kidal",
+        "country": "Mali",
+        "lat": 18.4411,
+        "lng": 1.4078,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "The FAMa and the Russian Africa Corps neutralise...",
+    "summary": "The FAMa and the Russian Africa Corps neutralise ten terrorists in the Kidal region The Malian Armed Forces (FAMa), with the support of the Africa Corps of the Russian Ministry of Defence, struck assembly points and vehicles of armed groups in the Kidal region, as part of Operation 'Dougoukoloko' At least ten terrorists were neutralised, according to a statement issued on 9 December by the FAMa General Staff.",
+    "sources": [
+      "Maliweb"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://www.maliweb.net/insecurite/les-fama-et-lafrica-corps-russe-neutralisent-dix-terroristes-dans-la-3122489.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.maliweb.net/insecurite/les-fama-et-lafrica-corps-russe-neutralisent-dix-terroristes-dans-la-3122489.html",
+        "source": "Maliweb",
+        "title": "The FAMa and the Russian Africa Corps neutralise...",
+        "summary": "The FAMa and the Russian Africa Corps neutralise ten terrorists in the Kidal region The Malian Armed Forces (FAMa), with the support of the Africa Corps of the Russian Ministry of Defence, struck assembly points and vehicles of armed groups in the Kidal region, as part of Operation 'Dougoukoloko' At least ten terrorists were neutralised, according to a statement issued on 9 December by the FAMa General Staff.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-11T00:36:29.447604Z",
+    "updated_at": "2026-12-11T00:36:29.447604Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-11T00:36:29.447604Z",
+        "type": "event_created",
+        "source": "Maliweb"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "maliweb.net"
+    ],
+    "independent_source_count": 1,
+    "significance": "ROUTINE",
+    "significance_reasons": [
+      "limited currently observed significance"
     ]
   },
   {

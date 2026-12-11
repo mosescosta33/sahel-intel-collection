@@ -104,25 +104,71 @@
       domMarkers.push(marker);
     }
   }
-  function status(message){const el=byId('mapLoadStatus');if(!el)return;el.hidden=!message;el.textContent=message||''}
-  function activateFallback(){
+  function status(message,retry){
+    const el=byId('mapLoadStatus');if(!el)return;
+    el.hidden=!message;el.textContent=message||'';
+    if(message&&retry){
+      const b=document.createElement('button');b.type='button';b.className='map-retry';b.textContent='Retry street map';
+      b.onclick=retryStreetMap;el.append(' ',b);
+    }
+  }
+  // Basemap chain: OpenFreeMap vector style first; if that style cannot be fetched
+  // (blocked, rate-limited, slow), switch to CARTO raster tiles, which need no style
+  // download. Only if both fail does the offline SVG compatibility map open.
+  function backupStyle(name){
+    const variant=name==='dark'?'dark_all':'light_all';
+    return {version:8,
+      sources:{carto:{type:'raster',tileSize:256,maxzoom:19,
+        tiles:['a','b','c','d'].map(sd=>`https://${sd}.basemaps.cartocdn.com/${variant}/{z}/{x}/{y}.png`),
+        attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors © <a href="https://carto.com/attributions">CARTO</a>'}},
+      layers:[{id:'carto',type:'raster',source:'carto'}]};
+  }
+  let basemap='primary', styleTries=0, fallbackReason='', contextTimer, tileOk=false, tileErrors=0;
+  function useBackupBasemap(reason){
+    if(!map||fallback)return;
+    if(basemap==='backup'){activateFallback(reason);return}
+    console.warn('Primary basemap unavailable, switching to backup tiles:',reason);
+    basemap='backup';layersReady=false;tileOk=false;tileErrors=0;
+    try{map.setStyle(backupStyle(styleName),{diff:false})}catch(error){activateFallback('backup style failed: '+(error?.message||error));return}
+    armTimeout();
+  }
+  function activateFallback(reason){
     if(fallback)return;
-    fallback=true;clearTimeout(loadTimer);layersReady=false;clearDomMarkers();
+    fallbackReason=String(reason||'unknown');
+    console.warn('Using compatibility map:',fallbackReason);
+    fallback=true;clearTimeout(loadTimer);clearTimeout(contextTimer);layersReady=false;clearDomMarkers();
     try{map?.remove()}catch(_){}map=null;
     const host=byId('map');if(host)host.replaceChildren();
-    status('Compatibility map · drag to pan, use + / − to zoom. Street tiles unavailable.');
+    status('Compatibility map · drag to pan, use + / − to zoom. Street tiles could not load.',true);
     const style=byId('mapStyle');if(style)style.disabled=true;
     if(lastState&&callbacks)render(lastState,callbacks);
+  }
+  function retryStreetMap(){
+    fallback=false;basemap='primary';styleTries=0;tileOk=false;tileErrors=0;layersReady=false;svgView=[0,0,1000,560];
+    const style=byId('mapStyle');if(style)style.disabled=false;
+    const host=byId('map');if(host)host.replaceChildren();
+    status('Loading street map…');
+    waitForLibrary(()=>{initialize();if(lastState&&callbacks)render(lastState,callbacks)});
+  }
+  // The library script can arrive late (slow CDN, back/forward cache). Wait for it
+  // instead of giving up on the first render.
+  function waitForLibrary(done,started=Date.now()){
+    if(window.maplibregl){done();return}
+    if(Date.now()-started>15000){activateFallback('map library did not load');return}
+    setTimeout(()=>waitForLibrary(done,started),250);
   }
   function initialize(){
     const host=byId('map');if(!host)return;
     if(!controlsBound){
       controlsBound=true;bindSearch();bindTimeline();
-      byId('mapStyle').onchange=e=>{if(!STYLES.has(e.target.value)||!map)return;styleName=e.target.value;layersReady=false;map.setStyle(STYLE_ROOT+styleName);armTimeout()};
+      byId('mapStyle').onchange=e=>{if(!STYLES.has(e.target.value)||!map)return;styleName=e.target.value;layersReady=false;basemap='primary';styleTries=0;tileOk=false;tileErrors=0;map.setStyle(STYLE_ROOT+styleName);armTimeout()};
       byId('mapMarkersLayer').onchange=e=>{showMarkers=e.target.checked;applyVisibility()};
     }
     if(map||fallback)return;
-    if(!window.maplibregl){activateFallback();return}
+    if(!window.maplibregl){
+      if(!initialize.waiting){initialize.waiting=true;status('Loading street map…');waitForLibrary(()=>{initialize.waiting=false;initialize();if(lastState&&callbacks)render(lastState,callbacks)})}
+      return;
+    }
     try{
       map=new maplibregl.Map({container:host,style:STYLE_ROOT+styleName,center:[0.1,16.1],zoom:4,attributionControl:true,maxZoom:16});
       map.addControl(new maplibregl.NavigationControl({showCompass:false}),'bottom-right');
@@ -131,15 +177,31 @@
       // Some browsers/styles can complete the initial style before a style.load
       // listener becomes useful to us. Treat the ordinary map load as authoritative,
       // and also retry on style.load/styledata for later style switches.
-      const ready=()=>{try{installLayers()}catch(error){console.warn('Map overlay install failed',error);layersReady=true;clearTimeout(loadTimer);status('Street map loaded; incident overlay retrying.');renderDomMarkers()}};
+      const ready=()=>{try{installLayers()}catch(error){console.warn('Map overlay install failed',error);layersReady=true;clearTimeout(loadTimer);status('');renderDomMarkers()}};
+      map.on('data',e=>{if(e.dataType==='source'&&e.tile)tileOk=true});
       map.on('load',ready);
       map.on('style.load',ready);
       map.on('styledata',()=>{if(map?.isStyleLoaded())ready()});
-      map.on('error',e=>{console.warn('Map resource error',e.error||e);if(!map?.loaded())status('Loading street map… compatibility map will open only if the basemap itself fails.')});
-      map.on('webglcontextlost',activateFallback);
+      map.on('error',e=>{
+        console.warn('Map resource error',e.error||e);
+        if(!map)return;
+        if(map.isStyleLoaded()){
+          // A few missing tiles are normal. Every tile failing while none has loaded
+          // means the tile server is unreachable: move down the basemap chain.
+          if(e.tile||e.sourceId){tileErrors++;if(!tileOk&&tileErrors>=6)useBackupBasemap('tiles unreachable')}
+          return;
+        }
+        // The style document itself failed. Retry once (transient on reload), then switch provider.
+        if(basemap==='primary'&&styleTries<1){styleTries++;layersReady=false;setTimeout(()=>{if(map&&!map.isStyleLoaded()&&basemap==='primary')map.setStyle(STYLE_ROOT+styleName)},1500);return}
+        useBackupBasemap('style failed: '+(e.error?.message||e.error?.status||'error'));
+      });
+      // A lost GPU context is normally restored by the browser within a moment
+      // (common on reload with many tabs). Only give up if it stays lost.
+      map.on('webglcontextlost',()=>{clearTimeout(contextTimer);contextTimer=setTimeout(()=>activateFallback('graphics context lost'),8000)});
+      map.on('webglcontextrestored',()=>{clearTimeout(contextTimer);map?.triggerRepaint()});
       armTimeout();
       queueMicrotask(()=>{if(map?.isStyleLoaded())ready()});
-    }catch(error){console.warn('Using compatibility map',error);activateFallback()}
+    }catch(error){activateFallback('map could not start: '+(error?.message||error))}
   }
   function armTimeout(){
     clearTimeout(loadTimer);
@@ -148,11 +210,11 @@
       // Never throw away a street map that has visibly loaded just because our
       // custom overlay hook missed an event. Install the overlay late instead.
       if(map&&(map.loaded()||map.isStyleLoaded())){
-        try{installLayers()}catch(error){console.warn('Late overlay install failed',error);layersReady=true;status('Street map loaded; using direct incident markers.');renderDomMarkers()}
+        try{installLayers()}catch(error){console.warn('Late overlay install failed',error);layersReady=true;status('');renderDomMarkers()}
         return;
       }
-      activateFallback();
-    },12000);
+      useBackupBasemap('style load timed out');
+    },basemap==='primary'?10000:15000);
   }
   const projectFallback=(lng,lat)=>[(Number(lng)+17.8)/34.2*1000,(25-Number(lat))/16*560];
   function focusFallback(lng,lat){const [x,y]=projectFallback(lng,lat);svgView=[x-125,y-70,250,140];renderFallback()}

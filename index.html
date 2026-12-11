@@ -6,14 +6,14 @@
   <meta name="theme-color" content="#e5ebee" />
   <script>try{document.documentElement.dataset.theme=localStorage.getItem('sicTheme')||'light'}catch(e){document.documentElement.dataset.theme='light'}</script>
   <title>Sahel Intelligence Collection and Analysis · Moses Costa</title>
-  <link rel="stylesheet" href="./styles.css?v=3.3.5" />
+  <link rel="stylesheet" href="./styles.css?v=3.3.6" />
   <link rel="stylesheet" href="./briefings.css" />
-  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.12.0/dist/maplibre-gl.css" />
-  <link rel="stylesheet" href="./map-ui.css?v=3.3.5" />
+  <link rel="stylesheet" href="./vendor/maplibre-gl-5.12.0/maplibre-gl.css" />
+  <link rel="stylesheet" href="./map-ui.css?v=3.3.6" />
   <link rel="stylesheet" href="./logs.css" />
-  <link rel="stylesheet" href="./readability.css?v=3.3.5" />
-  <link rel="stylesheet" href="./research-lab.css?v=3.3.5" />
-  <link rel="stylesheet" href="./redesign.css?v=3.3.5" />
+  <link rel="stylesheet" href="./readability.css?v=3.3.6" />
+  <link rel="stylesheet" href="./research-lab.css?v=3.3.6" />
+  <link rel="stylesheet" href="./redesign.css?v=3.3.6" />
 
   <style>
     html[data-theme] .tabs .tab { font-size: 16px !important; }
@@ -380,14 +380,16 @@
       </section>
     </section>
   </main>
-  <script src="https://unpkg.com/maplibre-gl@5.12.0/dist/maplibre-gl.js"></script>
+  <!-- MapLibre is served from this site so the street map does not depend on a third-party CDN; unpkg is only a backup. -->
+  <script src="./vendor/maplibre-gl-5.12.0/maplibre-gl.js"></script>
+  <script>if(!window.maplibregl){document.write('<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.12.0/dist/maplibre-gl.css"><script src="https://unpkg.com/maplibre-gl@5.12.0/dist/maplibre-gl.js"><\/script>')}</script>
   <script src="./map-data.js"></script>
-  <script src="./map-ui.js?v=3.3.5"></script>
-  <script src="./app.js?v=3.3.5"></script>
-  <script src="./event-drawer.js?v=3.3.5"></script>
-  <script src="./civilian-harm.js?v=3.3.5"></script>
-  <script src="./logs.js?v=3.3.5"></script>
-  <script src="./research-lab.js?v=3.3.5"></script>
+  <script src="./map-ui.js?v=3.3.6"></script>
+  <script src="./app.js?v=3.3.6"></script>
+  <script src="./event-drawer.js?v=3.3.6"></script>
+  <script src="./civilian-harm.js?v=3.3.6"></script>
+  <script src="./logs.js?v=3.3.6"></script>
+  <script src="./research-lab.js?v=3.3.6"></script>
 </body>
 </html>
 
