@@ -1,5 +1,117 @@
 [
   {
+    "id": "5b6ca4bff72403b2b624f3b56bdfeee884cd1a5f",
+    "event_date": "2026-12-11",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2026-12-12T18:34:27Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-12T19:49:25.811050Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Kayes",
+    "lat": 14.4469,
+    "lng": -11.4445,
+    "locations": [
+      {
+        "name": "Kayes",
+        "country": "Mali",
+        "lat": 14.4469,
+        "lng": -11.4445,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Kidal",
+        "country": "Mali",
+        "lat": 18.4411,
+        "lng": 1.4078,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Niono",
+        "country": "Mali",
+        "lat": 14.25,
+        "lng": -5.9833,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Airstrikes: The army announces that at least 30 terrorists have been neutralised near Kayes",
+    "summary": ". According to a statement from the General Staff of the Armed Forces, the Malian Armed Forces (FAMa) and their partners carried out a series of strikes from 9 to 11 December 2026. These strikes are part of Operation Dougoukoloko, which aims to secure the territory.",
+    "sources": [
+      "Malijet"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://malijet.com/actualte_dans_les_regions_du_mali/313247-frappes-aeriennes-larmee-annonce-au-moins-30-terroristes.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313247-frappes-aeriennes-larmee-annonce-au-moins-30-terroristes.html",
+        "source": "Malijet",
+        "title": "Airstrikes: The army announces that at least 30 terrorists have been neutralised near Kayes",
+        "summary": ". According to a statement from the General Staff of the Armed Forces, the Malian Armed Forces (FAMa) and their partners carried out a series of strikes from 9 to 11 December 2026. These strikes are part of Operation Dougoukoloko, which aims to secure the territory.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-12T19:49:25.811050Z",
+    "updated_at": "2026-12-12T19:49:25.811050Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-12T19:49:25.811050Z",
+        "type": "event_created",
+        "source": "Malijet"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "malijet.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "multi-location activity"
+    ]
+  },
+  {
     "id": "b66f47e132c6ca60c171ed7ae3a4fc89559078c6",
     "event_date": "2026-12-11",
     "event_date_confidence": "explicit-text",
