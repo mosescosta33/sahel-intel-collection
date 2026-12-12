@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T06:03:34.656756Z",
+  "generated_at": "2026-12-12T00:03:20.638165Z",
   "model_version": "0.1-experimental",
   "label": "Experimental Conflict Threat Level",
   "regional": {
     "level": "MEDIUM",
-    "confidence": "LOW"
+    "confidence": "MODERATE"
   },
   "countries": {
     "Mali": {
@@ -14,30 +14,33 @@
       "confidence": "HIGH",
       "assessment_status": "ASSESSED",
       "events_7d": 10,
-      "events_30d": 87,
-      "baseline_7d_equivalent": 23.4,
-      "tempo_ratio": 0.45,
+      "events_30d": 88,
+      "baseline_7d_equivalent": 23.7,
+      "tempo_ratio": 0.44,
       "drivers": [
         "10 fused candidate event(s) in 7 days",
         "8 significant/major event(s)",
-        "activity across 11 named locations"
+        "activity across 10 named locations"
       ],
-      "independent_domains_7d": 6
+      "independent_domains_7d": 4
     },
     "Burkina Faso": {
-      "score": 0,
-      "level": "INSUFFICIENT DATA",
-      "trend": "STABLE",
-      "confidence": "LOW",
-      "assessment_status": "INSUFFICIENT_DATA",
-      "events_7d": 0,
-      "events_30d": 3,
-      "baseline_7d_equivalent": 0.9,
-      "tempo_ratio": 0.52,
+      "score": 47,
+      "level": "MEDIUM",
+      "trend": "DETERIORATING",
+      "confidence": "MODERATE",
+      "assessment_status": "ASSESSED",
+      "events_7d": 3,
+      "events_30d": 5,
+      "baseline_7d_equivalent": 0.6,
+      "tempo_ratio": 2.49,
       "drivers": [
-        "insufficient fused-event evidence for a current 7-day threat classification"
+        "3 fused candidate event(s) in 7 days",
+        "3 significant/major event(s)",
+        "activity across 3 named locations",
+        "7-day tempo above recent country baseline"
       ],
-      "independent_domains_7d": 0
+      "independent_domains_7d": 3
     },
     "Niger": {
       "score": 0,
@@ -46,9 +49,9 @@
       "confidence": "LOW",
       "assessment_status": "INSUFFICIENT_DATA",
       "events_7d": 0,
-      "events_30d": 17,
-      "baseline_7d_equivalent": 5.2,
-      "tempo_ratio": 0.16,
+      "events_30d": 13,
+      "baseline_7d_equivalent": 4.0,
+      "tempo_ratio": 0.2,
       "drivers": [
         "insufficient fused-event evidence for a current 7-day threat classification"
       ],
