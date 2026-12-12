@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-12T01:54:38.509796Z",
+  "generated_at": "2026-12-12T15:12:08.004882Z",
   "window_days": 30,
   "cutoff": "2026-11-12",
-  "reports": 628,
-  "incident_reports": 154,
-  "candidate_events": 112,
-  "corroborated_events": 25,
-  "mapped_events": 94,
-  "mapped_locations": 160,
+  "reports": 615,
+  "incident_reports": 152,
+  "candidate_events": 113,
+  "corroborated_events": 26,
+  "mapped_events": 95,
+  "mapped_locations": 161,
   "distinct_sources": 78,
   "by_actor": {
-    "State": 68,
+    "State": 69,
     "Other": 23,
     "JNIM": 16,
     "Africa Corps/Wagner": 3,
@@ -19,12 +19,12 @@
   "by_country": {
     "Mali": 89,
     "Niger": 17,
-    "Burkina Faso": 6
+    "Burkina Faso": 7
   },
   "by_event_type": {
     "security operation": 49,
     "attack": 22,
-    "clash": 8,
+    "clash": 9,
     "offensive/campaign": 8,
     "territorial seizure/blockade": 7,
     "IED/explosion": 5,
@@ -35,13 +35,13 @@
     "ambush": 1
   },
   "by_language": {
-    "fr": 541,
-    "en": 60,
+    "fr": 526,
+    "en": 62,
     "ar": 27
   },
   "by_confidence": {
     "low": 53,
-    "moderate": 52,
+    "moderate": 53,
     "moderate-high": 6,
     "high": 1
   },
@@ -52,24 +52,24 @@
       "count": 90
     },
     {
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "count": 49
-    },
-    {
       "source_code": "SRC-0005",
       "source": "Maliweb",
       "count": 48
     },
     {
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "count": 47
+    },
+    {
       "source_code": "SRC-0075",
       "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "count": 34
+      "count": 31
     },
     {
       "source_code": "SRC-0092",
       "source": "La Nouvelle Tribune (Bénin)",
-      "count": 30
+      "count": 28
     },
     {
       "source_code": "SRC-0014",
@@ -79,7 +79,7 @@
     {
       "source_code": "SRC-0001",
       "source": "RFI Afrique",
-      "count": 22
+      "count": 21
     },
     {
       "source_code": "SRC-0011",
@@ -87,19 +87,19 @@
       "count": 18
     },
     {
-      "source_code": "SRC-0004",
-      "source": "Studio Tamani",
-      "count": 17
-    },
-    {
       "source_code": "SRC-0010",
       "source": "Burkina24",
       "count": 17
     },
     {
+      "source_code": "SRC-0004",
+      "source": "Studio Tamani",
+      "count": 16
+    },
+    {
       "source_code": "SRC-0079",
       "source": "L'Essor",
-      "count": 17
+      "count": 16
     },
     {
       "source_code": "SRC-0012",
@@ -133,6 +133,10 @@
       "count": 7
     },
     {
+      "location": "Ouagadougou",
+      "count": 7
+    },
+    {
       "location": "Tillabéri",
       "count": 7
     },
@@ -142,10 +146,6 @@
     },
     {
       "location": "Mopti",
-      "count": 6
-    },
-    {
-      "location": "Ouagadougou",
       "count": 6
     },
     {
@@ -300,16 +300,237 @@
     },
     {
       "date": "2026-12-11",
-      "reports": 21,
-      "events": 2
+      "reports": 22,
+      "events": 3
     },
     {
       "date": "2026-12-12",
-      "reports": 0,
+      "reports": 8,
       "events": 0
     }
   ],
   "latest_events": [
+    {
+      "id": "b66f47e132c6ca60c171ed7ae3a4fc89559078c6",
+      "event_date": "2026-12-11",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2026-12-12T11:34:55Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-12T15:09:48.802130Z",
+      "actor": "State",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "clash",
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "lat": 12.3714,
+      "lng": -1.5197,
+      "locations": [
+        {
+          "name": "Ouagadougou",
+          "country": "Burkina Faso",
+          "lat": 12.3714,
+          "lng": -1.5197,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Parade of armoured vehicles and aircraft in Ouagadougou: Burkina Faso celebrates its 66th anniversary of independence in style",
+      "summary": "Parade of armoured vehicles and aircraft in Ouagadougou: Burkina Faso celebrates the 66th anniversary of its independence in style Burkina Faso celebrated the 66th anniversary of its independence yesterday, Friday, 11 December 2026. The official ceremony featured a military, paramilitary and civilian parade that mobilised 15,000 people, including 12,000 on foot.",
+      "sources": [
+        "Seneweb"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "source_count": 1,
+      "report_urls": [
+        "https://www.seneweb.com/fr/news/Afrique/defile-de-blindes-et-daeronefs-a-ouagadougou-le-burkina-celebre-avec-faste-le-66e-anniversaire-de-son-independance_n_999006244.html"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.seneweb.com/fr/news/Afrique/defile-de-blindes-et-daeronefs-a-ouagadougou-le-burkina-celebre-avec-faste-le-66e-anniversaire-de-son-independance_n_999006244.html",
+          "source": "Seneweb",
+          "title": "Parade of armoured vehicles and aircraft in Ouagadougou: Burkina Faso celebrates its 66th anniversary of independence in style",
+          "summary": "Parade of armoured vehicles and aircraft in Ouagadougou: Burkina Faso celebrates the 66th anniversary of its independence in style Burkina Faso celebrated the 66th anniversary of its independence yesterday, Friday, 11 December 2026. The official ceremony featured a military, paramilitary and civilian parade that mobilised 15,000 people, including 12,000 on foot.",
+          "summary_basis": "translated-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-12T15:09:48.802130Z",
+      "updated_at": "2026-12-12T15:09:48.802130Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-12T15:09:48.802130Z",
+          "type": "event_created",
+          "source": "Seneweb"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "seneweb.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern"
+      ]
+    },
+    {
+      "id": "bb47739c8cdd44bc84d8d90b9c85001d8903db2c",
+      "event_date": "2026-12-11",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2026-12-11T00:00:00Z",
+      "published_date_source": "visible-publication-label",
+      "published_time_precision": "date-only",
+      "collected_at": "2026-12-12T00:00:25.015532Z",
+      "actor": "State",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "clash",
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "lat": 12.3714,
+      "lng": -1.5197,
+      "locations": [
+        {
+          "name": "Ouagadougou",
+          "country": "Burkina Faso",
+          "lat": 12.3714,
+          "lng": -1.5197,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Burkina Faso's Independence: An impressive civil-military parade held in Ouagadougou",
+      "summary": "Burkina Faso's Independence: An impressive civil-military parade held in Ouagadougou From military equipment to troops on foot, Burkina Faso celebrated the 66th anniversary of its independence with a grand parade on Avenue Pascal-Zagré, in Ouaga 2000, on Friday, 11 December 2026. . In the presence of the President of Burkina Faso, Captain Ibrahim Traoré, and his counterparts from Benin, Botswana and Ghana, the country put on a display of its military capabilities and the mobilisation of its key stakeholders.",
+      "sources": [
+        "LeFaso.net",
+        "Maliweb"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "source_count": 2,
+      "report_urls": [
+        "https://lefaso.net/spip.php?article151436=",
+        "https://www.maliweb.net/international/independance-du-burkina-faso-une-impressionnante-parade-civilo-3122593.html"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://lefaso.net/spip.php?article151436=",
+          "source": "LeFaso.net",
+          "title": "Burkina Faso's Independence: An impressive civil-military parade held in Ouagadougou",
+          "summary": "A view of the civil-military parade From military equipment to troops on foot, Burkina Faso celebrated the 66th anniversary of its independence with a grand parade on Avenue Pascal-Zagré, in Ouaga 2000, on Friday, 11 December 2026 . In the presence of the President of Burkina Faso, Captain Ibrahim Traoré, and his counterparts from Benin, Botswana and Ghana, the country put on a demonstration of its military capabilities and the mobilisation of its key stakeholders.",
+          "summary_basis": "translated-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "security_force"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://www.maliweb.net/international/independance-du-burkina-faso-une-impressionnante-parade-civilo-3122593.html",
+          "source": "Maliweb",
+          "title": "Burkina Faso's Independence: An impressive civil-military parade held in Ouagadougou...",
+          "summary": "Burkina Faso's Independence: An impressive civil-military parade held in Ouagadougou From military equipment to troops on foot, Burkina Faso celebrated the 66th anniversary of its independence with a grand parade on Avenue Pascal-Zagré, in Ouaga 2000, on Friday, 11 December 2026. . In the presence of the President of Burkina Faso, Captain Ibrahim Traoré, and his counterparts from Benin, Botswana and Ghana, the country put on a display of its military capabilities and the mobilisation of its key stakeholders.",
+          "summary_basis": "translated-excerpt",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "security_force"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-12T00:00:25.015532Z",
+      "updated_at": "2026-12-12T15:09:47.667326Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian",
+        "security_force"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-12T00:00:25.015532Z",
+          "type": "event_created",
+          "source": "LeFaso.net"
+        },
+        {
+          "at": "2026-12-12T15:09:47.667326Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Maliweb"
+        }
+      ],
+      "corroboration": "limited corroboration",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "lefaso.net",
+        "maliweb.net"
+      ],
+      "independent_source_count": 2,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern"
+      ]
+    },
     {
       "id": "8d44f2acce2a2e4bfedc354c400ee58ed7ddf2cb",
       "event_date": "2026-12-11",
@@ -397,104 +618,6 @@
       "confidence": "low",
       "independent_source_domains": [
         "lanouvelletribune.info"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern"
-      ]
-    },
-    {
-      "id": "bb47739c8cdd44bc84d8d90b9c85001d8903db2c",
-      "event_date": "2026-12-11",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": "2026-12-11T00:00:00Z",
-      "published_date_source": "visible-publication-label",
-      "published_time_precision": "date-only",
-      "collected_at": "2026-12-12T00:00:25.015532Z",
-      "actor": "State",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "clash",
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "lat": 12.3714,
-      "lng": -1.5197,
-      "locations": [
-        {
-          "name": "Ouagadougou",
-          "country": "Burkina Faso",
-          "lat": 12.3714,
-          "lng": -1.5197,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Burkina Faso's Independence: An impressive civil-military parade held in Ouagadougou",
-      "summary": "A view of the civil-military parade From military equipment to troops on foot, Burkina Faso celebrated the 66th anniversary of its independence with a grand parade on Avenue Pascal-Zagré, in Ouaga 2000, on Friday, 11 December 2026 . In the presence of the President of Burkina Faso, Captain Ibrahim Traoré, and his counterparts from Benin, Botswana and Ghana, the country put on a demonstration of its military capabilities and the mobilisation of its key stakeholders.",
-      "sources": [
-        "LeFaso.net"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "source_count": 1,
-      "report_urls": [
-        "https://lefaso.net/spip.php?article151436="
-      ],
-      "report_summaries": [
-        {
-          "url": "https://lefaso.net/spip.php?article151436=",
-          "source": "LeFaso.net",
-          "title": "Burkina Faso's Independence: An impressive civil-military parade held in Ouagadougou",
-          "summary": "A view of the civil-military parade From military equipment to troops on foot, Burkina Faso celebrated the 66th anniversary of its independence with a grand parade on Avenue Pascal-Zagré, in Ouaga 2000, on Friday, 11 December 2026 . In the presence of the President of Burkina Faso, Captain Ibrahim Traoré, and his counterparts from Benin, Botswana and Ghana, the country put on a demonstration of its military capabilities and the mobilisation of its key stakeholders.",
-          "summary_basis": "translated-excerpt",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "civilian",
-            "security_force"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-12T00:00:25.015532Z",
-      "updated_at": "2026-12-12T00:00:25.015532Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "civilian",
-        "security_force"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-12T00:00:25.015532Z",
-          "type": "event_created",
-          "source": "LeFaso.net"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "lefaso.net"
       ],
       "independent_source_count": 1,
       "significance": "MAJOR",
@@ -3487,118 +3610,153 @@
       "significance_reasons": [
         "limited currently observed significance"
       ]
-    },
-    {
-      "id": "1e9e6234fae9994ea7988b03fd47b3514e8ffe09",
-      "event_date": "2026-11-30",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-12-02T12:08:24Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-02T21:43:34.330671Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Mali: The army announces 35 fighters killed in several strikes",
-      "summary": "Mali: The army announces that 35 fighters were killed in several strikes The Malian army claims to have killed at least 35 terrorist fighters in strikes carried out between Sunday and Tuesday in several regions of the country. The information comes from a statement issued by the General Staff of the Armed Forces. According to the army, the deadliest strike took place on Monday, 30 November, 52 km southeast of Boni.",
-      "sources": [
-        "Malijet"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "source_count": 1,
-      "report_urls": [
-        "https://malijet.com/actualte_dans_les_regions_du_mali/313075-mali-larmee-annonce-35-combattants-tues-dans-plusieurs-fr.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313075-mali-larmee-annonce-35-combattants-tues-dans-plusieurs-fr.html",
-          "source": "Malijet",
-          "title": "Mali: The army announces 35 fighters killed in several strikes",
-          "summary": "Mali: The army announces that 35 fighters were killed in several strikes The Malian army claims to have killed at least 35 terrorist fighters in strikes carried out between Sunday and Tuesday in several regions of the country. The information comes from a statement issued by the General Staff of the Armed Forces. According to the army, the deadliest strike took place on Monday, 30 November, 52 km southeast of Boni.",
-          "summary_basis": "translated-excerpt",
-          "fatalities_min": 35,
-          "fatalities_max": 35,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": [
-            {
-              "kind": "fatalities",
-              "count": 35,
-              "victim_text": "fighters",
-              "claimant": "state/official source",
-              "status": "reported",
-              "evidence": "Mali: The army announces 35 fighters killed in several strikes Mali: The army announces that 35 fighters were killed in several strikes The Mal"
-            }
-          ]
-        }
-      ],
-      "created_at": "2026-12-02T21:43:34.330671Z",
-      "updated_at": "2026-12-02T21:43:34.330671Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [
-        {
-          "kind": "fatalities",
-          "count": 35,
-          "victim_text": "fighters",
-          "claimant": "state/official source",
-          "status": "reported",
-          "evidence": "Mali: The army announces 35 fighters killed in several strikes Mali: The army announces that 35 fighters were killed in several strikes The Mal",
-          "source": "Malijet"
-        }
-      ],
-      "fatalities_min": 35,
-      "fatalities_max": 35,
-      "fatalities_best": 35,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-02T21:43:34.330671Z",
-          "type": "event_created",
-          "source": "Malijet"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "malijet.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-12T13:10:42Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-12T15:09:44.010699Z",
+      "discovered_at": "2026-12-12T15:09:44.010699Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Sikasso",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Sikasso: The health facilities of the defence and security forces at the heart of awareness-raising efforts",
+      "url": "https://bamada.net/sikasso-les-structures-de-sante-des-forces-de-defense-et-de-securite-au-coeur-de-la-sensibilisation"
+    },
+    {
+      "published_at": "2026-12-12T13:01:25Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-12T15:09:44.327901Z",
+      "discovered_at": "2026-12-12T15:09:44.327901Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Kayes",
+      "event_type": "law enforcement",
+      "candidate_event": false,
+      "title": "Kayes: 30 victims rescued and 7 suspects arrested for human trafficking",
+      "url": "https://bamada.net/kayes-30-victimes-secourues-et-7-suspects-arretes-pour-trafic-de-personnes"
+    },
+    {
+      "published_at": "2026-12-12T11:56:56Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-12T15:09:45.937522Z",
+      "discovered_at": "2026-12-12T15:09:45.937522Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0075",
+      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Macina: Meeting of the Local Humanitarian Monitoring Committee of the Cercle",
+      "url": "https://amap.ml/2026/12/12/macina-rencontre-du-comite-local-de-veille-humanitaire-du-cercle/"
+    },
+    {
+      "published_at": "2026-12-12T11:34:55Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-12T15:09:48.802130Z",
+      "discovered_at": "2026-12-12T15:09:48.802130Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0085",
+      "source": "Seneweb",
+      "language": "fr",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "clash",
+      "candidate_event": true,
+      "title": "Parade of armoured vehicles and aircraft in Ouagadougou: Burkina Faso celebrates its 66th anniversary of independence in style",
+      "url": "https://www.seneweb.com/fr/news/Afrique/defile-de-blindes-et-daeronefs-a-ouagadougou-le-burkina-celebre-avec-faste-le-66e-anniversaire-de-son-independance_n_999006244.html"
+    },
+    {
+      "published_at": "2026-12-12T10:30:12Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-12T15:09:47.667326Z",
+      "discovered_at": "2026-12-12T15:09:47.667326Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "clash",
+      "candidate_event": true,
+      "title": "Burkina Faso's Independence: An impressive civil-military parade held in Ouagadougou...",
+      "url": "https://www.maliweb.net/international/independance-du-burkina-faso-une-impressionnante-parade-civilo-3122593.html"
+    },
+    {
+      "published_at": "2026-12-12T08:14:56Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-12T15:09:48.719603Z",
+      "discovered_at": "2026-12-12T15:09:48.719603Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": null,
+      "country": null,
+      "city": null,
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "United States: Two people killed, including the shooter, in an attack targeting the Muslim community in Wisconsin",
+      "url": "https://bamada.net/etats-unis-deux-morts-dont-le-tireur-dans-une-attaque-ciblant-la-communaute-musulmane-du-wisconsin"
+    },
+    {
+      "published_at": "2026-12-12T08:00:06Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-12T15:09:49.120954Z",
+      "discovered_at": "2026-12-12T15:09:49.120954Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0114",
+      "source": "South China Morning Post (Africa)",
+      "language": "en",
+      "actor": "State",
+      "country": "Niger",
+      "city": "Zinder",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Why Niger is targeting China’s CNPC with sanctions in US$5b oil stand-off",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377705/why-niger-targeting-chinas-cnpc-sanctions-us5-billion-oil-stand?module=top_story&pgtype=homepage"
+    },
+    {
+      "published_at": "2026-12-12T05:53:39Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-12T15:09:50.905435Z",
+      "discovered_at": "2026-12-12T15:09:50.905435Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0119",
+      "source": "Daily Trust (Nigeria)",
+      "language": "en",
+      "actor": null,
+      "country": null,
+      "city": null,
+      "event_type": "kidnapping",
+      "candidate_event": false,
+      "title": "Insecurity in the Sahel: Anatomy of a crisis and imperatives for remediation",
+      "url": "https://dailytrust.com/insecurity-in-the-sahel-anatomy-of-a-crisis-and-imperatives-for-remediation/"
+    },
     {
       "published_at": "2026-12-11T23:44:15Z",
       "published_date_source": "feed",
@@ -3906,6 +4064,24 @@
       "url": "https://www.lessor.ml/posts/fete-nationale-du-qatar-bamako-et-doha-reaffirment-leur-partenariat-6b1bd2d9a8280"
     },
     {
+      "published_at": "2026-12-11T10:01:18Z",
+      "published_date_source": "opengraph",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-12T15:09:48.055704Z",
+      "discovered_at": "2026-12-12T15:09:48.055704Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0090",
+      "source": "AllAfrica (Édition Française)",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "kidnapping",
+      "candidate_event": false,
+      "title": "5 Mali: Lawyer Mountaga Tall spends his 70th birthday in a secret State Security cell",
+      "url": "https://fr.allafrica.com/stories/202612110269.html"
+    },
+    {
       "published_at": "2026-12-11T09:15:25Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4156,168 +4332,6 @@
       "candidate_event": true,
       "title": "The FAMa and the Russian Africa Corps neutralise...",
       "url": "https://www.maliweb.net/insecurite/les-fama-et-lafrica-corps-russe-neutralisent-dix-terroristes-dans-la-3122489.html"
-    },
-    {
-      "published_at": "2026-12-10T09:57:00Z",
-      "published_date_source": "html:time",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-10T08:57:41.692088Z",
-      "discovered_at": "2026-12-10T08:57:41.692088Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0017",
-      "source": "Le Sahel",
-      "language": "fr",
-      "actor": null,
-      "country": null,
-      "city": null,
-      "event_type": "clash",
-      "candidate_event": false,
-      "title": "Editorial: The Army in the Fight for Development",
-      "url": "https://www.lesahel.org/editorial-larmee-dans-le-combat-du-developpement/"
-    },
-    {
-      "published_at": "2026-12-10T08:50:35Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-10T08:57:30.114901Z",
-      "discovered_at": "2026-12-10T08:57:30.114901Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0075",
-      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "Operation Dougoukoloko: The FAMa announce new results from their security operations",
-      "url": "https://amap.ml/2026/12/10/operation-dougoukoloko-les-fama-annoncent-de-nouveaux-resultats-dans-leurs-operations-de-securisation/"
-    },
-    {
-      "published_at": "2026-12-10T07:23:38Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-10T08:57:32.289320Z",
-      "discovered_at": "2026-12-10T08:57:32.289320Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0117",
-      "source": "Vanguard News (Nigeria)",
-      "language": "en",
-      "actor": null,
-      "country": "Mali",
-      "city": "Léré",
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Mob kills two, burns police vehicle, district head’s palace in Kaduna",
-      "url": "https://www.vanguardngr.com/2026/12/mob-kills-two-burns-police-vehicle-district-heads-palace-in-kaduna/"
-    },
-    {
-      "published_at": "2026-12-10T06:18:23Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-10T08:57:34.447647Z",
-      "discovered_at": "2026-12-10T08:57:34.447647Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0118",
-      "source": "Punch Newspapers (Nigeria)",
-      "language": "en",
-      "actor": null,
-      "country": "Mali",
-      "city": "Léré",
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Two killed as mob burns Kaduna district head’s palace, police vehicle",
-      "url": "https://punchng.com/two-killed-as-mob-burns-kaduna-district-heads-palace-police-vehicle/"
-    },
-    {
-      "published_at": "2026-12-10T05:57:10Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-10T08:57:31.798757Z",
-      "discovered_at": "2026-12-10T08:57:31.798757Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0119",
-      "source": "Daily Trust (Nigeria)",
-      "language": "en",
-      "actor": null,
-      "country": "Mali",
-      "city": "Léré",
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Kaduna: 2 killed as mob attacks police, burns district head’s palace",
-      "url": "https://dailytrust.com/kaduna-2-killed-as-mob-attacks-police-burns-district-heads-palace/"
-    },
-    {
-      "published_at": "2026-12-10T05:16:56Z",
-      "published_date_source": "opengraph",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-10T08:57:28.615732Z",
-      "discovered_at": "2026-12-10T08:57:28.615732Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0012",
-      "source": "Sidwaya",
-      "language": "fr",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": "Tenkodogo",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Tenkodogo: The 61st RIC immortalises its heroes",
-      "url": "https://www.sidwaya.info/2026/12/10/tenkodogo-le-61e-ric-immortalise-ses-heros/"
-    },
-    {
-      "published_at": "2026-12-10T00:36:45Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-10T08:57:28.312698Z",
-      "discovered_at": "2026-12-10T08:57:28.312698Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "OPERATION DOUGOUKOLOKO: THE FAMa STRIKE SEVERAL TERRORIST POSITIONS AND ACHIEVE FURTHER SUCCESSES ON THE GROUND",
-      "url": "https://bamada.net/operation-dougoukoloko-les-fama-frappent-plusieurs-positions-terroristes-et-enregistrent-de-nouveaux-succes-sur-le-terrain"
-    },
-    {
-      "published_at": "2026-12-09T21:56:06Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-10T08:57:34.768510Z",
-      "discovered_at": "2026-12-10T08:57:34.768510Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0085",
-      "source": "Seneweb",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "law enforcement",
-      "candidate_event": false,
-      "title": "Saraya: A Malian gold panner taken into custody for the illegal sale of 400 Tapentadol tablets",
-      "url": "https://www.seneweb.com/fr/news/Societe/saraya-un-orpailleur-malien-place-en-garde-a-vue-pour-vente-illicite-de-400-comprimes-de-tapentadol_n_999006003.html"
-    },
-    {
-      "published_at": "2026-12-09T20:35:26Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-10T08:57:33.157895Z",
-      "discovered_at": "2026-12-10T08:57:33.157895Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0160",
-      "source": "Sahara Medias (صحراء ميديا)",
-      "language": "ar",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "Mali: 10 armed men killed in an army operation in the north of the country",
-      "url": "https://saharamedias.net/270412/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
