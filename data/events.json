@@ -1,5 +1,118 @@
 [
   {
+    "id": "fa28bea4cf302dd6623514a8abfcbe1c2fbed9ee",
+    "event_date": "2026-12-11",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2026-12-12T20:00:42Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-13T06:42:33.924214Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Kidal",
+    "lat": 18.4411,
+    "lng": 1.4078,
+    "locations": [
+      {
+        "name": "Kidal",
+        "country": "Mali",
+        "lat": 18.4411,
+        "lng": 1.4078,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Kayes",
+        "country": "Mali",
+        "lat": 14.4469,
+        "lng": -11.4445,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Bamako",
+        "country": "Mali",
+        "lat": 12.6392,
+        "lng": -8.0029,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Mali: From Kidal to Kayes, the army steps up strikes over three days",
+    "summary": "Around seven localities struck in three days in Mali: the Malian Armed Forces (FAMa) claim to have targeted terrorist positions from 9 to 11 December 2026, from Kidal to the east of Kayes, where they report the heaviest toll. The General Staff of the Armed Forces provided details of these operations in a statement dated 12 December in Bamako. .",
+    "sources": [
+      "La Nouvelle Tribune (Bénin)"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://lanouvelletribune.info/2026/12/mali-de-kidal-a-kayes-larmee-multiplie-les-frappes-en-trois-jours/"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://lanouvelletribune.info/2026/12/mali-de-kidal-a-kayes-larmee-multiplie-les-frappes-en-trois-jours/",
+        "source": "La Nouvelle Tribune (Bénin)",
+        "title": "Mali: From Kidal to Kayes, the army steps up strikes over three days",
+        "summary": "Around seven localities struck in three days in Mali: the Malian Armed Forces (FAMa) claim to have targeted terrorist positions from 9 to 11 December 2026, from Kidal to the east of Kayes, where they report the heaviest toll. The General Staff of the Armed Forces provided details of these operations in a statement dated 12 December in Bamako. .",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-13T06:42:33.924214Z",
+    "updated_at": "2026-12-13T06:42:33.924214Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-13T06:42:33.924214Z",
+        "type": "event_created",
+        "source": "La Nouvelle Tribune (Bénin)"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "lanouvelletribune.info"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern",
+      "multi-location activity"
+    ]
+  },
+  {
     "id": "5b6ca4bff72403b2b624f3b56bdfeee884cd1a5f",
     "event_date": "2026-12-11",
     "event_date_confidence": "explicit-text",
@@ -665,6 +778,119 @@
     "confidence": "low",
     "independent_source_domains": [
       "burkina24.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern",
+      "multi-location activity"
+    ]
+  },
+  {
+    "id": "fb8b229d01827c04efc381267c17ca8fe9f971e5",
+    "event_date": "2026-12-09",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-year-corrected",
+    "published_at": "2026-12-12T19:35:27Z",
+    "published_date_source": "feed",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-13T06:42:31.621407Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "offensive/campaign",
+    "country": "Mali",
+    "city": "Kayes",
+    "lat": 14.4469,
+    "lng": -11.4445,
+    "locations": [
+      {
+        "name": "Kayes",
+        "country": "Mali",
+        "lat": 14.4469,
+        "lng": -11.4445,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Kidal",
+        "country": "Mali",
+        "lat": 18.4411,
+        "lng": 1.4078,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Niono",
+        "country": "Mali",
+        "lat": 14.25,
+        "lng": -5.9833,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Operational update: at least 30 terrorists neutralised during an offensive reconnaissance operation east of Kayes",
+    "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On Wednesday, 9 December 2020, two assembly points of armed terrorist groups were struck with precision, one sixty-five (65) kilometres northeast of Kidal, and the other forty-eight (48) kilometres east of Aguelhok.",
+    "sources": [
+      "Bamada"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://bamada.net/bilan-operationnel-au-moins-30-terroristes-neutralises-lors-dune-reconnaissance-offensive-a-lest-de-kayes"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://bamada.net/bilan-operationnel-au-moins-30-terroristes-neutralises-lors-dune-reconnaissance-offensive-a-lest-de-kayes",
+        "source": "Bamada",
+        "title": "Operational update: at least 30 terrorists neutralised during an offensive reconnaissance operation east of Kayes",
+        "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On Wednesday, 9 December 2020, two assembly points of armed terrorist groups were struck with precision, one sixty-five (65) kilometres northeast of Kidal, and the other forty-eight (48) kilometres east of Aguelhok.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-13T06:42:31.621407Z",
+    "updated_at": "2026-12-13T06:42:31.621407Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-13T06:42:31.621407Z",
+        "type": "event_created",
+        "source": "Bamada"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "bamada.net"
     ],
     "independent_source_count": 1,
     "significance": "MAJOR",
