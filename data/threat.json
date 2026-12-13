@@ -1,28 +1,29 @@
 {
-  "generated_at": "2026-12-13T08:47:19.020493Z",
+  "generated_at": "2026-12-13T22:23:08.136976Z",
   "model_version": "0.1-experimental",
   "label": "Experimental Conflict Threat Level",
   "regional": {
-    "level": "MEDIUM",
+    "level": "HIGH",
     "confidence": "HIGH"
   },
   "countries": {
     "Mali": {
-      "score": 61,
-      "level": "MEDIUM",
+      "score": 71,
+      "level": "HIGH",
       "trend": "IMPROVING",
       "confidence": "HIGH",
       "assessment_status": "ASSESSED",
-      "events_7d": 9,
-      "events_30d": 88,
+      "events_7d": 13,
+      "events_30d": 92,
       "baseline_7d_equivalent": 24.0,
-      "tempo_ratio": 0.4,
+      "tempo_ratio": 0.56,
       "drivers": [
-        "9 fused candidate event(s) in 7 days",
-        "8 significant/major event(s)",
-        "activity across 7 named locations"
+        "13 fused candidate event(s) in 7 days",
+        "2 JNIM/IS Sahel-linked event(s)",
+        "12 significant/major event(s)",
+        "activity across 11 named locations"
       ],
-      "independent_domains_7d": 4
+      "independent_domains_7d": 5
     },
     "Burkina Faso": {
       "score": 56,
