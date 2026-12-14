@@ -1,5 +1,97 @@
 [
   {
+    "id": "d06860f4637fd69a2c843aaf20844b9c3b9fdf16",
+    "event_date": "2026-12-14",
+    "event_date_confidence": "publication-proxy",
+    "event_date_source": "jsonld:datePublished",
+    "published_at": "2026-12-14T09:20:02Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-14T10:19:24.046806Z",
+    "actor": "JNIM",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "JNIM"
+    ],
+    "parent_report_id": null,
+    "event_type": "clash",
+    "country": "Mali",
+    "city": null,
+    "lat": null,
+    "lng": null,
+    "locations": [],
+    "title": "HCUA, CMA, FLA, JNIM, ISGS: The real...",
+    "summary": "HCUA, CMA, FLA, JNIM, ISGS: The True Faces of Terrorism Behind the armed clashes and disinformation campaigns, our security forces are confronted with a hybrid ecosystem where separatists, terrorist groups, local intermediaries, actors in exile, mercenaries, and foreign networks converge. .",
+    "sources": [
+      "Maliweb"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://www.maliweb.net/insecurite/hcua-cma-fla-jnim-eigs-les-vrais-visages-du-terrorisme-3122630.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.maliweb.net/insecurite/hcua-cma-fla-jnim-eigs-les-vrais-visages-du-terrorisme-3122630.html",
+        "source": "Maliweb",
+        "title": "HCUA, CMA, FLA, JNIM, ISGS: The real...",
+        "summary": "HCUA, CMA, FLA, JNIM, ISGS: The True Faces of Terrorism Behind the armed clashes and disinformation campaigns, our security forces are confronted with a hybrid ecosystem where separatists, terrorist groups, local intermediaries, actors in exile, mercenaries, and foreign networks converge. .",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-14T10:19:24.046806Z",
+    "updated_at": "2026-12-14T10:19:24.046806Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "security_force",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-14T10:19:24.046806Z",
+        "type": "event_created",
+        "source": "Maliweb"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "maliweb.net"
+    ],
+    "independent_source_count": 1,
+    "significance": "SIGNIFICANT",
+    "significance_reasons": [
+      "operational security event"
+    ]
+  },
+  {
     "id": "7edcccb573eb23d9e1893037ba0c685d4fb8d9cb",
     "event_date": "2026-12-14",
     "event_date_confidence": "publication-proxy",
@@ -39,16 +131,18 @@
       }
     ],
     "title": "ANÉFIS: And the FAMa trap the enemy…",
-    "summary": "The victorious strategy of the Malian Army, implemented in Anéfis, not only led to the defeat of the terrorist groups but also, and above all, enabled preparations for the assault on Kidal. A strategy that should be taught in military academies. In any military campaign, certain positions acquire a value that far exceeds their geographical significance.",
+    "summary": "The victorious strategy of the Malian Army, implemented in Anefis, not only led to the defeat of the terrorist groups but also, and more importantly, enabled preparations for the assault on Kidal. A strategy that should be taught in military academies. In any military campaign, certain positions acquire a value that far exceeds their geographical significance.",
     "sources": [
-      "Maliweb"
+      "Maliweb",
+      "Bamada"
     ],
     "languages": [
       "fr"
     ],
-    "source_count": 1,
+    "source_count": 2,
     "report_urls": [
-      "https://www.maliweb.net/armee/anefis-et-les-fama-piegent-lennemi-3122619.html"
+      "https://www.maliweb.net/armee/anefis-et-les-fama-piegent-lennemi-3122619.html",
+      "https://bamada.net/anefis-et-les-fama-piegent-lennemi"
     ],
     "report_summaries": [
       {
@@ -68,10 +162,28 @@
         ],
         "civilian_targeting_flag": false,
         "casualty_claims": []
+      },
+      {
+        "url": "https://bamada.net/anefis-et-les-fama-piegent-lennemi",
+        "source": "Bamada",
+        "title": "ANÉFIS: And the FAMa trap the enemy…",
+        "summary": "The victorious strategy of the Malian Army, implemented in Anefis, not only led to the defeat of the terrorist groups but also, and more importantly, enabled preparations for the assault on Kidal. A strategy that should be taught in military academies. In any military campaign, certain positions acquire a value that far exceeds their geographical significance.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
       }
     ],
     "created_at": "2026-12-14T03:54:24.289568Z",
-    "updated_at": "2026-12-14T03:54:24.289568Z",
+    "updated_at": "2026-12-14T10:19:19.492288Z",
     "extraction_confidence": "low",
     "victim_categories": [
       "armed_group"
@@ -91,14 +203,20 @@
         "at": "2026-12-14T03:54:24.289568Z",
         "type": "event_created",
         "source": "Maliweb"
+      },
+      {
+        "at": "2026-12-14T10:19:19.492288Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Bamada"
       }
     ],
-    "corroboration": "single-source",
-    "confidence": "low",
+    "corroboration": "limited corroboration",
+    "confidence": "moderate",
     "independent_source_domains": [
-      "maliweb.net"
+      "maliweb.net",
+      "bamada.net"
     ],
-    "independent_source_count": 1,
+    "independent_source_count": 2,
     "significance": "MAJOR",
     "significance_reasons": [
       "multi-location activity"
