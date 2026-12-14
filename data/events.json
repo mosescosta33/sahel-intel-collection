@@ -1,5 +1,248 @@
 [
   {
+    "id": "7edcccb573eb23d9e1893037ba0c685d4fb8d9cb",
+    "event_date": "2026-12-14",
+    "event_date_confidence": "publication-proxy",
+    "event_date_source": "jsonld:datePublished",
+    "published_at": "2026-12-14T02:00:02Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-14T03:54:24.289568Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "raid",
+    "country": "Mali",
+    "city": "Anéfis",
+    "lat": 18.0667,
+    "lng": 0.6167,
+    "locations": [
+      {
+        "name": "Anéfis",
+        "country": "Mali",
+        "lat": 18.0667,
+        "lng": 0.6167,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Kidal",
+        "country": "Mali",
+        "lat": 18.4411,
+        "lng": 1.4078,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "ANÉFIS: And the FAMa trap the enemy…",
+    "summary": "The victorious strategy of the Malian Army, implemented in Anéfis, not only led to the defeat of the terrorist groups but also, and above all, enabled preparations for the assault on Kidal. A strategy that should be taught in military academies. In any military campaign, certain positions acquire a value that far exceeds their geographical significance.",
+    "sources": [
+      "Maliweb"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 1,
+    "report_urls": [
+      "https://www.maliweb.net/armee/anefis-et-les-fama-piegent-lennemi-3122619.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.maliweb.net/armee/anefis-et-les-fama-piegent-lennemi-3122619.html",
+        "source": "Maliweb",
+        "title": "ANÉFIS: And the FAMa trap the enemy…",
+        "summary": "The victorious strategy of the Malian Army, implemented in Anéfis, not only led to the defeat of the terrorist groups but also, and above all, enabled preparations for the assault on Kidal. A strategy that should be taught in military academies. In any military campaign, certain positions acquire a value that far exceeds their geographical significance.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-14T03:54:24.289568Z",
+    "updated_at": "2026-12-14T03:54:24.289568Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-14T03:54:24.289568Z",
+        "type": "event_created",
+        "source": "Maliweb"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "maliweb.net"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "multi-location activity"
+    ]
+  },
+  {
+    "id": "624c1dafc046db0d42a6f6956b0337b293c6d257",
+    "event_date": "2026-12-13",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-13T19:03:21Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-13T22:20:38.832074Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": "State",
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Léré",
+    "lat": 15.7167,
+    "lng": -4.8333,
+    "locations": [
+      {
+        "name": "Léré",
+        "country": "Mali",
+        "lat": 15.7167,
+        "lng": -4.8333,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Timbuktu",
+        "country": "Mali",
+        "lat": 16.7666,
+        "lng": -3.0026,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Bamako",
+        "country": "Mali",
+        "lat": 12.6392,
+        "lng": -8.0029,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Mali: The army strikes terrorist positions near Léré, Kolondiéba and Zouéra",
+    "summary": "The Malian Armed Forces (FAMa) carried out a series of strikes on 12 and 13 December, as part of Operation Dougoukoloko. This was announced by the General Staff of the Armed Forces in a statement published on Sunday, 13 December. According to the army, these strikes targeted the positions and logistical resources of armed terrorist groups in the sectors of Léré, Kolondiéba and Timbuktu.",
+    "sources": [
+      "Malijet",
+      "Bamada"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "source_count": 2,
+    "report_urls": [
+      "https://malijet.com/actualte_dans_les_regions_du_mali/313253-mali-larmee-frappe-des-positions-terroristes-pres-de-lere.html",
+      "https://bamada.net/operation-dougoukoloko-les-fama-frappent-les-groupes-armes-terroristes-a-lere-kolondieba-et-zouera"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313253-mali-larmee-frappe-des-positions-terroristes-pres-de-lere.html",
+        "source": "Malijet",
+        "title": "Mali: The army strikes terrorist positions near Léré, Kolondiéba and Zouéra",
+        "summary": "The Malian Armed Forces (FAMa) carried out a series of strikes on 12 and 13 December, as part of Operation Dougoukoloko. This was announced by the General Staff of the Armed Forces in a statement published on Sunday, 13 December. According to the army, these strikes targeted the positions and logistical resources of armed terrorist groups in the sectors of Léré, Kolondiéba and Timbuktu.",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      },
+      {
+        "url": "https://bamada.net/operation-dougoukoloko-les-fama-frappent-les-groupes-armes-terroristes-a-lere-kolondieba-et-zouera",
+        "source": "Bamada",
+        "title": "Operation Dougoukoloko: FAMa strike armed terrorist groups in Léré, Kolondiéba and Zouéra",
+        "summary": "Counter-terrorism: The Malian army claims a new wave of airstrikes In a statement released this Sunday, the Malian military command reported a series of strikes against jihadist targets in the areas of Léré, Kolondiéba, Timbuktu and near Zouéra. For Bamako, these strikes carried out on 12 and 13 December are part of the Dougoukoloko campaign. .",
+        "summary_basis": "translated-excerpt",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-13T22:20:38.832074Z",
+    "updated_at": "2026-12-14T03:54:24.092366Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-13T22:20:38.832074Z",
+        "type": "event_created",
+        "source": "Malijet"
+      },
+      {
+        "at": "2026-12-14T03:54:24.092366Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Bamada"
+      }
+    ],
+    "corroboration": "limited corroboration",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "malijet.com",
+      "bamada.net"
+    ],
+    "independent_source_count": 2,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "multi-location activity"
+    ]
+  },
+  {
     "id": "5d62b8134dfcb527663903ed8fe831e8589712ad",
     "event_date": "2026-12-13",
     "event_date_confidence": "publication-proxy",
@@ -208,16 +451,16 @@
     ]
   },
   {
-    "id": "624c1dafc046db0d42a6f6956b0337b293c6d257",
-    "event_date": "2026-12-13",
+    "id": "7246394a4f0caf46704ca1fc8fbc7b6008353c0b",
+    "event_date": "2026-12-11",
     "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
-    "published_at": "2026-12-13T19:03:21Z",
-    "published_date_source": "jsonld:datePublished",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2026-12-13T22:18:13Z",
+    "published_date_source": "html:time",
     "published_time_precision": "datetime",
-    "collected_at": "2026-12-13T22:20:38.832074Z",
+    "collected_at": "2026-12-14T03:54:24.753850Z",
     "actor": "State",
-    "perpetrator": "State",
+    "perpetrator": null,
     "target": null,
     "claimant": null,
     "supporting_force": null,
@@ -225,45 +468,38 @@
       "State"
     ],
     "parent_report_id": null,
-    "event_type": "security operation",
-    "country": "Mali",
-    "city": "Léré",
-    "lat": 15.7167,
-    "lng": -4.8333,
+    "event_type": "clash",
+    "country": "Burkina Faso",
+    "city": "Ouahigouya",
+    "lat": 13.5769,
+    "lng": -2.41786,
     "locations": [
       {
-        "name": "Léré",
-        "country": "Mali",
-        "lat": 15.7167,
-        "lng": -4.8333,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Timbuktu",
-        "country": "Mali",
-        "lat": 16.7666,
-        "lng": -3.0026,
+        "name": "Ouahigouya",
+        "country": "Burkina Faso",
+        "lat": 13.5769,
+        "lng": -2.41786,
         "confidence": "explicit-place"
       }
     ],
-    "title": "Mali: The army strikes terrorist positions near Léré, Kolondiéba and Zouéra",
-    "summary": "The Malian Armed Forces (FAMa) carried out a series of strikes on 12 and 13 December, as part of Operation Dougoukoloko. This was announced by the General Staff of the Armed Forces in a statement published on Sunday, 13 December. According to the army, these strikes targeted the positions and logistical resources of armed terrorist groups in the sectors of Léré, Kolondiéba and Timbuktu.",
+    "title": "11 December 2026: The Yaadga region pays tribute to the FDS and VDPs",
+    "summary": "The Governor of the Yaadga Region, Thomas Yampa, presided over the commemoration of Independence Day on Thursday, 11 December 2026, at the Place de la Révolution in Ouahigouya. Very early on the morning of 11 December 2026, the key figures of the Yaadga region turned out in large numbers at Place de la Nation. At the start of the ceremony, the public was given a historical reminder of the key dates in the country's resistance struggles, from Upper Volta to today's Burkina Faso.",
     "sources": [
-      "Malijet"
+      "Sidwaya"
     ],
     "languages": [
       "fr"
     ],
     "source_count": 1,
     "report_urls": [
-      "https://malijet.com/actualte_dans_les_regions_du_mali/313253-mali-larmee-frappe-des-positions-terroristes-pres-de-lere.html"
+      "https://www.sidwaya.info/2026/12/13/11-decembre-2026-la-region-de-yaadga-rend-hommage-aux-fds-et-vdp/"
     ],
     "report_summaries": [
       {
-        "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313253-mali-larmee-frappe-des-positions-terroristes-pres-de-lere.html",
-        "source": "Malijet",
-        "title": "Mali: The army strikes terrorist positions near Léré, Kolondiéba and Zouéra",
-        "summary": "The Malian Armed Forces (FAMa) carried out a series of strikes on 12 and 13 December, as part of Operation Dougoukoloko. This was announced by the General Staff of the Armed Forces in a statement published on Sunday, 13 December. According to the army, these strikes targeted the positions and logistical resources of armed terrorist groups in the sectors of Léré, Kolondiéba and Timbuktu.",
+        "url": "https://www.sidwaya.info/2026/12/13/11-decembre-2026-la-region-de-yaadga-rend-hommage-aux-fds-et-vdp/",
+        "source": "Sidwaya",
+        "title": "11 December 2026: The Yaadga region pays tribute to the FDS and VDPs",
+        "summary": "The Governor of the Yaadga Region, Thomas Yampa, presided over the commemoration of Independence Day on Thursday, 11 December 2026, at the Place de la Révolution in Ouahigouya. Very early on the morning of 11 December 2026, the key figures of the Yaadga region turned out in large numbers at Place de la Nation. At the start of the ceremony, the public was given a historical reminder of the key dates in the country's resistance struggles, from Upper Volta to today's Burkina Faso.",
         "summary_basis": "translated-excerpt",
         "fatalities_min": null,
         "fatalities_max": null,
@@ -271,19 +507,15 @@
         "injured_max": null,
         "abducted_min": null,
         "abducted_max": null,
-        "victim_categories": [
-          "armed_group"
-        ],
+        "victim_categories": [],
         "civilian_targeting_flag": false,
         "casualty_claims": []
       }
     ],
-    "created_at": "2026-12-13T22:20:38.832074Z",
-    "updated_at": "2026-12-13T22:20:38.832074Z",
-    "extraction_confidence": "moderate",
-    "victim_categories": [
-      "armed_group"
-    ],
+    "created_at": "2026-12-14T03:54:24.753850Z",
+    "updated_at": "2026-12-14T03:54:24.753850Z",
+    "extraction_confidence": "low",
+    "victim_categories": [],
     "civilian_targeting_flag": false,
     "casualty_claims": [],
     "fatalities_min": null,
@@ -296,20 +528,20 @@
     "casualty_disputed": false,
     "revision_history": [
       {
-        "at": "2026-12-13T22:20:38.832074Z",
+        "at": "2026-12-14T03:54:24.753850Z",
         "type": "event_created",
-        "source": "Malijet"
+        "source": "Sidwaya"
       }
     ],
     "corroboration": "single-source",
-    "confidence": "moderate",
+    "confidence": "low",
     "independent_source_domains": [
-      "malijet.com"
+      "sidwaya.info"
     ],
     "independent_source_count": 1,
-    "significance": "MAJOR",
+    "significance": "ROUTINE",
     "significance_reasons": [
-      "multi-location activity"
+      "limited currently observed significance"
     ]
   },
   {
