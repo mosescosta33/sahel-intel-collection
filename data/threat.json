@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:22:29.448531Z",
+  "generated_at": "2026-12-14T21:07:24.115477Z",
   "model_version": "0.1-experimental",
   "label": "Experimental Conflict Threat Level",
   "regional": {
@@ -8,22 +8,22 @@
   },
   "countries": {
     "Mali": {
-      "score": 82,
+      "score": 83,
       "level": "HIGH",
-      "trend": "IMPROVING",
+      "trend": "STABLE",
       "confidence": "HIGH",
       "assessment_status": "ASSESSED",
-      "events_7d": 14,
-      "events_30d": 92,
-      "baseline_7d_equivalent": 23.7,
-      "tempo_ratio": 0.61,
+      "events_7d": 19,
+      "events_30d": 98,
+      "baseline_7d_equivalent": 24.0,
+      "tempo_ratio": 0.8,
       "drivers": [
-        "14 fused candidate event(s) in 7 days",
+        "19 fused candidate event(s) in 7 days",
         "3 JNIM/IS Sahel-linked event(s)",
-        "14 significant/major event(s)",
+        "18 significant/major event(s)",
         "activity across 11 named locations"
       ],
-      "independent_domains_7d": 5
+      "independent_domains_7d": 7
     },
     "Burkina Faso": {
       "score": 65,
@@ -44,19 +44,21 @@
       "independent_domains_7d": 6
     },
     "Niger": {
-      "score": 0,
+      "score": 19,
       "level": "INSUFFICIENT DATA",
       "trend": "STABLE",
       "confidence": "LOW",
       "assessment_status": "INSUFFICIENT_DATA",
-      "events_7d": 0,
-      "events_30d": 12,
+      "events_7d": 1,
+      "events_30d": 13,
       "baseline_7d_equivalent": 3.7,
-      "tempo_ratio": 0.21,
+      "tempo_ratio": 0.43,
       "drivers": [
-        "insufficient fused-event evidence for a current 7-day threat classification"
+        "1 fused candidate event(s) in 7 days",
+        "1 significant/major event(s)",
+        "activity across 2 named locations"
       ],
-      "independent_domains_7d": 0
+      "independent_domains_7d": 1
     }
   },
   "method_note": "Experimental research indicator derived from fused candidate events, recent country-relative tempo, significance, militant activity, civilian-threat signals, geographic spread and corroboration. It is not a travel advisory, verified incident count, or forecast. Collection gaps reduce confidence rather than automatically reducing threat."
