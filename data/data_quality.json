@@ -1,15 +1,17 @@
 {
-  "generated_at": "2026-12-15T08:05:01.447270Z",
-  "events_30d": 113,
+  "generated_at": "2026-12-15T19:45:33.489570Z",
+  "events_30d": 115,
   "date_resolution_pct": 88,
   "precise_geography_pct": 82,
-  "actor_attribution_pct": 84,
+  "actor_attribution_pct": 83,
   "multi_source_corroboration_pct": 23,
-  "collection_blind_spots": [],
-  "collection_status": "NOMINAL",
+  "collection_blind_spots": [
+    "50 configured sources are degraded or failed"
+  ],
+  "collection_status": "DEGRADED",
   "language_reports_30d": {
-    "fr": 555,
-    "en": 71,
+    "fr": 570,
+    "en": 74,
     "ar": 30
   },
   "note": "Quality percentages describe fields present in Sahel Intel fused candidate events; they are not accuracy estimates."
