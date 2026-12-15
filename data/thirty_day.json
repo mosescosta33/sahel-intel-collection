@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T00:23:59.917747Z",
+  "generated_at": "2026-12-15T08:05:01.186580Z",
   "window_days": 30,
   "cutoff": "2026-11-15",
-  "reports": 641,
+  "reports": 643,
   "incident_reports": 156,
   "candidate_events": 113,
   "corroborated_events": 26,
@@ -34,8 +34,8 @@
     "civilian targeting": 1
   },
   "by_language": {
-    "fr": 543,
-    "en": 69,
+    "fr": 544,
+    "en": 70,
     "ar": 29
   },
   "by_confidence": {
@@ -91,14 +91,14 @@
       "count": 16
     },
     {
-      "source_code": "SRC-0079",
-      "source": "L'Essor",
+      "source_code": "SRC-0010",
+      "source": "Burkina24",
       "count": 16
     },
     {
-      "source_code": "SRC-0010",
-      "source": "Burkina24",
-      "count": 15
+      "source_code": "SRC-0079",
+      "source": "L'Essor",
+      "count": 16
     },
     {
       "source_code": "SRC-0012",
@@ -299,12 +299,12 @@
     },
     {
       "date": "2026-12-14",
-      "reports": 49,
+      "reports": 50,
       "events": 6
     },
     {
       "date": "2026-12-15",
-      "reports": 0,
+      "reports": 1,
       "events": 0
     }
   ],
@@ -3635,6 +3635,24 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2026-12-15T05:21:19Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-15T08:01:40.352334Z",
+      "discovered_at": "2026-12-15T08:01:40.352334Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0119",
+      "source": "Daily Trust (Nigeria)",
+      "language": "en",
+      "actor": null,
+      "country": "Niger",
+      "city": "Diffa",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Niger’s expelled, Nigeria’s dilemma",
+      "url": "https://dailytrust.com/nigers-expelled-nigerias-dilemma/"
+    },
+    {
       "published_at": "2026-12-14T20:12:32Z",
       "published_date_source": "feed",
       "published_time_precision": "datetime",
@@ -3885,6 +3903,24 @@
       "candidate_event": false,
       "title": "Military cooperation: discussions in Benghazi between the heads of the Nigerien and Libyan armies",
       "url": "https://www.actuniger.com/politique/cooperation-militaire-echanges-a-benghazi-entre-les-patrons-des-armees-nigeriennes-et-libyennes.html"
+    },
+    {
+      "published_at": "2026-12-14T16:49:25Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-15T08:02:02.134284Z",
+      "discovered_at": "2026-12-15T08:02:02.134284Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0010",
+      "source": "Burkina24",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "clash",
+      "candidate_event": false,
+      "title": "Chess games: 8 players gather for the “Clash des 1400 Plus+” in Ouagadougou",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaUJfWExGLV9ISlY3bnpkTnVHVTV5dER4ajRIVEJ6QWx2eDd3bm1PbDBWNkR0dU5YWThyZVdSX0ZtQnREYkNBUTJ4RE9CcXF0NWtSQkFSYlV5YXlSeklBLWY3MERlOUM1V0hSNXJhWUNBUmtxM2xRMHRRT3JHRjJYZVdJYUgxM2o4Ri1SaWRId3JsUlBhd1ZPT25yT0VDUjlZX2dsQWxDSnlzSVE?oc=5"
     },
     {
       "published_at": "2026-12-14T16:14:20Z",
@@ -4317,42 +4353,6 @@
       "candidate_event": false,
       "title": "Kidal: From attack to victorious return...",
       "url": "https://www.maliweb.net/insecurite/kidal-de-lagression-au-retour-victorieux-des-fama-3122634.html"
-    },
-    {
-      "published_at": "2026-12-14T08:37:56Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-14T10:19:19.939507Z",
-      "discovered_at": "2026-12-14T10:19:19.939507Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Focus: Mali Debout",
-      "url": "https://bamada.net/focus-mali-debout"
-    },
-    {
-      "published_at": "2026-12-14T08:34:07Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-14T10:19:19.545469Z",
-      "discovered_at": "2026-12-14T10:19:19.545469Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Kati",
-      "event_type": "clash",
-      "candidate_event": false,
-      "title": "Tribute to General Sadio Camara: The Memory of the Patriotic Soldier",
-      "url": "https://bamada.net/hommage-au-general-darmee-sadio-camara-la-memoire-du-soldat-patriote"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
