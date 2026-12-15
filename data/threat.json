@@ -1,47 +1,46 @@
 {
-  "generated_at": "2026-12-15T00:12:52.077765Z",
+  "generated_at": "2026-12-15T00:24:00.409202Z",
   "model_version": "0.1-experimental",
   "label": "Experimental Conflict Threat Level",
   "regional": {
     "level": "HIGH",
-    "confidence": "HIGH"
+    "confidence": "MODERATE"
   },
   "countries": {
     "Mali": {
-      "score": 83,
+      "score": 78,
       "level": "HIGH",
       "trend": "STABLE",
       "confidence": "HIGH",
       "assessment_status": "ASSESSED",
-      "events_7d": 17,
-      "events_30d": 98,
+      "events_7d": 16,
+      "events_30d": 97,
       "baseline_7d_equivalent": 24.7,
-      "tempo_ratio": 0.7,
+      "tempo_ratio": 0.66,
       "drivers": [
-        "17 fused candidate event(s) in 7 days",
-        "3 JNIM/IS Sahel-linked event(s)",
-        "16 significant/major event(s)",
-        "activity across 11 named locations"
+        "16 fused candidate event(s) in 7 days",
+        "2 JNIM/IS Sahel-linked event(s)",
+        "15 significant/major event(s)",
+        "activity across 9 named locations"
       ],
       "independent_domains_7d": 7
     },
     "Burkina Faso": {
-      "score": 53,
+      "score": 44,
       "level": "MEDIUM",
       "trend": "DETERIORATING",
-      "confidence": "HIGH",
+      "confidence": "MODERATE",
       "assessment_status": "ASSESSED",
-      "events_7d": 4,
-      "events_30d": 4,
+      "events_7d": 3,
+      "events_30d": 3,
       "baseline_7d_equivalent": 0.0,
-      "tempo_ratio": 5.0,
+      "tempo_ratio": 4.0,
       "drivers": [
-        "4 fused candidate event(s) in 7 days",
+        "3 fused candidate event(s) in 7 days",
         "3 significant/major event(s)",
-        "activity across 2 named locations",
         "7-day tempo above recent country baseline"
       ],
-      "independent_domains_7d": 5
+      "independent_domains_7d": 4
     },
     "Niger": {
       "score": 19,

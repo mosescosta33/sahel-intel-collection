@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T00:12:58.827734Z",
-  "run_id": "8f5d4057da0510c050acb6c9a16fa2b2abd093f2",
+  "generated_at": "2026-12-15T00:24:07.167862Z",
+  "run_id": "a3a8dc9cb620de5b1c5314f9a686d5dbecc1a510",
   "pipelines": {
     "Mali": {
       "sources": 11,
-      "discovered": 603,
-      "included": 1,
+      "discovered": 604,
+      "included": 0,
       "excluded": 74,
-      "errors": 2,
+      "errors": 0,
       "duplicates": 0,
       "pending": 0,
       "status": "DEGRADED",
@@ -18,10 +18,10 @@
     },
     "Burkina Faso": {
       "sources": 10,
-      "discovered": 607,
-      "included": 1,
-      "excluded": 71,
-      "errors": 1,
+      "discovered": 628,
+      "included": 0,
+      "excluded": 64,
+      "errors": 9,
       "duplicates": 0,
       "pending": 0,
       "status": "DEGRADED",
@@ -31,9 +31,9 @@
     },
     "Niger": {
       "sources": 8,
-      "discovered": 396,
+      "discovered": 398,
       "included": 0,
-      "excluded": 76,
+      "excluded": 74,
       "errors": 0,
       "duplicates": 0,
       "pending": 0,
@@ -44,15 +44,15 @@
     },
     "Regional": {
       "sources": 155,
-      "discovered": 11207,
+      "discovered": 10431,
       "included": 0,
-      "excluded": 36,
+      "excluded": 34,
       "errors": 0,
       "duplicates": 0,
       "pending": 0,
       "status": "DEGRADED",
-      "reached_sources": 131,
-      "failed_sources": 24,
+      "reached_sources": 130,
+      "failed_sources": 25,
       "note": "Regional/cross-border lane; 7 priority query terms configured"
     }
   }
