@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-14T21:07:23.922351Z",
+  "generated_at": "2026-12-15T00:12:51.712888Z",
   "window_days": 30,
-  "cutoff": "2026-11-14",
-  "reports": 644,
-  "incident_reports": 159,
-  "candidate_events": 119,
-  "corroborated_events": 27,
-  "mapped_events": 99,
-  "mapped_locations": 167,
+  "cutoff": "2026-11-15",
+  "reports": 641,
+  "incident_reports": 158,
+  "candidate_events": 115,
+  "corroborated_events": 26,
+  "mapped_events": 95,
+  "mapped_locations": 159,
   "distinct_sources": 78,
   "by_actor": {
-    "State": 78,
-    "Other": 20,
+    "State": 76,
+    "Other": 18,
     "JNIM": 16,
     "Africa Corps/Wagner": 3,
     "IS Sahel": 2
   },
   "by_country": {
-    "Mali": 100,
-    "Niger": 14,
-    "Burkina Faso": 5
+    "Mali": 98,
+    "Niger": 13,
+    "Burkina Faso": 4
   },
   "by_event_type": {
-    "security operation": 50,
-    "attack": 23,
-    "clash": 11,
+    "security operation": 48,
+    "attack": 22,
+    "clash": 10,
     "offensive/campaign": 8,
     "raid": 7,
     "territorial seizure/blockade": 7,
@@ -34,13 +34,13 @@
     "civilian targeting": 1
   },
   "by_language": {
-    "fr": 546,
+    "fr": 543,
     "en": 69,
     "ar": 29
   },
   "by_confidence": {
-    "moderate": 60,
-    "low": 52,
+    "moderate": 57,
+    "low": 51,
     "moderate-high": 6,
     "high": 1
   },
@@ -78,16 +78,11 @@
     {
       "source_code": "SRC-0001",
       "source": "RFI Afrique",
-      "count": 19
+      "count": 18
     },
     {
       "source_code": "SRC-0011",
       "source": "LeFaso.net",
-      "count": 18
-    },
-    {
-      "source_code": "SRC-0010",
-      "source": "Burkina24",
       "count": 17
     },
     {
@@ -101,6 +96,11 @@
       "count": 16
     },
     {
+      "source_code": "SRC-0010",
+      "source": "Burkina24",
+      "count": 15
+    },
+    {
       "source_code": "SRC-0012",
       "source": "Sidwaya",
       "count": 15
@@ -109,7 +109,7 @@
   "top_locations": [
     {
       "location": "Kidal",
-      "count": 25
+      "count": 24
     },
     {
       "location": "Bamako",
@@ -140,10 +140,6 @@
       "count": 7
     },
     {
-      "location": "Sévaré",
-      "count": 6
-    },
-    {
       "location": "Mopti",
       "count": 5
     },
@@ -152,16 +148,15 @@
       "count": 5
     },
     {
+      "location": "Sévaré",
+      "count": 5
+    },
+    {
       "location": "Douentza",
       "count": 4
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-15",
-      "reports": 9,
-      "events": 0
-    },
     {
       "date": "2026-11-16",
       "reports": 28,
@@ -279,17 +274,17 @@
     },
     {
       "date": "2026-12-09",
-      "reports": 13,
+      "reports": 12,
       "events": 3
     },
     {
       "date": "2026-12-10",
       "reports": 19,
-      "events": 2
+      "events": 1
     },
     {
       "date": "2026-12-11",
-      "reports": 23,
+      "reports": 22,
       "events": 7
     },
     {
@@ -304,8 +299,13 @@
     },
     {
       "date": "2026-12-14",
-      "reports": 47,
+      "reports": 49,
       "events": 6
+    },
+    {
+      "date": "2026-12-15",
+      "reports": 0,
+      "events": 0
     }
   ],
   "latest_events": [
@@ -349,6 +349,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "fr",
       "source_count": 1,
       "report_urls": [
         "https://lanouvelletribune.info/2026/12/mali-assimi-goita-dote-larmee-de-blindes-et-de-missiles-pouvant-frapper-jusqua-300-km/"
@@ -360,6 +361,7 @@
           "title": "Mali: Assimi Goïta equips the army with armoured vehicles and missiles capable of striking targets up to 300 km away",
           "summary": "Le Mali poursuit la modernisation de son armée. Lundi 14 décembre 2026, le président de la Transition, le général d’armée Assimi Goïta, a remis, de nouveaux équipements militaires aux Forces armées maliennes (FAMa). C’était lors d’une cérémonie organisée à l’aéroport militaire Président-Modibo-Keïta de Sénou, à Bamako.",
           "summary_basis": "source-excerpt",
+          "summary_language": "fr",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -447,6 +449,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://www.maliweb.net/armee/mali-larmee-dotee-de-nouveaux-blindes-et-de-missiles-capables-de-3122680.html"
@@ -458,6 +461,7 @@
           "title": "Mali: The army is equipped with new armoured vehicles and missiles capable of hitting a target 300 km away",
           "summary": "Mali: The army is equipped with new armoured vehicles and missiles capable of striking a target 300 km away In Mali, on Monday, 14 December, at Président Modibo Keïta Military Airport in Sénou, the Transitional President, Army General Assimi Goïta, handed over new military equipment consisting of armoured vehicles, artillery system batteries and missiles capable of striking the enemy at a distance of 120 or 300 km, i.e., a distance equivalent to that of Bamako-Bla.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -533,6 +537,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://malijet.com/actualte_dans_les_regions_du_mali/313265-mali-larmee-annonce-plusieurs-frappes-et-au-moins-neuf-te.html"
@@ -544,6 +549,7 @@
           "title": "Mali: The army announces several strikes and at least nine terrorists neutralised",
           "summary": "The Malian Armed Forces (FAMa) carried out several airstrikes on 13 and 14 December, as part of Operation Dougoukoloko, according to a statement from the General Staff of the Armed Forces. At least nine terrorists have been neutralised, according to the army. .",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -623,8 +629,8 @@
           "confidence": "explicit-place"
         }
       ],
-      "title": "Mali: nouvel enlèvement d'un militant prodémocratie par la Sécurité d'État",
-      "summary": "Alassane Coulibaly est un soutien de l'imam Mahmoud Dicko, ancien président du Haut conseil islamique du Mali, devenu opposant du régime de Transition. Il a été enlevé au mois d'août, mais c'est ce week-end seulement que sa famille a décidé, via un communiqué daté du 11 décembre, de rendre publique sa disparition. Publié le : Alassane Coulibaly a été enlevé le 27 août 2026 devant son magasin d'électronique du quartier de Niamakoro Kourani, à Bamako.",
+      "title": "Mali: Another pro-democracy activist abducted by State Security",
+      "summary": "Alassane Coulibaly is a supporter of Imam Mahmoud Dicko, former President of the High Islamic Council of Mali, who has become an opponent of the Transitional government. He was abducted in August, but it was only this weekend that his family decided, via a statement dated 11 December, to make his disappearance public. Alassane Coulibaly was abducted on 27 August 2026 outside his electronics shop in the Niamakoro Kourani neighbourhood of Bamako.",
       "sources": [
         "RFI Afrique",
         "AllAfrica (Édition Française)"
@@ -632,6 +638,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 2,
       "report_urls": [
         "https://www.rfi.fr/fr/afrique/20261214-mali-nouvel-enl%C3%A8vement-d-un-militant-prod%C3%A9mocratie-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat",
@@ -641,9 +648,10 @@
         {
           "url": "https://www.rfi.fr/fr/afrique/20261214-mali-nouvel-enl%C3%A8vement-d-un-militant-prod%C3%A9mocratie-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat",
           "source": "RFI Afrique",
-          "title": "Mali: nouvel enlèvement d'un militant prodémocratie par la Sécurité d'État",
-          "summary": "Alassane Coulibaly est un soutien de l'imam Mahmoud Dicko, ancien président du Haut conseil islamique du Mali, devenu opposant du régime de Transition. Il a été enlevé au mois d'août, mais c'est ce week-end seulement que sa famille a décidé, via un communiqué daté du 11 décembre, de rendre publique sa disparition. Publié le : Alassane Coulibaly a été enlevé le 27 août 2026 devant son magasin d'électronique du quartier de Niamakoro Kourani, à Bamako.",
-          "summary_basis": "source-excerpt",
+          "title": "Mali: Another pro-democracy activist abducted by State Security",
+          "summary": "Alassane Coulibaly is a supporter of Imam Mahmoud Dicko, former President of the High Islamic Council of Mali, who has become an opponent of the Transitional Government. He was abducted in August, but it was only this weekend that his family decided, via a statement dated 11 December, to make his disappearance public. .",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -651,7 +659,6 @@
           "abducted_min": null,
           "abducted_max": null,
           "victim_categories": [
-            "armed_group",
             "religious_personnel"
           ],
           "civilian_targeting_flag": false,
@@ -660,9 +667,10 @@
         {
           "url": "https://fr.allafrica.com/stories/202612140705.html",
           "source": "AllAfrica (Édition Française)",
-          "title": "Mali: Nouvel enlèvement d'un militant prodémocratie par la Sécurité d'État",
-          "summary": "Alassane Coulibaly est un soutien de l'imam Mahmoud Dicko, ancien président du Haut conseil islamique du Mali, devenu opposant du régime de Transition. Il a été enlevé au mois d'août, mais c'est ce week-end seulement que sa famille a décidé, via un communiqué daté du 11 décembre, de rendre publique sa disparition. Alassane Coulibaly a été enlevé le 27 août 2026 devant son magasin d'électronique du quartier de Niamakoro Kourani, à Bamako.",
-          "summary_basis": "source-excerpt",
+          "title": "Mali: Another pro-democracy activist abducted by State Security",
+          "summary": "Alassane Coulibaly is a supporter of Imam Mahmoud Dicko, former President of the High Islamic Council of Mali, who has become an opponent of the Transitional government. He was abducted in August, but it was only this weekend that his family decided, via a statement dated 11 December, to make his disappearance public. Alassane Coulibaly was abducted on 27 August 2026 outside his electronics shop in the Niamakoro Kourani neighbourhood of Bamako.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -670,7 +678,6 @@
           "abducted_min": null,
           "abducted_max": null,
           "victim_categories": [
-            "armed_group",
             "religious_personnel"
           ],
           "civilian_targeting_flag": false,
@@ -681,7 +688,6 @@
       "updated_at": "2026-12-14T21:04:15.246087Z",
       "extraction_confidence": "low",
       "victim_categories": [
-        "armed_group",
         "religious_personnel"
       ],
       "civilian_targeting_flag": false,
@@ -750,6 +756,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://www.maliweb.net/insecurite/hcua-cma-fla-jnim-eigs-les-vrais-visages-du-terrorisme-3122630.html"
@@ -761,6 +768,7 @@
           "title": "HCUA, CMA, FLA, JNIM, ISGS: The real...",
           "summary": "HCUA, CMA, FLA, JNIM, ISGS: The True Faces of Terrorism Behind the armed clashes and disinformation campaigns, our security forces are confronted with a hybrid ecosystem where separatists, terrorist groups, local intermediaries, actors in exile, mercenaries, and foreign networks converge. .",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -858,6 +866,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 2,
       "report_urls": [
         "https://www.maliweb.net/armee/anefis-et-les-fama-piegent-lennemi-3122619.html",
@@ -870,6 +879,7 @@
           "title": "ANÉFIS: And the FAMa trap the enemy…",
           "summary": "The victorious strategy of the Malian Army, implemented in Anéfis, not only led to the defeat of the terrorist groups but also, and above all, enabled preparations for the assault on Kidal. A strategy that should be taught in military academies. In any military campaign, certain positions acquire a value that far exceeds their geographical significance.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -888,6 +898,7 @@
           "title": "ANÉFIS: And the FAMa trap the enemy…",
           "summary": "The victorious strategy of the Malian Army, implemented in Anefis, not only led to the defeat of the terrorist groups but also, and more importantly, enabled preparations for the assault on Kidal. A strategy that should be taught in military academies. In any military campaign, certain positions acquire a value that far exceeds their geographical significance.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -978,14 +989,15 @@
           "confidence": "explicit-place"
         }
       ],
-      "title": "Niger : un ex-gouverneur et chef traditionnel enlevé par des hommes armés à Dosso",
-      "summary": "Diori Douramane, ancien gouverneur de Tillabéri et chef traditionnel de Falwel, a été kidnappé dimanche par des hommes armés dans la région de Dosso, une zone désormais marquée par une forte intensification des violences jihadistes depuis plusieurs années. Un important chef traditionnel et ancien gouverneur nigérien a été « enlevé par des hommes armés » dimanche dans la région de Dosso, dans le sud-ouest du Niger, a appris lundi l’AFP de sources locales.",
+      "title": "Niger: A former governor and traditional leader kidnapped by armed men in Dosso",
+      "summary": "Diori Douramane, former governor of Tillabéri and traditional leader of Falwel, was kidnapped on Sunday by armed men in the Dosso region, an area that has seen a sharp increase in jihadist violence over the past few years. . A prominent traditional leader and former governor of Niger was \"kidnapped by armed men\" on Sunday in the Dosso region of south-western Niger, AFP learned from local sources on Monday.",
       "sources": [
         "SeneNews"
       ],
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://www.senenews.com/actualites/societe/niger-un-chef-traditionnel-et-ex-gouverneur-enleve-par-des-hommes-armes-dans-le-sud-ouest-sources-locales_609555.html"
@@ -994,9 +1006,10 @@
         {
           "url": "https://www.senenews.com/actualites/societe/niger-un-chef-traditionnel-et-ex-gouverneur-enleve-par-des-hommes-armes-dans-le-sud-ouest-sources-locales_609555.html",
           "source": "SeneNews",
-          "title": "Niger : un ex-gouverneur et chef traditionnel enlevé par des hommes armés à Dosso",
-          "summary": "Diori Douramane, ancien gouverneur de Tillabéri et chef traditionnel de Falwel, a été kidnappé dimanche par des hommes armés dans la région de Dosso, une zone désormais marquée par une forte intensification des violences jihadistes depuis plusieurs années. Un important chef traditionnel et ancien gouverneur nigérien a été « enlevé par des hommes armés » dimanche dans la région de Dosso, dans le sud-ouest du Niger, a appris lundi l’AFP de sources locales.",
-          "summary_basis": "source-excerpt",
+          "title": "Niger: A former governor and traditional leader kidnapped by armed men in Dosso",
+          "summary": "Diori Douramane, former governor of Tillabéri and traditional leader of Falwel, was kidnapped on Sunday by armed men in the Dosso region, an area that has seen a sharp increase in jihadist violence over the past few years. . A prominent traditional leader and former governor of Niger was \"kidnapped by armed men\" on Sunday in the Dosso region of south-western Niger, AFP learned from local sources on Monday.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -1076,6 +1089,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://bamada.net/operation-dougoukoloko-frappes-aeriennes-et-neutralisations-signalees-dans-les-zones-de-tonka-nampala-dioumara-kwala-et-zantiquila"
@@ -1087,6 +1101,7 @@
           "title": "Operation Dougoukoloko: airstrikes and neutralisations reported in the Tonka, Nampala, Dioumara, Kwala and Zantiquila areas",
           "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On Sunday, 13 December 2026, the use of precise intelligence made it possible to locate, ten (10) kilometres south-west of Zantiquila, a group of terrorist individuals who were attempting to establish themselves in the Faya forest.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -1189,6 +1204,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 2,
       "report_urls": [
         "https://malijet.com/actualte_dans_les_regions_du_mali/313253-mali-larmee-frappe-des-positions-terroristes-pres-de-lere.html",
@@ -1201,6 +1217,7 @@
           "title": "Mali: The army strikes terrorist positions near Léré, Kolondiéba and Zouéra",
           "summary": "The Malian Armed Forces (FAMa) carried out a series of strikes on 12 and 13 December, as part of Operation Dougoukoloko. This was announced by the General Staff of the Armed Forces in a statement published on Sunday, 13 December. According to the army, these strikes targeted the positions and logistical resources of armed terrorist groups in the sectors of Léré, Kolondiéba and Timbuktu.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -1219,6 +1236,7 @@
           "title": "Operation Dougoukoloko: FAMa strike armed terrorist groups in Léré, Kolondiéba and Zouéra",
           "summary": "Counter-terrorism: The Malian army claims a new wave of airstrikes In a statement released this Sunday, the Malian military command reported a series of strikes against jihadist targets in the areas of Léré, Kolondiéba, Timbuktu and near Zouéra. For Bamako, these strikes carried out on 12 and 13 December are part of the Dougoukoloko campaign. .",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -1313,6 +1331,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1913-mali-securite-a-l-heure-des-rabibochages-regionaux-et-du-retour-des-partenariats"
@@ -1324,6 +1343,7 @@
           "title": "Mali – Security: At a time of regional reconciliations…",
           "summary": "Sacré-Coeur 3 – BP 15177 CP 10700 Dakar Fann – SENEGAL. +221 33 827 34 91 / +221 77 637 73 15 contact@timbuktu-institute.org Timbuktu Institute, December 2026 In Mali, JNIM continues to claim responsibility for attacks. The group, affiliated with al-Qaeda, stormed the home of Youssouf Toloba, military leader of the self-defence group Dan Na Ambassagou, without causing any casualties.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -1422,6 +1442,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://www.maliweb.net/insecurite/mali-les-fama-frappent-plusieurs-positions-terroristes-a-lere-3122649.html"
@@ -1433,6 +1454,7 @@
           "title": "Mali: The FAMa strike several positions...",
           "summary": "Mali: The FAMa strike several terrorist positions in Léré, Kolondiéba and Timbuktu The Malian Armed Forces (FAMa) are continuing their operations to monitor and secure the national territory. On 12 and 13 December 2026, several airstrikes targeted the positions of armed groups and their logistical resources in the sectors of Léré, Kolondiéba and Timbuktu. According to the Armed Forces General Staff, these operations notably resulted in the destruction of three pick-up trucks and the neutralisation of their occupants.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -1520,6 +1542,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://www.sidwaya.info/2026/12/13/11-decembre-2026-la-region-de-yaadga-rend-hommage-aux-fds-et-vdp/"
@@ -1531,6 +1554,7 @@
           "title": "11 December 2026: The Yaadga region pays tribute to the FDS and VDPs",
           "summary": "The Governor of the Yaadga Region, Thomas Yampa, presided over the commemoration of Independence Day on Thursday, 11 December 2026, at the Place de la Révolution in Ouahigouya. Very early on the morning of 11 December 2026, the key figures of the Yaadga region turned out in large numbers at Place de la Nation. At the start of the ceremony, the public was given a historical reminder of the key dates in the country's resistance struggles, from Upper Volta to today's Burkina Faso.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -1626,6 +1650,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://lanouvelletribune.info/2026/12/terrorisme-abdoulaye-diop-denonce-le-traitement-reserve-aux-pays-africains-apres-les-attaques/"
@@ -1637,6 +1662,7 @@
           "title": "Terrorism: Abdoulaye Diop condemns the treatment of African countries following the attacks",
           "summary": "Mali's Minister of Foreign Affairs and International Cooperation, Abdoulaye Diop, has called for a fight against the prejudices that penalise African countries facing terrorism. In particular, he lamented the difference in treatment between Western and African destinations following terrorist attacks. He expressed this concern on Friday, 11 December 2026, in Bamako, during the inaugural panel of the International Investment Forum in Mali, organised around the Mali Kura 2063 Vision.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -1741,6 +1767,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://lanouvelletribune.info/2026/12/mali-de-kidal-a-kayes-larmee-multiplie-les-frappes-en-trois-jours/"
@@ -1752,6 +1779,7 @@
           "title": "Mali: From Kidal to Kayes, the army steps up strikes over three days",
           "summary": "Around seven localities struck in three days in Mali: the Malian Armed Forces (FAMa) claim to have targeted terrorist positions from 9 to 11 December 2026, from Kidal to the east of Kayes, where they report the heaviest toll. The General Staff of the Armed Forces provided details of these operations in a statement dated 12 December in Bamako. .",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -1854,6 +1882,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://malijet.com/actualte_dans_les_regions_du_mali/313247-frappes-aeriennes-larmee-annonce-au-moins-30-terroristes.html"
@@ -1865,6 +1894,7 @@
           "title": "Airstrikes: The army announces that at least 30 terrorists have been neutralised near Kayes",
           "summary": ". According to a statement from the General Staff of the Armed Forces, the Malian Armed Forces (FAMa) and their partners carried out a series of strikes from 9 to 11 December 2026. These strikes are part of Operation Dougoukoloko, which aims to secure the territory.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -1950,6 +1980,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://www.seneweb.com/fr/news/Afrique/defile-de-blindes-et-daeronefs-a-ouagadougou-le-burkina-celebre-avec-faste-le-66e-anniversaire-de-son-independance_n_999006244.html"
@@ -1961,6 +1992,7 @@
           "title": "Parade of armoured vehicles and aircraft in Ouagadougou: Burkina Faso celebrates its 66th anniversary of independence in style",
           "summary": "Parade of armoured vehicles and aircraft in Ouagadougou: Burkina Faso celebrates the 66th anniversary of its independence in style Burkina Faso celebrated the 66th anniversary of its independence yesterday, Friday, 11 December 2026. The official ceremony featured a military, paramilitary and civilian parade that mobilised 15,000 people, including 12,000 on foot.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -2047,6 +2079,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 2,
       "report_urls": [
         "https://lefaso.net/spip.php?article151436=",
@@ -2059,6 +2092,7 @@
           "title": "Burkina Faso's Independence: An impressive civil-military parade held in Ouagadougou",
           "summary": "A view of the civil-military parade From military equipment to troops on foot, Burkina Faso celebrated the 66th anniversary of its independence with a grand parade on Avenue Pascal-Zagré, in Ouaga 2000, on Friday, 11 December 2026 . In the presence of the President of Burkina Faso, Captain Ibrahim Traoré, and his counterparts from Benin, Botswana and Ghana, the country put on a demonstration of its military capabilities and the mobilisation of its key stakeholders.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -2078,6 +2112,7 @@
           "title": "Burkina Faso's Independence: An impressive civil-military parade held in Ouagadougou...",
           "summary": "Burkina Faso's Independence: An impressive civil-military parade held in Ouagadougou From military equipment to troops on foot, Burkina Faso celebrated the 66th anniversary of its independence with a grand parade on Avenue Pascal-Zagré, in Ouaga 2000, on Friday, 11 December 2026. . In the presence of the President of Burkina Faso, Captain Ibrahim Traoré, and his counterparts from Benin, Botswana and Ghana, the country put on a display of its military capabilities and the mobilisation of its key stakeholders.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -2173,6 +2208,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://lanouvelletribune.info/2026/12/burkina-faso-ibrahim-traore-assure-que-tout-na-pas-ete-devoile-lors-du-defile-militaire/"
@@ -2184,6 +2220,7 @@
           "title": "Burkina Faso: Ibrahim Traoré assures that not everything was revealed during the military parade",
           "summary": "Burkinabé President Ibrahim Traoré took advantage of the celebration of 11 December, Friday, 11 December 2026, to send a message about his country's military capabilities. At the end of a large parade held in Ouagadougou, the Head of State revealed that the equipment on display represented only a fraction of the resources now at the disposal of the Burkinabé army.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -2283,6 +2320,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 2,
       "report_urls": [
         "https://malijet.com/actualte_dans_les_regions_du_mali/313221-operation-dougoukoloko-les-fama-annoncent-une-serie-de-fra.html",
@@ -2295,6 +2333,7 @@
           "title": "Operation Dougoukoloko: FAMa announce a series of strikes within 48 hours",
           "summary": "Operation Dougoukoloko: The FAMa announce a series of strikes within 48 hours The Malian Armed Forces (FAMa) claim to have carried out several strikes on 9 and 10 December 2026 against armed terrorist groups as part of Operation Dougoukoloko. The General Staff of the Armed Forces announced this in a statement. According to the press release issued on Thursday, 10 December, the FAMa and their partners located a terrorist base hidden in a dense forest, 48 kilometres southeast of Nioro du Sahel, on Wednesday, 9 December.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -2313,6 +2352,7 @@
           "title": "Operation Dougoukoloko: FAMa neutralise at least ten fighters in three regions of Mali",
           "summary": "Operation Dougoukoloko: The FAMa neutralise at least ten fighters in three regions of Mali As part of Operation Dougoukoloko, the Malian Armed Forces (FAMa), with the support of the Russian Ministry of Defence's Africa Corps, carried out several airstrikes on 9 and 10 December 2026. According to the General Staff of the Armed Forces, these operations neutralised at least ten armed fighters and destroyed several pieces of logistical equipment in the regions of Nioro du Sahel, Kidal and Mopti.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -2361,113 +2401,6 @@
         "maliweb.net"
       ],
       "independent_source_count": 2,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern",
-        "multi-location activity"
-      ]
-    },
-    {
-      "id": "41c23993802e9e7502aee75555f067cd1f9a6ccf",
-      "event_date": "2026-12-10",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": "2026-12-11T12:14:35Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-12T00:00:23.202482Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "clash",
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "lat": 12.3714,
-      "lng": -1.5197,
-      "locations": [
-        {
-          "name": "Ouagadougou",
-          "country": "Burkina Faso",
-          "lat": 12.3714,
-          "lng": -1.5197,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Koudougou",
-          "country": "Burkina Faso",
-          "lat": 12.2527,
-          "lng": -2.3627,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Bobo-Dioulasso",
-          "country": "Burkina Faso",
-          "lat": 11.18064,
-          "lng": -4.29489,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Preservation of African and Burkinabe memory: 11 December 2026 marks a struggle with an exhibition of heritage",
-      "summary": "Faso Tourisme a ouvert, le jeudi 10 décembre 2026, une exposition photographique sur le site du Mémorial Thomas Sankara, à Ouagadougou, afin de valoriser le patrimoine culturel du pays. Sur quarante œuvres collectées au fil de l’année, vingt-huit ont été retenues. Visible jusqu’au 13 décembre, l’exposition a réuni des experts de l’espace AES, en marge de la célébration du 11-Décembre.",
-      "sources": [
-        "Burkina24"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "source_count": 1,
-      "report_urls": [
-        "https://burkina24.com/2026/12/11/preservation-de-la-memoire-africaine-et-burkinabe-le-11-decembre-2026-en-fait-un-combat-avec-une-exposition-du-patrimoine/"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://burkina24.com/2026/12/11/preservation-de-la-memoire-africaine-et-burkinabe-le-11-decembre-2026-en-fait-un-combat-avec-une-exposition-du-patrimoine/",
-          "source": "Burkina24",
-          "title": "Preservation of African and Burkinabe memory: 11 December 2026 marks a struggle with an exhibition of heritage",
-          "summary": "Faso Tourisme a ouvert, le jeudi 10 décembre 2026, une exposition photographique sur le site du Mémorial Thomas Sankara, à Ouagadougou, afin de valoriser le patrimoine culturel du pays. Sur quarante œuvres collectées au fil de l’année, vingt-huit ont été retenues. Visible jusqu’au 13 décembre, l’exposition a réuni des experts de l’espace AES, en marge de la célébration du 11-Décembre.",
-          "summary_basis": "source-excerpt",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-12T00:00:23.202482Z",
-      "updated_at": "2026-12-12T00:00:23.202482Z",
-      "extraction_confidence": "low",
-      "victim_categories": [],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-12T00:00:23.202482Z",
-          "type": "event_created",
-          "source": "Burkina24"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "burkina24.com"
-      ],
-      "independent_source_count": 1,
       "significance": "MAJOR",
       "significance_reasons": [
         "strategic/severe event pattern",
@@ -2528,6 +2461,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://bamada.net/bilan-operationnel-au-moins-30-terroristes-neutralises-lors-dune-reconnaissance-offensive-a-lest-de-kayes"
@@ -2539,6 +2473,7 @@
           "title": "Operational update: at least 30 terrorists neutralised during an offensive reconnaissance operation east of Kayes",
           "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On Wednesday, 9 December 2020, two assembly points of armed terrorist groups were struck with precision, one sixty-five (65) kilometres northeast of Kidal, and the other forty-eight (48) kilometres east of Aguelhok.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -2634,6 +2569,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://lanouvelletribune.info/2026/12/mali-les-fama-frappent-une-base-terroriste-cachee-en-foret-a-48-km-de-nioro/"
@@ -2645,6 +2581,7 @@
           "title": "Mali: The FAMa strike a terrorist base hidden in a forest 48 km from Nioro",
           "summary": "On Wednesday, 9 December 2026, the Malian Armed Forces (FAMa) struck a base belonging to armed terrorist groups, 48 kilometres southeast of Nioro du Sahel, in western Mali. The General Staff of the Armed Forces announced this in a statement dated 10 December in Bamako. According to this statement, the position was \"hidden in a dense forest\" and was spotted during an offensive reconnaissance mission.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -2733,6 +2670,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://bamada.net/lutte-antiterroriste-frappes-ciblees-des-forces-armees-maliennes-a-nioro-du-sahel-abeibara-inafarak-et-songobia"
@@ -2744,6 +2682,7 @@
           "title": "Counter-terrorism: targeted strikes by the Malian Armed Forces in Nioro du Sahel, Abeïbara, Inafarak and Songobia",
           "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On Wednesday, 9 December 2026, forty-eight (48) kilometres southeast of Nioro du Sahel, a base belonging to armed terrorist groups, concealed in a dense forest, was spotted during an offensive reconnaissance mission.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -2838,6 +2777,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://malijet.com/actualte_dans_les_regions_du_mali/313200-operation-dougoukoloko-les-fama-annoncent-10-terroristes-n.html"
@@ -2849,6 +2789,7 @@
           "title": "Operation Dougoukoloko: FAMa announce that 10 terrorists have been neutralised",
           "summary": "Operation Dougoukoloko: The FAMa announce that 10 terrorists have been neutralised The Malian Armed Forces (FAMa) have published the results of several operations carried out on 7 and 8 December 2026 in the north of the country, as part of Operation Dougoukoloko. On 7 December, an airstrike targeted a terrorist gathering 7 km east of Inafarak. According to the army, 8 terrorists were killed.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -2936,6 +2877,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://bamada.net/operation-dougoukoloko-les-fama-frappent-plusieurs-positions-terroristes-et-enregistrent-de-nouveaux-succes-sur-le-terrain"
@@ -2947,6 +2889,7 @@
           "title": "OPERATION DOUGOUKOLOKO: THE FAMa STRIKE SEVERAL TERRORIST POSITIONS AND ACHIEVE FURTHER SUCCESSES ON THE GROUND",
           "summary": "The Malian Armed Forces are resolutely continuing their missions to monitor, control and secure the national territory. As part of Operation Dougoukoloko, several targeted operations were carried out on 7 and 8 December 2026 in various areas of northern Mali. .",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -3035,6 +2978,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://www.maliweb.net/insecurite/les-fama-et-lafrica-corps-russe-neutralisent-dix-terroristes-dans-la-3122489.html"
@@ -3046,6 +2990,7 @@
           "title": "The FAMa and the Russian Africa Corps neutralise...",
           "summary": "The FAMa and the Russian Africa Corps neutralise ten terrorists in the Kidal region The Malian Armed Forces (FAMa), with the support of the Africa Corps of the Russian Ministry of Defence, struck assembly points and vehicles of armed groups in the Kidal region, as part of Operation 'Dougoukoloko' At least ten terrorists were neutralised, according to a statement issued on 9 December by the FAMa General Staff.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -3140,6 +3085,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://malijet.com/actualte_dans_les_regions_du_mali/313162-mali-larmee-dit-avoir-frappe-des-rassemblements-de-plusie.html"
@@ -3151,6 +3097,7 @@
           "title": "Mali: The army says it has struck gatherings of several hundred fighters",
           "summary": ". The Malian army claims to have carried out several strikes on Sunday and Monday against terrorist groups in the centre and west of the country. The information was disseminated this Monday in a statement from the General Staff of the Armed Forces.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -3260,6 +3207,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://www.maliweb.net/insecurite/les-forces-armees-maliennes-et-lafrica-corps-du-ministere-russe-de-la-3122383.html"
@@ -3271,6 +3219,7 @@
           "title": "The Malian Armed Forces and Africa...",
           "summary": "The Malian Armed Forces and the Africa Corps of the Russian Ministry of Defence strike terrorist groups in three regions The Malian Armed Forces (FAMa) and the Africa Corps of the Russian Ministry of Defence have carried out a series of strikes against positions of armed groups in the regions of Ségou, Mopti and Timbuktu, as part of Operation \"Doukouloko\". This was announced on 6 December by the General Staff of the FAMa.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -3350,6 +3299,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://bamada.net/securisation-du-territoire-les-fama-menent-de-nouvelles-frappes-dans-les-secteurs-de-niafunke-et-sofara"
@@ -3361,6 +3311,7 @@
           "title": "Securing the territory: The FAMa carry out new strikes in the Niafunké and Sofara sectors",
           "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On Sunday, 6 December 2026, in the Niafunké sector, the use of precise intelligence made it possible to locate a hideout of armed terrorist groups in Doukou.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -3462,6 +3413,7 @@
       "languages": [
         "fr"
       ],
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://lanouvelletribune.info/2026/12/mali-larmee-annonce-au-moins-quatre-terroristes-tues-dans-des-frappes-a-niafunke/"
@@ -3473,6 +3425,7 @@
           "title": "Mali: The army announces that at least four \"terrorists\" were killed in strikes in Niafunké",
           "summary": "The Malian army claims to have destroyed a hideout of armed groups in Doukou, near Niafunké, in the Timbuktu region of northern Mali. According to a statement issued on 6 December 2026 in Bamako by the General Staff of the Armed Forces, this strike killed at least four fighters. On the same day, a second operation targeted another group southeast of Sofara, in the Mopti region, with no casualty figures reported.",
           "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": 4,
           "fatalities_max": 4,
           "injured_min": null,
@@ -3539,6 +3492,104 @@
         "strategic/severe event pattern",
         "multi-location activity"
       ]
+    },
+    {
+      "id": "3df3f9a55006e462be0e32b6b395861e57f6e4ce",
+      "event_date": "2026-12-05",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-year-corrected",
+      "published_at": "2026-12-09T13:40:11Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-09T18:03:55.695254Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "IED/explosion",
+      "country": "Mali",
+      "city": "Sévaré",
+      "lat": 14.5272,
+      "lng": -4.0934,
+      "locations": [
+        {
+          "name": "Sévaré",
+          "country": "Mali",
+          "lat": 14.5272,
+          "lng": -4.0934,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "TRAGEDY ON THE HÔRÉGUINDÉ-SÉVARÉ ROAD: 10 DEATHS RECORDED FOLLOWING THE EXPLOSION OF AN IMPROVISED EXPLOSIVE DEVICE (IED)",
+      "summary": "The increasing number of explosions of explosive devices on Malian roads continues to pose a serious threat to civilian populations. On Saturday, 5 December 2020, a lorry carrying gravel towards Sévaré was hit by an explosion on the Hôréguindé-Sévaré road. The explosion was particularly deadly, leaving the vehicle's occupants with little chance of survival.",
+      "sources": [
+        "Bamada"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://bamada.net/drame-sur-laxe-horeguinde-sevare-10-morts-enregistres-suite-a-lexplosion-dun-engin-explosif-improvise-eei"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://bamada.net/drame-sur-laxe-horeguinde-sevare-10-morts-enregistres-suite-a-lexplosion-dun-engin-explosif-improvise-eei",
+          "source": "Bamada",
+          "title": "TRAGEDY ON THE HÔRÉGUINDÉ-SÉVARÉ ROAD: 10 DEATHS RECORDED FOLLOWING THE EXPLOSION OF AN IMPROVISED EXPLOSIVE DEVICE (IED)",
+          "summary": "The increasing number of explosions of explosive devices on Malian roads continues to pose a serious threat to civilian populations. On Saturday, 5 December 2020, a lorry carrying gravel towards Sévaré was hit by an explosion on the Hôréguindé-Sévaré road. The explosion was particularly deadly, leaving the vehicle's occupants with little chance of survival.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-09T18:03:55.695254Z",
+      "updated_at": "2026-12-09T18:03:55.695254Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-09T18:03:55.695254Z",
+          "type": "event_created",
+          "source": "Bamada"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "bamada.net"
+      ],
+      "independent_source_count": 1,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
+      ]
     }
   ],
   "latest_reports": [
@@ -3593,7 +3644,7 @@
       "city": null,
       "event_type": "air/drone strike",
       "candidate_event": false,
-      "title": "مالي.. الجيش يعلن مقتل مسلحين ويدمّر موقعا لإطلاق المسيرات",
+      "title": "Mali... The army announces the killing of gunmen and the destruction of a drone launch site",
       "url": "https://saharamedias.net/270857/"
     },
     {
@@ -3629,7 +3680,7 @@
       "city": "Bamako",
       "event_type": "political/security policy",
       "candidate_event": false,
-      "title": "Mali : de nouveaux équipements militaires financés sur le budget national",
+      "title": "Mali: New military equipment financed from the national budget",
       "url": "https://fr.apanews.net/security/mali-de-nouveaux-equipements-militaires-finances-sur-le-budget-national/"
     },
     {
@@ -3791,7 +3842,7 @@
       "city": "Niamey",
       "event_type": "political/security policy",
       "candidate_event": false,
-      "title": "Coopération militaire : échanges à Benghazi entre les patrons des armées nigériennes et libyennes",
+      "title": "Military cooperation: discussions in Benghazi between the heads of the Nigerien and Libyan armies",
       "url": "https://www.actuniger.com/politique/cooperation-militaire-echanges-a-benghazi-entre-les-patrons-des-armees-nigeriennes-et-libyennes.html"
     },
     {
@@ -3809,7 +3860,7 @@
       "city": null,
       "event_type": "security operation",
       "candidate_event": false,
-      "title": "Chine : le bilan du séisme dans le nord-ouest du pays s’alourdit à 61 morts",
+      "title": "China: The death toll from the earthquake in the northwest of the country has risen to 61",
       "url": "https://bamada.net/chine-le-bilan-du-seisme-dans-le-nord-ouest-du-pays-salourdit-a-61-morts"
     },
     {
@@ -3827,7 +3878,7 @@
       "city": "Dosso",
       "event_type": "kidnapping",
       "candidate_event": true,
-      "title": "Niger : un ex-gouverneur et chef traditionnel enlevé par des hommes armés à Dosso",
+      "title": "Niger: A former governor and traditional leader kidnapped by armed men in Dosso",
       "url": "https://www.senenews.com/actualites/societe/niger-un-chef-traditionnel-et-ex-gouverneur-enleve-par-des-hommes-armes-dans-le-sud-ouest-sources-locales_609555.html"
     },
     {
@@ -3863,7 +3914,7 @@
       "city": null,
       "event_type": "clash",
       "candidate_event": false,
-      "title": "Meurtre de Norbert Zongo: «Le procès sera l'occasion de réhabiliter son combat contre l'impunité»",
+      "title": "Murder of Norbert Zongo: \"The trial will be an opportunity to rehabilitate his fight against impunity\"",
       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261214-meurtre-de-norbert-zongo-le-proc%C3%A8s-sera-l-occasion-de-r%C3%A9habiliter-son-combat-contre-l-impunit%C3%A9"
     },
     {
@@ -3899,7 +3950,7 @@
       "city": "Bamako",
       "event_type": "kidnapping",
       "candidate_event": true,
-      "title": "Mali: Nouvel enlèvement d'un militant prodémocratie par la Sécurité d'État",
+      "title": "Mali: Another pro-democracy activist abducted by State Security",
       "url": "https://fr.allafrica.com/stories/202612140705.html"
     },
     {
@@ -3935,7 +3986,7 @@
       "city": "Bamako",
       "event_type": "kidnapping",
       "candidate_event": true,
-      "title": "Mali: nouvel enlèvement d'un militant prodémocratie par la Sécurité d'État",
+      "title": "Mali: Another pro-democracy activist abducted by State Security",
       "url": "https://www.rfi.fr/fr/afrique/20261214-mali-nouvel-enl%C3%A8vement-d-un-militant-prod%C3%A9mocratie-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat"
     },
     {
@@ -3953,8 +4004,26 @@
       "city": "Ouagadougou",
       "event_type": null,
       "candidate_event": false,
-      "title": "Image Publié le 14 décembre 2026 Afrique Burkina Faso: le procès de l'assassinat du journaliste Norbert Zongo prévu début 2027 Le procès de l'assassinat du journaliste burkinabè Norbert Zongo devrait s'ouvrir début 2027 à Ouagadougou, près de 30 ans après les faits, mais…",
+      "title": "Image Published on 14 December 2026 Africa Burkina Faso: Trial for the murder of journalist Norbert Zongo scheduled for early 2027 The trial for the murder of Burkinabé journalist Norbert Zongo is expected to begin in early 2027 in Ouagadougou, nearly 30 years after the events, but…",
       "url": "https://information.tv5monde.com/economie/burkina-faso-le-proces-de-lassassinat-du-journaliste-norbert-zongo-prevu-debut-2027-2848981"
+    },
+    {
+      "published_at": "2026-12-14T14:34:33Z",
+      "published_date_source": "html:time",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-15T00:07:47.675546Z",
+      "discovered_at": "2026-12-15T00:07:47.675546Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0091",
+      "source": "SeneNews",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "civilian targeting",
+      "candidate_event": false,
+      "title": "Burkina Faso",
+      "url": "https://www.senenews.com/afrique/burkina-faso/"
     },
     {
       "published_at": "2026-12-14T13:58:27Z",
@@ -3989,7 +4058,7 @@
       "city": "Koulikoro",
       "event_type": null,
       "candidate_event": false,
-      "title": "Zantiguila : neuf morts après l’incendie d’un camion-citerne",
+      "title": "Zantiguila: Nine dead after a tanker truck fire",
       "url": "https://journaldumali.com/zantiguila-neuf-morts-apres-lincendie-dun-camion-citerne/"
     },
     {
@@ -4043,7 +4112,7 @@
       "city": "Timbuktu",
       "event_type": "attack",
       "candidate_event": true,
-      "title": "Niger : L’insécurité persistante expolique-t-elle …",
+      "title": "Niger: Does persistent insecurity explain…",
       "url": "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1929-niger-l-insecurite-persistante-expolique-t-elle-la-restriction-des-libertes-et-les-deplacements-de-populations"
     },
     {
@@ -4061,7 +4130,7 @@
       "city": null,
       "event_type": "political/security policy",
       "candidate_event": false,
-      "title": "AES - CEDEAO : Abdoulaye Diop identifie un obstacle à la coopération sécuritaire",
+      "title": "AES - ECOWAS: Abdoulaye Diop identifies an obstacle to security cooperation",
       "url": "https://lanouvelletribune.info/2026/12/aes-cedeao-abdoulaye-diop-identifie-un-obstacle-a-la-cooperation-securitaire/"
     },
     {
@@ -4243,24 +4312,6 @@
       "candidate_event": false,
       "title": "Tribute to General Sadio Camara: The Memory of the Patriotic Soldier",
       "url": "https://bamada.net/hommage-au-general-darmee-sadio-camara-la-memoire-du-soldat-patriote"
-    },
-    {
-      "published_at": "2026-12-14T08:20:02Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-14T10:19:21.714725Z",
-      "discovered_at": "2026-12-14T10:19:21.714725Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0005",
-      "source": "Maliweb",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Focus: Mali Debout",
-      "url": "https://www.maliweb.net/politique/chroniques/focus-mali-debout-3122623.html"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
