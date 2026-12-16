@@ -1,5 +1,113 @@
 [
   {
+    "id": "71f86e1cb51eb9b2eeff74fb342d556c00be131f",
+    "event_date": "2026-12-15",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-16T09:02:07Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-16T09:13:12.570951Z",
+    "actor": "State",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "attack",
+    "country": "Burkina Faso",
+    "city": "Kaya",
+    "lat": 13.0917,
+    "lng": -1.0844,
+    "locations": [
+      {
+        "name": "Kaya",
+        "country": "Burkina Faso",
+        "lat": 13.0917,
+        "lng": -1.0844,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Ouagadougou",
+        "country": "Burkina Faso",
+        "lat": 12.3714,
+        "lng": -1.5197,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Burkina Faso: Residents of Tougouri Municipality concerned in the aftermath of a terrorist attack",
+    "summary": "Burkina Faso: Residents of Tougouri commune concerned in the aftermath of a terrorist attack The residents of Tougouri commune, located about fifty kilometres from Kaya, north of Ouagadougou, demonstrated on Tuesday, 15 December to demand greater security in the aftermath of an attack carried out by armed men. . According to several sources contacted on the ground, the town was besieged for several hours by a terrorist group on 14 December.",
+    "sources": [
+      "RFI Afrique"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://www.rfi.fr/fr/afrique/20261216-burkina-faso-les-habitants-de-la-commune-de-tougouri-inquiets-au-lendemain-d-une-attaque-terroriste"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.rfi.fr/fr/afrique/20261216-burkina-faso-les-habitants-de-la-commune-de-tougouri-inquiets-au-lendemain-d-une-attaque-terroriste",
+        "source": "RFI Afrique",
+        "title": "Burkina Faso: Residents of Tougouri Municipality concerned in the aftermath of a terrorist attack",
+        "summary": "Burkina Faso: Residents of Tougouri commune concerned in the aftermath of a terrorist attack The residents of Tougouri commune, located about fifty kilometres from Kaya, north of Ouagadougou, demonstrated on Tuesday, 15 December to demand greater security in the aftermath of an attack carried out by armed men. . According to several sources contacted on the ground, the town was besieged for several hours by a terrorist group on 14 December.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-16T09:13:12.570951Z",
+    "updated_at": "2026-12-16T09:13:12.570951Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-16T09:13:12.570951Z",
+        "type": "event_created",
+        "source": "RFI Afrique"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "rfi.fr"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern",
+      "multi-location activity"
+    ]
+  },
+  {
     "id": "aa7b75d5b17a1c977bb3dd0fdba02bda3474b378",
     "event_date": "2026-12-14",
     "event_date_confidence": "explicit-text",
@@ -676,17 +784,19 @@
     "sources": [
       "RFI Afrique",
       "AllAfrica (Édition Française)",
-      "Seneweb"
+      "Seneweb",
+      "Dakaractu"
     ],
     "languages": [
       "fr"
     ],
     "summary_language": "en",
-    "source_count": 3,
+    "source_count": 4,
     "report_urls": [
       "https://www.rfi.fr/fr/afrique/20261215-mali-plusieurs-civils-tu%C3%A9s-%C3%A0-m%C3%A9naka-le-groupe-%C3%A9tat-islamique-au-sahel-est-de-plus-en-plus-fort",
       "https://fr.allafrica.com/stories/202612150549.html",
-      "https://www.seneweb.com/fr/news/Afrique/mali-plusieurs-civils-tues-a-menaka-le-groupe-etat-islamique-au-sahel-est-de-plus-en-plus-fort_n_999006574.html"
+      "https://www.seneweb.com/fr/news/Afrique/mali-plusieurs-civils-tues-a-menaka-le-groupe-etat-islamique-au-sahel-est-de-plus-en-plus-fort_n_999006574.html",
+      "https://www.dakaractu.com/Mali-plusieurs-civils-tues-a-Menaka-le-groupe-Etat-islamique-au-Sahel-est-de-plus-en-plus-fort_a279259.html"
     ],
     "report_summaries": [
       {
@@ -748,10 +858,30 @@
         ],
         "civilian_targeting_flag": true,
         "casualty_claims": []
+      },
+      {
+        "url": "https://www.dakaractu.com/Mali-plusieurs-civils-tues-a-Menaka-le-groupe-Etat-islamique-au-Sahel-est-de-plus-en-plus-fort_a279259.html",
+        "source": "Dakaractu",
+        "title": "Mali: Several civilians killed in Ménaka; Islamic State group in the Sahel is \"growing stronger\"",
+        "summary": "The attack took place at the end of the day on Sunday, 13 December. The traders were returning from the Ikadewan fair and were travelling along the Tinfadimata road when, about thirty kilometres from Ménaka, jihadists on motorbikes appeared. According to local security and civilian sources contacted by RFI, the attack resulted in between three and six deaths and several injuries, with the wounded being treated at the Ménaka referral health centre.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": []
       }
     ],
     "created_at": "2026-12-15T19:41:33.970341Z",
-    "updated_at": "2026-12-16T04:01:04.706086Z",
+    "updated_at": "2026-12-16T09:13:13.060207Z",
     "extraction_confidence": "moderate",
     "victim_categories": [
       "civilian",
@@ -782,6 +912,11 @@
         "at": "2026-12-16T04:01:04.706086Z",
         "type": "corroboration_or_geography_update",
         "source": "Seneweb"
+      },
+      {
+        "at": "2026-12-16T09:13:13.060207Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Dakaractu"
       }
     ],
     "corroboration": "multi-source",
@@ -789,9 +924,10 @@
     "independent_source_domains": [
       "rfi.fr",
       "fr.allafrica.com",
-      "seneweb.com"
+      "seneweb.com",
+      "dakaractu.com"
     ],
-    "independent_source_count": 3,
+    "independent_source_count": 4,
     "significance": "MAJOR",
     "significance_reasons": [
       "multi-source corroboration"
@@ -33078,7 +33214,7 @@
       }
     ],
     "title": "Mali: Fla withdraws from Kidal and leaves the field open to the army",
-    "summary": "As part of the rehabilitation of Operation DOUGOUKOLOKO, the Malian Armed Forces (FAMa) and their Russian partners have launched large-scale air-land operations in the Kidal region. This military offensive is primarily aimed at tracking down and neutralizing armed terrorist groups operating throughout the region It also aims to destroy their sanctuaries as well as their supply networks, in order to sustainably restore the security of the populations and guarantee the free movement of people and goods.",
+    "summary": "Mali: The FLA withdraws from Kidal and leaves the field open to the army In Mali, the Malian army and its Russian partners entered Kidal on Tuesday, 6 October in the afternoon. The army had reinforced its positions in Anefis and Aguelhoc over the weekend, as part of an offensive to recapture this northern town, which is held by the separatists of the National Movement for the Liberation of Azawad (MNLA) and the jihadists of the Group for the Support of Islam and Muslims (JNIM, linked to al-Qaeda) had seized it last April.",
     "sources": [
       "RFI Afrique",
       "Burkina24",
@@ -33099,9 +33235,9 @@
         "url": "https://www.rfi.fr/fr/afrique/20261006-mali-l-arm%C3%A9e-sur-le-point-d-entrer-%C3%A0-kidal-azawad-jnim-fla-fama",
         "source": "RFI Afrique",
         "title": "Mali: Fla withdraws from Kidal and leaves the field open to the army",
-        "summary": "Mali: le FLA se retire de Kidal et laisse le champ libre à l'armée Au Mali, l'armée malienne et ses partenaires russes sont entrés à Kidal mardi 6 octobre après-midi. L'armée avait renforcé ses positions à Anéfis et Aguelhoc pendant le week-end, dans le cadre d'une offensive pour reconquérir cette ville du Nord, dont les indépendantistes du Front de libération de l'Azawad (FLA) et les jihadistes du (Groupe de soutien à l'islam et aux musulmans (Jnim, lié à al-Qaïda) s'étaient emparés en avril dernier.",
-        "summary_basis": "source-excerpt",
-        "summary_language": "fr",
+        "summary": "Mali: The FLA withdraws from Kidal and leaves the field open to the army In Mali, the Malian army and its Russian partners entered Kidal on Tuesday, 6 October in the afternoon. The army had reinforced its positions in Anefis and Aguelhoc over the weekend, as part of an offensive to recapture this northern town, which is held by the separatists of the National Movement for the Liberation of Azawad (MNLA) and the jihadists of the Group for the Support of Islam and Muslims (JNIM, linked to al-Qaeda) had seized it last April.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
         "fatalities_min": null,
         "fatalities_max": null,
         "injured_min": null,

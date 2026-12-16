@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T04:04:02.015994Z",
+  "generated_at": "2026-12-16T09:15:48.473037Z",
   "model_version": "0.1-experimental",
   "label": "Experimental Conflict Threat Level",
   "regional": {
     "level": "HIGH",
-    "confidence": "MODERATE"
+    "confidence": "HIGH"
   },
   "countries": {
     "Mali": {
@@ -24,24 +24,25 @@
         "1 civilian-threat indicator(s)",
         "activity across 10 named locations"
       ],
-      "independent_domains_7d": 9
+      "independent_domains_7d": 10
     },
     "Burkina Faso": {
-      "score": 44,
+      "score": 53,
       "level": "MEDIUM",
       "trend": "DETERIORATING",
-      "confidence": "MODERATE",
+      "confidence": "HIGH",
       "assessment_status": "ASSESSED",
-      "events_7d": 3,
-      "events_30d": 3,
+      "events_7d": 4,
+      "events_30d": 4,
       "baseline_7d_equivalent": 0.0,
-      "tempo_ratio": 4.0,
+      "tempo_ratio": 5.0,
       "drivers": [
-        "3 fused candidate event(s) in 7 days",
-        "3 significant/major event(s)",
+        "4 fused candidate event(s) in 7 days",
+        "4 significant/major event(s)",
+        "activity across 2 named locations",
         "7-day tempo above recent country baseline"
       ],
-      "independent_domains_7d": 4
+      "independent_domains_7d": 5
     },
     "Niger": {
       "score": 19,

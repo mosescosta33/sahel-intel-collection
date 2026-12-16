@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T04:04:01.873444Z",
+  "generated_at": "2026-12-16T09:15:48.129820Z",
   "window_days": 30,
   "cutoff": "2026-11-16",
   "reports": 663,
-  "incident_reports": 158,
-  "candidate_events": 115,
+  "incident_reports": 159,
+  "candidate_events": 116,
   "corroborated_events": 27,
-  "mapped_events": 94,
-  "mapped_locations": 156,
-  "distinct_sources": 78,
+  "mapped_events": 95,
+  "mapped_locations": 158,
+  "distinct_sources": 79,
   "by_actor": {
-    "State": 75,
+    "State": 76,
     "Other": 19,
     "JNIM": 15,
     "Africa Corps/Wagner": 3,
@@ -19,11 +19,11 @@
   "by_country": {
     "Mali": 99,
     "Niger": 13,
-    "Burkina Faso": 3
+    "Burkina Faso": 4
   },
   "by_event_type": {
     "security operation": 48,
-    "attack": 21,
+    "attack": 22,
     "clash": 9,
     "offensive/campaign": 8,
     "kidnapping": 7,
@@ -34,13 +34,13 @@
     "air/drone strike": 1
   },
   "by_language": {
-    "fr": 561,
-    "en": 73,
+    "fr": 560,
+    "en": 74,
     "ar": 29
   },
   "by_confidence": {
     "moderate": 57,
-    "low": 50,
+    "low": 51,
     "moderate-high": 7,
     "high": 1
   },
@@ -48,7 +48,7 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 98
+      "count": 97
     },
     {
       "source_code": "SRC-0006",
@@ -63,7 +63,7 @@
     {
       "source_code": "SRC-0092",
       "source": "La Nouvelle Tribune (Bénin)",
-      "count": 35
+      "count": 34
     },
     {
       "source_code": "SRC-0075",
@@ -78,11 +78,16 @@
     {
       "source_code": "SRC-0001",
       "source": "RFI Afrique",
-      "count": 21
+      "count": 22
     },
     {
       "source_code": "SRC-0004",
       "source": "Studio Tamani",
+      "count": 17
+    },
+    {
+      "source_code": "SRC-0010",
+      "source": "Burkina24",
       "count": 17
     },
     {
@@ -94,11 +99,6 @@
       "source_code": "SRC-0015",
       "source": "ActuNiger",
       "count": 17
-    },
-    {
-      "source_code": "SRC-0010",
-      "source": "Burkina24",
-      "count": 16
     },
     {
       "source_code": "SRC-0079",
@@ -279,7 +279,7 @@
     },
     {
       "date": "2026-12-11",
-      "reports": 22,
+      "reports": 23,
       "events": 5
     },
     {
@@ -300,15 +300,123 @@
     {
       "date": "2026-12-15",
       "reports": 26,
-      "events": 0
+      "events": 1
     },
     {
       "date": "2026-12-16",
-      "reports": 0,
+      "reports": 4,
       "events": 0
     }
   ],
   "latest_events": [
+    {
+      "id": "71f86e1cb51eb9b2eeff74fb342d556c00be131f",
+      "event_date": "2026-12-15",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-16T09:02:07Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-16T09:13:12.570951Z",
+      "actor": "State",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "attack",
+      "country": "Burkina Faso",
+      "city": "Kaya",
+      "lat": 13.0917,
+      "lng": -1.0844,
+      "locations": [
+        {
+          "name": "Kaya",
+          "country": "Burkina Faso",
+          "lat": 13.0917,
+          "lng": -1.0844,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Ouagadougou",
+          "country": "Burkina Faso",
+          "lat": 12.3714,
+          "lng": -1.5197,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Burkina Faso: Residents of Tougouri Municipality concerned in the aftermath of a terrorist attack",
+      "summary": "Burkina Faso: Residents of Tougouri commune concerned in the aftermath of a terrorist attack The residents of Tougouri commune, located about fifty kilometres from Kaya, north of Ouagadougou, demonstrated on Tuesday, 15 December to demand greater security in the aftermath of an attack carried out by armed men. . According to several sources contacted on the ground, the town was besieged for several hours by a terrorist group on 14 December.",
+      "sources": [
+        "RFI Afrique"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.rfi.fr/fr/afrique/20261216-burkina-faso-les-habitants-de-la-commune-de-tougouri-inquiets-au-lendemain-d-une-attaque-terroriste"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.rfi.fr/fr/afrique/20261216-burkina-faso-les-habitants-de-la-commune-de-tougouri-inquiets-au-lendemain-d-une-attaque-terroriste",
+          "source": "RFI Afrique",
+          "title": "Burkina Faso: Residents of Tougouri Municipality concerned in the aftermath of a terrorist attack",
+          "summary": "Burkina Faso: Residents of Tougouri commune concerned in the aftermath of a terrorist attack The residents of Tougouri commune, located about fifty kilometres from Kaya, north of Ouagadougou, demonstrated on Tuesday, 15 December to demand greater security in the aftermath of an attack carried out by armed men. . According to several sources contacted on the ground, the town was besieged for several hours by a terrorist group on 14 December.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-16T09:13:12.570951Z",
+      "updated_at": "2026-12-16T09:13:12.570951Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian",
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-16T09:13:12.570951Z",
+          "type": "event_created",
+          "source": "RFI Afrique"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "rfi.fr"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern",
+        "multi-location activity"
+      ]
+    },
     {
       "id": "aa7b75d5b17a1c977bb3dd0fdba02bda3474b378",
       "event_date": "2026-12-14",
@@ -986,17 +1094,19 @@
       "sources": [
         "RFI Afrique",
         "AllAfrica (Édition Française)",
-        "Seneweb"
+        "Seneweb",
+        "Dakaractu"
       ],
       "languages": [
         "fr"
       ],
       "summary_language": "en",
-      "source_count": 3,
+      "source_count": 4,
       "report_urls": [
         "https://www.rfi.fr/fr/afrique/20261215-mali-plusieurs-civils-tu%C3%A9s-%C3%A0-m%C3%A9naka-le-groupe-%C3%A9tat-islamique-au-sahel-est-de-plus-en-plus-fort",
         "https://fr.allafrica.com/stories/202612150549.html",
-        "https://www.seneweb.com/fr/news/Afrique/mali-plusieurs-civils-tues-a-menaka-le-groupe-etat-islamique-au-sahel-est-de-plus-en-plus-fort_n_999006574.html"
+        "https://www.seneweb.com/fr/news/Afrique/mali-plusieurs-civils-tues-a-menaka-le-groupe-etat-islamique-au-sahel-est-de-plus-en-plus-fort_n_999006574.html",
+        "https://www.dakaractu.com/Mali-plusieurs-civils-tues-a-Menaka-le-groupe-Etat-islamique-au-Sahel-est-de-plus-en-plus-fort_a279259.html"
       ],
       "report_summaries": [
         {
@@ -1058,10 +1168,30 @@
           ],
           "civilian_targeting_flag": true,
           "casualty_claims": []
+        },
+        {
+          "url": "https://www.dakaractu.com/Mali-plusieurs-civils-tues-a-Menaka-le-groupe-Etat-islamique-au-Sahel-est-de-plus-en-plus-fort_a279259.html",
+          "source": "Dakaractu",
+          "title": "Mali: Several civilians killed in Ménaka; Islamic State group in the Sahel is \"growing stronger\"",
+          "summary": "The attack took place at the end of the day on Sunday, 13 December. The traders were returning from the Ikadewan fair and were travelling along the Tinfadimata road when, about thirty kilometres from Ménaka, jihadists on motorbikes appeared. According to local security and civilian sources contacted by RFI, the attack resulted in between three and six deaths and several injuries, with the wounded being treated at the Ménaka referral health centre.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": true,
+          "casualty_claims": []
         }
       ],
       "created_at": "2026-12-15T19:41:33.970341Z",
-      "updated_at": "2026-12-16T04:01:04.706086Z",
+      "updated_at": "2026-12-16T09:13:13.060207Z",
       "extraction_confidence": "moderate",
       "victim_categories": [
         "civilian",
@@ -1092,6 +1222,11 @@
           "at": "2026-12-16T04:01:04.706086Z",
           "type": "corroboration_or_geography_update",
           "source": "Seneweb"
+        },
+        {
+          "at": "2026-12-16T09:13:13.060207Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Dakaractu"
         }
       ],
       "corroboration": "multi-source",
@@ -1099,9 +1234,10 @@
       "independent_source_domains": [
         "rfi.fr",
         "fr.allafrica.com",
-        "seneweb.com"
+        "seneweb.com",
+        "dakaractu.com"
       ],
-      "independent_source_count": 3,
+      "independent_source_count": 4,
       "significance": "MAJOR",
       "significance_reasons": [
         "multi-source corroboration"
@@ -3524,107 +3660,81 @@
         "strategic/severe event pattern",
         "multi-location activity"
       ]
-    },
-    {
-      "id": "3df3f9a55006e462be0e32b6b395861e57f6e4ce",
-      "event_date": "2026-12-05",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-year-corrected",
-      "published_at": "2026-12-09T13:40:11Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-09T18:03:55.695254Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "IED/explosion",
-      "country": "Mali",
-      "city": "Sévaré",
-      "lat": 14.5272,
-      "lng": -4.0934,
-      "locations": [
-        {
-          "name": "Sévaré",
-          "country": "Mali",
-          "lat": 14.5272,
-          "lng": -4.0934,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "TRAGEDY ON THE HÔRÉGUINDÉ-SÉVARÉ ROAD: 10 DEATHS RECORDED FOLLOWING THE EXPLOSION OF AN IMPROVISED EXPLOSIVE DEVICE (IED)",
-      "summary": "The increasing number of explosions of explosive devices on Malian roads continues to pose a serious threat to civilian populations. On Saturday, 5 December 2020, a lorry carrying gravel towards Sévaré was hit by an explosion on the Hôréguindé-Sévaré road. The explosion was particularly deadly, leaving the vehicle's occupants with little chance of survival.",
-      "sources": [
-        "Bamada"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://bamada.net/drame-sur-laxe-horeguinde-sevare-10-morts-enregistres-suite-a-lexplosion-dun-engin-explosif-improvise-eei"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://bamada.net/drame-sur-laxe-horeguinde-sevare-10-morts-enregistres-suite-a-lexplosion-dun-engin-explosif-improvise-eei",
-          "source": "Bamada",
-          "title": "TRAGEDY ON THE HÔRÉGUINDÉ-SÉVARÉ ROAD: 10 DEATHS RECORDED FOLLOWING THE EXPLOSION OF AN IMPROVISED EXPLOSIVE DEVICE (IED)",
-          "summary": "The increasing number of explosions of explosive devices on Malian roads continues to pose a serious threat to civilian populations. On Saturday, 5 December 2020, a lorry carrying gravel towards Sévaré was hit by an explosion on the Hôréguindé-Sévaré road. The explosion was particularly deadly, leaving the vehicle's occupants with little chance of survival.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "civilian"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-09T18:03:55.695254Z",
-      "updated_at": "2026-12-09T18:03:55.695254Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "civilian"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-09T18:03:55.695254Z",
-          "type": "event_created",
-          "source": "Bamada"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "bamada.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-16T09:02:07Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-16T09:13:12.570951Z",
+      "discovered_at": "2026-12-16T09:13:12.570951Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0001",
+      "source": "RFI Afrique",
+      "language": "fr",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": "Kaya",
+      "event_type": "attack",
+      "candidate_event": true,
+      "title": "Burkina Faso: Residents of Tougouri Municipality concerned in the aftermath of a terrorist attack",
+      "url": "https://www.rfi.fr/fr/afrique/20261216-burkina-faso-les-habitants-de-la-commune-de-tougouri-inquiets-au-lendemain-d-une-attaque-terroriste"
+    },
+    {
+      "published_at": "2026-12-16T08:28:06Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-16T09:13:12.339228Z",
+      "discovered_at": "2026-12-16T09:13:12.339228Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Unregulated gold mining: we are killing our river, and with it the future of Mali!",
+      "url": "https://malijet.com/lettres_ouvertes_mali/313283-lorpaillage-anarchique-nous-sommes-en-train-dassassiner.html"
+    },
+    {
+      "published_at": "2026-12-16T05:50:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-16T09:13:13.060207Z",
+      "discovered_at": "2026-12-16T09:13:13.060207Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0086",
+      "source": "Dakaractu",
+      "language": "fr",
+      "actor": "IS Sahel",
+      "country": "Mali",
+      "city": "Ménaka",
+      "event_type": "civilian targeting",
+      "candidate_event": true,
+      "title": "Mali: Several civilians killed in Ménaka; Islamic State group in the Sahel is \"growing stronger\"",
+      "url": "https://www.dakaractu.com/Mali-plusieurs-civils-tues-a-Menaka-le-groupe-Etat-islamique-au-Sahel-est-de-plus-en-plus-fort_a279259.html"
+    },
+    {
+      "published_at": "2026-12-16T00:00:00Z",
+      "published_date_source": "visible-publication-label",
+      "published_time_precision": "date-only",
+      "collected_at": "2026-12-16T09:13:18.611970Z",
+      "discovered_at": "2026-12-16T09:13:18.611970Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0043",
+      "source": "Institute for Security Studies Africa",
+      "language": "en",
+      "actor": "State",
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "16 Dec 2026 / by Leylatou Saïdou Daoura Northern Niger: a new arena for regional rivalries Niamey’s efforts to diversify its security partnerships expose it to regional rivalries, which could embolden rebel groups in the north.",
+      "url": "https://issafrica.org/iss-today/northern-niger-a-new-arena-for-regional-rivalries"
+    },
     {
       "published_at": "2026-12-15T23:12:15Z",
       "published_date_source": "jsonld:datePublished",
@@ -4272,78 +4382,6 @@
       "candidate_event": false,
       "title": "Tragic accident in the night from Sunday to Monday, resulting in ten deaths and several injuries on the Zinder-Tanout road",
       "url": "https://anp.ne/accident-tragique-dans-la-nuit-du-dimanche-au-lundi-faisant-dix-morts-et-plusieurs-blesses-sur-la-route-zinder-tanout/"
-    },
-    {
-      "published_at": "2026-12-14T18:13:23Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-14T21:04:21.631948Z",
-      "discovered_at": "2026-12-14T21:04:21.631948Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0022",
-      "source": "Africanews",
-      "language": "en",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "territorial seizure/blockade",
-      "candidate_event": false,
-      "title": "Iran and Sahel states pledge to strengthen ties at Niamey meeting",
-      "url": "https://www.africanews.com/2026/12/14/iran-and-sahel-states-pledge-to-strengthen-ties-at-niamey-meeting/"
-    },
-    {
-      "published_at": "2026-12-14T17:58:20Z",
-      "published_date_source": "opengraph",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-14T21:04:28.245732Z",
-      "discovered_at": "2026-12-14T21:04:28.245732Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0018",
-      "source": "Aïr Info",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "The ESA and Iran announce a strategic partnership in security and defence",
-      "url": "https://airinfoagadez.com/2026/12/14/laes-et-liran-annoncent-un-partenariat-strategique-dans-la-securite-et-la-defense/"
-    },
-    {
-      "published_at": "2026-12-14T17:49:25Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-14T21:04:19.464909Z",
-      "discovered_at": "2026-12-14T21:04:19.464909Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0160",
-      "source": "Sahara Medias (صحراء ميديا)",
-      "language": "ar",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": null,
-      "event_type": "territorial seizure/blockade",
-      "candidate_event": false,
-      "title": "Trade routes in Mali, Senegal and Guinea are a “potential” destination for Al-Qaeda’s escalation",
-      "url": "https://saharamedias.net/270838/"
-    },
-    {
-      "published_at": "2026-12-14T16:57:41Z",
-      "published_date_source": "jsonld:dateCreated",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-14T21:04:27.483608Z",
-      "discovered_at": "2026-12-14T21:04:27.483608Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0015",
-      "source": "ActuNiger",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Military cooperation: discussions in Benghazi between the heads of the Nigerien and Libyan armies",
-      "url": "https://www.actuniger.com/politique/cooperation-militaire-echanges-a-benghazi-entre-les-patrons-des-armees-nigeriennes-et-libyennes.html"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
