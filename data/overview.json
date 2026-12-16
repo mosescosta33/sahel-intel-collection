@@ -1,17 +1,17 @@
 {
   "status": "LIVE",
   "site_patch_version": "3.3.5",
-  "status_detail": "Last automated GitHub collection completed 2026-12-16T09:39:34.900458Z; 147/184 sources yielded a direct or indexed discovery path.",
-  "last_collection": "2026-12-16T09:39:34.900458Z",
+  "status_detail": "Last automated GitHub collection completed 2026-12-16T09:49:35.170698Z; 151/184 sources yielded a direct or indexed discovery path.",
+  "last_collection": "2026-12-16T09:49:35.170698Z",
   "reports_24h": 29,
-  "distinct_sources_24h": 20,
-  "candidate_events_24h": 1,
-  "mapped_events_24h": 1,
-  "mapped_locations_24h": 2,
+  "distinct_sources_24h": 21,
+  "candidate_events_24h": 2,
+  "mapped_events_24h": 2,
+  "mapped_locations_24h": 3,
   "sources_configured": 184,
-  "sources_live": 133,
-  "sources_degraded": 14,
-  "sources_failed": 37,
+  "sources_live": 135,
+  "sources_degraded": 16,
+  "sources_failed": 33,
   "source_onboarding": {
     "candidate_total": 300,
     "verified_or_active": 167,
@@ -31,11 +31,11 @@
   "language_coverage": {
     "fr": {
       "configured_sources": 63,
-      "archive_reports": 1743,
-      "reports_30d": 574,
+      "archive_reports": 1744,
+      "reports_30d": 575,
       "distinct_sources_30d": 41,
       "candidate_event_reports_30d": 152,
-      "translations_success_archive": 1743,
+      "translations_success_archive": 1744,
       "translations_pending_or_failed": 0
     },
     "en": {
@@ -49,11 +49,11 @@
     },
     "ar": {
       "configured_sources": 34,
-      "archive_reports": 103,
-      "reports_30d": 30,
+      "archive_reports": 104,
+      "reports_30d": 31,
       "distinct_sources_30d": 15,
-      "candidate_event_reports_30d": 7,
-      "translations_success_archive": 103,
+      "candidate_event_reports_30d": 8,
+      "translations_success_archive": 104,
       "translations_pending_or_failed": 0
     },
     "other": {
@@ -67,9 +67,9 @@
     }
   },
   "source_type_coverage": {
-    "international_media": 699,
+    "international_media": 700,
     "aggregator": 113,
-    "local_media": 1102,
+    "local_media": 1103,
     "research": 69,
     "defense_media": 28,
     "humanitarian": 14,
@@ -83,7 +83,7 @@
     "unspecified": 1
   },
   "threat": {
-    "generated_at": "2026-12-16T09:39:34.781241Z",
+    "generated_at": "2026-12-16T09:49:35.115368Z",
     "model_version": "0.1-experimental",
     "label": "Experimental Conflict Threat Level",
     "regional": {
@@ -92,23 +92,23 @@
     },
     "countries": {
       "Mali": {
-        "score": 89,
+        "score": 95,
         "level": "HIGH",
-        "trend": "IMPROVING",
+        "trend": "STABLE",
         "confidence": "HIGH",
         "assessment_status": "ASSESSED",
-        "events_7d": 15,
-        "events_30d": 93,
+        "events_7d": 16,
+        "events_30d": 94,
         "baseline_7d_equivalent": 23.7,
-        "tempo_ratio": 0.65,
+        "tempo_ratio": 0.69,
         "drivers": [
-          "15 fused candidate event(s) in 7 days",
-          "3 JNIM/IS Sahel-linked event(s)",
+          "16 fused candidate event(s) in 7 days",
+          "4 JNIM/IS Sahel-linked event(s)",
           "14 significant/major event(s)",
-          "1 civilian-threat indicator(s)",
+          "2 civilian-threat indicator(s)",
           "activity across 10 named locations"
         ],
-        "independent_domains_7d": 10
+        "independent_domains_7d": 11
       },
       "Burkina Faso": {
         "score": 53,
@@ -149,53 +149,53 @@
     "method_note": "Experimental research indicator derived from fused candidate events, recent country-relative tempo, significance, militant activity, civilian-threat signals, geographic spread and corroboration. It is not a travel advisory, verified incident count, or forecast. Collection gaps reduce confidence rather than automatically reducing threat."
   },
   "data_quality": {
-    "generated_at": "2026-12-16T09:39:34.898556Z",
-    "events_30d": 110,
+    "generated_at": "2026-12-16T09:49:35.169553Z",
+    "events_30d": 111,
     "date_resolution_pct": 87,
     "precise_geography_pct": 82,
     "actor_attribution_pct": 84,
-    "multi_source_corroboration_pct": 24,
+    "multi_source_corroboration_pct": 23,
     "collection_blind_spots": [
-      "51 configured sources are degraded or failed"
+      "49 configured sources are degraded or failed"
     ],
     "collection_status": "DEGRADED",
     "language_reports_30d": {
-      "fr": 574,
+      "fr": 575,
       "en": 77,
-      "ar": 30
+      "ar": 31
     },
     "note": "Quality percentages describe fields present in Sahel Intel fused candidate events; they are not accuracy estimates."
   },
   "last_run": {
-    "started_at": "2026-12-16T09:29:59.983908Z",
-    "finished_at": "2026-12-16T09:39:34.900458Z",
+    "started_at": "2026-12-16T09:42:19.049772Z",
+    "finished_at": "2026-12-16T09:49:35.170698Z",
     "status": "complete",
     "site_patch_version": "3.3.5",
     "sources_total": 184,
-    "sources_success": 147,
-    "sources_failed": 37,
-    "documents_discovered": 12515,
-    "documents_selected": 100,
-    "prefetch_skipped": 12104,
-    "rejected_cache_skipped": 415,
-    "known_url_skipped": 172,
-    "duplicate_url_skipped": 110,
-    "title_duplicates_skipped": 29,
+    "sources_success": 151,
+    "sources_failed": 33,
+    "documents_discovered": 12174,
+    "documents_selected": 85,
+    "prefetch_skipped": 11765,
+    "rejected_cache_skipped": 475,
+    "known_url_skipped": 183,
+    "duplicate_url_skipped": 108,
+    "title_duplicates_skipped": 33,
     "source_cap_skipped": 0,
-    "documents_retained": 5,
-    "new_reports": 5,
-    "postfetch_duplicates": 4,
+    "documents_retained": 2,
+    "new_reports": 2,
+    "postfetch_duplicates": 3,
     "report_target": 100,
-    "report_target_progress": 5,
+    "report_target_progress": 2,
     "report_target_met": false,
     "country_report_floor": 20,
     "retained_cycle_by_country": {
-      "Mali": 0,
+      "Mali": 1,
       "Burkina Faso": 1,
-      "Niger": 3
+      "Niger": 0
     },
     "collection_waves": 2,
-    "fetch_candidates_attempted": 100,
+    "fetch_candidates_attempted": 85,
     "targeted_sources_queried": 36,
     "targeted_links_discovered": 29,
     "dynamic_sources_loaded": 110,
@@ -205,18 +205,18 @@
     "archive_rejected_by_precision_rules": 0,
     "archive_rescreened": 0,
     "archive_duplicates_removed": 0,
-    "translations_attempted": 3,
-    "translations": 3,
+    "translations_attempted": 2,
+    "translations": 2,
     "translation_failures": 0,
-    "archive_reports": 2282,
-    "candidate_events_archive": 358,
-    "candidate_events_7d": 20,
-    "candidate_events_30d": 116,
-    "reports_30d": 668,
+    "archive_reports": 2284,
+    "candidate_events_archive": 359,
+    "candidate_events_7d": 21,
+    "candidate_events_30d": 117,
+    "reports_30d": 670,
     "sources_30d": 80,
-    "events_added": 0,
+    "events_added": 1,
     "events_removed": 0,
-    "event_changes": 0,
+    "event_changes": 1,
     "indexed_context_archive": 37,
     "research_leads_archive": 210,
     "analytical_context_archive": 36,
@@ -224,25 +224,25 @@
     "event_date_unresolved_reports": 0,
     "event_date_proxy_reports": 60,
     "reports_missing_publication_timestamp": 87,
-    "reports_date_only_publication": 70,
+    "reports_date_only_publication": 71,
     "reports_missing_collection_timestamp": 0,
     "funnel_unaccounted": 0,
     "selected_by_language": {
-      "fr": 76,
+      "fr": 60,
       "en": 19,
-      "ar": 5,
+      "ar": 6,
       "other": 0
     },
     "retained_cycle_by_language": {
-      "fr": 3,
-      "en": 2,
-      "ar": 0,
+      "fr": 1,
+      "en": 0,
+      "ar": 1,
       "other": 0
     },
     "precision_rejects_by_language": {
       "fr": 51,
-      "en": 11,
-      "ar": 4,
+      "en": 13,
+      "ar": 3,
       "other": 0
     }
   }

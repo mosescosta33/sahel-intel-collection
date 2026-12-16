@@ -1,0 +1,39 @@
+/* Conflict Outlook tab (forecast.js). Uses the site's theme tokens from redesign.css. */
+#view-forecast .fc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:24px 0}
+#view-forecast>#forecastRoot{display:flex;flex-direction:column;gap:24px}
+#view-forecast .fc-grid{margin:0}
+#view-forecast .fc-intro h2{font-size:24px;margin:6px 0 10px}
+#view-forecast .fc-sub,#view-forecast .fc-headline,#view-forecast .fc-read li{color:var(--ink);font-family:var(--ui-font);font-size:15px;line-height:1.6;margin:0 0 10px}
+#view-forecast .fc-headline{font-size:16px}
+#view-forecast .fc-read{margin:0 0 14px;padding-left:20px}
+#view-forecast .fc-read li{margin:0 0 4px;color:var(--secondary)}
+#view-forecast .fc-warn{margin:0 0 14px;padding:12px 14px;border-radius:10px;background:var(--surface-soft);border-left:3px solid #b7791f;color:var(--ink);font-size:14px}
+#view-forecast .fc-measure .filter{font:600 13px/1.4 var(--ui-font);padding:7px 14px;border-radius:8px}
+#view-forecast .fc-measure .filter.active{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+#view-forecast .fc-chart{position:relative;margin:6px 0 4px}
+#view-forecast .fc-chart svg{width:100%;height:auto;display:block;overflow:visible}
+#view-forecast .fc-grid line.fc-grid,#view-forecast line.fc-grid{stroke:var(--chart-grid);stroke-width:1}
+#view-forecast .fc-axis{fill:var(--secondary);font:500 11px var(--ui-font)}
+#view-forecast .fc-hist{fill:none;stroke:var(--ink);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+#view-forecast .fc-median{fill:none;stroke:var(--accent);stroke-width:2;stroke-dasharray:5 4;stroke-linecap:round}
+#view-forecast .fc-band80{fill:var(--accent);opacity:.14}
+#view-forecast .fc-band50{fill:var(--accent);opacity:.26}
+#view-forecast .fc-divider{stroke:var(--secondary);stroke-width:1;stroke-dasharray:2 3}
+#view-forecast .fc-cross{stroke:var(--secondary);stroke-width:1}
+#view-forecast .fc-hit{fill:transparent;cursor:crosshair}
+#view-forecast .fc-tip{position:absolute;top:0;width:190px;padding:8px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--edge);box-shadow:0 6px 18px rgba(0,0,0,.14);color:var(--ink);font:13px/1.45 var(--ui-font);pointer-events:none;z-index:5}
+#view-forecast .fc-tip em{color:var(--secondary);font-style:normal}
+#view-forecast .fc-legend{display:flex;flex-wrap:wrap;gap:14px;color:var(--secondary);font:13px var(--ui-font);margin:4px 0 10px}
+#view-forecast .fc-legend span{display:inline-flex;align-items:center;gap:6px}
+#view-forecast .fc-key{display:inline-block;width:18px;height:10px;border-radius:2px}
+#view-forecast .fc-key-hist{height:2px;background:var(--ink)}
+#view-forecast .fc-key-med{height:0;border-top:2px dashed var(--accent)}
+#view-forecast .fc-key-50{background:var(--accent);opacity:.4}
+#view-forecast .fc-key-80{background:var(--accent);opacity:.18}
+#view-forecast .fc-table-wrap{overflow:auto}
+#view-forecast .fc-table{min-width:0;width:100%;border-collapse:collapse;font:13px var(--ui-font)}
+#view-forecast .fc-table th,#view-forecast .fc-table td{padding:7px 10px;border-bottom:1px solid var(--edge);color:var(--ink);text-align:left;font-size:13px;font-family:var(--ui-font)}
+#view-forecast .fc-table th{background:var(--surface-soft);color:var(--secondary);font-weight:600;position:static}
+#view-forecast .fc-total{border-color:var(--accent)!important}
+@media(max-width:1050px){#view-forecast .fc-grid{grid-template-columns:1fr}}
+#view-forecast .fc-sub+.fc-sub,#view-forecast .note+.fc-sub{margin-top:10px}

@@ -1,5 +1,124 @@
 [
   {
+    "id": "b9dd244d9fb2e8fac006333cdaa1ef5c48cb5e66",
+    "event_date": "2026-12-16",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "relative-today",
+    "published_at": "2026-12-16T04:06:29Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-16T09:47:49.384294Z",
+    "actor": "JNIM",
+    "perpetrator": null,
+    "target": "JNIM",
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "JNIM"
+    ],
+    "parent_report_id": null,
+    "event_type": "attack",
+    "country": "Mali",
+    "city": "Ménaka",
+    "lat": 15.9182,
+    "lng": 2.4022,
+    "locations": [
+      {
+        "name": "Ménaka",
+        "country": "Mali",
+        "lat": 15.9182,
+        "lng": 2.4022,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Mali: Civilians killed in attack near Ménaka, with ISIS accused of carrying it out",
+    "summary": "Mali: Civilians killed in an attack near Ménaka, with ISIS accused of carrying it out. Between 3 and 6 civilians were killed and others injured in an attack on traders near Ménaka in northeastern Mali, amid accusations against ISIS in the Sahel and increasing clashes between it and groups linked to Al-Qaeda. Several civilians were killed and others were injured in an attack targeting traders in northeastern Mali.",
+    "sources": [
+      "Al Mayadeen Arabic"
+    ],
+    "languages": [
+      "ar"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://instance2.almayadeen.net/news/politics/%D9%85%D8%A7%D9%84%D9%8A-%D9%85%D9%82%D8%AA%D9%84-%D9%85%D8%AF%D9%86%D9%8A%D9%8A%D9%86-%D8%A8%D9%87%D8%AC%D9%88%D9%85-%D9%82%D8%B1%D8%A8-%D9%85%D9%8A%D9%86%D8%A7%D9%83%D8%A7-%D9%88%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%AF%D8%A7%D8%B9%D8%B4-%D8%A8%D8%AA%D9%86%D9%81%D9%8A"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://instance2.almayadeen.net/news/politics/%D9%85%D8%A7%D9%84%D9%8A-%D9%85%D9%82%D8%AA%D9%84-%D9%85%D8%AF%D9%86%D9%8A%D9%8A%D9%86-%D8%A8%D9%87%D8%AC%D9%88%D9%85-%D9%82%D8%B1%D8%A8-%D9%85%D9%8A%D9%86%D8%A7%D9%83%D8%A7-%D9%88%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%AF%D8%A7%D8%B9%D8%B4-%D8%A8%D8%AA%D9%86%D9%81%D9%8A",
+        "source": "Al Mayadeen Arabic",
+        "title": "Mali: Civilians killed in attack near Ménaka, with ISIS accused of carrying it out",
+        "summary": "Mali: Civilians killed in an attack near Ménaka, with ISIS accused of carrying it out. Between 3 and 6 civilians were killed and others injured in an attack on traders near Ménaka in northeastern Mali, amid accusations against ISIS in the Sahel and increasing clashes between it and groups linked to Al-Qaeda. Several civilians were killed and others were injured in an attack targeting traders in northeastern Mali.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": 6,
+        "fatalities_max": 6,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 6,
+            "victim_text": "civilians",
+            "claimant": "Al Mayadeen Arabic",
+            "status": "reported",
+            "evidence": "ali: Civilians killed in an attack near Ménaka, with ISIS accused of carrying it out. Between 3 and 6 civilians were killed and others injured in an attack on traders near Ménaka in northeastern Mali, amid accusations again"
+          }
+        ]
+      }
+    ],
+    "created_at": "2026-12-16T09:47:49.384294Z",
+    "updated_at": "2026-12-16T09:47:49.384294Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian"
+    ],
+    "civilian_targeting_flag": true,
+    "casualty_claims": [
+      {
+        "kind": "fatalities",
+        "count": 6,
+        "victim_text": "civilians",
+        "claimant": "Al Mayadeen Arabic",
+        "status": "reported",
+        "evidence": "ali: Civilians killed in an attack near Ménaka, with ISIS accused of carrying it out. Between 3 and 6 civilians were killed and others injured in an attack on traders near Ménaka in northeastern Mali, amid accusations again",
+        "source": "Al Mayadeen Arabic"
+      }
+    ],
+    "fatalities_min": 6,
+    "fatalities_max": 6,
+    "fatalities_best": 6,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-16T09:47:49.384294Z",
+        "type": "event_created",
+        "source": "Al Mayadeen Arabic"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "instance2.almayadeen.net"
+    ],
+    "independent_source_count": 1,
+    "significance": "ROUTINE",
+    "significance_reasons": [
+      "limited currently observed significance"
+    ]
+  },
+  {
     "id": "71f86e1cb51eb9b2eeff74fb342d556c00be131f",
     "event_date": "2026-12-15",
     "event_date_confidence": "explicit-text",
