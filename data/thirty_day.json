@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T19:45:33.133923Z",
+  "generated_at": "2026-12-16T04:04:01.873444Z",
   "window_days": 30,
-  "cutoff": "2026-11-15",
-  "reports": 661,
-  "incident_reports": 157,
+  "cutoff": "2026-11-16",
+  "reports": 663,
+  "incident_reports": 158,
   "candidate_events": 115,
   "corroborated_events": 27,
   "mapped_events": 94,
@@ -34,14 +34,14 @@
     "air/drone strike": 1
   },
   "by_language": {
-    "fr": 559,
+    "fr": 561,
     "en": 73,
     "ar": 29
   },
   "by_confidence": {
-    "moderate": 58,
+    "moderate": 57,
     "low": 50,
-    "moderate-high": 6,
+    "moderate-high": 7,
     "high": 1
   },
   "top_sources": [
@@ -63,7 +63,7 @@
     {
       "source_code": "SRC-0092",
       "source": "La Nouvelle Tribune (Bénin)",
-      "count": 34
+      "count": 35
     },
     {
       "source_code": "SRC-0075",
@@ -73,7 +73,7 @@
     {
       "source_code": "SRC-0014",
       "source": "Agence Nigérienne de Presse",
-      "count": 26
+      "count": 25
     },
     {
       "source_code": "SRC-0001",
@@ -157,11 +157,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-16",
-      "reports": 28,
-      "events": 6
-    },
     {
       "date": "2026-11-17",
       "reports": 30,
@@ -304,7 +299,12 @@
     },
     {
       "date": "2026-12-15",
-      "reports": 23,
+      "reports": 26,
+      "events": 0
+    },
+    {
+      "date": "2026-12-16",
+      "reports": 0,
       "events": 0
     }
   ],
@@ -949,6 +949,165 @@
       ]
     },
     {
+      "id": "15aa1d52faa0c32c74ea2bf5c4b16fffdfd79b88",
+      "event_date": "2026-12-13",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-15T14:46:20Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-15T19:41:33.970341Z",
+      "actor": "IS Sahel",
+      "perpetrator": null,
+      "target": "IS Sahel",
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "IS Sahel",
+        "JNIM"
+      ],
+      "parent_report_id": null,
+      "event_type": "civilian targeting",
+      "country": "Mali",
+      "city": "Ménaka",
+      "lat": 15.9182,
+      "lng": 2.4022,
+      "locations": [
+        {
+          "name": "Ménaka",
+          "country": "Mali",
+          "lat": 15.9182,
+          "lng": 2.4022,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Mali: Several civilians killed in Ménaka; the Islamic State group in the Sahel is \"growing stronger\"",
+      "summary": "Mali: Several civilians killed in Ménaka; the Islamic State group in the Sahel is “growing stronger”. Traders returning from a weekly market were killed on Sunday, 13 December, in the Ménaka region. No one has claimed responsibility for the attack, but local sources contacted by RFI unanimously blame jihadists from the Islamic State group in the Sahel, who have controlled almost the entire region for several years and who recently inflicted several defeats on their rivals from the jihadist group linked to al-Qaeda, JNIM.",
+      "sources": [
+        "RFI Afrique",
+        "AllAfrica (Édition Française)",
+        "Seneweb"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 3,
+      "report_urls": [
+        "https://www.rfi.fr/fr/afrique/20261215-mali-plusieurs-civils-tu%C3%A9s-%C3%A0-m%C3%A9naka-le-groupe-%C3%A9tat-islamique-au-sahel-est-de-plus-en-plus-fort",
+        "https://fr.allafrica.com/stories/202612150549.html",
+        "https://www.seneweb.com/fr/news/Afrique/mali-plusieurs-civils-tues-a-menaka-le-groupe-etat-islamique-au-sahel-est-de-plus-en-plus-fort_n_999006574.html"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.rfi.fr/fr/afrique/20261215-mali-plusieurs-civils-tu%C3%A9s-%C3%A0-m%C3%A9naka-le-groupe-%C3%A9tat-islamique-au-sahel-est-de-plus-en-plus-fort",
+          "source": "RFI Afrique",
+          "title": "Mali: Several civilians killed in Ménaka; the Islamic State group in the Sahel is \"growing stronger\"",
+          "summary": "Mali: Several civilians killed in Ménaka; Islamic State in the Sahel is “growing stronger”. Traders returning from a weekly market were killed on Sunday, 13 December, in the Ménaka region. .",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": true,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://fr.allafrica.com/stories/202612150549.html",
+          "source": "AllAfrica (Édition Française)",
+          "title": "Mali: Several civilians killed in Ménaka; Islamic State in the Sahel is “growing stronger”",
+          "summary": "Traders returning from a weekly market were killed on Sunday 13 December in the Ménaka region. No one has claimed responsibility for the attack, but local sources contacted by RFI unanimously blame jihadists from the Islamic State group in the Sahel, who have controlled almost the entire region for several years and who have recently inflicted several defeats on their rivals from the jihadist group linked to al-Qaeda, JNIM.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": true,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://www.seneweb.com/fr/news/Afrique/mali-plusieurs-civils-tues-a-menaka-le-groupe-etat-islamique-au-sahel-est-de-plus-en-plus-fort_n_999006574.html",
+          "source": "Seneweb",
+          "title": "Mali: Several civilians killed in Ménaka; the Islamic State group in the Sahel is \"growing stronger\"",
+          "summary": "Mali: Several civilians killed in Ménaka; the Islamic State group in the Sahel is “growing stronger”. Traders returning from a weekly market were killed on Sunday, 13 December, in the Ménaka region. No one has claimed responsibility for the attack, but local sources contacted by RFI unanimously blame jihadists from the Islamic State group in the Sahel, who have controlled almost the entire region for several years and who recently inflicted several defeats on their rivals from the jihadist group linked to al-Qaeda, JNIM.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": true,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-15T19:41:33.970341Z",
+      "updated_at": "2026-12-16T04:01:04.706086Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "civilian",
+        "armed_group"
+      ],
+      "civilian_targeting_flag": true,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-15T19:41:33.970341Z",
+          "type": "event_created",
+          "source": "RFI Afrique"
+        },
+        {
+          "at": "2026-12-15T19:41:33.878859Z",
+          "type": "corroboration_or_geography_update",
+          "source": "AllAfrica (Édition Française)"
+        },
+        {
+          "at": "2026-12-16T04:01:04.706086Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Seneweb"
+        }
+      ],
+      "corroboration": "multi-source",
+      "confidence": "moderate-high",
+      "independent_source_domains": [
+        "rfi.fr",
+        "fr.allafrica.com",
+        "seneweb.com"
+      ],
+      "independent_source_count": 3,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "multi-source corroboration"
+      ]
+    },
+    {
       "id": "b2ef8fbf5fafdf905cce89d1578fc301e19c5769",
       "event_date": "2026-12-13",
       "event_date_confidence": "explicit-text",
@@ -1031,137 +1190,6 @@
         "studiotamani.org"
       ],
       "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
-    },
-    {
-      "id": "15aa1d52faa0c32c74ea2bf5c4b16fffdfd79b88",
-      "event_date": "2026-12-13",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-12-15T14:46:20Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-15T19:41:33.970341Z",
-      "actor": "IS Sahel",
-      "perpetrator": null,
-      "target": "IS Sahel",
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "IS Sahel",
-        "JNIM"
-      ],
-      "parent_report_id": null,
-      "event_type": "civilian targeting",
-      "country": "Mali",
-      "city": "Ménaka",
-      "lat": 15.9182,
-      "lng": 2.4022,
-      "locations": [
-        {
-          "name": "Ménaka",
-          "country": "Mali",
-          "lat": 15.9182,
-          "lng": 2.4022,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Mali: Several civilians killed in Ménaka; the Islamic State group in the Sahel is \"growing stronger\"",
-      "summary": "Traders returning from a weekly market were killed on Sunday 13 December in the Ménaka region. No one has claimed responsibility for the attack, but local sources contacted by RFI unanimously blame jihadists from the Islamic State group in the Sahel, who have controlled almost the entire region for several years and who have recently inflicted several defeats on their rivals from the jihadist group linked to al-Qaeda, JNIM.",
-      "sources": [
-        "RFI Afrique",
-        "AllAfrica (Édition Française)"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 2,
-      "report_urls": [
-        "https://www.rfi.fr/fr/afrique/20261215-mali-plusieurs-civils-tu%C3%A9s-%C3%A0-m%C3%A9naka-le-groupe-%C3%A9tat-islamique-au-sahel-est-de-plus-en-plus-fort",
-        "https://fr.allafrica.com/stories/202612150549.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.rfi.fr/fr/afrique/20261215-mali-plusieurs-civils-tu%C3%A9s-%C3%A0-m%C3%A9naka-le-groupe-%C3%A9tat-islamique-au-sahel-est-de-plus-en-plus-fort",
-          "source": "RFI Afrique",
-          "title": "Mali: Several civilians killed in Ménaka; the Islamic State group in the Sahel is \"growing stronger\"",
-          "summary": "Mali: Several civilians killed in Ménaka; Islamic State in the Sahel is “growing stronger”. Traders returning from a weekly market were killed on Sunday, 13 December, in the Ménaka region. .",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "civilian",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": true,
-          "casualty_claims": []
-        },
-        {
-          "url": "https://fr.allafrica.com/stories/202612150549.html",
-          "source": "AllAfrica (Édition Française)",
-          "title": "Mali: Several civilians killed in Ménaka; Islamic State in the Sahel is “growing stronger”",
-          "summary": "Traders returning from a weekly market were killed on Sunday 13 December in the Ménaka region. No one has claimed responsibility for the attack, but local sources contacted by RFI unanimously blame jihadists from the Islamic State group in the Sahel, who have controlled almost the entire region for several years and who have recently inflicted several defeats on their rivals from the jihadist group linked to al-Qaeda, JNIM.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "civilian",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": true,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-15T19:41:33.970341Z",
-      "updated_at": "2026-12-15T19:41:33.878859Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "civilian",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": true,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-15T19:41:33.970341Z",
-          "type": "event_created",
-          "source": "RFI Afrique"
-        },
-        {
-          "at": "2026-12-15T19:41:33.878859Z",
-          "type": "corroboration_or_geography_update",
-          "source": "AllAfrica (Édition Française)"
-        }
-      ],
-      "corroboration": "limited corroboration",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "rfi.fr",
-        "fr.allafrica.com"
-      ],
-      "independent_source_count": 2,
       "significance": "SIGNIFICANT",
       "significance_reasons": [
         "operational security event"
@@ -3598,6 +3626,42 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2026-12-15T23:12:15Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-16T04:01:04.706086Z",
+      "discovered_at": "2026-12-16T04:01:04.706086Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0085",
+      "source": "Seneweb",
+      "language": "fr",
+      "actor": "IS Sahel",
+      "country": "Mali",
+      "city": "Ménaka",
+      "event_type": "civilian targeting",
+      "candidate_event": true,
+      "title": "Mali: Several civilians killed in Ménaka; the Islamic State group in the Sahel is \"growing stronger\"",
+      "url": "https://www.seneweb.com/fr/news/Afrique/mali-plusieurs-civils-tues-a-menaka-le-groupe-etat-islamique-au-sahel-est-de-plus-en-plus-fort_n_999006574.html"
+    },
+    {
+      "published_at": "2026-12-15T21:17:57Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-16T04:01:08.717086Z",
+      "discovered_at": "2026-12-16T04:01:08.717086Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0092",
+      "source": "La Nouvelle Tribune (Bénin)",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Terrorism: Côte d'Ivoire reaffirms its solidarity with Burkina Faso and Mali before the EU",
+      "url": "https://lanouvelletribune.info/2026/12/terrorisme-la-cote-divoire-reaffirme-sa-solidarite-envers-le-burkina-faso-et-le-mali-devant-lue/"
+    },
+    {
       "published_at": "2026-12-15T20:41:00Z",
       "published_date_source": "html:time",
       "published_time_precision": "datetime",
@@ -3632,6 +3696,24 @@
       "candidate_event": false,
       "title": "Zinder: PISEN steps up its water and environmental interventions in Dogo and Bandé",
       "url": "https://www.lesahel.org/zinder-le-pisen-renforce-ses-interventions-hydrauliques-et-environnementales-a-dogo-et-bande/"
+    },
+    {
+      "published_at": "2026-12-15T18:42:07Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-16T04:01:10.046831Z",
+      "discovered_at": "2026-12-16T04:01:10.046831Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0034",
+      "source": "TV5MONDE Afrique",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Image Published on 15 December 2026 Africa Expelled from Niger, destitute Arab nomads find an uncertain welcome in Nigeria Arab nomads expelled from Niger are arriving in neighbouring Nigeria with almost nothing but the clothes they are wearing, their shelters and…",
+      "url": "https://information.tv5monde.com/afrique/chasses-du-niger-des-nomades-arabes-demunis-trouvent-un-accueil-incertain-au-nigeria-2849126"
     },
     {
       "published_at": "2026-12-15T18:30:18Z",
@@ -3684,7 +3766,7 @@
       "city": null,
       "event_type": null,
       "candidate_event": false,
-      "title": "Au Nigeria, l'arrivée de nomades arabes Mahamid expulsés du Niger suscite des inquiétudes",
+      "title": "In Nigeria, the arrival of Mahamid Arab nomads expelled from Niger is causing concern",
       "url": "https://www.rfi.fr/fr/afrique/20261215-au-nigeria-l-arriv%C3%A9e-de-nomades-arabes-mahamid-expuls%C3%A9s-du-niger-suscite-des-inqui%C3%A9tudes"
     },
     {
@@ -3882,7 +3964,7 @@
       "city": null,
       "event_type": "security operation",
       "candidate_event": false,
-      "title": "Koflatié : le marché endeuillé par un incendie nocturne",
+      "title": "Koflatié: The market hit by a fire at night",
       "url": "https://journaldumali.com/koflatie-le-marche-endeuille-par-un-incendie-nocturne/"
     },
     {
@@ -3936,7 +4018,7 @@
       "city": "Bamako",
       "event_type": "kidnapping",
       "candidate_event": false,
-      "title": "Mali : Disparu depuis le 27 août, un proche de l’imam Mahmoud Dicko serait détenu au secret",
+      "title": "Mali: A close associate of Imam Mahmoud Dicko, who has been missing since 27 August, is reportedly being held incommunicado",
       "url": "https://www.dakaractu.com/Mali-Disparu-depuis-le-27-aout-un-proche-de-l-imam-Mahmoud-Dicko-serait-detenu-au-secret_a279220.html"
     },
     {
@@ -4262,60 +4344,6 @@
       "candidate_event": false,
       "title": "Military cooperation: discussions in Benghazi between the heads of the Nigerien and Libyan armies",
       "url": "https://www.actuniger.com/politique/cooperation-militaire-echanges-a-benghazi-entre-les-patrons-des-armees-nigeriennes-et-libyennes.html"
-    },
-    {
-      "published_at": "2026-12-14T16:49:25Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-15T08:02:02.134284Z",
-      "discovered_at": "2026-12-15T08:02:02.134284Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0010",
-      "source": "Burkina24",
-      "language": "fr",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": "clash",
-      "candidate_event": false,
-      "title": "Chess games: 8 players gather for the “Clash des 1400 Plus+” in Ouagadougou",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaUJfWExGLV9ISlY3bnpkTnVHVTV5dER4ajRIVEJ6QWx2eDd3bm1PbDBWNkR0dU5YWThyZVdSX0ZtQnREYkNBUTJ4RE9CcXF0NWtSQkFSYlV5YXlSeklBLWY3MERlOUM1V0hSNXJhWUNBUmtxM2xRMHRRT3JHRjJYZVdJYUgxM2o4Ri1SaWRId3JsUlBhd1ZPT25yT0VDUjlZX2dsQWxDSnlzSVE?oc=5"
-    },
-    {
-      "published_at": "2026-12-14T16:14:20Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-14T21:04:24.429029Z",
-      "discovered_at": "2026-12-14T21:04:24.429029Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": null,
-      "country": null,
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "China: The death toll from the earthquake in the northwest of the country has risen to 61",
-      "url": "https://bamada.net/chine-le-bilan-du-seisme-dans-le-nord-ouest-du-pays-salourdit-a-61-morts"
-    },
-    {
-      "published_at": "2026-12-14T16:04:12Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-14T21:04:15.589436Z",
-      "discovered_at": "2026-12-14T21:04:15.589436Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0091",
-      "source": "SeneNews",
-      "language": "fr",
-      "actor": "Other",
-      "country": "Niger",
-      "city": "Dosso",
-      "event_type": "kidnapping",
-      "candidate_event": true,
-      "title": "Niger: A former governor and traditional leader kidnapped by armed men in Dosso",
-      "url": "https://www.senenews.com/actualites/societe/niger-un-chef-traditionnel-et-ex-gouverneur-enleve-par-des-hommes-armes-dans-le-sud-ouest-sources-locales_609555.html"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
