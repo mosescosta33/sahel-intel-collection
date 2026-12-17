@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-16T21:19:40.214509Z",
+  "generated_at": "2026-12-17T06:09:04.128722Z",
   "window_days": 30,
-  "cutoff": "2026-11-16",
-  "reports": 667,
+  "cutoff": "2026-11-17",
+  "reports": 670,
   "incident_reports": 166,
-  "candidate_events": 123,
-  "corroborated_events": 29,
-  "mapped_events": 100,
-  "mapped_locations": 167,
+  "candidate_events": 118,
+  "corroborated_events": 28,
+  "mapped_events": 95,
+  "mapped_locations": 161,
   "distinct_sources": 80,
   "by_actor": {
-    "State": 80,
-    "Other": 20,
+    "State": 76,
+    "Other": 19,
     "JNIM": 17,
     "Africa Corps/Wagner": 3,
     "IS Sahel": 3
   },
   "by_country": {
-    "Mali": 106,
+    "Mali": 101,
     "Niger": 13,
     "Burkina Faso": 4
   },
   "by_event_type": {
-    "security operation": 49,
-    "attack": 23,
-    "kidnapping": 11,
+    "security operation": 46,
+    "attack": 21,
+    "kidnapping": 12,
     "clash": 9,
-    "offensive/campaign": 8,
+    "offensive/campaign": 7,
     "raid": 7,
     "territorial seizure/blockade": 7,
     "IED/explosion": 5,
@@ -34,14 +34,14 @@
     "air/drone strike": 1
   },
   "by_language": {
-    "fr": 559,
-    "en": 79,
+    "fr": 558,
+    "en": 83,
     "ar": 29
   },
   "by_confidence": {
-    "moderate": 61,
-    "low": 54,
-    "moderate-high": 7,
+    "moderate": 60,
+    "low": 51,
+    "moderate-high": 6,
     "high": 1
   },
   "top_sources": [
@@ -83,7 +83,7 @@
     {
       "source_code": "SRC-0011",
       "source": "LeFaso.net",
-      "count": 19
+      "count": 18
     },
     {
       "source_code": "SRC-0010",
@@ -91,13 +91,13 @@
       "count": 17
     },
     {
-      "source_code": "SRC-0015",
-      "source": "ActuNiger",
-      "count": 17
-    },
-    {
       "source_code": "SRC-0004",
       "source": "Studio Tamani",
+      "count": 16
+    },
+    {
+      "source_code": "SRC-0015",
+      "source": "ActuNiger",
       "count": 16
     },
     {
@@ -112,12 +112,12 @@
       "count": 26
     },
     {
-      "location": "Bamako",
-      "count": 22
-    },
-    {
       "location": "Mali",
       "count": 20
+    },
+    {
+      "location": "Bamako",
+      "count": 19
     },
     {
       "location": "Niono",
@@ -148,20 +148,15 @@
       "count": 5
     },
     {
-      "location": "Sévaré",
-      "count": 5
+      "location": "Douentza",
+      "count": 4
     },
     {
-      "location": "Douentza",
+      "location": "Ménaka",
       "count": 4
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-17",
-      "reports": 30,
-      "events": 2
-    },
     {
       "date": "2026-11-18",
       "reports": 26,
@@ -279,7 +274,7 @@
     },
     {
       "date": "2026-12-11",
-      "reports": 23,
+      "reports": 24,
       "events": 5
     },
     {
@@ -299,16 +294,113 @@
     },
     {
       "date": "2026-12-15",
-      "reports": 28,
+      "reports": 29,
       "events": 2
     },
     {
       "date": "2026-12-16",
-      "reports": 23,
-      "events": 2
+      "reports": 24,
+      "events": 3
+    },
+    {
+      "date": "2026-12-17",
+      "reports": 4,
+      "events": 0
     }
   ],
   "latest_events": [
+    {
+      "id": "2db85f74cf002263819079c95d9fe9da503aea40",
+      "event_date": "2026-12-16",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "relative-weekday",
+      "published_at": "2026-12-16T23:52:44Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-17T06:06:23.101040Z",
+      "actor": "State",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "kidnapping",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+      "summary": "Malian troops have freed 18 Chinese nationals abducted last week from mining sites in the Filamana area of the country’s Yanfolila district, the military has said. The Chinese nationals were abducted by “armed terrorist groups” in the localities of Bereko and Zambala on Friday and were rescued two days later in a “special operation” conducted by Malian forces, it said in a statement on Wednesday.",
+      "sources": [
+        "Al Jazeera English"
+      ],
+      "languages": [
+        "en"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+          "source": "Al Jazeera English",
+          "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+          "summary": "Malian troops have freed 18 Chinese nationals abducted last week from mining sites in the Filamana area of the country’s Yanfolila district, the military has said. The Chinese nationals were abducted by “armed terrorist groups” in the localities of Bereko and Zambala on Friday and were rescued two days later in a “special operation” conducted by Malian forces, it said in a statement on Wednesday.",
+          "summary_basis": "source-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "security_force",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-17T06:06:23.101040Z",
+      "updated_at": "2026-12-17T06:06:23.101040Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "security_force",
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-17T06:06:23.101040Z",
+          "type": "event_created",
+          "source": "Al Jazeera English"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "aljazeera.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
+      ]
+    },
     {
       "id": "779bf798fcc151ac4a2a64994bf45a768ed9560c",
       "event_date": "2026-12-16",
@@ -3640,109 +3732,99 @@
         "strategic/severe event pattern",
         "multi-location activity"
       ]
-    },
-    {
-      "id": "8f81aa8d1f11c18e0d90ecaec0e621cc769544a6",
-      "event_date": "2026-12-09",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": null,
-      "published_date_source": "unresolved",
-      "published_time_precision": "unresolved",
-      "collected_at": "2026-12-12T00:00:22.808067Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": "Nioro du Sahel",
-      "lat": 15.23,
-      "lng": -9.59,
-      "locations": [
-        {
-          "name": "Nioro du Sahel",
-          "country": "Mali",
-          "lat": 15.23,
-          "lng": -9.59,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Counter-terrorism: targeted strikes by the Malian Armed Forces in Nioro du Sahel, Abeïbara, Inafarak and Songobia",
-      "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On Wednesday, 9 December 2026, forty-eight (48) kilometres southeast of Nioro du Sahel, a base belonging to armed terrorist groups, concealed in a dense forest, was spotted during an offensive reconnaissance mission.",
-      "sources": [
-        "Bamada"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://bamada.net/lutte-antiterroriste-frappes-ciblees-des-forces-armees-maliennes-a-nioro-du-sahel-abeibara-inafarak-et-songobia"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://bamada.net/lutte-antiterroriste-frappes-ciblees-des-forces-armees-maliennes-a-nioro-du-sahel-abeibara-inafarak-et-songobia",
-          "source": "Bamada",
-          "title": "Counter-terrorism: targeted strikes by the Malian Armed Forces in Nioro du Sahel, Abeïbara, Inafarak and Songobia",
-          "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On Wednesday, 9 December 2026, forty-eight (48) kilometres southeast of Nioro du Sahel, a base belonging to armed terrorist groups, concealed in a dense forest, was spotted during an offensive reconnaissance mission.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-12T00:00:22.808067Z",
-      "updated_at": "2026-12-12T00:00:22.808067Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-12T00:00:22.808067Z",
-          "type": "event_created",
-          "source": "Bamada"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "bamada.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-17T05:36:02Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-17T06:06:28.172756Z",
+      "discovered_at": "2026-12-17T06:06:28.172756Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0007",
+      "source": "Journal du Mali",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "AES Confederation: The tangible effects still to be measured",
+      "url": "https://journaldumali.com/confederation-aes-les-effets-concrets-encore-a-mesurer/"
+    },
+    {
+      "published_at": "2026-12-17T05:13:44Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-17T06:06:27.981152Z",
+      "discovered_at": "2026-12-17T06:06:27.981152Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0119",
+      "source": "Daily Trust (Nigeria)",
+      "language": "en",
+      "actor": null,
+      "country": "Niger",
+      "city": null,
+      "event_type": "kidnapping",
+      "candidate_event": false,
+      "title": "Expelled Arabs in Yobe now 13,000 – Gov’t The Yobe State Government has said 12,998 Mahamid Arabs expelled from Niger Republic are now in six local government areas of the state. The number…",
+      "url": "https://dailytrust.com/expelled-arabs-in-yobe-now-13000-govt/"
+    },
+    {
+      "published_at": "2026-12-17T05:13:06Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-17T06:06:23.959661Z",
+      "discovered_at": "2026-12-17T06:06:23.959661Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0124",
+      "source": "News Central TV (Nigeria)",
+      "language": "en",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": "kidnapping",
+      "candidate_event": false,
+      "title": "18 Chinese Nationals Freed After Abduction in Mali",
+      "url": "https://newscentraltv.com/18-chinese-nationals-freed-after-abduction-in-mali/"
+    },
+    {
+      "published_at": "2026-12-17T00:24:37Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-17T06:06:33.649423Z",
+      "discovered_at": "2026-12-17T06:06:33.649423Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0012",
+      "source": "Sidwaya",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "15th meeting of the Burkina Faso-Mali-UNHCR Tripartite Commission: recommendations in favour of the voluntary repatriation of refugees",
+      "url": "https://www.sidwaya.info/2026/12/17/15e-reunion-de-la-commission-tripartite-burkina-faso-mali-unhcr-des-recommandations-en-faveur-du-rapatriement-volontaire-des-refugies/"
+    },
+    {
+      "published_at": "2026-12-16T23:52:44Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-17T06:06:23.101040Z",
+      "discovered_at": "2026-12-17T06:06:23.101040Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0023",
+      "source": "Al Jazeera English",
+      "language": "en",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": "kidnapping",
+      "candidate_event": true,
+      "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+      "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss"
+    },
     {
       "published_at": "2026-12-16T19:51:37Z",
       "published_date_source": "feed",
@@ -3938,7 +4020,7 @@
       "city": null,
       "event_type": "law enforcement",
       "candidate_event": false,
-      "title": "TOUBA :L'infirmier nigérien M.A. Bogol condamné à cinq ans de prison ferme pour acte contre nature",
+      "title": "TOUBA: Nigerien nurse M.A. Bogol sentenced to five years' imprisonment for an unnatural act",
       "url": "https://www.dakaractu.com/TOUBA%C2%A0-L-infirmier-nigerien-M-A-Bogol-condamne-a-cinq-ans-de-prison-ferme-pour-acte-contre-nature_a279271.html"
     },
     {
@@ -4359,8 +4441,8 @@
       "published_at": "2026-12-15T17:12:05Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
-      "collected_at": "2026-12-15T19:41:39.085439Z",
-      "discovered_at": "2026-12-15T19:41:39.085439Z",
+      "collected_at": "2026-12-17T06:06:26.653890Z",
+      "discovered_at": "2026-12-17T06:06:26.653890Z",
       "timestamp_integrity": "complete",
       "source_code": "SRC-0013",
       "source": "Wakat Sera",
@@ -4370,98 +4452,8 @@
       "city": "Ouagadougou",
       "event_type": null,
       "candidate_event": false,
-      "title": "Burkina Faso: Landry Bassinga actively wanted",
-      "url": "https://www.wakatsera.com/burkina-faso-landry-bassinga-activement-recherche/"
-    },
-    {
-      "published_at": "2026-12-15T15:57:20Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-15T19:41:34.620492Z",
-      "discovered_at": "2026-12-15T19:41:34.620492Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0014",
-      "source": "Agence Nigérienne de Presse",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "The security situation was generally under control during the first fortnight of December 2026 (CICO)",
-      "url": "https://anp.ne/la-situation-securitaire-globalement-maitrisee-durant-la-premiere-quinzaine-de-decembre-2026-cico/"
-    },
-    {
-      "published_at": "2026-12-15T15:38:22Z",
-      "published_date_source": "opengraph",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-15T19:41:33.878859Z",
-      "discovered_at": "2026-12-15T19:41:33.878859Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0090",
-      "source": "AllAfrica (Édition Française)",
-      "language": "fr",
-      "actor": "IS Sahel",
-      "country": "Mali",
-      "city": "Ménaka",
-      "event_type": "civilian targeting",
-      "candidate_event": true,
-      "title": "Mali: Several civilians killed in Ménaka; Islamic State in the Sahel is “growing stronger”",
-      "url": "https://fr.allafrica.com/stories/202612150549.html"
-    },
-    {
-      "published_at": "2026-12-15T15:27:53Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-15T19:41:40.361593Z",
-      "discovered_at": "2026-12-15T19:41:40.361593Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0001",
-      "source": "RFI Afrique",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "clash",
-      "candidate_event": false,
-      "title": "Expulsion of the Mahamid from Niger: \"We are creating an additional crisis\"",
-      "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261215-expulsion-des-mahamid-du-niger-on-est-en-train-de-cr%C3%A9er-une-crise-suppl%C3%A9mentaire"
-    },
-    {
-      "published_at": "2026-12-15T14:54:38Z",
-      "published_date_source": "jsonld:dateCreated",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-15T19:41:36.576742Z",
-      "discovered_at": "2026-12-15T19:41:36.576742Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0015",
-      "source": "ActuNiger",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Zinder",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Road safety issues: a tragic accident leaves 10 dead and several injured on the Zinder-Tanout road",
-      "url": "https://www.actuniger.com/societe/insecurite-routiere-un-tragique-accident-fait-10-morts-et-plusieurs-blesses-sur-la-route-zinder-tanout.html"
-    },
-    {
-      "published_at": "2026-12-15T14:46:20Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-15T19:41:33.970341Z",
-      "discovered_at": "2026-12-15T19:41:33.970341Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0001",
-      "source": "RFI Afrique",
-      "language": "fr",
-      "actor": "IS Sahel",
-      "country": "Mali",
-      "city": "Ménaka",
-      "event_type": "civilian targeting",
-      "candidate_event": true,
-      "title": "Mali: Several civilians killed in Ménaka; the Islamic State group in the Sahel is \"growing stronger\"",
-      "url": "https://www.rfi.fr/fr/afrique/20261215-mali-plusieurs-civils-tu%C3%A9s-%C3%A0-m%C3%A9naka-le-groupe-%C3%A9tat-islamique-au-sahel-est-de-plus-en-plus-fort"
+      "title": "Burkina Faso: Landry Bassinga actively wanted by the police",
+      "url": "https://www.wakatsera.com/burkina-faso-landry-bassinga-activement-recherche-par-la-police/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
