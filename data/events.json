@@ -1,5 +1,312 @@
 [
   {
+    "id": "2c746177bd018623d326d92ad2eac1d0fa449af8",
+    "event_date": "2026-12-17",
+    "event_date_confidence": "publication-proxy",
+    "event_date_source": "jsonld:datePublished",
+    "published_at": "2026-12-17T12:34:29Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-17T13:52:23.054163Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Bamako",
+    "lat": 12.6392,
+    "lng": -8.0029,
+    "locations": [
+      {
+        "name": "Bamako",
+        "country": "Mali",
+        "lat": 12.6392,
+        "lng": -8.0029,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Kayes",
+        "country": "Mali",
+        "lat": 14.4469,
+        "lng": -11.4445,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Security update from the FAMa: 366 airstrikes and 42 hostages freed",
+    "summary": "According to the head of the DIRPA, the operations resulted in the destruction of eight terrorist hideouts, more than 130 vehicles and more than 1,000 motorcycles, as well as the neutralisation of more than 1,500 terrorists. He also reported the destruction of 12 enemy drones and several ground operations in the East, Centre and South theatres. The military official also mentioned the strengthening of the FAMa's capabilities, with the handover of seven aircraft to the Air Force and new equipment to the Army.",
+    "sources": [
+      "L'Essor"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://www.lessor.ml/posts/bilan-securitaire-des-fama-366-frappes-aeriennes-et-42-otages-liberes-6b23d6d54aa06"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.lessor.ml/posts/bilan-securitaire-des-fama-366-frappes-aeriennes-et-42-otages-liberes-6b23d6d54aa06",
+        "source": "L'Essor",
+        "title": "Security update from the FAMa: 366 airstrikes and 42 hostages freed",
+        "summary": "According to the head of the DIRPA, the operations resulted in the destruction of eight terrorist hideouts, more than 130 vehicles and more than 1,000 motorcycles, as well as the neutralisation of more than 1,500 terrorists. He also reported the destruction of 12 enemy drones and several ground operations in the East, Centre and South theatres. The military official also mentioned the strengthening of the FAMa's capabilities, with the handover of seven aircraft to the Air Force and new equipment to the Army.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-17T13:52:23.054163Z",
+    "updated_at": "2026-12-17T13:52:23.054163Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-17T13:52:23.054163Z",
+        "type": "event_created",
+        "source": "L'Essor"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "lessor.ml"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern",
+      "multi-location activity"
+    ]
+  },
+  {
+    "id": "a1b0e5e8251478b19e752e9686134f60ed0c51be",
+    "event_date": "2026-12-17",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "relative-weekday",
+    "published_at": "2026-12-17T08:43:40Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-17T13:52:21.617733Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "attack",
+    "country": "Mali",
+    "city": "Gao",
+    "lat": 16.2717,
+    "lng": -0.0447,
+    "locations": [
+      {
+        "name": "Gao",
+        "country": "Mali",
+        "lat": 16.2717,
+        "lng": -0.0447,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Ansongo",
+        "country": "Mali",
+        "lat": 15.6667,
+        "lng": 0.5,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Gao: The army shoots down a drone near its camp, according to local sources",
+    "summary": ". Heavy gunfire and a loud explosion were heard on Thursday in Gao, in northern Mali, near the camp of the Malian Armed Forces (FAMa), abruptly waking up the residents. The gunfire was heard towards Bagoudjé and the Ansongo post.",
+    "sources": [
+      "Malijet"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://malijet.com/flash-info/313304-gao-larmee-abat-un-drone-a-proximite-de-son-camp-selon-d.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://malijet.com/flash-info/313304-gao-larmee-abat-un-drone-a-proximite-de-son-camp-selon-d.html",
+        "source": "Malijet",
+        "title": "Gao: The army shoots down a drone near its camp, according to local sources",
+        "summary": ". Heavy gunfire and a loud explosion were heard on Thursday in Gao, in northern Mali, near the camp of the Malian Armed Forces (FAMa), abruptly waking up the residents. The gunfire was heard towards Bagoudjé and the Ansongo post.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "security_force"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-17T13:52:21.617733Z",
+    "updated_at": "2026-12-17T13:52:21.617733Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian",
+      "security_force"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-17T13:52:21.617733Z",
+        "type": "event_created",
+        "source": "Malijet"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "malijet.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "multi-location activity"
+    ]
+  },
+  {
+    "id": "f29caa38f6162e35577370103ef905a2b9e151dd",
+    "event_date": "2026-12-16",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2026-12-17T12:36:52Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-17T13:52:25.359774Z",
+    "actor": "State",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "clash",
+    "country": "Mali",
+    "city": null,
+    "lat": null,
+    "lng": null,
+    "locations": [],
+    "title": "Mali: The army claims to have freed eighteen Chinese hostages – operation or ransom?",
+    "summary": "In Mali, the army stated in a press release issued on 16 December 2026 that it had freed eighteen Chinese nationals on 13 December, who had been abducted on 11 December by armed terrorist groups at mining sites in Béréko and Zamana, in the Yanfolila Cercle, near the border with Guinea. . It welcomes the success of its \"special operation\" to free the hostages, but other sources maintain that a ransom was paid.",
+    "sources": [
+      "RFI Afrique"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://www.rfi.fr/fr/afrique/20261217-mali-l-arm%C3%A9e-affirme-avoir-lib%C3%A9r%C3%A9-dix-huit-otages-chinois-op%C3%A9ration-ou-ran%C3%A7on"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.rfi.fr/fr/afrique/20261217-mali-l-arm%C3%A9e-affirme-avoir-lib%C3%A9r%C3%A9-dix-huit-otages-chinois-op%C3%A9ration-ou-ran%C3%A7on",
+        "source": "RFI Afrique",
+        "title": "Mali: The army claims to have freed eighteen Chinese hostages – operation or ransom?",
+        "summary": "In Mali, the army stated in a press release issued on 16 December 2026 that it had freed eighteen Chinese nationals on 13 December, who had been abducted on 11 December by armed terrorist groups at mining sites in Béréko and Zamana, in the Yanfolila Cercle, near the border with Guinea. . It welcomes the success of its \"special operation\" to free the hostages, but other sources maintain that a ransom was paid.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-17T13:52:25.359774Z",
+    "updated_at": "2026-12-17T13:52:25.359774Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-17T13:52:25.359774Z",
+        "type": "event_created",
+        "source": "RFI Afrique"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "rfi.fr"
+    ],
+    "independent_source_count": 1,
+    "significance": "ROUTINE",
+    "significance_reasons": [
+      "limited currently observed significance"
+    ]
+  },
+  {
     "id": "2db85f74cf002263819079c95d9fe9da503aea40",
     "event_date": "2026-12-16",
     "event_date_confidence": "explicit-text",
@@ -311,6 +618,133 @@
     ]
   },
   {
+    "id": "aeea4a5363306d0626344ed427d6d7298967269b",
+    "event_date": "2026-12-15",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2026-12-16T11:25:46Z",
+    "published_date_source": "feed",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-16T21:16:00.459697Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Kidal",
+    "lat": 18.4411,
+    "lng": 1.4078,
+    "locations": [
+      {
+        "name": "Kidal",
+        "country": "Mali",
+        "lat": 18.4411,
+        "lng": 1.4078,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Hunt in Tonka and strikes near Sandaré and Kidal: the army maintains pressure on armed groups",
+    "summary": "The General Staff of the Armed Forces informs the nation that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. On Tuesday, 15 December 2026, the hunt for terrorist elements continued in the Tonka area. .",
+    "sources": [
+      "Bamada",
+      "L'Essor"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 2,
+    "report_urls": [
+      "https://bamada.net/traque-a-tonka-et-frappes-pres-de-sandare-et-kidal-larmee-maintient-la-pression-sur-les-groupes-armes",
+      "https://www.lessor.ml/posts/operation-dougoukoloko-les-fama-neutralisent-des-terroristes-a-tonka-sandare-et-kidal-6b23bc3ad716a"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://bamada.net/traque-a-tonka-et-frappes-pres-de-sandare-et-kidal-larmee-maintient-la-pression-sur-les-groupes-armes",
+        "source": "Bamada",
+        "title": "Hunt in Tonka and strikes near Sandaré and Kidal: the army maintains pressure on armed groups",
+        "summary": "The General Staff of the Armed Forces informs the nation that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. On Tuesday, 15 December 2026, the hunt for terrorist elements continued in the Tonka area. .",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      },
+      {
+        "url": "https://www.lessor.ml/posts/operation-dougoukoloko-les-fama-neutralisent-des-terroristes-a-tonka-sandare-et-kidal-6b23bc3ad716a",
+        "source": "L'Essor",
+        "title": "Operation Dougoukoloko: FAMa neutralise terrorists in Tonka, Sandaré and Kidal",
+        "summary": "Supported by their partners, the FAMa are continuing their operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. The operations carried out on Tuesday, 15 December 2026, covered several sectors, including Tonka, Sandaré and Kidal. .",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-16T21:16:00.459697Z",
+    "updated_at": "2026-12-17T13:52:22.562103Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-16T21:16:00.459697Z",
+        "type": "event_created",
+        "source": "Bamada"
+      },
+      {
+        "at": "2026-12-17T13:52:22.562103Z",
+        "type": "corroboration_or_geography_update",
+        "source": "L'Essor"
+      }
+    ],
+    "corroboration": "limited corroboration",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "bamada.net",
+      "lessor.ml"
+    ],
+    "independent_source_count": 2,
+    "significance": "SIGNIFICANT",
+    "significance_reasons": [
+      "operational security event"
+    ]
+  },
+  {
     "id": "71f86e1cb51eb9b2eeff74fb342d556c00be131f",
     "event_date": "2026-12-15",
     "event_date_confidence": "explicit-text",
@@ -447,14 +881,14 @@
     ]
   },
   {
-    "id": "aeea4a5363306d0626344ed427d6d7298967269b",
-    "event_date": "2026-12-15",
+    "id": "a91c62d4d2721137abac4aefe35dae00258bcce6",
+    "event_date": "2026-12-14",
     "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-calendar-date",
-    "published_at": "2026-12-16T11:25:46Z",
-    "published_date_source": "feed",
+    "event_date_source": "explicit-date-year-corrected",
+    "published_at": "2026-12-17T13:43:06Z",
+    "published_date_source": "jsonld:datePublished",
     "published_time_precision": "datetime",
-    "collected_at": "2026-12-16T21:16:00.459697Z",
+    "collected_at": "2026-12-17T13:52:24.204626Z",
     "actor": "State",
     "perpetrator": "State",
     "target": null,
@@ -466,10 +900,17 @@
     "parent_report_id": null,
     "event_type": "security operation",
     "country": "Mali",
-    "city": "Kidal",
-    "lat": 18.4411,
-    "lng": 1.4078,
+    "city": "Bamako",
+    "lat": 12.6392,
+    "lng": -8.0029,
     "locations": [
+      {
+        "name": "Bamako",
+        "country": "Mali",
+        "lat": 12.6392,
+        "lng": -8.0029,
+        "confidence": "explicit-place"
+      },
       {
         "name": "Kidal",
         "country": "Mali",
@@ -478,10 +919,10 @@
         "confidence": "explicit-place"
       }
     ],
-    "title": "Hunt in Tonka and strikes near Sandaré and Kidal: the army maintains pressure on armed groups",
-    "summary": "The General Staff of the Armed Forces informs the nation that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. On Tuesday, 15 December 2026, the hunt for terrorist elements continued in the Tonka area. .",
+    "title": "Review of FAMa operations: 366 airstrikes and 42 hostages freed in six weeks",
+    "summary": "Bamako, 17 December (AMAP) – The Malian Armed Forces (FAMa) carried out 366 airstrikes and 1,254 sorties, totalling more than 4,200 flight hours between 1 November and 14 December 2023. During the same period, they freed 42 hostages, destroyed numerous items of equipment belonging to armed terrorist groups, and strengthened the security of supply routes. .",
     "sources": [
-      "Bamada"
+      "AMAP (Agence Malienne de Presse et de Publicité)"
     ],
     "languages": [
       "fr"
@@ -489,14 +930,14 @@
     "summary_language": "en",
     "source_count": 1,
     "report_urls": [
-      "https://bamada.net/traque-a-tonka-et-frappes-pres-de-sandare-et-kidal-larmee-maintient-la-pression-sur-les-groupes-armes"
+      "https://amap.ml/2026/12/17/bilan-des-operations-des-fama-366-frappes-aeriennes-et-42-otages-liberes-en-six-semaines/"
     ],
     "report_summaries": [
       {
-        "url": "https://bamada.net/traque-a-tonka-et-frappes-pres-de-sandare-et-kidal-larmee-maintient-la-pression-sur-les-groupes-armes",
-        "source": "Bamada",
-        "title": "Hunt in Tonka and strikes near Sandaré and Kidal: the army maintains pressure on armed groups",
-        "summary": "The General Staff of the Armed Forces informs the nation that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. On Tuesday, 15 December 2026, the hunt for terrorist elements continued in the Tonka area. .",
+        "url": "https://amap.ml/2026/12/17/bilan-des-operations-des-fama-366-frappes-aeriennes-et-42-otages-liberes-en-six-semaines/",
+        "source": "AMAP (Agence Malienne de Presse et de Publicité)",
+        "title": "Review of FAMa operations: 366 airstrikes and 42 hostages freed in six weeks",
+        "summary": "Bamako, 17 December (AMAP) – The Malian Armed Forces (FAMa) carried out 366 airstrikes and 1,254 sorties, totalling more than 4,200 flight hours between 1 November and 14 December 2023. During the same period, they freed 42 hostages, destroyed numerous items of equipment belonging to armed terrorist groups, and strengthened the security of supply routes. .",
         "summary_basis": "translated-excerpt",
         "summary_language": "en",
         "fatalities_min": null,
@@ -506,16 +947,18 @@
         "abducted_min": null,
         "abducted_max": null,
         "victim_categories": [
+          "security_force",
           "armed_group"
         ],
         "civilian_targeting_flag": false,
         "casualty_claims": []
       }
     ],
-    "created_at": "2026-12-16T21:16:00.459697Z",
-    "updated_at": "2026-12-16T21:16:00.459697Z",
+    "created_at": "2026-12-17T13:52:24.204626Z",
+    "updated_at": "2026-12-17T13:52:24.204626Z",
     "extraction_confidence": "moderate",
     "victim_categories": [
+      "security_force",
       "armed_group"
     ],
     "civilian_targeting_flag": false,
@@ -530,20 +973,21 @@
     "casualty_disputed": false,
     "revision_history": [
       {
-        "at": "2026-12-16T21:16:00.459697Z",
+        "at": "2026-12-17T13:52:24.204626Z",
         "type": "event_created",
-        "source": "Bamada"
+        "source": "AMAP (Agence Malienne de Presse et de Publicité)"
       }
     ],
     "corroboration": "single-source",
     "confidence": "moderate",
     "independent_source_domains": [
-      "bamada.net"
+      "amap.ml"
     ],
     "independent_source_count": 1,
-    "significance": "ROUTINE",
+    "significance": "MAJOR",
     "significance_reasons": [
-      "limited currently observed significance"
+      "strategic/severe event pattern",
+      "multi-location activity"
     ]
   },
   {
