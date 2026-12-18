@@ -1,14 +1,16 @@
 {
-  "generated_at": "2026-12-18T15:13:58.167893Z",
+  "generated_at": "2026-12-18T20:42:30.836701Z",
   "events_30d": 121,
   "date_resolution_pct": 86,
   "precise_geography_pct": 78,
   "actor_attribution_pct": 85,
   "multi_source_corroboration_pct": 22,
-  "collection_blind_spots": [],
-  "collection_status": "NOMINAL",
+  "collection_blind_spots": [
+    "53 configured sources are degraded or failed"
+  ],
+  "collection_status": "DEGRADED",
   "language_reports_30d": {
-    "fr": 565,
+    "fr": 568,
     "en": 84,
     "ar": 33
   },

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T15:13:57.675552Z",
+  "generated_at": "2026-12-18T20:42:30.565137Z",
   "window_days": 30,
   "cutoff": "2026-11-18",
-  "reports": 670,
-  "incident_reports": 175,
+  "reports": 673,
+  "incident_reports": 174,
   "candidate_events": 128,
   "corroborated_events": 30,
   "mapped_events": 101,
@@ -34,7 +34,7 @@
     "air/drone strike": 1
   },
   "by_language": {
-    "fr": 555,
+    "fr": 558,
     "en": 83,
     "ar": 32
   },
@@ -53,12 +53,12 @@
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 56
+      "count": 55
     },
     {
       "source_code": "SRC-0005",
       "source": "Maliweb",
-      "count": 48
+      "count": 49
     },
     {
       "source_code": "SRC-0092",
@@ -88,7 +88,7 @@
     {
       "source_code": "SRC-0004",
       "source": "Studio Tamani",
-      "count": 16
+      "count": 17
     },
     {
       "source_code": "SRC-0010",
@@ -101,8 +101,8 @@
       "count": 15
     },
     {
-      "source_code": "SRC-0017",
-      "source": "Le Sahel",
+      "source_code": "SRC-0034",
+      "source": "TV5MONDE Afrique",
       "count": 14
     }
   ],
@@ -304,7 +304,7 @@
     },
     {
       "date": "2026-12-18",
-      "reports": 12,
+      "reports": 18,
       "events": 1
     }
   ],
@@ -3675,6 +3675,96 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2026-12-18T19:40:08Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-18T20:40:18.029147Z",
+      "discovered_at": "2026-12-18T20:40:18.029147Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Ségou",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "PASSATION DE COMMANDEMENT : le Colonel Ibrahim SAMASSA prend les commandes de la Région Militaire N° 2",
+      "url": "https://bamada.net/passation-de-commandement-le-colonel-ibrahim-samassa-prend-les-commandes-de-la-region-militaire-n-2"
+    },
+    {
+      "published_at": "2026-12-18T18:47:15Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-18T20:40:18.981482Z",
+      "discovered_at": "2026-12-18T20:40:18.981482Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0177",
+      "source": "L'Observateur Paalga",
+      "language": "fr",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Groupement de gendarmerie mobile de Ouagadougou : le soutien psychosocial et la parentalité militaire au cœur d’un atelier de 72h",
+      "url": "https://www.lobspaalga.com/2026/12/18/groupement-de-gendarmerie-mobile-de-ouagadougou-le-soutien-psychosocial-et-la-parentalite-militaire-au-coeur-dun-atelier-de-72h/"
+    },
+    {
+      "published_at": "2026-12-18T16:28:02Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-18T20:40:18.343745Z",
+      "discovered_at": "2026-12-18T20:40:18.343745Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0004",
+      "source": "Studio Tamani",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Mali : le paiement en espèces des contraventions interdit",
+      "url": "https://www.studiotamani.org/211734-mali-fin-du-paiement-en-especes-des-contraventions"
+    },
+    {
+      "published_at": "2026-12-18T15:26:51Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-18T20:40:19.699159Z",
+      "discovered_at": "2026-12-18T20:40:19.699159Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0085",
+      "source": "Seneweb",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Le Mali digitalise les paiements de contraventions de police",
+      "url": "https://www.seneweb.com/fr/news/Afrique/le-mali-digitalise-les-paiements-de-contraventions-de-police_n_999006810.html"
+    },
+    {
+      "published_at": "2026-12-18T14:12:47Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-18T20:40:21.054288Z",
+      "discovered_at": "2026-12-18T20:40:21.054288Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "« La souveraineté n’est pas un slogan, mais un sacrifice » : le dirigeant du Niger adresse ses vœ...",
+      "url": "https://www.maliweb.net/international/la-souverainete-nest-pas-un-slogan-mais-un-sacrifice-le-dirigeant-du-3122876.html"
+    },
+    {
       "published_at": "2026-12-18T12:33:01Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -3835,6 +3925,24 @@
       "candidate_event": true,
       "title": "Mali: JNIM jihadists have maintained the blockade of Tonka for three weeks, while the army continues its operations",
       "url": "https://fr.allafrica.com/stories/202612180188.html"
+    },
+    {
+      "published_at": "2026-12-18T08:26:49Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-18T20:40:19.471686Z",
+      "discovered_at": "2026-12-18T20:40:19.471686Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0034",
+      "source": "TV5MONDE Afrique",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Image Publié le 18 décembre 2026 Afrique Sahel: le Mali, le Niger et le Burkina Faso en passe de gagner leur pari diplomatique Malgré les sanctions, les menaces d'intervention militaire et les tentatives d'isolement, les régimes militaires du Mali, du Niger et du Burkina Faso…",
+      "url": "https://information.tv5monde.com/afrique/sahel-le-mali-le-niger-et-le-burkina-faso-en-passe-de-gagner-leur-pari-diplomatique-2849457"
     },
     {
       "published_at": "2026-12-18T08:26:49Z",
@@ -4285,114 +4393,6 @@
       "candidate_event": false,
       "title": "Modernisation of the FAMa: The CNT unanimously adopts the reform of the Armed Forces' Human Resources Directorate",
       "url": "https://bamada.net/modernisation-des-fama-le-cnt-adopte-a-lunanimite-la-reforme-de-la-direction-des-ressources-humaines-des-armees"
-    },
-    {
-      "published_at": "2026-12-17T12:34:29Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T13:52:23.054163Z",
-      "discovered_at": "2026-12-17T13:52:23.054163Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0079",
-      "source": "L'Essor",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Security update from the FAMa: 366 airstrikes and 42 hostages freed",
-      "url": "https://www.lessor.ml/posts/bilan-securitaire-des-fama-366-frappes-aeriennes-et-42-otages-liberes-6b23d6d54aa06"
-    },
-    {
-      "published_at": "2026-12-17T12:06:33Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T13:52:21.536374Z",
-      "discovered_at": "2026-12-17T13:52:21.536374Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0028",
-      "source": "The Defense Post Africa",
-      "language": "en",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "kidnapping",
-      "candidate_event": false,
-      "title": "Mali Says Special Forces Freed 18 Chinese Hostages Seized at Mining Sites",
-      "url": "https://thedefensepost.com/2026/12/17/mali-freed-chinese-hostages/"
-    },
-    {
-      "published_at": "2026-12-17T10:49:23Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T13:52:29.726628Z",
-      "discovered_at": "2026-12-17T13:52:29.726628Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0079",
-      "source": "L'Essor",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Turkish Ambassador Efe Ceylan: \"The fight against terrorism is a duty for the entire international community\" NEWS",
-      "url": "https://www.lessor.ml/posts/lambassadeur-turc-efe-ceylan-la-lutte-contre-le-terrorisme-est-un-devoir-pour-toute-la-communaute-internationale-6b23be31b69e7"
-    },
-    {
-      "published_at": "2026-12-17T10:40:58Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T13:52:22.562103Z",
-      "discovered_at": "2026-12-17T13:52:22.562103Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0079",
-      "source": "L'Essor",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Kidal",
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Operation Dougoukoloko: FAMa neutralise terrorists in Tonka, Sandaré and Kidal",
-      "url": "https://www.lessor.ml/posts/operation-dougoukoloko-les-fama-neutralisent-des-terroristes-a-tonka-sandare-et-kidal-6b23bc3ad716a"
-    },
-    {
-      "published_at": "2026-12-17T10:38:00Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T13:52:26.805018Z",
-      "discovered_at": "2026-12-17T13:52:26.805018Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0086",
-      "source": "Dakaractu",
-      "language": "fr",
-      "actor": "Africa Corps/Wagner",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: Former Russian fighters reveal the inner workings of Wagner and the Africa Corps",
-      "url": "https://www.dakaractu.com/Mali-d-anciens-combattants-russes-revelent-les-dessous-de-Wagner-et-de-l-Africa-Corps_a279327.html"
-    },
-    {
-      "published_at": "2026-12-17T10:20:23Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T13:52:23.795901Z",
-      "discovered_at": "2026-12-17T13:52:23.795901Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0075",
-      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Sikasso",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Koutiala: Awareness-raising campaign for the clearing of public rights of way on national roads",
-      "url": "https://amap.ml/2026/12/17/koutiala-sensibilisation-pour-la-liberation-des-emprises-publiques-des-routes-nationales/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
