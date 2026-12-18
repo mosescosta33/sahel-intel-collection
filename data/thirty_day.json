@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-17T20:47:48.945281Z",
+  "generated_at": "2026-12-18T05:38:58.329300Z",
   "window_days": 30,
-  "cutoff": "2026-11-17",
-  "reports": 677,
-  "incident_reports": 177,
-  "candidate_events": 128,
+  "cutoff": "2026-11-18",
+  "reports": 673,
+  "incident_reports": 175,
+  "candidate_events": 126,
   "corroborated_events": 30,
-  "mapped_events": 101,
-  "mapped_locations": 176,
+  "mapped_events": 99,
+  "mapped_locations": 174,
   "distinct_sources": 81,
   "by_actor": {
-    "State": 83,
+    "State": 82,
     "JNIM": 20,
-    "Other": 19,
+    "Other": 18,
     "Africa Corps/Wagner": 3,
     "IS Sahel": 3
   },
   "by_country": {
-    "Mali": 111,
-    "Niger": 13,
+    "Mali": 110,
+    "Niger": 12,
     "Burkina Faso": 4
   },
   "by_event_type": {
     "security operation": 52,
     "attack": 23,
     "kidnapping": 13,
-    "clash": 10,
+    "clash": 9,
     "offensive/campaign": 7,
-    "raid": 7,
     "territorial seizure/blockade": 7,
+    "raid": 6,
     "IED/explosion": 5,
     "civilian targeting": 3,
     "air/drone strike": 1
   },
   "by_language": {
-    "fr": 560,
-    "en": 85,
+    "fr": 558,
+    "en": 83,
     "ar": 32
   },
   "by_confidence": {
     "moderate": 67,
-    "low": 54,
+    "low": 52,
     "moderate-high": 6,
     "high": 1
   },
@@ -53,7 +53,7 @@
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 54
+      "count": 53
     },
     {
       "source_code": "SRC-0005",
@@ -68,12 +68,12 @@
     {
       "source_code": "SRC-0075",
       "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "count": 30
+      "count": 31
     },
     {
       "source_code": "SRC-0001",
       "source": "RFI Afrique",
-      "count": 23
+      "count": 22
     },
     {
       "source_code": "SRC-0014",
@@ -117,7 +117,7 @@
     },
     {
       "location": "Bamako",
-      "count": 22
+      "count": 21
     },
     {
       "location": "Niono",
@@ -157,11 +157,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-18",
-      "reports": 26,
-      "events": 7
-    },
     {
       "date": "2026-11-19",
       "reports": 25,
@@ -304,8 +299,13 @@
     },
     {
       "date": "2026-12-17",
-      "reports": 36,
+      "reports": 37,
       "events": 6
+    },
+    {
+      "date": "2026-12-18",
+      "reports": 1,
+      "events": 0
     }
   ],
   "latest_events": [
@@ -3662,6 +3662,42 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2026-12-18T04:10:35Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-18T05:36:23.635149Z",
+      "discovered_at": "2026-12-18T05:36:23.635149Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0001",
+      "source": "RFI Afrique",
+      "language": "fr",
+      "actor": "JNIM",
+      "country": "Mali",
+      "city": "Timbuktu",
+      "event_type": "territorial seizure/blockade",
+      "candidate_event": true,
+      "title": "Mali: JNIM jihadists have maintained the blockade of Tonka for three weeks, while the army continues its operations",
+      "url": "https://www.rfi.fr/fr/afrique/20261218-mali-les-jihadistes-du-jnim-maintiennent-le-blocus-de-tonka-depuis-trois-semaines-l-arm%C3%A9e-poursuit-ses-op%C3%A9rations"
+    },
+    {
+      "published_at": "2026-12-17T21:25:39Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-18T05:36:25.855944Z",
+      "discovered_at": "2026-12-18T05:36:25.855944Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0075",
+      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Ségou",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Military Region No. 2 of Ségou: Colonel Ibrahim Samassa takes command",
+      "url": "https://amap.ml/2026/12/17/region-militaire-n2-de-segou-le-colonel-ibrahim-samassa-prend-le-commandement/"
+    },
+    {
       "published_at": "2026-12-17T20:23:34Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4344,42 +4380,6 @@
       "candidate_event": false,
       "title": "F-35: Erdoğan welcomes Trump's “reassuring” remarks and reaffirms his country's goal of defence independence",
       "url": "https://bamada.net/f-35-erdogan-salue-les-propos-rassurants-de-trump-et-reaffirme-lobjectif-dindependance-de-defense-de-son-pays"
-    },
-    {
-      "published_at": "2026-12-16T15:04:18Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-16T21:16:01.793092Z",
-      "discovered_at": "2026-12-16T21:16:01.793092Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0005",
-      "source": "Maliweb",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "kidnapping",
-      "candidate_event": true,
-      "title": "Yanfolila: FAMa forces free 18 hostages...",
-      "url": "https://www.maliweb.net/insecurite/yanfolila-les-fama-liberent-18-otages-chinois-enleves-sur-des-sites-3122765.html"
-    },
-    {
-      "published_at": "2026-12-16T14:56:15Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-16T21:16:00.409972Z",
-      "discovered_at": "2026-12-16T21:16:00.409972Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "kidnapping",
-      "candidate_event": true,
-      "title": "YANFOLILA: The FAMa free eighteen Chinese hostages and recover two double-cab Hilux vehicles",
-      "url": "https://bamada.net/yanfolila-les-fama-liberent-dix-huit-otages-chinois-et-recuperent-deux-vehicules-hilux-double-cabine"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
