@@ -1,14 +1,16 @@
 {
-  "generated_at": "2026-12-18T05:38:58.598772Z",
-  "events_30d": 119,
+  "generated_at": "2026-12-18T13:32:04.028064Z",
+  "events_30d": 121,
   "date_resolution_pct": 86,
-  "precise_geography_pct": 77,
+  "precise_geography_pct": 78,
   "actor_attribution_pct": 85,
-  "multi_source_corroboration_pct": 23,
-  "collection_blind_spots": [],
-  "collection_status": "NOMINAL",
+  "multi_source_corroboration_pct": 22,
+  "collection_blind_spots": [
+    "47 configured sources are degraded or failed"
+  ],
+  "collection_status": "DEGRADED",
   "language_reports_30d": {
-    "fr": 568,
+    "fr": 565,
     "en": 84,
     "ar": 33
   },

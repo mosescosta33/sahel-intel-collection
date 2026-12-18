@@ -1,5 +1,215 @@
 [
   {
+    "id": "58beba544a8626e821d39cbb931226632e2e38a0",
+    "event_date": "2026-12-18",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2026-12-18T10:51:14Z",
+    "published_date_source": "feed",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-18T13:28:15.481604Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Kidal",
+    "lat": 18.4411,
+    "lng": 1.4078,
+    "locations": [
+      {
+        "name": "Kidal",
+        "country": "Mali",
+        "lat": 18.4411,
+        "lng": 1.4078,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Anéfis",
+        "country": "Mali",
+        "lat": 18.0667,
+        "lng": 0.6167,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Securing the territory: review of precision strikes carried out by the FAMa in Diabaly, Kidal and Anéfis",
+    "summary": "Military pressure is not easing across the entire national territory. In a statement released on Friday, 18 December 2026 through the Directorate of Information and Public Relations of the Armed Forces (DIRPA), the General Staff of the Armed Forces, under the command of General Élisée Jean Dao, presented a new, particularly telling interim assessment of Operation Dougoukoloko.",
+    "sources": [
+      "Bamada"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://bamada.net/securisation-du-territoire-bilan-des-frappes-de-precision-menees-par-les-fama-a-diabaly-kidal-et-anefis"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://bamada.net/securisation-du-territoire-bilan-des-frappes-de-precision-menees-par-les-fama-a-diabaly-kidal-et-anefis",
+        "source": "Bamada",
+        "title": "Securing the territory: review of precision strikes carried out by the FAMa in Diabaly, Kidal and Anéfis",
+        "summary": "Military pressure is not easing across the entire national territory. In a statement released on Friday, 18 December 2026 through the Directorate of Information and Public Relations of the Armed Forces (DIRPA), the General Staff of the Armed Forces, under the command of General Élisée Jean Dao, presented a new, particularly telling interim assessment of Operation Dougoukoloko.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-18T13:28:15.481604Z",
+    "updated_at": "2026-12-18T13:28:15.481604Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-18T13:28:15.481604Z",
+        "type": "event_created",
+        "source": "Bamada"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "bamada.net"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "multi-location activity"
+    ]
+  },
+  {
+    "id": "929ec4f94b14b223a58c35a939068feefa6df111",
+    "event_date": "2026-12-17",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-18T10:02:51Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-18T13:28:15.660775Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Kidal",
+    "lat": 18.4411,
+    "lng": 1.4078,
+    "locations": [
+      {
+        "name": "Kidal",
+        "country": "Mali",
+        "lat": 18.4411,
+        "lng": 1.4078,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Anéfis",
+        "country": "Mali",
+        "lat": 18.0667,
+        "lng": 0.6167,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Mali: The army announces three strikes against armed groups in two days",
+    "summary": "The Malian Armed Forces (FAMa) say they carried out three strikes against \"armed terrorist groups\" on 16 and 17 December, in the sectors of Diabaly, Kidal and Anéfis. The General Staff of the Armed Forces announced this in a statement. The first two took place on Wednesday.",
+    "sources": [
+      "Malijet"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://malijet.com/actualte_dans_les_regions_du_mali/313323-mali-larmee-annonce-trois-frappes-contre-des-groupes-arme.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313323-mali-larmee-annonce-trois-frappes-contre-des-groupes-arme.html",
+        "source": "Malijet",
+        "title": "Mali: The army announces three strikes against armed groups in two days",
+        "summary": "The Malian Armed Forces (FAMa) say they carried out three strikes against \"armed terrorist groups\" on 16 and 17 December, in the sectors of Diabaly, Kidal and Anéfis. The General Staff of the Armed Forces announced this in a statement. The first two took place on Wednesday.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-18T13:28:15.660775Z",
+    "updated_at": "2026-12-18T13:28:15.660775Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-18T13:28:15.660775Z",
+        "type": "event_created",
+        "source": "Malijet"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "malijet.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "multi-location activity"
+    ]
+  },
+  {
     "id": "a1163f2149bded86e1e1c00dfcd62cd5ba8b7592",
     "event_date": "2026-12-17",
     "event_date_confidence": "explicit-text",
@@ -8527,19 +8737,21 @@
       "Dakaractu",
       "Al Mayadeen Arabic",
       "DW Afrique (FR)",
-      "RFI Afrique"
+      "RFI Afrique",
+      "AllAfrica (Édition Française)"
     ],
     "languages": [
       "fr",
       "ar"
     ],
     "summary_language": "en",
-    "source_count": 4,
+    "source_count": 5,
     "report_urls": [
       "https://www.dakaractu.com/Mali-les-jihadistes-du-Jnim-amorcent-le-blocus-de-Tonka-pres-de-Tombouctou_a278717.html",
       "https://instance1.almayadeen.net/news/politics/%D9%85%D8%A7%D9%84%D9%8A-%D9%86%D8%B5%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85%D9%8A%D9%86-%D8%AA%D8%A8%D8%AF%D8%A3-%D9%81%D8%B1%D8%B6-%D8%AD%D8%B5%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D8%A8%D9%84%D8%AF%D8%A9-%D8%AA%D9%88%D9%86%D9%83%D8%A7-%D9%82%D8%B1%D8%A8",
       "https://www.dw.com/fr/tonka-blocus-djihadiste/a-80135374",
-      "https://www.rfi.fr/fr/afrique/20261218-mali-les-jihadistes-du-jnim-maintiennent-le-blocus-de-tonka-depuis-trois-semaines-l-arm%C3%A9e-poursuit-ses-op%C3%A9rations"
+      "https://www.rfi.fr/fr/afrique/20261218-mali-les-jihadistes-du-jnim-maintiennent-le-blocus-de-tonka-depuis-trois-semaines-l-arm%C3%A9e-poursuit-ses-op%C3%A9rations",
+      "https://fr.allafrica.com/stories/202612180188.html"
     ],
     "report_summaries": [
       {
@@ -8621,10 +8833,30 @@
         ],
         "civilian_targeting_flag": false,
         "casualty_claims": []
+      },
+      {
+        "url": "https://fr.allafrica.com/stories/202612180188.html",
+        "source": "AllAfrica (Édition Française)",
+        "title": "Mali: JNIM jihadists have maintained the blockade of Tonka for three weeks, while the army continues its operations",
+        "summary": "Jnim jihadists, linked to al-Qaeda, are continuing the blockade that began on 28 November in Tonka, in the Timbuktu region of Mali. They are planting explosives on the roads to prevent access to Tonka and are attacking the Malian army and its Russian partners from the Africa Corps. The army, which officially denies the existence of this blockade, is stepping up operations in the area.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
       }
     ],
     "created_at": "2026-12-01T02:24:15.002507Z",
-    "updated_at": "2026-12-18T05:36:23.635149Z",
+    "updated_at": "2026-12-18T13:28:15.292079Z",
     "extraction_confidence": "moderate",
     "victim_categories": [
       "civilian",
@@ -8660,6 +8892,11 @@
         "at": "2026-12-18T05:36:23.635149Z",
         "type": "corroboration_or_geography_update",
         "source": "RFI Afrique"
+      },
+      {
+        "at": "2026-12-18T13:28:15.292079Z",
+        "type": "corroboration_or_geography_update",
+        "source": "AllAfrica (Édition Française)"
       }
     ],
     "corroboration": "multi-source, multilingual",
@@ -8668,9 +8905,10 @@
       "dakaractu.com",
       "instance1.almayadeen.net",
       "dw.com",
-      "rfi.fr"
+      "rfi.fr",
+      "fr.allafrica.com"
     ],
-    "independent_source_count": 4,
+    "independent_source_count": 5,
     "significance": "MAJOR",
     "significance_reasons": [
       "strategic/severe event pattern",
