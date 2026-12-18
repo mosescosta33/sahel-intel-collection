@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:32:03.547085Z",
+  "generated_at": "2026-12-18T15:13:57.675552Z",
   "window_days": 30,
   "cutoff": "2026-11-18",
   "reports": 670,
@@ -53,12 +53,12 @@
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 55
+      "count": 56
     },
     {
       "source_code": "SRC-0005",
       "source": "Maliweb",
-      "count": 47
+      "count": 48
     },
     {
       "source_code": "SRC-0092",
@@ -68,7 +68,7 @@
     {
       "source_code": "SRC-0075",
       "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "count": 31
+      "count": 30
     },
     {
       "source_code": "SRC-0001",
@@ -86,13 +86,13 @@
       "count": 18
     },
     {
-      "source_code": "SRC-0010",
-      "source": "Burkina24",
-      "count": 17
-    },
-    {
       "source_code": "SRC-0004",
       "source": "Studio Tamani",
+      "count": 16
+    },
+    {
+      "source_code": "SRC-0010",
+      "source": "Burkina24",
       "count": 16
     },
     {
@@ -294,7 +294,7 @@
     },
     {
       "date": "2026-12-16",
-      "reports": 24,
+      "reports": 25,
       "events": 5
     },
     {
@@ -304,7 +304,7 @@
     },
     {
       "date": "2026-12-18",
-      "reports": 11,
+      "reports": 12,
       "events": 1
     }
   ],
@@ -3765,6 +3765,24 @@
       "url": "https://bamada.net/securisation-du-territoire-bilan-des-frappes-de-precision-menees-par-les-fama-a-diabaly-kidal-et-anefis"
     },
     {
+      "published_at": "2026-12-18T10:25:55Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-18T15:11:38.709101Z",
+      "discovered_at": "2026-12-18T15:11:38.709101Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "law enforcement",
+      "candidate_event": false,
+      "title": "Niger: Over 50,000 Tramadol tablets seized at Niamey Airport",
+      "url": "https://malijet.com/actualite-sur-afrique/313324-niger-plus-de-50-000-comprimes-de-tramadol-saisis-a-laero.html"
+    },
+    {
       "published_at": "2026-12-18T10:02:51Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4375,24 +4393,6 @@
       "candidate_event": false,
       "title": "Koutiala: Awareness-raising campaign for the clearing of public rights of way on national roads",
       "url": "https://amap.ml/2026/12/17/koutiala-sensibilisation-pour-la-liberation-des-emprises-publiques-des-routes-nationales/"
-    },
-    {
-      "published_at": "2026-12-17T09:45:23Z",
-      "published_date_source": "jsonld:dateCreated",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T13:52:28.350817Z",
-      "discovered_at": "2026-12-17T13:52:28.350817Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0015",
-      "source": "ActuNiger",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: New Military Equipment for the Army",
-      "url": "https://www.actuniger.com/international/mali-de-nouveaux-equipements-militaires-pour-larmee.html"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
