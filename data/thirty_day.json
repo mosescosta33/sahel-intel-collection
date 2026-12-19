@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-18T20:42:30.565137Z",
+  "generated_at": "2026-12-19T00:20:20.252448Z",
   "window_days": 30,
-  "cutoff": "2026-11-18",
-  "reports": 673,
-  "incident_reports": 174,
-  "candidate_events": 128,
-  "corroborated_events": 30,
-  "mapped_events": 101,
-  "mapped_locations": 178,
-  "distinct_sources": 80,
+  "cutoff": "2026-11-19",
+  "reports": 670,
+  "incident_reports": 175,
+  "candidate_events": 112,
+  "corroborated_events": 31,
+  "mapped_events": 92,
+  "mapped_locations": 164,
+  "distinct_sources": 79,
   "by_actor": {
-    "State": 84,
-    "JNIM": 20,
-    "Other": 18,
-    "Africa Corps/Wagner": 3,
-    "IS Sahel": 3
+    "State": 71,
+    "JNIM": 19,
+    "Other": 17,
+    "IS Sahel": 3,
+    "Africa Corps/Wagner": 2
   },
   "by_country": {
-    "Mali": 112,
-    "Niger": 12,
+    "Mali": 100,
+    "Niger": 8,
     "Burkina Faso": 4
   },
   "by_event_type": {
-    "security operation": 54,
-    "attack": 23,
-    "kidnapping": 13,
-    "clash": 9,
-    "offensive/campaign": 7,
+    "security operation": 48,
+    "attack": 19,
+    "kidnapping": 11,
+    "clash": 8,
     "territorial seizure/blockade": 7,
-    "raid": 6,
+    "offensive/campaign": 6,
     "IED/explosion": 5,
+    "raid": 4,
     "civilian targeting": 3,
     "air/drone strike": 1
   },
   "by_language": {
-    "fr": 558,
-    "en": 83,
-    "ar": 32
+    "fr": 557,
+    "en": 82,
+    "ar": 31
   },
   "by_confidence": {
-    "moderate": 69,
-    "low": 52,
-    "moderate-high": 6,
-    "high": 1
+    "moderate": 59,
+    "low": 43,
+    "moderate-high": 7,
+    "high": 3
   },
   "top_sources": [
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 97
+      "count": 98
     },
     {
       "source_code": "SRC-0006",
@@ -68,7 +68,7 @@
     {
       "source_code": "SRC-0075",
       "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "count": 30
+      "count": 28
     },
     {
       "source_code": "SRC-0001",
@@ -109,19 +109,19 @@
   "top_locations": [
     {
       "location": "Kidal",
-      "count": 29
+      "count": 22
     },
     {
       "location": "Mali",
-      "count": 24
+      "count": 20
     },
     {
       "location": "Bamako",
-      "count": 21
+      "count": 19
     },
     {
       "location": "Niono",
-      "count": 19
+      "count": 17
     },
     {
       "location": "Timbuktu",
@@ -129,26 +129,26 @@
     },
     {
       "location": "Kayes",
-      "count": 12
+      "count": 11
     },
     {
       "location": "Nioro du Sahel",
       "count": 7
     },
     {
-      "location": "Tillabéri",
-      "count": 7
-    },
-    {
-      "location": "Gao",
-      "count": 6
-    },
-    {
       "location": "Ségou",
       "count": 6
     },
     {
+      "location": "Tillabéri",
+      "count": 6
+    },
+    {
       "location": "Douentza",
+      "count": 5
+    },
+    {
+      "location": "Gao",
       "count": 5
     },
     {
@@ -157,11 +157,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-19",
-      "reports": 25,
-      "events": 1
-    },
     {
       "date": "2026-11-20",
       "reports": 19,
@@ -195,12 +190,12 @@
     {
       "date": "2026-11-26",
       "reports": 18,
-      "events": 11
+      "events": 8
     },
     {
       "date": "2026-11-27",
       "reports": 35,
-      "events": 8
+      "events": 7
     },
     {
       "date": "2026-11-28",
@@ -210,7 +205,7 @@
     {
       "date": "2026-11-29",
       "reports": 13,
-      "events": 5
+      "events": 4
     },
     {
       "date": "2026-11-30",
@@ -225,7 +220,7 @@
     {
       "date": "2026-12-02",
       "reports": 21,
-      "events": 3
+      "events": 2
     },
     {
       "date": "2026-12-03",
@@ -295,17 +290,22 @@
     {
       "date": "2026-12-16",
       "reports": 25,
-      "events": 5
+      "events": 4
     },
     {
       "date": "2026-12-17",
       "reports": 37,
-      "events": 7
+      "events": 5
     },
     {
       "date": "2026-12-18",
-      "reports": 18,
+      "reports": 20,
       "events": 1
+    },
+    {
+      "date": "2026-12-19",
+      "reports": 0,
+      "events": 0
     }
   ],
   "latest_events": [
@@ -410,6 +410,98 @@
       "significance": "MAJOR",
       "significance_reasons": [
         "multi-location activity"
+      ]
+    },
+    {
+      "id": "9619af6c4781ee7ee459af4d239eb53283635724",
+      "event_date": "2026-12-17",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2026-12-18T20:28:20Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T00:16:58.213889Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Precision strikes by the FAMa: ammunition depot hit in Dogofri, position neutralised in Tonka",
+      "summary": "The General Staff of the Armed Forces informs the nation that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. On Thursday, 17 December 2026, a terrorist camp was struck with precision eleven (11) kilometres north-east of Dogofri.",
+      "sources": [
+        "Bamada"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://bamada.net/frappes-de-precision-des-fama-depot-de-munitions-touche-a-dogofri-position-neutralisee-a-tonka"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://bamada.net/frappes-de-precision-des-fama-depot-de-munitions-touche-a-dogofri-position-neutralisee-a-tonka",
+          "source": "Bamada",
+          "title": "Precision strikes by the FAMa: ammunition depot hit in Dogofri, position neutralised in Tonka",
+          "summary": "The General Staff of the Armed Forces informs the nation that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. On Thursday, 17 December 2026, a terrorist camp was struck with precision eleven (11) kilometres north-east of Dogofri.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-19T00:16:58.213889Z",
+      "updated_at": "2026-12-19T00:16:58.213889Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-19T00:16:58.213889Z",
+          "type": "event_created",
+          "source": "Bamada"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "bamada.net"
+      ],
+      "independent_source_count": 1,
+      "significance": "ROUTINE",
+      "significance_reasons": [
+        "limited currently observed significance"
       ]
     },
     {
@@ -712,349 +804,6 @@
       ]
     },
     {
-      "id": "f94cca2ed16fab3be8b4eb88642fd342fe5aec3e",
-      "event_date": "2026-12-17",
-      "event_date_confidence": "publication-proxy",
-      "event_date_source": "feed",
-      "published_at": "2026-12-17T15:04:32Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T15:15:15.878697Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": "Gao",
-      "lat": 16.2717,
-      "lng": -0.0447,
-      "locations": [
-        {
-          "name": "Gao",
-          "country": "Mali",
-          "lat": 16.2717,
-          "lng": -0.0447,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Ménaka",
-          "country": "Mali",
-          "lat": 15.9182,
-          "lng": 2.4022,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Douentza",
-          "country": "Mali",
-          "lat": 15.0014,
-          "lng": -2.9519,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Bandiagara",
-          "country": "Mali",
-          "lat": 14.35,
-          "lng": -3.61,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Sikasso",
-          "country": "Mali",
-          "lat": 11.31755,
-          "lng": -5.66654,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Kayes",
-          "country": "Mali",
-          "lat": 14.4469,
-          "lng": -11.4445,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Bamako",
-          "country": "Mali",
-          "lat": 12.6392,
-          "lng": -8.0029,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Malian Army: 366 airstrikes in six weeks",
-      "summary": "RIGHT NOW In the face of armed groups, the Malian General Staff is maintaining pressure. At his last press briefing of the year, the Director of Information and Public Relations of the Armed Forces (DIRPA), Colonel-Major Bakary Bocar Maïga, announced 366 airstrikes and more than 1,250 sorties over the period. According to him, the operations resulted in the destruction of eight bases, over 130 vehicles and a thousand motorcycles.",
-      "sources": [
-        "Journal du Mali"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://journaldumali.com/armee-malienne-366-frappes-aeriennes-en-six-semaines/"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://journaldumali.com/armee-malienne-366-frappes-aeriennes-en-six-semaines/",
-          "source": "Journal du Mali",
-          "title": "Malian Army: 366 airstrikes in six weeks",
-          "summary": "RIGHT NOW In the face of armed groups, the Malian General Staff is maintaining pressure. At his last press briefing of the year, the Director of Information and Public Relations of the Armed Forces (DIRPA), Colonel-Major Bakary Bocar Maïga, announced 366 airstrikes and more than 1,250 sorties over the period. According to him, the operations resulted in the destruction of eight bases, over 130 vehicles and a thousand motorcycles.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-17T15:15:15.878697Z",
-      "updated_at": "2026-12-17T15:15:15.878697Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-17T15:15:15.878697Z",
-          "type": "event_created",
-          "source": "Journal du Mali"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "journaldumali.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern",
-        "multi-location activity"
-      ]
-    },
-    {
-      "id": "9454eadaa8a13a4bf3188c876fc546adf164f790",
-      "event_date": "2026-12-17",
-      "event_date_confidence": "publication-proxy",
-      "event_date_source": "jsonld:datePublished",
-      "published_at": "2026-12-17T14:36:30Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T15:15:15.605428Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Mali: 366 airstrikes, 1,500 terrorists neutralised – FAMa reveal their results",
-      "summary": "Mali: 366 airstrikes, 1,500 terrorists neutralised – the FAMa reveal their results. The Malian Armed Forces (FAMa) present a report showing an intensification of air and ground operations in several theatres of operations. According to the Director of Information and Public Relations of the Armed Forces (DIRPA), Colonel-Major Bakary Bocar Maïga, the operations carried out included 366 airstrikes, the freeing of 42 hostages and the neutralisation of more than 1,500 terrorists.",
-      "sources": [
-        "Maliweb"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.maliweb.net/armee/mali-366-frappes-aeriennes-1-500-terroristes-neutralises-les-fama-3122804.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.maliweb.net/armee/mali-366-frappes-aeriennes-1-500-terroristes-neutralises-les-fama-3122804.html",
-          "source": "Maliweb",
-          "title": "Mali: 366 airstrikes, 1,500 terrorists neutralised – FAMa reveal their results",
-          "summary": "Mali: 366 airstrikes, 1,500 terrorists neutralised – the FAMa reveal their results. The Malian Armed Forces (FAMa) present a report showing an intensification of air and ground operations in several theatres of operations. According to the Director of Information and Public Relations of the Armed Forces (DIRPA), Colonel-Major Bakary Bocar Maïga, the operations carried out included 366 airstrikes, the freeing of 42 hostages and the neutralisation of more than 1,500 terrorists.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-17T15:15:15.605428Z",
-      "updated_at": "2026-12-17T15:15:15.605428Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-17T15:15:15.605428Z",
-          "type": "event_created",
-          "source": "Maliweb"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "maliweb.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
-    },
-    {
-      "id": "2c746177bd018623d326d92ad2eac1d0fa449af8",
-      "event_date": "2026-12-17",
-      "event_date_confidence": "publication-proxy",
-      "event_date_source": "jsonld:datePublished",
-      "published_at": "2026-12-17T12:34:29Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T13:52:23.054163Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": "Bamako",
-      "lat": 12.6392,
-      "lng": -8.0029,
-      "locations": [
-        {
-          "name": "Bamako",
-          "country": "Mali",
-          "lat": 12.6392,
-          "lng": -8.0029,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Kayes",
-          "country": "Mali",
-          "lat": 14.4469,
-          "lng": -11.4445,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Security update from the FAMa: 366 airstrikes and 42 hostages freed",
-      "summary": "According to the head of the DIRPA, the operations resulted in the destruction of eight terrorist hideouts, more than 130 vehicles and more than 1,000 motorcycles, as well as the neutralisation of more than 1,500 terrorists. He also reported the destruction of 12 enemy drones and several ground operations in the East, Centre and South theatres. The military official also mentioned the strengthening of the FAMa's capabilities, with the handover of seven aircraft to the Air Force and new equipment to the Army.",
-      "sources": [
-        "L'Essor"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.lessor.ml/posts/bilan-securitaire-des-fama-366-frappes-aeriennes-et-42-otages-liberes-6b23d6d54aa06"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.lessor.ml/posts/bilan-securitaire-des-fama-366-frappes-aeriennes-et-42-otages-liberes-6b23d6d54aa06",
-          "source": "L'Essor",
-          "title": "Security update from the FAMa: 366 airstrikes and 42 hostages freed",
-          "summary": "According to the head of the DIRPA, the operations resulted in the destruction of eight terrorist hideouts, more than 130 vehicles and more than 1,000 motorcycles, as well as the neutralisation of more than 1,500 terrorists. He also reported the destruction of 12 enemy drones and several ground operations in the East, Centre and South theatres. The military official also mentioned the strengthening of the FAMa's capabilities, with the handover of seven aircraft to the Air Force and new equipment to the Army.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-17T13:52:23.054163Z",
-      "updated_at": "2026-12-17T13:52:23.054163Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-17T13:52:23.054163Z",
-          "type": "event_created",
-          "source": "L'Essor"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "lessor.ml"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern",
-        "multi-location activity"
-      ]
-    },
-    {
       "id": "a1b0e5e8251478b19e752e9686134f60ed0c51be",
       "event_date": "2026-12-17",
       "event_date_confidence": "explicit-text",
@@ -1164,22 +913,20 @@
       ]
     },
     {
-      "id": "779bf798fcc151ac4a2a64994bf45a768ed9560c",
+      "id": "a195ce5e1bab09ddd071f8456b5c038373564b4b",
       "event_date": "2026-12-16",
-      "event_date_confidence": "publication-proxy",
-      "event_date_source": "jsonld:datePublished",
-      "published_at": "2026-12-16T14:44:56Z",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "relative-weekday",
+      "published_at": "2026-12-17T19:52:32Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
-      "collected_at": "2026-12-16T21:16:06.922900Z",
+      "collected_at": "2026-12-17T20:44:05.908481Z",
       "actor": "State",
-      "perpetrator": "State",
+      "perpetrator": null,
       "target": null,
       "claimant": null,
       "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
+      "mentioned_actors": [],
       "parent_report_id": null,
       "event_type": "kidnapping",
       "country": "Mali",
@@ -1195,42 +942,20 @@
           "confidence": "explicit-place"
         }
       ],
-      "title": "Mali: The army announces the release of 18 Chinese hostages",
-      "summary": "The Malian Armed Forces (FAMa) announced on Wednesday the release of 18 Chinese nationals who had been abducted from mining sites in the Yanfolila Cercle, in the south of the country, following a military operation carried out on 13 December. . According to the Malian army, the Chinese nationals had been kidnapped on 11 December by armed groups described as \"terrorists\", in the villages of Béréko and Zambala, which are part of the Filamana sub-prefecture.",
+      "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group",
+      "summary": "BAMAKO, Mali (AP) — Mali’s military said Thursday it had rescued 18 Chinese mining workers unharmed after they were abducted by an armed group in the country’s south. Military spokesperson Senior Col. Bakary Bocar Maïga told The Associated Press that troops freed the workers Sunday, two days after they were kidnapped in simultaneous attacks on two Chinese-owned mining sites in the southern Bougouni region.",
       "sources": [
-        "APAnews (FR)",
         "Associated Press Africa"
       ],
       "languages": [
-        "fr",
         "en"
       ],
       "summary_language": "en",
-      "source_count": 2,
+      "source_count": 1,
       "report_urls": [
-        "https://fr.apanews.net/security/mali-larmee-annonce-la-liberation-de-18-otages-chinois/",
         "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6"
       ],
       "report_summaries": [
-        {
-          "url": "https://fr.apanews.net/security/mali-larmee-annonce-la-liberation-de-18-otages-chinois/",
-          "source": "APAnews (FR)",
-          "title": "Mali: The army announces the release of 18 Chinese hostages",
-          "summary": "The Malian Armed Forces (FAMa) announced on Wednesday the release of 18 Chinese nationals who had been abducted from mining sites in the Yanfolila Cercle, in the south of the country, following a military operation carried out on 13 December. . According to the Malian army, the Chinese nationals had been kidnapped on 11 December by armed groups described as \"terrorists\", in the villages of Béréko and Zambala, which are part of the Filamana sub-prefecture.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        },
         {
           "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6",
           "source": "Associated Press Africa",
@@ -1252,12 +977,12 @@
           "casualty_claims": []
         }
       ],
-      "created_at": "2026-12-16T21:16:06.922900Z",
+      "created_at": "2026-12-17T20:44:05.908481Z",
       "updated_at": "2026-12-17T20:44:05.908481Z",
       "extraction_confidence": "low",
       "victim_categories": [
-        "armed_group",
-        "security_force"
+        "security_force",
+        "armed_group"
       ],
       "civilian_targeting_flag": false,
       "casualty_claims": [],
@@ -1271,23 +996,17 @@
       "casualty_disputed": false,
       "revision_history": [
         {
-          "at": "2026-12-16T21:16:06.922900Z",
-          "type": "event_created",
-          "source": "APAnews (FR)"
-        },
-        {
           "at": "2026-12-17T20:44:05.908481Z",
-          "type": "corroboration_or_geography_update",
+          "type": "event_created",
           "source": "Associated Press Africa"
         }
       ],
-      "corroboration": "limited corroboration",
-      "confidence": "moderate",
+      "corroboration": "single-source",
+      "confidence": "low",
       "independent_source_domains": [
-        "fr.apanews.net",
         "apnews.com"
       ],
-      "independent_source_count": 2,
+      "independent_source_count": 1,
       "significance": "MAJOR",
       "significance_reasons": [
         "strategic/severe event pattern"
@@ -1477,98 +1196,6 @@
       "significance": "ROUTINE",
       "significance_reasons": [
         "limited currently observed significance"
-      ]
-    },
-    {
-      "id": "2db85f74cf002263819079c95d9fe9da503aea40",
-      "event_date": "2026-12-16",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "relative-weekday",
-      "published_at": "2026-12-16T23:52:44Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T06:06:23.101040Z",
-      "actor": "State",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "kidnapping",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
-      "summary": "Malian troops have freed 18 Chinese nationals abducted last week from mining sites in the Filamana area of the country’s Yanfolila district, the military has said. The Chinese nationals were abducted by “armed terrorist groups” in the localities of Bereko and Zambala on Friday and were rescued two days later in a “special operation” conducted by Malian forces, it said in a statement on Wednesday.",
-      "sources": [
-        "Al Jazeera English"
-      ],
-      "languages": [
-        "en"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
-          "source": "Al Jazeera English",
-          "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
-          "summary": "Malian troops have freed 18 Chinese nationals abducted last week from mining sites in the Filamana area of the country’s Yanfolila district, the military has said. The Chinese nationals were abducted by “armed terrorist groups” in the localities of Bereko and Zambala on Friday and were rescued two days later in a “special operation” conducted by Malian forces, it said in a statement on Wednesday.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-17T06:06:23.101040Z",
-      "updated_at": "2026-12-17T06:06:23.101040Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "security_force",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-17T06:06:23.101040Z",
-          "type": "event_created",
-          "source": "Al Jazeera English"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "aljazeera.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
       ]
     },
     {
@@ -1990,20 +1617,68 @@
           "lat": 18.4411,
           "lng": 1.4078,
           "confidence": "explicit-place"
+        },
+        {
+          "name": "Kayes",
+          "country": "Mali",
+          "lat": 14.4469,
+          "lng": -11.4445,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Gao",
+          "country": "Mali",
+          "lat": 16.2717,
+          "lng": -0.0447,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Ménaka",
+          "country": "Mali",
+          "lat": 15.9182,
+          "lng": 2.4022,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Douentza",
+          "country": "Mali",
+          "lat": 15.0014,
+          "lng": -2.9519,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Bandiagara",
+          "country": "Mali",
+          "lat": 14.35,
+          "lng": -3.61,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Sikasso",
+          "country": "Mali",
+          "lat": 11.31755,
+          "lng": -5.66654,
+          "confidence": "explicit-place"
         }
       ],
       "title": "Review of FAMa operations: 366 airstrikes and 42 hostages freed in six weeks",
-      "summary": "Bamako, 17 December (AMAP) – The Malian Armed Forces (FAMa) carried out 366 airstrikes and 1,254 sorties, totalling more than 4,200 flight hours between 1 November and 14 December 2023. During the same period, they freed 42 hostages, destroyed numerous items of equipment belonging to armed terrorist groups, and strengthened the security of supply routes. .",
+      "summary": "According to the head of the DIRPA, the operations resulted in the destruction of eight terrorist hideouts, more than 130 vehicles and more than 1,000 motorcycles, as well as the neutralisation of more than 1,500 terrorists. He also reported the destruction of 12 enemy drones and several ground operations in the East, Centre and South theatres. The military official also mentioned the strengthening of the FAMa's capabilities, with the handover of seven aircraft to the Air Force and new equipment to the Army.",
       "sources": [
-        "AMAP (Agence Malienne de Presse et de Publicité)"
+        "AMAP (Agence Malienne de Presse et de Publicité)",
+        "L'Essor",
+        "Maliweb",
+        "Journal du Mali"
       ],
       "languages": [
         "fr"
       ],
       "summary_language": "en",
-      "source_count": 1,
+      "source_count": 4,
       "report_urls": [
-        "https://amap.ml/2026/12/17/bilan-des-operations-des-fama-366-frappes-aeriennes-et-42-otages-liberes-en-six-semaines/"
+        "https://amap.ml/2026/12/17/bilan-des-operations-des-fama-366-frappes-aeriennes-et-42-otages-liberes-en-six-semaines/",
+        "https://www.lessor.ml/posts/bilan-securitaire-des-fama-366-frappes-aeriennes-et-42-otages-liberes-6b23d6d54aa06",
+        "https://www.maliweb.net/armee/mali-366-frappes-aeriennes-1-500-terroristes-neutralises-les-fama-3122804.html",
+        "https://journaldumali.com/armee-malienne-366-frappes-aeriennes-en-six-semaines/"
       ],
       "report_summaries": [
         {
@@ -2025,10 +1700,67 @@
           ],
           "civilian_targeting_flag": false,
           "casualty_claims": []
+        },
+        {
+          "url": "https://www.lessor.ml/posts/bilan-securitaire-des-fama-366-frappes-aeriennes-et-42-otages-liberes-6b23d6d54aa06",
+          "source": "L'Essor",
+          "title": "Security update from the FAMa: 366 airstrikes and 42 hostages freed",
+          "summary": "According to the head of the DIRPA, the operations resulted in the destruction of eight terrorist hideouts, more than 130 vehicles and more than 1,000 motorcycles, as well as the neutralisation of more than 1,500 terrorists. He also reported the destruction of 12 enemy drones and several ground operations in the East, Centre and South theatres. The military official also mentioned the strengthening of the FAMa's capabilities, with the handover of seven aircraft to the Air Force and new equipment to the Army.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://www.maliweb.net/armee/mali-366-frappes-aeriennes-1-500-terroristes-neutralises-les-fama-3122804.html",
+          "source": "Maliweb",
+          "title": "Mali: 366 airstrikes, 1,500 terrorists neutralised – FAMa reveal their results",
+          "summary": "Mali: 366 airstrikes, 1,500 terrorists neutralised – the FAMa reveal their results. The Malian Armed Forces (FAMa) present a report showing an intensification of air and ground operations in several theatres of operations. According to the Director of Information and Public Relations of the Armed Forces (DIRPA), Colonel-Major Bakary Bocar Maïga, the operations carried out included 366 airstrikes, the freeing of 42 hostages and the neutralisation of more than 1,500 terrorists.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://journaldumali.com/armee-malienne-366-frappes-aeriennes-en-six-semaines/",
+          "source": "Journal du Mali",
+          "title": "Malian Army: 366 airstrikes in six weeks",
+          "summary": "RIGHT NOW In the face of armed groups, the Malian General Staff is maintaining pressure. At his last press briefing of the year, the Director of Information and Public Relations of the Armed Forces (DIRPA), Colonel-Major Bakary Bocar Maïga, announced 366 airstrikes and more than 1,250 sorties over the period. According to him, the operations resulted in the destruction of eight bases, over 130 vehicles and a thousand motorcycles.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
         }
       ],
       "created_at": "2026-12-17T13:52:24.204626Z",
-      "updated_at": "2026-12-17T13:52:24.204626Z",
+      "updated_at": "2026-12-17T15:15:15.878697Z",
       "extraction_confidence": "moderate",
       "victim_categories": [
         "security_force",
@@ -2049,17 +1781,36 @@
           "at": "2026-12-17T13:52:24.204626Z",
           "type": "event_created",
           "source": "AMAP (Agence Malienne de Presse et de Publicité)"
+        },
+        {
+          "at": "2026-12-17T13:52:23.054163Z",
+          "type": "corroboration_or_geography_update",
+          "source": "L'Essor"
+        },
+        {
+          "at": "2026-12-17T15:15:15.605428Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Maliweb"
+        },
+        {
+          "at": "2026-12-17T15:15:15.878697Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Journal du Mali"
         }
       ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
+      "corroboration": "multi-source",
+      "confidence": "moderate-high",
       "independent_source_domains": [
-        "amap.ml"
+        "amap.ml",
+        "lessor.ml",
+        "maliweb.net",
+        "journaldumali.com"
       ],
-      "independent_source_count": 1,
+      "independent_source_count": 4,
       "significance": "MAJOR",
       "significance_reasons": [
         "strategic/severe event pattern",
+        "multi-source corroboration",
         "multi-location activity"
       ]
     },
@@ -2829,6 +2580,165 @@
       ]
     },
     {
+      "id": "96e8bf725e2d427d23390235b739286a121a83b8",
+      "event_date": "2026-12-13",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-year-corrected",
+      "published_at": "2026-12-16T15:04:18Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-16T21:16:01.793092Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "kidnapping",
+      "country": "Mali",
+      "city": "Bamako",
+      "lat": 12.6392,
+      "lng": -8.0029,
+      "locations": [
+        {
+          "name": "Bamako",
+          "country": "Mali",
+          "lat": 12.6392,
+          "lng": -8.0029,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Yanfolila: FAMa forces free 18 hostages...",
+      "summary": "Yanfolila: The FAMa free 18 Chinese hostages abducted from mining sites Abducted on 11 December from mining sites in Béréko and Zambala, in the cercle of Yanfolila, eighteen Chinese nationals were freed on 13 December by the Malian Armed Forces (FAMa) during a special operation. Good news from the Cercle of Yanfolila . On Sunday, 13 December 2020, the Malian Armed Forces (FAMa) freed eighteen Chinese nationals who had been abducted two days earlier by armed terrorist groups from mining sites located in Béréko and Zambala, in the Filamana district.",
+      "sources": [
+        "Maliweb",
+        "APAnews (FR)",
+        "Al Jazeera English"
+      ],
+      "languages": [
+        "fr",
+        "en"
+      ],
+      "summary_language": "en",
+      "source_count": 3,
+      "report_urls": [
+        "https://www.maliweb.net/insecurite/yanfolila-les-fama-liberent-18-otages-chinois-enleves-sur-des-sites-3122765.html",
+        "https://fr.apanews.net/security/mali-larmee-annonce-la-liberation-de-18-otages-chinois/",
+        "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.maliweb.net/insecurite/yanfolila-les-fama-liberent-18-otages-chinois-enleves-sur-des-sites-3122765.html",
+          "source": "Maliweb",
+          "title": "Yanfolila: FAMa forces free 18 hostages...",
+          "summary": "Yanfolila: The FAMa free 18 Chinese hostages abducted from mining sites Abducted on 11 December from mining sites in Béréko and Zambala, in the cercle of Yanfolila, eighteen Chinese nationals were freed on 13 December by the Malian Armed Forces (FAMa) during a special operation. Good news from the Cercle of Yanfolila . On Sunday, 13 December 2020, the Malian Armed Forces (FAMa) freed eighteen Chinese nationals who had been abducted two days earlier by armed terrorist groups from mining sites located in Béréko and Zambala, in the Filamana district.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "security_force",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://fr.apanews.net/security/mali-larmee-annonce-la-liberation-de-18-otages-chinois/",
+          "source": "APAnews (FR)",
+          "title": "Mali: The army announces the release of 18 Chinese hostages",
+          "summary": "The Malian Armed Forces (FAMa) announced on Wednesday the release of 18 Chinese nationals who had been abducted from mining sites in the Yanfolila Cercle, in the south of the country, following a military operation carried out on 13 December. . According to the Malian army, the Chinese nationals had been kidnapped on 11 December by armed groups described as \"terrorists\", in the villages of Béréko and Zambala, which are part of the Filamana sub-prefecture.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+          "source": "Al Jazeera English",
+          "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+          "summary": "Malian troops have freed 18 Chinese nationals abducted last week from mining sites in the Filamana area of the country’s Yanfolila district, the military has said. The Chinese nationals were abducted by “armed terrorist groups” in the localities of Bereko and Zambala on Friday and were rescued two days later in a “special operation” conducted by Malian forces, it said in a statement on Wednesday.",
+          "summary_basis": "source-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "security_force",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-16T21:16:01.793092Z",
+      "updated_at": "2026-12-17T06:06:23.101040Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "security_force",
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-16T21:16:01.793092Z",
+          "type": "event_created",
+          "source": "Maliweb"
+        },
+        {
+          "at": "2026-12-16T21:16:06.922900Z",
+          "type": "corroboration_or_geography_update",
+          "source": "APAnews (FR)"
+        },
+        {
+          "at": "2026-12-17T06:06:23.101040Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Al Jazeera English"
+        }
+      ],
+      "corroboration": "multi-source, multilingual",
+      "confidence": "high",
+      "independent_source_domains": [
+        "maliweb.net",
+        "fr.apanews.net",
+        "aljazeera.com"
+      ],
+      "independent_source_count": 3,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern",
+        "multi-source corroboration"
+      ]
+    },
+    {
       "id": "c861b0b710a17f16d7c6c10b7a72b0fe6de767a2",
       "event_date": "2026-12-13",
       "event_date_confidence": "explicit-text",
@@ -3016,100 +2926,6 @@
       "confidence": "moderate",
       "independent_source_domains": [
         "lefaso.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
-    },
-    {
-      "id": "96e8bf725e2d427d23390235b739286a121a83b8",
-      "event_date": "2026-12-13",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-year-corrected",
-      "published_at": "2026-12-16T15:04:18Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-16T21:16:01.793092Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "kidnapping",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Yanfolila: FAMa forces free 18 hostages...",
-      "summary": "Yanfolila: The FAMa free 18 Chinese hostages abducted from mining sites Abducted on 11 December from mining sites in Béréko and Zambala, in the cercle of Yanfolila, eighteen Chinese nationals were freed on 13 December by the Malian Armed Forces (FAMa) during a special operation. Good news from the Cercle of Yanfolila . On Sunday, 13 December 2020, the Malian Armed Forces (FAMa) freed eighteen Chinese nationals who had been abducted two days earlier by armed terrorist groups from mining sites located in Béréko and Zambala, in the Filamana district.",
-      "sources": [
-        "Maliweb"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.maliweb.net/insecurite/yanfolila-les-fama-liberent-18-otages-chinois-enleves-sur-des-sites-3122765.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.maliweb.net/insecurite/yanfolila-les-fama-liberent-18-otages-chinois-enleves-sur-des-sites-3122765.html",
-          "source": "Maliweb",
-          "title": "Yanfolila: FAMa forces free 18 hostages...",
-          "summary": "Yanfolila: The FAMa free 18 Chinese hostages abducted from mining sites Abducted on 11 December from mining sites in Béréko and Zambala, in the cercle of Yanfolila, eighteen Chinese nationals were freed on 13 December by the Malian Armed Forces (FAMa) during a special operation. Good news from the Cercle of Yanfolila . On Sunday, 13 December 2020, the Malian Armed Forces (FAMa) freed eighteen Chinese nationals who had been abducted two days earlier by armed terrorist groups from mining sites located in Béréko and Zambala, in the Filamana district.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-16T21:16:01.793092Z",
-      "updated_at": "2026-12-16T21:16:01.793092Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "security_force",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-16T21:16:01.793092Z",
-          "type": "event_created",
-          "source": "Maliweb"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "maliweb.net"
       ],
       "independent_source_count": 1,
       "significance": "SIGNIFICANT",
@@ -3671,9 +3487,365 @@
       "significance_reasons": [
         "operational security event"
       ]
+    },
+    {
+      "id": "7f1894363d746dcf7ad9de3735dfe18c88ced3f3",
+      "event_date": "2026-12-13",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "relative-yesterday",
+      "published_at": "2026-12-14T16:04:12Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-14T21:04:15.589436Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "kidnapping",
+      "country": "Niger",
+      "city": "Dosso",
+      "lat": 13.049,
+      "lng": 3.1937,
+      "locations": [
+        {
+          "name": "Dosso",
+          "country": "Niger",
+          "lat": 13.049,
+          "lng": 3.1937,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Tillabéri",
+          "country": "Niger",
+          "lat": 14.2071,
+          "lng": 1.4542,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Niger: A former governor and traditional leader kidnapped by armed men in Dosso",
+      "summary": "Diori Douramane, former governor of Tillabéri and traditional leader of Falwel, was kidnapped on Sunday by armed men in the Dosso region, an area that has seen a sharp increase in jihadist violence over the past few years. . A prominent traditional leader and former governor of Niger was \"kidnapped by armed men\" on Sunday in the Dosso region of south-western Niger, AFP learned from local sources on Monday.",
+      "sources": [
+        "SeneNews"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.senenews.com/actualites/societe/niger-un-chef-traditionnel-et-ex-gouverneur-enleve-par-des-hommes-armes-dans-le-sud-ouest-sources-locales_609555.html"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.senenews.com/actualites/societe/niger-un-chef-traditionnel-et-ex-gouverneur-enleve-par-des-hommes-armes-dans-le-sud-ouest-sources-locales_609555.html",
+          "source": "SeneNews",
+          "title": "Niger: A former governor and traditional leader kidnapped by armed men in Dosso",
+          "summary": "Diori Douramane, former governor of Tillabéri and traditional leader of Falwel, was kidnapped on Sunday by armed men in the Dosso region, an area that has seen a sharp increase in jihadist violence over the past few years. . A prominent traditional leader and former governor of Niger was \"kidnapped by armed men\" on Sunday in the Dosso region of south-western Niger, AFP learned from local sources on Monday.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-14T21:04:15.589436Z",
+      "updated_at": "2026-12-14T21:04:15.589436Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-14T21:04:15.589436Z",
+          "type": "event_created",
+          "source": "SeneNews"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "senenews.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "multi-location activity"
+      ]
+    },
+    {
+      "id": "c366b0af69b259f855eb3b270be408339d8397d3",
+      "event_date": "2026-12-13",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2026-12-14T19:56:16Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-14T21:04:15.452114Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Operation Dougoukoloko: airstrikes and neutralisations reported in the Tonka, Nampala, Dioumara, Kwala and Zantiquila areas",
+      "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On Sunday, 13 December 2026, the use of precise intelligence made it possible to locate, ten (10) kilometres south-west of Zantiquila, a group of terrorist individuals who were attempting to establish themselves in the Faya forest.",
+      "sources": [
+        "Bamada"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://bamada.net/operation-dougoukoloko-frappes-aeriennes-et-neutralisations-signalees-dans-les-zones-de-tonka-nampala-dioumara-kwala-et-zantiquila"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://bamada.net/operation-dougoukoloko-frappes-aeriennes-et-neutralisations-signalees-dans-les-zones-de-tonka-nampala-dioumara-kwala-et-zantiquila",
+          "source": "Bamada",
+          "title": "Operation Dougoukoloko: airstrikes and neutralisations reported in the Tonka, Nampala, Dioumara, Kwala and Zantiquila areas",
+          "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On Sunday, 13 December 2026, the use of precise intelligence made it possible to locate, ten (10) kilometres south-west of Zantiquila, a group of terrorist individuals who were attempting to establish themselves in the Faya forest.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-14T21:04:15.452114Z",
+      "updated_at": "2026-12-14T21:04:15.452114Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-14T21:04:15.452114Z",
+          "type": "event_created",
+          "source": "Bamada"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "bamada.net"
+      ],
+      "independent_source_count": 1,
+      "significance": "ROUTINE",
+      "significance_reasons": [
+        "limited currently observed significance"
+      ]
+    },
+    {
+      "id": "624c1dafc046db0d42a6f6956b0337b293c6d257",
+      "event_date": "2026-12-13",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-13T19:03:21Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-13T22:20:38.832074Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": null,
+      "claimant": "State",
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": "Léré",
+      "lat": 15.7167,
+      "lng": -4.8333,
+      "locations": [
+        {
+          "name": "Léré",
+          "country": "Mali",
+          "lat": 15.7167,
+          "lng": -4.8333,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Timbuktu",
+          "country": "Mali",
+          "lat": 16.7666,
+          "lng": -3.0026,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Bamako",
+          "country": "Mali",
+          "lat": 12.6392,
+          "lng": -8.0029,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Mali: The army strikes terrorist positions near Léré, Kolondiéba and Zouéra",
+      "summary": "The Malian Armed Forces (FAMa) carried out a series of strikes on 12 and 13 December, as part of Operation Dougoukoloko. This was announced by the General Staff of the Armed Forces in a statement published on Sunday, 13 December. According to the army, these strikes targeted the positions and logistical resources of armed terrorist groups in the sectors of Léré, Kolondiéba and Timbuktu.",
+      "sources": [
+        "Malijet",
+        "Bamada"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 2,
+      "report_urls": [
+        "https://malijet.com/actualte_dans_les_regions_du_mali/313253-mali-larmee-frappe-des-positions-terroristes-pres-de-lere.html",
+        "https://bamada.net/operation-dougoukoloko-les-fama-frappent-les-groupes-armes-terroristes-a-lere-kolondieba-et-zouera"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313253-mali-larmee-frappe-des-positions-terroristes-pres-de-lere.html",
+          "source": "Malijet",
+          "title": "Mali: The army strikes terrorist positions near Léré, Kolondiéba and Zouéra",
+          "summary": "The Malian Armed Forces (FAMa) carried out a series of strikes on 12 and 13 December, as part of Operation Dougoukoloko. This was announced by the General Staff of the Armed Forces in a statement published on Sunday, 13 December. According to the army, these strikes targeted the positions and logistical resources of armed terrorist groups in the sectors of Léré, Kolondiéba and Timbuktu.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://bamada.net/operation-dougoukoloko-les-fama-frappent-les-groupes-armes-terroristes-a-lere-kolondieba-et-zouera",
+          "source": "Bamada",
+          "title": "Operation Dougoukoloko: FAMa strike armed terrorist groups in Léré, Kolondiéba and Zouéra",
+          "summary": "Counter-terrorism: The Malian army claims a new wave of airstrikes In a statement released this Sunday, the Malian military command reported a series of strikes against jihadist targets in the areas of Léré, Kolondiéba, Timbuktu and near Zouéra. For Bamako, these strikes carried out on 12 and 13 December are part of the Dougoukoloko campaign. .",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-13T22:20:38.832074Z",
+      "updated_at": "2026-12-14T03:54:24.092366Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-13T22:20:38.832074Z",
+          "type": "event_created",
+          "source": "Malijet"
+        },
+        {
+          "at": "2026-12-14T03:54:24.092366Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Bamada"
+        }
+      ],
+      "corroboration": "limited corroboration",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "malijet.com",
+        "bamada.net"
+      ],
+      "independent_source_count": 2,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "multi-location activity"
+      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-18T20:28:20Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T00:16:58.213889Z",
+      "discovered_at": "2026-12-19T00:16:58.213889Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Precision strikes by the FAMa: ammunition depot hit in Dogofri, position neutralised in Tonka",
+      "url": "https://bamada.net/frappes-de-precision-des-fama-depot-de-munitions-touche-a-dogofri-position-neutralisee-a-tonka"
+    },
     {
       "published_at": "2026-12-18T19:40:08Z",
       "published_date_source": "feed",
@@ -3689,7 +3861,7 @@
       "city": "Ségou",
       "event_type": "political/security policy",
       "candidate_event": false,
-      "title": "PASSATION DE COMMANDEMENT : le Colonel Ibrahim SAMASSA prend les commandes de la Région Militaire N° 2",
+      "title": "HANDOVER OF COMMAND: Colonel Ibrahim SAMASSA takes over command of Military Region No. 2",
       "url": "https://bamada.net/passation-de-commandement-le-colonel-ibrahim-samassa-prend-les-commandes-de-la-region-militaire-n-2"
     },
     {
@@ -3707,7 +3879,7 @@
       "city": "Ouagadougou",
       "event_type": null,
       "candidate_event": false,
-      "title": "Groupement de gendarmerie mobile de Ouagadougou : le soutien psychosocial et la parentalité militaire au cœur d’un atelier de 72h",
+      "title": "Ouagadougou Mobile Gendarmerie Group: Psychosocial support and military parenting at the heart of a 72-hour workshop",
       "url": "https://www.lobspaalga.com/2026/12/18/groupement-de-gendarmerie-mobile-de-ouagadougou-le-soutien-psychosocial-et-la-parentalite-militaire-au-coeur-dun-atelier-de-72h/"
     },
     {
@@ -3725,7 +3897,7 @@
       "city": "Bamako",
       "event_type": null,
       "candidate_event": false,
-      "title": "Mali : le paiement en espèces des contraventions interdit",
+      "title": "Mali: Cash payment of fines prohibited",
       "url": "https://www.studiotamani.org/211734-mali-fin-du-paiement-en-especes-des-contraventions"
     },
     {
@@ -3743,7 +3915,7 @@
       "city": null,
       "event_type": null,
       "candidate_event": false,
-      "title": "Le Mali digitalise les paiements de contraventions de police",
+      "title": "Mali is digitalising the payment of police fines",
       "url": "https://www.seneweb.com/fr/news/Afrique/le-mali-digitalise-les-paiements-de-contraventions-de-police_n_999006810.html"
     },
     {
@@ -3761,7 +3933,7 @@
       "city": null,
       "event_type": null,
       "candidate_event": false,
-      "title": "« La souveraineté n’est pas un slogan, mais un sacrifice » : le dirigeant du Niger adresse ses vœ...",
+      "title": "\"Sovereignty is not a slogan, but a sacrifice\": The leader of Niger expresses his wishes...",
       "url": "https://www.maliweb.net/international/la-souverainete-nest-pas-un-slogan-mais-un-sacrifice-le-dirigeant-du-3122876.html"
     },
     {
@@ -3941,7 +4113,7 @@
       "city": "Niamey",
       "event_type": null,
       "candidate_event": false,
-      "title": "Image Publié le 18 décembre 2026 Afrique Sahel: le Mali, le Niger et le Burkina Faso en passe de gagner leur pari diplomatique Malgré les sanctions, les menaces d'intervention militaire et les tentatives d'isolement, les régimes militaires du Mali, du Niger et du Burkina Faso…",
+      "title": "Image Published on 18 December 2026 Africa Sahel: Mali, Niger and Burkina Faso on track to win their diplomatic gamble Despite sanctions, threats of military intervention and attempts at isolation, the military regimes of Mali, Niger and Burkina Faso…",
       "url": "https://information.tv5monde.com/afrique/sahel-le-mali-le-niger-et-le-burkina-faso-en-passe-de-gagner-leur-pari-diplomatique-2849457"
     },
     {
@@ -3997,6 +4169,24 @@
       "candidate_event": true,
       "title": "Mali: JNIM jihadists have maintained the blockade of Tonka for three weeks, while the army continues its operations",
       "url": "https://www.rfi.fr/fr/afrique/20261218-mali-les-jihadistes-du-jnim-maintiennent-le-blocus-de-tonka-depuis-trois-semaines-l-arm%C3%A9e-poursuit-ses-op%C3%A9rations"
+    },
+    {
+      "published_at": "2026-12-18T00:00:00Z",
+      "published_date_source": "visible-publication-label",
+      "published_time_precision": "date-only",
+      "collected_at": "2026-12-19T00:16:58.677182Z",
+      "discovered_at": "2026-12-19T00:16:58.677182Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0011",
+      "source": "LeFaso.net",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Online scams: Orange Burkina Faso educates its customers about fraudsters' methods and protection measures",
+      "url": "https://lefaso.net/%E2%80%8EArnaques-en-ligne-Orange-Burkina-Faso-sensibilise-ses-clients-sur-les"
     },
     {
       "published_at": "2026-12-17T21:25:39Z",
@@ -4357,42 +4547,6 @@
       "candidate_event": false,
       "title": "Dr Ahmadou Touré: \"The persistent shortfalls in fused intelligence and dedicated air capabilities must be addressed.\"",
       "url": "https://journaldumali.com/dr-ahmadou-toure-les-deficits-persistants-en-matiere-de-renseignement-fusionne-et-de-capacites-aeriennes-propres-doivent-etre-combles/"
-    },
-    {
-      "published_at": "2026-12-17T12:36:52Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T13:52:25.359774Z",
-      "discovered_at": "2026-12-17T13:52:25.359774Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0001",
-      "source": "RFI Afrique",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "clash",
-      "candidate_event": true,
-      "title": "Mali: The army claims to have freed eighteen Chinese hostages – operation or ransom?",
-      "url": "https://www.rfi.fr/fr/afrique/20261217-mali-l-arm%C3%A9e-affirme-avoir-lib%C3%A9r%C3%A9-dix-huit-otages-chinois-op%C3%A9ration-ou-ran%C3%A7on"
-    },
-    {
-      "published_at": "2026-12-17T12:36:12Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T13:52:21.690096Z",
-      "discovered_at": "2026-12-17T13:52:21.690096Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Modernisation of the FAMa: The CNT unanimously adopts the reform of the Armed Forces' Human Resources Directorate",
-      "url": "https://bamada.net/modernisation-des-fama-le-cnt-adopte-a-lunanimite-la-reforme-de-la-direction-des-ressources-humaines-des-armees"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."

@@ -277,13 +277,13 @@ function renderLegacyMap(){
   let events=state.events.filter(e=>eventInWindow(e,state.mapDays)&&(!state.timelineDate||e.event_date===state.timelineDate));
   if(state.actorFilter!=='all')events=events.filter(e=>e.actor===state.actorFilter);
 
-  // One fused event can legitimately contain several explicitly named places. Render each
-  // place as a linked map point while keeping the event count itself unique.
+  // One story = one map point, at the event's main place, even when it names several places.
   const mapRows=[];
   events.slice(0,400).forEach(e=>{
     const locs=Array.isArray(e.incident_locations)?e.incident_locations.filter(l=>hasCoord(l?.lat,l?.lng)):[];
     if(locs.length){
-      locs.forEach(l=>mapRows.push({...e,city:l.name||e.city,country:l.country||e.country,lat:Number(l.lat),lng:Number(l.lng),_mapped_location:true,_event_id:e.id}));
+      const l=locs[0];
+      mapRows.push({...e,city:l.name||e.city,country:l.country||e.country,lat:Number(l.lat),lng:Number(l.lng),_mapped_location:true,_event_id:e.id});
       return;
     }
     if(hasCoord(e.lat,e.lng)){const lat=Number(e.lat),lng=Number(e.lng);mapRows.push({...e,lat,lng,_event_id:e.id});return}
@@ -336,7 +336,7 @@ function renderLegacyMap(){
   const visibleEvents=events;
   const hasPrecise=e=>(Array.isArray(e.incident_locations)&&e.incident_locations.some(l=>hasCoord(l?.lat,l?.lng)))||hasCoord(e.lat,e.lng);
   const precise=visibleEvents.filter(hasPrecise);
-  const mapPointCount=precise.reduce((n,e)=>{const locs=Array.isArray(e.incident_locations)?e.incident_locations.filter(l=>hasCoord(l?.lat,l?.lng)):[];return n+(locs.length||1)},0);
+  const mapPointCount=precise.length;
   const countCountry=name=>visibleEvents.filter(e=>e.country===name).length;
   const countryLevelCount=visibleEvents.filter(e=>!hasPrecise(e)&&Boolean(COUNTRY_EVENT_ANCHORS[e.country])).length;
   const unresolvedRows=visibleEvents.filter(e=>!hasPrecise(e)&&!COUNTRY_EVENT_ANCHORS[e.country]);

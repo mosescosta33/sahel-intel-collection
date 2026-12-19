@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "site_patch_version": "3.3.5",
   "reporting_date": "2026-12-20",
-  "generated_at": "2026-12-18T20:42:35.017749Z",
+  "generated_at": "2026-12-19T00:20:25.474099Z",
   "coverage": [
     "Mali",
     "Burkina Faso",
@@ -54,7 +54,7 @@
   "emerging_patterns": [
     "JNIM 7-day activity is higher than the preceding 7-day window (0 → 1).",
     "IS Sahel 7-day activity is lower than the preceding 7-day window (1 → 0).",
-    "State 7-day activity is lower than the preceding 7-day window (14 → 13)."
+    "State 7-day activity is lower than the preceding 7-day window (15 → 10)."
   ],
   "intelligence_gaps": [
     "Collection confidence is low, so absence of reporting should not be interpreted as absence of activity."
@@ -94,8 +94,8 @@
     "State": {
       "events": 0,
       "delta_vs_previous_day": 0,
-      "current_7d": 13,
-      "previous_7d": 14,
+      "current_7d": 10,
+      "previous_7d": 15,
       "countries": [],
       "event_types": []
     }

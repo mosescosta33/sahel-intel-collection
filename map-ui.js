@@ -280,7 +280,12 @@
     visibleEvents.forEach((e,i)=>{
       const locations=Array.isArray(e.incident_locations)&&e.incident_locations.length?e.incident_locations:Array.isArray(e.locations)&&e.locations.length?e.locations:[];
       const valid=locations.filter(l=>goodCoord(l?.lat,l?.lng)).map(l=>({...l,precision:l.precision||l.confidence||'reported-location'}));
-      let points=valid.length?valid:goodCoord(e.lat,e.lng)?[{lat:e.lat,lng:e.lng,name:e.city,country:e.country,precision:'reported-coordinate'}]:[];
+      // One story = one dot. A report that names several places (e.g. an army roundup
+      // listing Gao, Ménaka, Bamako...) is pinned once, at its main place; the other
+      // places stay in the event record instead of each getting a duplicate dot.
+      const main=goodCoord(e.lat,e.lng)?{lat:e.lat,lng:e.lng,name:e.city,country:e.country,precision:'reported-coordinate'}:null;
+      const usesIncident=Array.isArray(e.incident_locations)&&e.incident_locations.length&&valid.length;
+      let points=usesIncident?[valid[0]]:main?[main]:valid.length?[valid[0]]:[];
       if(!points.length){
         const city=cityFallback(e);
         if(city)points=[city];
