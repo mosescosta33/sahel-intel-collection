@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T01:59:45.647024Z",
+  "generated_at": "2026-12-19T05:32:03.812915Z",
   "window_days": 30,
   "cutoff": "2026-11-19",
-  "reports": 696,
+  "reports": 695,
   "incident_reports": 186,
   "candidate_events": 119,
   "corroborated_events": 34,
@@ -35,7 +35,7 @@
   },
   "by_language": {
     "fr": 570,
-    "en": 82,
+    "en": 81,
     "ar": 44
   },
   "by_confidence": {
@@ -58,7 +58,7 @@
     {
       "source_code": "SRC-0005",
       "source": "Maliweb",
-      "count": 49
+      "count": 50
     },
     {
       "source_code": "SRC-0092",
@@ -91,13 +91,13 @@
       "count": 17
     },
     {
-      "source_code": "SRC-0015",
-      "source": "ActuNiger",
-      "count": 17
-    },
-    {
       "source_code": "SRC-0010",
       "source": "Burkina24",
+      "count": 16
+    },
+    {
+      "source_code": "SRC-0015",
+      "source": "ActuNiger",
       "count": 16
     },
     {
@@ -304,7 +304,7 @@
     },
     {
       "date": "2026-12-19",
-      "reports": 0,
+      "reports": 1,
       "events": 0
     }
   ],
@@ -3868,6 +3868,24 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2026-12-19T02:10:02Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T05:29:41.101209Z",
+      "discovered_at": "2026-12-19T05:29:41.101209Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Strengthening and modernising the national defence force: Assimi Goïta presides over the handover of equipment and...",
+      "url": "https://www.maliweb.net/armee/renforcement-et-modernisation-de-loutil-de-defense-national-assimi-3122861.html"
+    },
+    {
       "published_at": "2026-12-18T23:05:59Z",
       "published_date_source": "jsonld:dateCreated",
       "published_time_precision": "datetime",
@@ -4568,24 +4586,6 @@
       "candidate_event": false,
       "title": "The United States extends the production of Abrams tanks until 2036, concurrently with the development of a new generation.",
       "url": "https://asharq.com/defense/206566/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%AA%D9%85%D8%AF%D8%AF-%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%AF%D8%A8%D8%A7%D8%A8%D8%A7%D8%AA-abrams-%D8%A8%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D9%86-%D9%85%D8%B9-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AC%D9%8A%D9%84-%D8%AC%D8%AF%D9%8A%D8%AF/"
-    },
-    {
-      "published_at": "2026-12-17T16:49:15Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T20:44:00.619219Z",
-      "discovered_at": "2026-12-17T20:44:00.619219Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0080",
-      "source": "L'Indépendant (Mali)",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Terrorism: Côte d'Ivoire is ready for military intervention in Mali and Burkina Faso",
-      "url": "https://lindependant.ml/article/terrorisme-la-cote-divoire-prete-pour-une-intervention-militaire-au-mali-et-au-burkina-faso"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
