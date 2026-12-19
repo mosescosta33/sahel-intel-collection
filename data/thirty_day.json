@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T10:13:24.168286Z",
+  "generated_at": "2026-12-19T14:23:27.873954Z",
   "window_days": 30,
   "cutoff": "2026-11-19",
-  "reports": 694,
-  "incident_reports": 185,
+  "reports": 689,
+  "incident_reports": 181,
   "candidate_events": 118,
   "corroborated_events": 34,
   "mapped_events": 97,
   "mapped_locations": 169,
-  "distinct_sources": 93,
+  "distinct_sources": 94,
   "by_actor": {
     "State": 76,
     "JNIM": 20,
@@ -34,9 +34,9 @@
     "air/drone strike": 2
   },
   "by_language": {
-    "fr": 568,
-    "en": 81,
-    "ar": 45
+    "fr": 562,
+    "en": 83,
+    "ar": 44
   },
   "by_confidence": {
     "moderate": 60,
@@ -53,7 +53,7 @@
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 56
+      "count": 55
     },
     {
       "source_code": "SRC-0005",
@@ -86,14 +86,14 @@
       "count": 18
     },
     {
-      "source_code": "SRC-0004",
-      "source": "Studio Tamani",
-      "count": 17
-    },
-    {
       "source_code": "SRC-0015",
       "source": "ActuNiger",
       "count": 16
+    },
+    {
+      "source_code": "SRC-0004",
+      "source": "Studio Tamani",
+      "count": 15
     },
     {
       "source_code": "SRC-0010",
@@ -101,9 +101,9 @@
       "count": 15
     },
     {
-      "source_code": "SRC-0085",
-      "source": "Seneweb",
-      "count": 14
+      "source_code": "SRC-0012",
+      "source": "Sidwaya",
+      "count": 13
     }
   ],
   "top_locations": [
@@ -304,7 +304,7 @@
     },
     {
       "date": "2026-12-19",
-      "reports": 4,
+      "reports": 7,
       "events": 0
     }
   ],
@@ -3892,6 +3892,60 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2026-12-19T13:22:48.936000Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T14:21:53.964129Z",
+      "discovered_at": "2026-12-19T14:21:53.964129Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0089",
+      "source": "Le360 Afrique",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "clash",
+      "candidate_event": true,
+      "title": "Mali: Over 1,500 terrorists neutralised in six weeks, according to the army",
+      "url": "https://afrique.le360.ma/politique/mali-plus-de-1500-terroristes-mis-hors-de-combat-en-six-semaines-selon-larmee_GZCQ5ZSKXZBZXM4EX5EB4X7T24/"
+    },
+    {
+      "published_at": "2026-12-19T12:34:07.895000Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T14:21:55.143857Z",
+      "discovered_at": "2026-12-19T14:21:55.143857Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0042",
+      "source": "DW Africa (EN)",
+      "language": "en",
+      "actor": "State",
+      "country": "Niger",
+      "city": null,
+      "event_type": "law enforcement",
+      "candidate_event": false,
+      "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+      "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914"
+    },
+    {
+      "published_at": "2026-12-19T11:14:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T14:21:56.005526Z",
+      "discovered_at": "2026-12-19T14:21:56.005526Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0130",
+      "source": "Modern Ghana",
+      "language": "en",
+      "actor": "State",
+      "country": "Niger",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Niger at 68: Pupils at a Turkish Maarif school tur...",
+      "url": "https://www.modernghana.com/news/1555089/niger-at-68-pupils-at-a-turkish-maarif-school.html"
+    },
+    {
       "published_at": "2026-12-19T08:48:17Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4320,7 +4374,7 @@
       "city": "Niamey",
       "event_type": null,
       "candidate_event": false,
-      "title": "Image Publié le 18 décembre 2026 Afrique Sahel: le Mali, le Niger et le Burkina Faso en passe de gagner leur pari diplomatique Malgré les sanctions, les menaces d'intervention militaire et les tentatives d'isolement, les régimes militaires du Mali, du Niger et du Burkina Faso…",
+      "title": "Image Published on 18 December 2026 Africa Sahel: Mali, Niger and Burkina Faso on track to win their diplomatic gamble Despite sanctions, threats of military intervention and attempts at isolation, the military regimes of Mali, Niger and Burkina Faso…",
       "url": "https://information.tv5monde.com/afrique/sahel-le-mali-le-niger-et-le-burkina-faso-en-passe-de-gagner-leur-pari-diplomatique-2849457"
     },
     {
@@ -4428,7 +4482,7 @@
       "city": "Ouagadougou",
       "event_type": "security operation",
       "candidate_event": false,
-      "title": "Arnaques en ligne : Orange Burkina Faso sensibilise ses clients sur les méthodes des fraudeurs et les dispositifs de protection",
+      "title": "Online scams: Orange Burkina Faso educates its customers about fraudsters' methods and protection measures",
       "url": "https://lefaso.net/%E2%80%8EArnaques-en-ligne-Orange-Burkina-Faso-sensibilise-ses-clients-sur-les"
     },
     {
@@ -4556,60 +4610,6 @@
       "candidate_event": true,
       "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group",
       "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6"
-    },
-    {
-      "published_at": "2026-12-17T19:39:22Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T20:43:57.211524Z",
-      "discovered_at": "2026-12-17T20:43:57.211524Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Ménaka",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "MENAKA: Colonel Mamary SAMAKE meets with deployed units",
-      "url": "https://bamada.net/menaka-le-colonel-mamary-samake-au-contact-des-unites-deployees"
-    },
-    {
-      "published_at": "2026-12-17T19:21:25Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T20:43:56.872665Z",
-      "discovered_at": "2026-12-17T20:43:56.872665Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0032",
-      "source": "Sky News Arabia",
-      "language": "ar",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": "Gao",
-      "event_type": "attack",
-      "candidate_event": true,
-      "title": "Reports of an attack on a Russian base in Gao, northern Mali",
-      "url": "https://www.skynewsarabia.com/world/1912052-%D8%A3%D9%86%D8%A8%D8%A7%D8%A1-%D9%87%D8%AC%D9%88%D9%85-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%BA%D8%A7%D9%88-%D8%B4%D9%85%D8%A7%D9%84-%D9%85%D8%A7%D9%84%D9%8A"
-    },
-    {
-      "published_at": "2026-12-17T19:11:49Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-19T00:47:30.169488Z",
-      "discovered_at": "2026-12-19T00:47:30.169488Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0215",
-      "source": "تكنت",
-      "language": "ar",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": "Gao",
-      "event_type": "attack",
-      "candidate_event": true,
-      "title": "Mali: Nasr al-Islam claims responsibility for an attack on the Russian African Corps in Gao",
-      "url": "https://tig.mr/contents/article/65146"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
