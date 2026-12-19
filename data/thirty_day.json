@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-19T00:39:41.883485Z",
+  "generated_at": "2026-12-19T00:50:47.309073Z",
   "window_days": 30,
   "cutoff": "2026-11-19",
-  "reports": 682,
-  "incident_reports": 176,
-  "candidate_events": 112,
-  "corroborated_events": 31,
-  "mapped_events": 91,
-  "mapped_locations": 163,
-  "distinct_sources": 84,
+  "reports": 695,
+  "incident_reports": 186,
+  "candidate_events": 119,
+  "corroborated_events": 33,
+  "mapped_events": 98,
+  "mapped_locations": 170,
+  "distinct_sources": 92,
   "by_actor": {
-    "State": 71,
-    "JNIM": 19,
-    "Other": 17,
+    "State": 75,
+    "JNIM": 20,
+    "Other": 19,
     "IS Sahel": 3,
     "Africa Corps/Wagner": 2
   },
   "by_country": {
-    "Mali": 100,
-    "Niger": 8,
+    "Mali": 104,
+    "Niger": 11,
     "Burkina Faso": 4
   },
   "by_event_type": {
     "security operation": 48,
-    "attack": 19,
+    "attack": 25,
     "kidnapping": 11,
     "clash": 8,
     "territorial seizure/blockade": 7,
@@ -31,17 +31,17 @@
     "IED/explosion": 5,
     "raid": 4,
     "civilian targeting": 3,
-    "air/drone strike": 1
+    "air/drone strike": 2
   },
   "by_language": {
-    "fr": 565,
+    "fr": 569,
     "en": 82,
-    "ar": 35
+    "ar": 44
   },
   "by_confidence": {
     "moderate": 59,
-    "low": 43,
-    "moderate-high": 7,
+    "low": 49,
+    "moderate-high": 8,
     "high": 3
   },
   "top_sources": [
@@ -117,7 +117,7 @@
     },
     {
       "location": "Bamako",
-      "count": 18
+      "count": 19
     },
     {
       "location": "Niono",
@@ -132,27 +132,27 @@
       "count": 11
     },
     {
+      "location": "Gao",
+      "count": 7
+    },
+    {
       "location": "Nioro du Sahel",
       "count": 7
+    },
+    {
+      "location": "Tillabéri",
+      "count": 7
+    },
+    {
+      "location": "Ménaka",
+      "count": 6
     },
     {
       "location": "Ségou",
       "count": 6
     },
     {
-      "location": "Tillabéri",
-      "count": 6
-    },
-    {
       "location": "Douentza",
-      "count": 5
-    },
-    {
-      "location": "Gao",
-      "count": 5
-    },
-    {
-      "location": "Mopti",
       "count": 5
     }
   ],
@@ -260,27 +260,27 @@
     {
       "date": "2026-12-10",
       "reports": 19,
-      "events": 1
+      "events": 2
     },
     {
       "date": "2026-12-11",
       "reports": 25,
-      "events": 5
+      "events": 8
     },
     {
       "date": "2026-12-12",
-      "reports": 16,
+      "reports": 17,
       "events": 0
     },
     {
       "date": "2026-12-13",
-      "reports": 21,
-      "events": 13
+      "reports": 23,
+      "events": 12
     },
     {
       "date": "2026-12-14",
-      "reports": 53,
-      "events": 7
+      "reports": 54,
+      "events": 8
     },
     {
       "date": "2026-12-15",
@@ -289,18 +289,18 @@
     },
     {
       "date": "2026-12-16",
-      "reports": 26,
-      "events": 3
+      "reports": 29,
+      "events": 5
     },
     {
       "date": "2026-12-17",
-      "reports": 37,
+      "reports": 41,
       "events": 5
     },
     {
       "date": "2026-12-18",
-      "reports": 25,
-      "events": 1
+      "reports": 27,
+      "events": 2
     },
     {
       "date": "2026-12-19",
@@ -309,6 +309,106 @@
     }
   ],
   "latest_events": [
+    {
+      "id": "ca3e248fed908166dd9eb9cfbcda9050d14ff291",
+      "event_date": "2026-12-18",
+      "event_date_confidence": "publication-proxy",
+      "event_date_source": "jsonld:datePublished",
+      "published_at": "2026-12-18T05:08:46.234478Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T00:47:26.846556Z",
+      "actor": "JNIM",
+      "perpetrator": null,
+      "target": "JNIM",
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "JNIM"
+      ],
+      "parent_report_id": null,
+      "event_type": "attack",
+      "country": "Mali",
+      "city": "Ménaka",
+      "lat": 15.9182,
+      "lng": 2.4022,
+      "locations": [
+        {
+          "name": "Ménaka",
+          "country": "Mali",
+          "lat": 15.9182,
+          "lng": 2.4022,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "The Menaka attack mobilises the authorities.. Mali prepares for a counter-attack against ISIS",
+      "summary": "A security source from Mali told Erm News that five people were killed in an attack suspected to have been carried out by ISIS-Greater Sahara in the city of Ménaka, in the northeast of the country. This development has raised serious concerns about a strong resurgence of the organisation.",
+      "sources": [
+        "إرم نيوز"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.eremnews.com/news/world/iydgzh5"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.eremnews.com/news/world/iydgzh5",
+          "source": "إرم نيوز",
+          "title": "The Menaka attack mobilises the authorities.. Mali prepares for a counter-attack against ISIS",
+          "summary": "A security source from Mali told Erm News that five people were killed in an attack suspected to have been carried out by ISIS-Greater Sahara in the city of Ménaka, in the northeast of the country. This development has raised serious concerns about a strong resurgence of the organisation.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-19T00:47:26.846556Z",
+      "updated_at": "2026-12-19T00:47:26.846556Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-19T00:47:26.846556Z",
+          "type": "event_created",
+          "source": "إرم نيوز"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "eremnews.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
+      ]
+    },
     {
       "id": "58beba544a8626e821d39cbb931226632e2e38a0",
       "event_date": "2026-12-18",
@@ -410,6 +510,104 @@
       "significance": "MAJOR",
       "significance_reasons": [
         "multi-location activity"
+      ]
+    },
+    {
+      "id": "8ab09512a364a33b34f51a4f724cb12d27a020b4",
+      "event_date": "2026-12-17",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2026-12-17T07:05:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T00:47:28.648037Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "attack",
+      "country": "Niger",
+      "city": "Niamey",
+      "lat": 13.5116,
+      "lng": 2.1254,
+      "locations": [
+        {
+          "name": "Niamey",
+          "country": "Niger",
+          "lat": 13.5116,
+          "lng": 2.1254,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Algeria-Niger: Abdelmadjid Tebboune defends the deployment of troops and warns against any attack",
+      "summary": "A deployment decided with the agreement of Niamey. \"We did nothing in secret,\" said Abdelmadjid Tebboune during an interview with Algerian media broadcast on public television. The Head of State clarified that the deployment of troops had been approved by both houses of Parliament and decided \"with the consent and at the request\" of the Nigerien authorities.",
+      "sources": [
+        "africaradio.com"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.africaradio.com/actualite-117888-algerie-niger-abdelmadjid-tebboune-defend-l-envoi-de-troupes-et-met-en-garde-contre-toute-attaque"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.africaradio.com/actualite-117888-algerie-niger-abdelmadjid-tebboune-defend-l-envoi-de-troupes-et-met-en-garde-contre-toute-attaque",
+          "source": "africaradio.com",
+          "title": "Algeria-Niger: Abdelmadjid Tebboune defends the deployment of troops and warns against any attack",
+          "summary": "A deployment decided with the agreement of Niamey. \"We did nothing in secret,\" said Abdelmadjid Tebboune during an interview with Algerian media broadcast on public television. The Head of State clarified that the deployment of troops had been approved by both houses of Parliament and decided \"with the consent and at the request\" of the Nigerien authorities.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "security_force"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-19T00:47:28.648037Z",
+      "updated_at": "2026-12-19T00:47:28.648037Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "security_force"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-19T00:47:28.648037Z",
+          "type": "event_created",
+          "source": "africaradio.com"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "africaradio.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern"
       ]
     },
     {
@@ -704,106 +902,6 @@
       ]
     },
     {
-      "id": "965b4c1fe5d822932589c22c31a3eca089519196",
-      "event_date": "2026-12-17",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "relative-today",
-      "published_at": "2026-12-17T19:21:25Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T20:43:56.872665Z",
-      "actor": "JNIM",
-      "perpetrator": null,
-      "target": "JNIM",
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "JNIM"
-      ],
-      "parent_report_id": null,
-      "event_type": "attack",
-      "country": "Mali",
-      "city": "Gao",
-      "lat": 16.2717,
-      "lng": -0.0447,
-      "locations": [
-        {
-          "name": "Gao",
-          "country": "Mali",
-          "lat": 16.2717,
-          "lng": -0.0447,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Reports of an attack on a Russian base in Gao, northern Mali",
-      "summary": "Local sources told Sky News Arabia today, Thursday, that an attack by the Al-Qaeda-affiliated group Jama'at Nasr al-Islam wal-Muslimin on the military airport in the northern Malian city of Gao, known as Camp \"Fihroun Ag Al-Nassar\", resulted in the destruction of a Russian \"Africa Corps\" Su-24 fighter jet and two Malian army helicopters. The sources added that the attackers used drones and projectiles to target the strategic base used by the Russians in their operations in the north of the country and on the borders with Niger and Burkina Faso.",
-      "sources": [
-        "Sky News Arabia"
-      ],
-      "languages": [
-        "ar"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.skynewsarabia.com/world/1912052-%D8%A3%D9%86%D8%A8%D8%A7%D8%A1-%D9%87%D8%AC%D9%88%D9%85-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%BA%D8%A7%D9%88-%D8%B4%D9%85%D8%A7%D9%84-%D9%85%D8%A7%D9%84%D9%8A"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.skynewsarabia.com/world/1912052-%D8%A3%D9%86%D8%A8%D8%A7%D8%A1-%D9%87%D8%AC%D9%88%D9%85-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%BA%D8%A7%D9%88-%D8%B4%D9%85%D8%A7%D9%84-%D9%85%D8%A7%D9%84%D9%8A",
-          "source": "Sky News Arabia",
-          "title": "Reports of an attack on a Russian base in Gao, northern Mali",
-          "summary": "Local sources told Sky News Arabia today, Thursday, that an attack by the Al-Qaeda-affiliated group Jama'at Nasr al-Islam wal-Muslimin on the military airport in the northern Malian city of Gao, known as Camp \"Fihroun Ag Al-Nassar\", resulted in the destruction of a Russian \"Africa Corps\" Su-24 fighter jet and two Malian army helicopters. The sources added that the attackers used drones and projectiles to target the strategic base used by the Russians in their operations in the north of the country and on the borders with Niger and Burkina Faso.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-17T20:43:56.872665Z",
-      "updated_at": "2026-12-17T20:43:56.872665Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-17T20:43:56.872665Z",
-          "type": "event_created",
-          "source": "Sky News Arabia"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "skynewsarabia.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern"
-      ]
-    },
-    {
       "id": "a1b0e5e8251478b19e752e9686134f60ed0c51be",
       "event_date": "2026-12-17",
       "event_date_confidence": "explicit-text",
@@ -913,6 +1011,104 @@
       ]
     },
     {
+      "id": "440059b22eb29021b9fa950102f8a381c48509b8",
+      "event_date": "2026-12-16",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2026-12-17T21:53:32Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T00:47:27.952146Z",
+      "actor": "State",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "attack",
+      "country": "Mali",
+      "city": "Gao",
+      "lat": 16.2717,
+      "lng": -0.0447,
+      "locations": [
+        {
+          "name": "Gao",
+          "country": "Mali",
+          "lat": 16.2717,
+          "lng": -0.0447,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Mali: A drone attack targets a Russian base at Gao Airport. A group linked to Al-Qaeda claims responsibility for the operation.",
+      "summary": "The city of Gao, in northern Mali, witnessed a drone attack targeting a military camp inside Gao Airport, which houses troops from the Malian Army and members of the Russian Africa Corps. This new development reflects the increasing targeting of military sites in the Sahel region. According to the Ay Sahel website, which specialises in monitoring the security situation in the Sahel region, the attack took place on the night of Wednesday, 16 December, and targeted the \"Ferehoun Ag Alinsar\" camp, also known as Camp One, inside the military airport.",
+      "sources": [
+        "Tunisie Telegraph"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://tunisie-telegraph.com/2026/12/%D9%85%D8%A7%D9%84%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://tunisie-telegraph.com/2026/12/%D9%85%D8%A7%D9%84%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A/",
+          "source": "Tunisie Telegraph",
+          "title": "Mali: A drone attack targets a Russian base at Gao Airport. A group linked to Al-Qaeda claims responsibility for the operation.",
+          "summary": "The city of Gao, in northern Mali, witnessed a drone attack targeting a military camp inside Gao Airport, which houses troops from the Malian Army and members of the Russian Africa Corps. This new development reflects the increasing targeting of military sites in the Sahel region. According to the Ay Sahel website, which specialises in monitoring the security situation in the Sahel region, the attack took place on the night of Wednesday, 16 December, and targeted the \"Ferehoun Ag Alinsar\" camp, also known as Camp One, inside the military airport.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "security_force"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-19T00:47:27.952146Z",
+      "updated_at": "2026-12-19T00:47:27.952146Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "security_force"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-19T00:47:27.952146Z",
+          "type": "event_created",
+          "source": "Tunisie Telegraph"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "tunisie-telegraph.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern"
+      ]
+    },
+    {
       "id": "f6b29ae120ebe6baa7b8ed7a8c7a757b6a64de3e",
       "event_date": "2026-12-16",
       "event_date_confidence": "explicit-text",
@@ -1003,6 +1199,131 @@
         "saharamedias.net"
       ],
       "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern"
+      ]
+    },
+    {
+      "id": "08e0bd1be2021fb0ece171a66ceb0ad79d42a8df",
+      "event_date": "2026-12-16",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "relative-weekday",
+      "published_at": "2026-12-17T19:11:49Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T00:47:30.169488Z",
+      "actor": "JNIM",
+      "perpetrator": "JNIM",
+      "target": "JNIM",
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "JNIM"
+      ],
+      "parent_report_id": null,
+      "event_type": "attack",
+      "country": "Mali",
+      "city": "Gao",
+      "lat": 16.2717,
+      "lng": -0.0447,
+      "locations": [
+        {
+          "name": "Gao",
+          "country": "Mali",
+          "lat": 16.2717,
+          "lng": -0.0447,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Mali: Nasr al-Islam claims responsibility for an attack on the Russian African Corps in Gao",
+      "summary": "Local sources told Sky News Arabia today, Thursday, that an attack by the Al-Qaeda-affiliated group Jama'at Nasr al-Islam wal-Muslimin on the military airport in the northern Malian city of Gao, known as Camp \"Fihroun Ag Al-Nassar\", resulted in the destruction of a Russian \"Africa Corps\" Su-24 fighter jet and two Malian army helicopters. The sources added that the attackers used drones and projectiles to target the strategic base used by the Russians in their operations in the north of the country and on the borders with Niger and Burkina Faso.",
+      "sources": [
+        "تكنت",
+        "Sky News Arabia"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "summary_language": "en",
+      "source_count": 2,
+      "report_urls": [
+        "https://tig.mr/contents/article/65146",
+        "https://www.skynewsarabia.com/world/1912052-%D8%A3%D9%86%D8%A8%D8%A7%D8%A1-%D9%87%D8%AC%D9%88%D9%85-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%BA%D8%A7%D9%88-%D8%B4%D9%85%D8%A7%D9%84-%D9%85%D8%A7%D9%84%D9%8A"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://tig.mr/contents/article/65146",
+          "source": "تكنت",
+          "title": "Mali: Nasr al-Islam claims responsibility for an attack on the Russian African Corps in Gao",
+          "summary": "Mali: Jama'at Nasr al-Islam wal-Muslimin claims responsibility for an attack on the Russian African Corps in Gao. The armed group stated that it targeted Russian forces' positions at Gao Military Airport, with no comment from the Malian army or the Russian Corps. The Group for the Support of Islam and Muslims (JNIM) claimed responsibility for an attack targeting positions of the Russian African Corps at Gao Military Airport in northern Mali.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://www.skynewsarabia.com/world/1912052-%D8%A3%D9%86%D8%A8%D8%A7%D8%A1-%D9%87%D8%AC%D9%88%D9%85-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%BA%D8%A7%D9%88-%D8%B4%D9%85%D8%A7%D9%84-%D9%85%D8%A7%D9%84%D9%8A",
+          "source": "Sky News Arabia",
+          "title": "Reports of an attack on a Russian base in Gao, northern Mali",
+          "summary": "Local sources told Sky News Arabia today, Thursday, that an attack by the Al-Qaeda-affiliated group Jama'at Nasr al-Islam wal-Muslimin on the military airport in the northern Malian city of Gao, known as Camp \"Fihroun Ag Al-Nassar\", resulted in the destruction of a Russian \"Africa Corps\" Su-24 fighter jet and two Malian army helicopters. The sources added that the attackers used drones and projectiles to target the strategic base used by the Russians in their operations in the north of the country and on the borders with Niger and Burkina Faso.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-19T00:47:30.169488Z",
+      "updated_at": "2026-12-17T20:43:56.872665Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-19T00:47:30.169488Z",
+          "type": "event_created",
+          "source": "تكنت"
+        },
+        {
+          "at": "2026-12-17T20:43:56.872665Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Sky News Arabia"
+        }
+      ],
+      "corroboration": "limited corroboration",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "tig.mr",
+        "skynewsarabia.com"
+      ],
+      "independent_source_count": 2,
       "significance": "MAJOR",
       "significance_reasons": [
         "strategic/severe event pattern"
@@ -1478,6 +1799,104 @@
       "significance_reasons": [
         "strategic/severe event pattern",
         "multi-location activity"
+      ]
+    },
+    {
+      "id": "1b7cd0daa678bf4030b148f9fe6b24da19fb0519",
+      "event_date": "2026-12-14",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2026-12-18T04:59:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T00:47:25.511797Z",
+      "actor": "State",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "air/drone strike",
+      "country": "Mali",
+      "city": "Gao",
+      "lat": 16.2717,
+      "lng": -0.0447,
+      "locations": [
+        {
+          "name": "Gao",
+          "country": "Mali",
+          "lat": 16.2717,
+          "lng": -0.0447,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Mali: The army announces 366 airstrikes and the liberation of 42 hostages in six weeks",
+      "summary": ". An official military tally covering the period from early November to mid-December, amid an escalation in attacks by armed groups in the north and centre of the country. The Malian army announced that it carried out 366 airstrikes and 1,254 sorties between 1 November and 14 December 2026, with more than 4,200 flight hours.",
+      "sources": [
+        "تكنت"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://tig.mr/contents/article/65164"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://tig.mr/contents/article/65164",
+          "source": "تكنت",
+          "title": "Mali: The army announces 366 airstrikes and the liberation of 42 hostages in six weeks",
+          "summary": ". An official military tally covering the period from early November to mid-December, amid an escalation in attacks by armed groups in the north and centre of the country. The Malian army announced that it carried out 366 airstrikes and 1,254 sorties between 1 November and 14 December 2026, with more than 4,200 flight hours.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "security_force"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-19T00:47:25.511797Z",
+      "updated_at": "2026-12-19T00:47:25.511797Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "security_force"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-19T00:47:25.511797Z",
+          "type": "event_created",
+          "source": "تكنت"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "tig.mr"
+      ],
+      "independent_source_count": 1,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
       ]
     },
     {
@@ -2769,98 +3188,6 @@
       ]
     },
     {
-      "id": "6c7763a67b835ac8c3b021bd7573ed4718afdc46",
-      "event_date": "2026-12-13",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": "2026-12-16T00:00:00Z",
-      "published_date_source": "visible-publication-label",
-      "published_time_precision": "date-only",
-      "collected_at": "2026-12-16T21:16:02.727922Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": "State",
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "kidnapping",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Mali: 18 Chinese nationals kidnapped from mining sites freed by the FAMa",
-      "summary": "Mali: 18 Chinese nationals abducted from mining sites released by the FAMa The Malian Armed Forces (FAMA) have announced the release of 18 Chinese nationals abducted from mining sites in the localities of Béréko and Zambala. The special operation that led to their release took place on Sunday, 13 December 2026, two days after their abduction by armed terrorist groups (ATGs).",
-      "sources": [
-        "LeFaso.net"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://lefaso.net/Mali-18-ressortissants-chinois-enleves-sur-des-sites-miniers-liberes-par-les"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://lefaso.net/Mali-18-ressortissants-chinois-enleves-sur-des-sites-miniers-liberes-par-les",
-          "source": "LeFaso.net",
-          "title": "Mali: 18 Chinese nationals kidnapped from mining sites freed by the FAMa",
-          "summary": "Mali: 18 Chinese nationals abducted from mining sites released by the FAMa The Malian Armed Forces (FAMA) have announced the release of 18 Chinese nationals abducted from mining sites in the localities of Béréko and Zambala. The special operation that led to their release took place on Sunday, 13 December 2026, two days after their abduction by armed terrorist groups (ATGs).",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-16T21:16:02.727922Z",
-      "updated_at": "2026-12-16T21:16:02.727922Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-16T21:16:02.727922Z",
-          "type": "event_created",
-          "source": "LeFaso.net"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "lefaso.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
-    },
-    {
       "id": "96e8bf725e2d427d23390235b739286a121a83b8",
       "event_date": "2026-12-13",
       "event_date_confidence": "explicit-text",
@@ -3508,344 +3835,6 @@
       "significance_reasons": [
         "operational security event"
       ]
-    },
-    {
-      "id": "7f1894363d746dcf7ad9de3735dfe18c88ced3f3",
-      "event_date": "2026-12-13",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "relative-yesterday",
-      "published_at": "2026-12-14T16:04:12Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-14T21:04:15.589436Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "kidnapping",
-      "country": "Niger",
-      "city": "Dosso",
-      "lat": 13.049,
-      "lng": 3.1937,
-      "locations": [
-        {
-          "name": "Dosso",
-          "country": "Niger",
-          "lat": 13.049,
-          "lng": 3.1937,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Tillabéri",
-          "country": "Niger",
-          "lat": 14.2071,
-          "lng": 1.4542,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Niger: A former governor and traditional leader kidnapped by armed men in Dosso",
-      "summary": "Diori Douramane, former governor of Tillabéri and traditional leader of Falwel, was kidnapped on Sunday by armed men in the Dosso region, an area that has seen a sharp increase in jihadist violence over the past few years. . A prominent traditional leader and former governor of Niger was \"kidnapped by armed men\" on Sunday in the Dosso region of south-western Niger, AFP learned from local sources on Monday.",
-      "sources": [
-        "SeneNews"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.senenews.com/actualites/societe/niger-un-chef-traditionnel-et-ex-gouverneur-enleve-par-des-hommes-armes-dans-le-sud-ouest-sources-locales_609555.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.senenews.com/actualites/societe/niger-un-chef-traditionnel-et-ex-gouverneur-enleve-par-des-hommes-armes-dans-le-sud-ouest-sources-locales_609555.html",
-          "source": "SeneNews",
-          "title": "Niger: A former governor and traditional leader kidnapped by armed men in Dosso",
-          "summary": "Diori Douramane, former governor of Tillabéri and traditional leader of Falwel, was kidnapped on Sunday by armed men in the Dosso region, an area that has seen a sharp increase in jihadist violence over the past few years. . A prominent traditional leader and former governor of Niger was \"kidnapped by armed men\" on Sunday in the Dosso region of south-western Niger, AFP learned from local sources on Monday.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-14T21:04:15.589436Z",
-      "updated_at": "2026-12-14T21:04:15.589436Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-14T21:04:15.589436Z",
-          "type": "event_created",
-          "source": "SeneNews"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "senenews.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "multi-location activity"
-      ]
-    },
-    {
-      "id": "c366b0af69b259f855eb3b270be408339d8397d3",
-      "event_date": "2026-12-13",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": "2026-12-14T19:56:16Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-14T21:04:15.452114Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Operation Dougoukoloko: airstrikes and neutralisations reported in the Tonka, Nampala, Dioumara, Kwala and Zantiquila areas",
-      "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On Sunday, 13 December 2026, the use of precise intelligence made it possible to locate, ten (10) kilometres south-west of Zantiquila, a group of terrorist individuals who were attempting to establish themselves in the Faya forest.",
-      "sources": [
-        "Bamada"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://bamada.net/operation-dougoukoloko-frappes-aeriennes-et-neutralisations-signalees-dans-les-zones-de-tonka-nampala-dioumara-kwala-et-zantiquila"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://bamada.net/operation-dougoukoloko-frappes-aeriennes-et-neutralisations-signalees-dans-les-zones-de-tonka-nampala-dioumara-kwala-et-zantiquila",
-          "source": "Bamada",
-          "title": "Operation Dougoukoloko: airstrikes and neutralisations reported in the Tonka, Nampala, Dioumara, Kwala and Zantiquila areas",
-          "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On Sunday, 13 December 2026, the use of precise intelligence made it possible to locate, ten (10) kilometres south-west of Zantiquila, a group of terrorist individuals who were attempting to establish themselves in the Faya forest.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-14T21:04:15.452114Z",
-      "updated_at": "2026-12-14T21:04:15.452114Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-14T21:04:15.452114Z",
-          "type": "event_created",
-          "source": "Bamada"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "bamada.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "ROUTINE",
-      "significance_reasons": [
-        "limited currently observed significance"
-      ]
-    },
-    {
-      "id": "624c1dafc046db0d42a6f6956b0337b293c6d257",
-      "event_date": "2026-12-13",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-12-13T19:03:21Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-13T22:20:38.832074Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": "State",
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": "Léré",
-      "lat": 15.7167,
-      "lng": -4.8333,
-      "locations": [
-        {
-          "name": "Léré",
-          "country": "Mali",
-          "lat": 15.7167,
-          "lng": -4.8333,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Timbuktu",
-          "country": "Mali",
-          "lat": 16.7666,
-          "lng": -3.0026,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Bamako",
-          "country": "Mali",
-          "lat": 12.6392,
-          "lng": -8.0029,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Mali: The army strikes terrorist positions near Léré, Kolondiéba and Zouéra",
-      "summary": "The Malian Armed Forces (FAMa) carried out a series of strikes on 12 and 13 December, as part of Operation Dougoukoloko. This was announced by the General Staff of the Armed Forces in a statement published on Sunday, 13 December. According to the army, these strikes targeted the positions and logistical resources of armed terrorist groups in the sectors of Léré, Kolondiéba and Timbuktu.",
-      "sources": [
-        "Malijet",
-        "Bamada"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 2,
-      "report_urls": [
-        "https://malijet.com/actualte_dans_les_regions_du_mali/313253-mali-larmee-frappe-des-positions-terroristes-pres-de-lere.html",
-        "https://bamada.net/operation-dougoukoloko-les-fama-frappent-les-groupes-armes-terroristes-a-lere-kolondieba-et-zouera"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313253-mali-larmee-frappe-des-positions-terroristes-pres-de-lere.html",
-          "source": "Malijet",
-          "title": "Mali: The army strikes terrorist positions near Léré, Kolondiéba and Zouéra",
-          "summary": "The Malian Armed Forces (FAMa) carried out a series of strikes on 12 and 13 December, as part of Operation Dougoukoloko. This was announced by the General Staff of the Armed Forces in a statement published on Sunday, 13 December. According to the army, these strikes targeted the positions and logistical resources of armed terrorist groups in the sectors of Léré, Kolondiéba and Timbuktu.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        },
-        {
-          "url": "https://bamada.net/operation-dougoukoloko-les-fama-frappent-les-groupes-armes-terroristes-a-lere-kolondieba-et-zouera",
-          "source": "Bamada",
-          "title": "Operation Dougoukoloko: FAMa strike armed terrorist groups in Léré, Kolondiéba and Zouéra",
-          "summary": "Counter-terrorism: The Malian army claims a new wave of airstrikes In a statement released this Sunday, the Malian military command reported a series of strikes against jihadist targets in the areas of Léré, Kolondiéba, Timbuktu and near Zouéra. For Bamako, these strikes carried out on 12 and 13 December are part of the Dougoukoloko campaign. .",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-13T22:20:38.832074Z",
-      "updated_at": "2026-12-14T03:54:24.092366Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-13T22:20:38.832074Z",
-          "type": "event_created",
-          "source": "Malijet"
-        },
-        {
-          "at": "2026-12-14T03:54:24.092366Z",
-          "type": "corroboration_or_geography_update",
-          "source": "Bamada"
-        }
-      ],
-      "corroboration": "limited corroboration",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "malijet.com",
-        "bamada.net"
-      ],
-      "independent_source_count": 2,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "multi-location activity"
-      ]
     }
   ],
   "latest_reports": [
@@ -4264,6 +4253,42 @@
       "url": "https://www.sidwaya.info/2026/12/18/renforcement-du-soutien-psychosocial-des-pandores-outilles/"
     },
     {
+      "published_at": "2026-12-18T05:08:46.234478Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T00:47:26.846556Z",
+      "discovered_at": "2026-12-19T00:47:26.846556Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0215",
+      "source": "إرم نيوز",
+      "language": "ar",
+      "actor": "JNIM",
+      "country": "Mali",
+      "city": "Ménaka",
+      "event_type": "attack",
+      "candidate_event": true,
+      "title": "The Menaka attack mobilises the authorities.. Mali prepares for a counter-attack against ISIS",
+      "url": "https://www.eremnews.com/news/world/iydgzh5"
+    },
+    {
+      "published_at": "2026-12-18T04:59:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T00:47:25.511797Z",
+      "discovered_at": "2026-12-19T00:47:25.511797Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0215",
+      "source": "تكنت",
+      "language": "ar",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Gao",
+      "event_type": "air/drone strike",
+      "candidate_event": true,
+      "title": "Mali: The army announces 366 airstrikes and the liberation of 42 hostages in six weeks",
+      "url": "https://tig.mr/contents/article/65164"
+    },
+    {
       "published_at": "2026-12-18T04:10:35Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4298,6 +4323,24 @@
       "candidate_event": false,
       "title": "Online scams: Orange Burkina Faso educates its customers about fraudsters' methods and protection measures",
       "url": "https://lefaso.net/%E2%80%8EArnaques-en-ligne-Orange-Burkina-Faso-sensibilise-ses-clients-sur-les"
+    },
+    {
+      "published_at": "2026-12-17T21:53:32Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T00:47:27.952146Z",
+      "discovered_at": "2026-12-19T00:47:27.952146Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0215",
+      "source": "Tunisie Telegraph",
+      "language": "ar",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Gao",
+      "event_type": "attack",
+      "candidate_event": true,
+      "title": "Mali: A drone attack targets a Russian base at Gao Airport. A group linked to Al-Qaeda claims responsibility for the operation.",
+      "url": "https://tunisie-telegraph.com/2026/12/%D9%85%D8%A7%D9%84%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A/"
     },
     {
       "published_at": "2026-12-17T21:25:39Z",
@@ -4426,6 +4469,24 @@
       "url": "https://www.skynewsarabia.com/world/1912052-%D8%A3%D9%86%D8%A8%D8%A7%D8%A1-%D9%87%D8%AC%D9%88%D9%85-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%BA%D8%A7%D9%88-%D8%B4%D9%85%D8%A7%D9%84-%D9%85%D8%A7%D9%84%D9%8A"
     },
     {
+      "published_at": "2026-12-17T19:11:49Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T00:47:30.169488Z",
+      "discovered_at": "2026-12-19T00:47:30.169488Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0215",
+      "source": "تكنت",
+      "language": "ar",
+      "actor": "JNIM",
+      "country": "Mali",
+      "city": "Gao",
+      "event_type": "attack",
+      "candidate_event": true,
+      "title": "Mali: Nasr al-Islam claims responsibility for an attack on the Russian African Corps in Gao",
+      "url": "https://tig.mr/contents/article/65146"
+    },
+    {
       "published_at": "2026-12-17T19:01:49Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4496,78 +4557,6 @@
       "candidate_event": false,
       "title": "Terrorism: Côte d'Ivoire is ready for military intervention in Mali and Burkina Faso",
       "url": "https://lindependant.ml/article/terrorisme-la-cote-divoire-prete-pour-une-intervention-militaire-au-mali-et-au-burkina-faso"
-    },
-    {
-      "published_at": "2026-12-17T16:49:06Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T20:44:01.350244Z",
-      "discovered_at": "2026-12-17T20:44:01.350244Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0080",
-      "source": "L'Indépendant (Mali)",
-      "language": "fr",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": null,
-      "event_type": "kidnapping",
-      "candidate_event": true,
-      "title": "Mali: 18 Chinese nationals released by the army",
-      "url": "https://lindependant.ml/article/mali-18-ressortissants-chinois-liberes-par-larmee"
-    },
-    {
-      "published_at": "2026-12-17T15:04:32Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T15:15:15.878697Z",
-      "discovered_at": "2026-12-17T15:15:15.878697Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0007",
-      "source": "Journal du Mali",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Gao",
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Malian Army: 366 airstrikes in six weeks",
-      "url": "https://journaldumali.com/armee-malienne-366-frappes-aeriennes-en-six-semaines/"
-    },
-    {
-      "published_at": "2026-12-17T14:52:00Z",
-      "published_date_source": "html:time",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T13:52:24.294441Z",
-      "discovered_at": "2026-12-17T13:52:24.294441Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0017",
-      "source": "Le Sahel",
-      "language": "fr",
-      "actor": "State",
-      "country": "Niger",
-      "city": "Zinder",
-      "event_type": "law enforcement",
-      "candidate_event": false,
-      "title": "Road accident on the road from Tanout to Zinder: Governor Massalatchi, visiting the injured, ordered the dismantling of the checkpoint that caused the incident",
-      "url": "https://www.lesahel.org/accident-de-la-circulation-sur-la-route-de-tanout-a-zinder-le-gouverneur-massalatchi-au-chevet-des-blesses-a-ordonne-le-demantelement-du-check-point-ayant-occasionne-lincident/"
-    },
-    {
-      "published_at": "2026-12-17T14:36:30Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T15:15:15.605428Z",
-      "discovered_at": "2026-12-17T15:15:15.605428Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0005",
-      "source": "Maliweb",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Mali: 366 airstrikes, 1,500 terrorists neutralised – FAMa reveal their results",
-      "url": "https://www.maliweb.net/armee/mali-366-frappes-aeriennes-1-500-terroristes-neutralises-les-fama-3122804.html"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
