@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T19:59:53.122953Z",
+  "generated_at": "2026-12-19T23:15:56.205793Z",
   "window_days": 30,
   "cutoff": "2026-11-19",
-  "reports": 689,
+  "reports": 687,
   "incident_reports": 182,
   "candidate_events": 119,
   "corroborated_events": 34,
@@ -34,7 +34,7 @@
     "air/drone strike": 2
   },
   "by_language": {
-    "fr": 562,
+    "fr": 560,
     "en": 83,
     "ar": 44
   },
@@ -48,7 +48,7 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 96
+      "count": 95
     },
     {
       "source_code": "SRC-0006",
@@ -58,12 +58,12 @@
     {
       "source_code": "SRC-0005",
       "source": "Maliweb",
-      "count": 50
+      "count": 51
     },
     {
       "source_code": "SRC-0092",
       "source": "La Nouvelle Tribune (Bénin)",
-      "count": 31
+      "count": 30
     },
     {
       "source_code": "SRC-0075",
@@ -73,7 +73,7 @@
     {
       "source_code": "SRC-0001",
       "source": "RFI Afrique",
-      "count": 23
+      "count": 22
     },
     {
       "source_code": "SRC-0014",
@@ -304,7 +304,7 @@
     },
     {
       "date": "2026-12-19",
-      "reports": 10,
+      "reports": 11,
       "events": 0
     }
   ],
@@ -3914,6 +3914,24 @@
       "url": "https://www.tsa-algerie.com/deux-chercheurs-dor-clandestins-armes-abattus-par-lanp-a-in-guezzam/"
     },
     {
+      "published_at": "2026-12-19T17:13:52Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T23:13:46.234238Z",
+      "discovered_at": "2026-12-19T23:13:46.234238Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Algeria-Niger: Abdelmadjid Tebboune...",
+      "url": "https://www.maliweb.net/international/algerie-niger-abdelmadjid-tebboune-defend-lenvoi-de-troupes-et-met-en-3122927.html"
+    },
+    {
       "published_at": "2026-12-19T17:03:00Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4596,24 +4614,6 @@
       "candidate_event": true,
       "title": "Mali: Over 1,500 terrorists neutralised, the army reveals its tally from 1 November to 14 December",
       "url": "https://lanouvelletribune.info/2026/12/mali-plus-de-1-500-terroristes-neutralises-larmee-devoile-son-bilan-du-1er-novembre-au-14-decembre/"
-    },
-    {
-      "published_at": "2026-12-17T20:20:31Z",
-      "published_date_source": "jsonld:uploadDate",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T20:44:03.356303Z",
-      "discovered_at": "2026-12-17T20:44:03.356303Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0023",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "actor": "State",
-      "country": "Niger",
-      "city": null,
-      "event_type": "territorial seizure/blockade",
-      "candidate_event": false,
-      "title": "Iranian FM visits western Africa to build trade and security relations",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
