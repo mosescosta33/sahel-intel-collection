@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-19T14:23:27.873954Z",
+  "generated_at": "2026-12-19T19:59:53.122953Z",
   "window_days": 30,
   "cutoff": "2026-11-19",
   "reports": 689,
-  "incident_reports": 181,
-  "candidate_events": 118,
+  "incident_reports": 182,
+  "candidate_events": 119,
   "corroborated_events": 34,
   "mapped_events": 97,
   "mapped_locations": 169,
-  "distinct_sources": 94,
+  "distinct_sources": 96,
   "by_actor": {
     "State": 76,
     "JNIM": 20,
-    "Other": 18,
+    "Other": 19,
     "IS Sahel": 3,
     "Africa Corps/Wagner": 1
   },
   "by_country": {
-    "Mali": 104,
+    "Mali": 105,
     "Niger": 10,
     "Burkina Faso": 4
   },
   "by_event_type": {
     "security operation": 49,
     "attack": 24,
-    "kidnapping": 11,
+    "kidnapping": 12,
     "clash": 8,
     "territorial seizure/blockade": 7,
     "offensive/campaign": 6,
@@ -40,7 +40,7 @@
   },
   "by_confidence": {
     "moderate": 60,
-    "low": 46,
+    "low": 47,
     "moderate-high": 9,
     "high": 3
   },
@@ -48,7 +48,7 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 97
+      "count": 96
     },
     {
       "source_code": "SRC-0006",
@@ -108,11 +108,11 @@
   ],
   "top_locations": [
     {
-      "location": "Kidal",
-      "count": 21
+      "location": "Mali",
+      "count": 22
     },
     {
-      "location": "Mali",
+      "location": "Kidal",
       "count": 21
     },
     {
@@ -275,7 +275,7 @@
     {
       "date": "2026-12-13",
       "reports": 23,
-      "events": 12
+      "events": 13
     },
     {
       "date": "2026-12-14",
@@ -304,7 +304,7 @@
     },
     {
       "date": "2026-12-19",
-      "reports": 7,
+      "reports": 10,
       "events": 0
     }
   ],
@@ -2860,6 +2860,98 @@
       ]
     },
     {
+      "id": "815f2070d67ede6b976f030e9f7aaa8db5d32634",
+      "event_date": "2026-12-13",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-19T17:03:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T19:57:44.537135Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": "State",
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "kidnapping",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Mali: Eighteen Chinese nationals freed by the army after being kidnapped",
+      "summary": "By Temandang Gontran The Malian Armed Forces (FAMa) announced the release, on 13 December, of eighteen Chinese nationals who had been abducted two days earlier from mining sites in the Yanfolila Cercle, in southern Mali. Led by a special commando unit, the operation also resulted in the recovery of two stolen vehicles. According to a statement from the General Staff of the Armed Forces, the Chinese workers had been kidnapped on 11 December in the towns of Béréko and Zambala, a gold-mining area home to several mining companies.",
+      "sources": [
+        "Alwihda Info (Tchad)"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.alwihdainfo.com/mali-dix-huit-ressortissants-chinois-liberes-par-larmee-apres-leur-enlevement/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.alwihdainfo.com/mali-dix-huit-ressortissants-chinois-liberes-par-larmee-apres-leur-enlevement/",
+          "source": "Alwihda Info (Tchad)",
+          "title": "Mali: Eighteen Chinese nationals freed by the army after being kidnapped",
+          "summary": "By Temandang Gontran The Malian Armed Forces (FAMa) announced the release, on 13 December, of eighteen Chinese nationals who had been abducted two days earlier from mining sites in the Yanfolila Cercle, in southern Mali. Led by a special commando unit, the operation also resulted in the recovery of two stolen vehicles. According to a statement from the General Staff of the Armed Forces, the Chinese workers had been kidnapped on 11 December in the towns of Béréko and Zambala, a gold-mining area home to several mining companies.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-19T19:57:44.537135Z",
+      "updated_at": "2026-12-19T19:57:44.537135Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-19T19:57:44.537135Z",
+          "type": "event_created",
+          "source": "Alwihda Info (Tchad)"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "alwihdainfo.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
+      ]
+    },
+    {
       "id": "463ddf4e2736d01595e1c0a76b491f969a9fdc5c",
       "event_date": "2026-12-13",
       "event_date_confidence": "explicit-text",
@@ -3800,97 +3892,45 @@
       "significance_reasons": [
         "multi-source corroboration"
       ]
-    },
-    {
-      "id": "b2ef8fbf5fafdf905cce89d1578fc301e19c5769",
-      "event_date": "2026-12-13",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": "2026-12-15T12:28:05Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-15T19:41:34.450658Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": "State",
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "kidnapping",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Yanfolila: Chinese gold miners freed from their captors in Béréko",
-      "summary": "Eighteen Chinese nationals kidnapped from a gold panning site in Béréko were released on Sunday, 13 December 2026, in Koussan, Yanfolila Cercle. According to local sources, this release was made possible thanks to the intervention of the Malian Armed Forces (FAMa). These Chinese nationals had been abducted on Saturday, 12 December, from a traditional gold panning site in Béréko.",
-      "sources": [
-        "Studio Tamani"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.studiotamani.org/211557-yanfolila-liberation-dorpailleurs-chinois-des-mains-de-leurs-ravisseurs-a-bereko"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.studiotamani.org/211557-yanfolila-liberation-dorpailleurs-chinois-des-mains-de-leurs-ravisseurs-a-bereko",
-          "source": "Studio Tamani",
-          "title": "Yanfolila: Chinese gold miners freed from their captors in Béréko",
-          "summary": "Eighteen Chinese nationals kidnapped from a gold panning site in Béréko were released on Sunday, 13 December 2026, in Koussan, Yanfolila Cercle. According to local sources, this release was made possible thanks to the intervention of the Malian Armed Forces (FAMa). These Chinese nationals had been abducted on Saturday, 12 December, from a traditional gold panning site in Béréko.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-15T19:41:34.450658Z",
-      "updated_at": "2026-12-15T19:41:34.450658Z",
-      "extraction_confidence": "low",
-      "victim_categories": [],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-15T19:41:34.450658Z",
-          "type": "event_created",
-          "source": "Studio Tamani"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "studiotamani.org"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-19T18:00:58Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T19:57:49.088801Z",
+      "discovered_at": "2026-12-19T19:57:49.088801Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0198",
+      "source": "TSA (Tout sur l'Algérie - Afrique)",
+      "language": "fr",
+      "actor": null,
+      "country": null,
+      "city": null,
+      "event_type": "ambush",
+      "candidate_event": false,
+      "title": "Two armed illegal gold prospectors shot dead by the ANP in In Guezzam",
+      "url": "https://www.tsa-algerie.com/deux-chercheurs-dor-clandestins-armes-abattus-par-lanp-a-in-guezzam/"
+    },
+    {
+      "published_at": "2026-12-19T17:03:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T19:57:44.537135Z",
+      "discovered_at": "2026-12-19T19:57:44.537135Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0192",
+      "source": "Alwihda Info (Tchad)",
+      "language": "fr",
+      "actor": "Other",
+      "country": "Mali",
+      "city": null,
+      "event_type": "kidnapping",
+      "candidate_event": true,
+      "title": "Mali: Eighteen Chinese nationals freed by the army after being kidnapped",
+      "url": "https://www.alwihdainfo.com/mali-dix-huit-ressortissants-chinois-liberes-par-larmee-apres-leur-enlevement/"
+    },
     {
       "published_at": "2026-12-19T13:22:48.936000Z",
       "published_date_source": "jsonld:datePublished",
@@ -3944,6 +3984,24 @@
       "candidate_event": false,
       "title": "Niger at 68: Pupils at a Turkish Maarif school tur...",
       "url": "https://www.modernghana.com/news/1555089/niger-at-68-pupils-at-a-turkish-maarif-school.html"
+    },
+    {
+      "published_at": "2026-12-19T09:06:58.888000Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T19:57:52.073760Z",
+      "discovered_at": "2026-12-19T19:57:52.073760Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0021",
+      "source": "BBC Africa",
+      "language": "en",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Burkina Faso, Mali, Niger: US react to growing collaboration between Iran and Sahel States",
+      "url": "https://www.bbc.com/pidgin/articles/cm4gngqx3p7wo"
     },
     {
       "published_at": "2026-12-19T08:48:17Z",
@@ -4556,60 +4614,6 @@
       "candidate_event": false,
       "title": "Iranian FM visits western Africa to build trade and security relations",
       "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss"
-    },
-    {
-      "published_at": "2026-12-17T20:10:03Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-19T10:01:58.691220Z",
-      "discovered_at": "2026-12-19T10:01:58.691220Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0215",
-      "source": "https://www.youlyou.com/",
-      "language": "ar",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": "Gao",
-      "event_type": "attack",
-      "candidate_event": true,
-      "title": "Reports of an attack on a Russian military base in Gao, northern Mali. Reports indicate the destruction of aircraft and helicopters.",
-      "url": "https://www.youlyou.com/121409"
-    },
-    {
-      "published_at": "2026-12-17T19:54:06Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T20:44:01.875061Z",
-      "discovered_at": "2026-12-17T20:44:01.875061Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0005",
-      "source": "Maliweb",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: The CNT adopts a reform to...",
-      "url": "https://www.maliweb.net/politique/mali-le-cnt-adopte-une-reforme-pour-moderniser-la-gestion-du-3122824.html"
-    },
-    {
-      "published_at": "2026-12-17T19:52:32Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T20:44:05.908481Z",
-      "discovered_at": "2026-12-17T20:44:05.908481Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0020",
-      "source": "Associated Press Africa",
-      "language": "en",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": "kidnapping",
-      "candidate_event": true,
-      "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group",
-      "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
