@@ -203,39 +203,33 @@
     ]
   },
   {
-    "id": "8ab09512a364a33b34f51a4f724cb12d27a020b4",
+    "id": "e5f2e8df484ae9d319511fa7b5a4dc60dd26ca2e",
     "event_date": "2026-12-17",
     "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-calendar-date",
-    "published_at": "2026-12-17T07:05:00Z",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-19T08:35:55Z",
     "published_date_source": "jsonld:datePublished",
     "published_time_precision": "datetime",
-    "collected_at": "2026-12-19T00:47:28.648037Z",
-    "actor": "Other",
-    "perpetrator": null,
+    "collected_at": "2026-12-19T10:00:55.916313Z",
+    "actor": "State",
+    "perpetrator": "State",
     "target": null,
     "claimant": null,
     "supporting_force": null,
-    "mentioned_actors": [],
-    "parent_report_id": null,
-    "event_type": "attack",
-    "country": "Niger",
-    "city": "Niamey",
-    "lat": 13.5116,
-    "lng": 2.1254,
-    "locations": [
-      {
-        "name": "Niamey",
-        "country": "Niger",
-        "lat": 13.5116,
-        "lng": 2.1254,
-        "confidence": "explicit-place"
-      }
+    "mentioned_actors": [
+      "State"
     ],
-    "title": "Algeria-Niger: Abdelmadjid Tebboune defends the deployment of troops and warns against any attack",
-    "summary": "A deployment decided with the agreement of Niamey. \"We did nothing in secret,\" said Abdelmadjid Tebboune during an interview with Algerian media broadcast on public television. The Head of State clarified that the deployment of troops had been approved by both houses of Parliament and decided \"with the consent and at the request\" of the Nigerien authorities.",
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": null,
+    "lat": null,
+    "lng": null,
+    "locations": [],
+    "title": "Mali: The army announces that at least seven \"terrorists\" have been neutralised near Dogofri and Tonka",
+    "summary": ". The Malian Armed Forces (FAMa) claim to have neutralised at least seven \"terrorists\" during two operations carried out on Thursday and Friday. The toll, which is still provisional, was communicated by the military hierarchy.",
     "sources": [
-      "africaradio.com"
+      "Malijet"
     ],
     "languages": [
       "fr"
@@ -243,14 +237,14 @@
     "summary_language": "en",
     "source_count": 1,
     "report_urls": [
-      "https://www.africaradio.com/actualite-117888-algerie-niger-abdelmadjid-tebboune-defend-l-envoi-de-troupes-et-met-en-garde-contre-toute-attaque"
+      "https://malijet.com/actualte_dans_les_regions_du_mali/313335-mali-larmee-annonce-au-moins-sept-terroristes-neutral.html"
     ],
     "report_summaries": [
       {
-        "url": "https://www.africaradio.com/actualite-117888-algerie-niger-abdelmadjid-tebboune-defend-l-envoi-de-troupes-et-met-en-garde-contre-toute-attaque",
-        "source": "africaradio.com",
-        "title": "Algeria-Niger: Abdelmadjid Tebboune defends the deployment of troops and warns against any attack",
-        "summary": "A deployment decided with the agreement of Niamey. \"We did nothing in secret,\" said Abdelmadjid Tebboune during an interview with Algerian media broadcast on public television. The Head of State clarified that the deployment of troops had been approved by both houses of Parliament and decided \"with the consent and at the request\" of the Nigerien authorities.",
+        "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313335-mali-larmee-annonce-au-moins-sept-terroristes-neutral.html",
+        "source": "Malijet",
+        "title": "Mali: The army announces that at least seven \"terrorists\" have been neutralised near Dogofri and Tonka",
+        "summary": ". The Malian Armed Forces (FAMa) claim to have neutralised at least seven \"terrorists\" during two operations carried out on Thursday and Friday. The toll, which is still provisional, was communicated by the military hierarchy.",
         "summary_basis": "translated-excerpt",
         "summary_language": "en",
         "fatalities_min": null,
@@ -260,17 +254,19 @@
         "abducted_min": null,
         "abducted_max": null,
         "victim_categories": [
-          "security_force"
+          "security_force",
+          "armed_group"
         ],
         "civilian_targeting_flag": false,
         "casualty_claims": []
       }
     ],
-    "created_at": "2026-12-19T00:47:28.648037Z",
-    "updated_at": "2026-12-19T00:47:28.648037Z",
-    "extraction_confidence": "low",
+    "created_at": "2026-12-19T10:00:55.916313Z",
+    "updated_at": "2026-12-19T10:00:55.916313Z",
+    "extraction_confidence": "moderate",
     "victim_categories": [
-      "security_force"
+      "security_force",
+      "armed_group"
     ],
     "civilian_targeting_flag": false,
     "casualty_claims": [],
@@ -284,20 +280,20 @@
     "casualty_disputed": false,
     "revision_history": [
       {
-        "at": "2026-12-19T00:47:28.648037Z",
+        "at": "2026-12-19T10:00:55.916313Z",
         "type": "event_created",
-        "source": "africaradio.com"
+        "source": "Malijet"
       }
     ],
     "corroboration": "single-source",
-    "confidence": "low",
+    "confidence": "moderate",
     "independent_source_domains": [
-      "africaradio.com"
+      "malijet.com"
     ],
     "independent_source_count": 1,
-    "significance": "MAJOR",
+    "significance": "SIGNIFICANT",
     "significance_reasons": [
-      "strategic/severe event pattern"
+      "operational security event"
     ]
   },
   {
@@ -701,6 +697,159 @@
     ]
   },
   {
+    "id": "08e0bd1be2021fb0ece171a66ceb0ad79d42a8df",
+    "event_date": "2026-12-16",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "relative-weekday",
+    "published_at": "2026-12-17T19:11:49Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-19T00:47:30.169488Z",
+    "actor": "JNIM",
+    "perpetrator": "JNIM",
+    "target": "JNIM",
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "JNIM"
+    ],
+    "parent_report_id": null,
+    "event_type": "attack",
+    "country": "Mali",
+    "city": "Gao",
+    "lat": 16.2717,
+    "lng": -0.0447,
+    "locations": [
+      {
+        "name": "Gao",
+        "country": "Mali",
+        "lat": 16.2717,
+        "lng": -0.0447,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Mali: Nasr al-Islam claims responsibility for an attack on the Russian African Corps in Gao",
+    "summary": "Local sources told Sky News Arabia today, Thursday, that an attack by the Al-Qaeda-affiliated group Jama'at Nasr al-Islam wal-Muslimin on the military airport in the northern Malian city of Gao, known as Camp \"Fihroun Ag Al-Nassar\", resulted in the destruction of a Russian \"Africa Corps\" Su-24 fighter jet and two Malian army helicopters. The sources added that the attackers used drones and projectiles to target the strategic base used by the Russians in their operations in the north of the country and on the borders with Niger and Burkina Faso.",
+    "sources": [
+      "تكنت",
+      "Sky News Arabia",
+      "https://www.youlyou.com/"
+    ],
+    "languages": [
+      "ar"
+    ],
+    "summary_language": "en",
+    "source_count": 3,
+    "report_urls": [
+      "https://tig.mr/contents/article/65146",
+      "https://www.skynewsarabia.com/world/1912052-%D8%A3%D9%86%D8%A8%D8%A7%D8%A1-%D9%87%D8%AC%D9%88%D9%85-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%BA%D8%A7%D9%88-%D8%B4%D9%85%D8%A7%D9%84-%D9%85%D8%A7%D9%84%D9%8A",
+      "https://www.youlyou.com/121409"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://tig.mr/contents/article/65146",
+        "source": "تكنت",
+        "title": "Mali: Nasr al-Islam claims responsibility for an attack on the Russian African Corps in Gao",
+        "summary": "Mali: Jama'at Nasr al-Islam wal-Muslimin claims responsibility for an attack on the Russian African Corps in Gao. The armed group stated that it targeted Russian forces' positions at Gao Military Airport, with no comment from the Malian army or the Russian Corps. The Group for the Support of Islam and Muslims (JNIM) claimed responsibility for an attack targeting positions of the Russian African Corps at Gao Military Airport in northern Mali.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      },
+      {
+        "url": "https://www.skynewsarabia.com/world/1912052-%D8%A3%D9%86%D8%A8%D8%A7%D8%A1-%D9%87%D8%AC%D9%88%D9%85-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%BA%D8%A7%D9%88-%D8%B4%D9%85%D8%A7%D9%84-%D9%85%D8%A7%D9%84%D9%8A",
+        "source": "Sky News Arabia",
+        "title": "Reports of an attack on a Russian base in Gao, northern Mali",
+        "summary": "Local sources told Sky News Arabia today, Thursday, that an attack by the Al-Qaeda-affiliated group Jama'at Nasr al-Islam wal-Muslimin on the military airport in the northern Malian city of Gao, known as Camp \"Fihroun Ag Al-Nassar\", resulted in the destruction of a Russian \"Africa Corps\" Su-24 fighter jet and two Malian army helicopters. The sources added that the attackers used drones and projectiles to target the strategic base used by the Russians in their operations in the north of the country and on the borders with Niger and Burkina Faso.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      },
+      {
+        "url": "https://www.youlyou.com/121409",
+        "source": "https://www.youlyou.com/",
+        "title": "Reports of an attack on a Russian military base in Gao, northern Mali. Reports indicate the destruction of aircraft and helicopters.",
+        "summary": "News summary: - The \"Group for the Support of Islam and Muslims\" claims responsibility for an attack targeting the military airport in the city of Gao, northern Mali. - Reports indicate that a Russian fighter jet and two Malian helicopters were destroyed during the attack. - No independent confirmation has been provided regarding the extent of the losses, amid circulating accusations that Ukraine supported the attackers.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-19T00:47:30.169488Z",
+    "updated_at": "2026-12-19T10:01:58.691220Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-19T00:47:30.169488Z",
+        "type": "event_created",
+        "source": "تكنت"
+      },
+      {
+        "at": "2026-12-17T20:43:56.872665Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Sky News Arabia"
+      },
+      {
+        "at": "2026-12-19T10:01:58.691220Z",
+        "type": "corroboration_or_geography_update",
+        "source": "https://www.youlyou.com/"
+      }
+    ],
+    "corroboration": "multi-source",
+    "confidence": "moderate-high",
+    "independent_source_domains": [
+      "tig.mr",
+      "skynewsarabia.com",
+      "youlyou.com"
+    ],
+    "independent_source_count": 3,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern",
+      "multi-source corroboration"
+    ]
+  },
+  {
     "id": "440059b22eb29021b9fa950102f8a381c48509b8",
     "event_date": "2026-12-16",
     "event_date_confidence": "explicit-text",
@@ -889,131 +1038,6 @@
       "saharamedias.net"
     ],
     "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "strategic/severe event pattern"
-    ]
-  },
-  {
-    "id": "08e0bd1be2021fb0ece171a66ceb0ad79d42a8df",
-    "event_date": "2026-12-16",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "relative-weekday",
-    "published_at": "2026-12-17T19:11:49Z",
-    "published_date_source": "jsonld:datePublished",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-12-19T00:47:30.169488Z",
-    "actor": "JNIM",
-    "perpetrator": "JNIM",
-    "target": "JNIM",
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [
-      "JNIM"
-    ],
-    "parent_report_id": null,
-    "event_type": "attack",
-    "country": "Mali",
-    "city": "Gao",
-    "lat": 16.2717,
-    "lng": -0.0447,
-    "locations": [
-      {
-        "name": "Gao",
-        "country": "Mali",
-        "lat": 16.2717,
-        "lng": -0.0447,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Mali: Nasr al-Islam claims responsibility for an attack on the Russian African Corps in Gao",
-    "summary": "Local sources told Sky News Arabia today, Thursday, that an attack by the Al-Qaeda-affiliated group Jama'at Nasr al-Islam wal-Muslimin on the military airport in the northern Malian city of Gao, known as Camp \"Fihroun Ag Al-Nassar\", resulted in the destruction of a Russian \"Africa Corps\" Su-24 fighter jet and two Malian army helicopters. The sources added that the attackers used drones and projectiles to target the strategic base used by the Russians in their operations in the north of the country and on the borders with Niger and Burkina Faso.",
-    "sources": [
-      "تكنت",
-      "Sky News Arabia"
-    ],
-    "languages": [
-      "ar"
-    ],
-    "summary_language": "en",
-    "source_count": 2,
-    "report_urls": [
-      "https://tig.mr/contents/article/65146",
-      "https://www.skynewsarabia.com/world/1912052-%D8%A3%D9%86%D8%A8%D8%A7%D8%A1-%D9%87%D8%AC%D9%88%D9%85-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%BA%D8%A7%D9%88-%D8%B4%D9%85%D8%A7%D9%84-%D9%85%D8%A7%D9%84%D9%8A"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://tig.mr/contents/article/65146",
-        "source": "تكنت",
-        "title": "Mali: Nasr al-Islam claims responsibility for an attack on the Russian African Corps in Gao",
-        "summary": "Mali: Jama'at Nasr al-Islam wal-Muslimin claims responsibility for an attack on the Russian African Corps in Gao. The armed group stated that it targeted Russian forces' positions at Gao Military Airport, with no comment from the Malian army or the Russian Corps. The Group for the Support of Islam and Muslims (JNIM) claimed responsibility for an attack targeting positions of the Russian African Corps at Gao Military Airport in northern Mali.",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      },
-      {
-        "url": "https://www.skynewsarabia.com/world/1912052-%D8%A3%D9%86%D8%A8%D8%A7%D8%A1-%D9%87%D8%AC%D9%88%D9%85-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%BA%D8%A7%D9%88-%D8%B4%D9%85%D8%A7%D9%84-%D9%85%D8%A7%D9%84%D9%8A",
-        "source": "Sky News Arabia",
-        "title": "Reports of an attack on a Russian base in Gao, northern Mali",
-        "summary": "Local sources told Sky News Arabia today, Thursday, that an attack by the Al-Qaeda-affiliated group Jama'at Nasr al-Islam wal-Muslimin on the military airport in the northern Malian city of Gao, known as Camp \"Fihroun Ag Al-Nassar\", resulted in the destruction of a Russian \"Africa Corps\" Su-24 fighter jet and two Malian army helicopters. The sources added that the attackers used drones and projectiles to target the strategic base used by the Russians in their operations in the north of the country and on the borders with Niger and Burkina Faso.",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-12-19T00:47:30.169488Z",
-    "updated_at": "2026-12-17T20:43:56.872665Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "armed_group"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-12-19T00:47:30.169488Z",
-        "type": "event_created",
-        "source": "تكنت"
-      },
-      {
-        "at": "2026-12-17T20:43:56.872665Z",
-        "type": "corroboration_or_geography_update",
-        "source": "Sky News Arabia"
-      }
-    ],
-    "corroboration": "limited corroboration",
-    "confidence": "moderate",
-    "independent_source_domains": [
-      "tig.mr",
-      "skynewsarabia.com"
-    ],
-    "independent_source_count": 2,
     "significance": "MAJOR",
     "significance_reasons": [
       "strategic/severe event pattern"
@@ -13611,106 +13635,6 @@
     "significance": "MAJOR",
     "significance_reasons": [
       "multi-location activity"
-    ]
-  },
-  {
-    "id": "8af169c56378afd2e1ed135d655473fd7bb58126",
-    "event_date": "2026-11-21",
-    "event_date_confidence": "publication-proxy",
-    "event_date_source": "jsonld:datePublished",
-    "published_at": "2026-11-21T10:45:02Z",
-    "published_date_source": "jsonld:datePublished",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-11-21T21:46:17.648116Z",
-    "actor": "Africa Corps/Wagner",
-    "perpetrator": null,
-    "target": "Africa Corps/Wagner",
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [
-      "Africa Corps/Wagner"
-    ],
-    "parent_report_id": null,
-    "event_type": "raid",
-    "country": "Mali",
-    "city": "Kidal",
-    "lat": 18.4411,
-    "lng": 1.4078,
-    "locations": [
-      {
-        "name": "Kidal",
-        "country": "Mali",
-        "lat": 18.4411,
-        "lng": 1.4078,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Mali: A Russian officer highlights the unprecedented nature of the raid that freed 24 soldiers",
-    "summary": "An officer from the Russian special forces of the Africa Corps, known by the call sign Kosmos, highlighted the exceptional nature of the military operation that led to the release of 24 Malian soldiers near In-Tebezas, in the Kidal region. . Indeed, in an interview with Sputnik, he stated that no such intervention had yet been carried out successfully in Africa, referring in particular to a similar attempt by the US military in Mogadishu, Somalia, which reportedly ended in failure.",
-    "sources": [
-      "La Nouvelle Tribune (Bénin)"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://lanouvelletribune.info/2026/11/mali-un-officier-russe-souligne-le-caractere-inedit-du-raid-ayant-libere-24-soldats/"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://lanouvelletribune.info/2026/11/mali-un-officier-russe-souligne-le-caractere-inedit-du-raid-ayant-libere-24-soldats/",
-        "source": "La Nouvelle Tribune (Bénin)",
-        "title": "Mali: A Russian officer highlights the unprecedented nature of the raid that freed 24 soldiers",
-        "summary": "An officer from the Russian special forces of the Africa Corps, known by the call sign Kosmos, highlighted the exceptional nature of the military operation that led to the release of 24 Malian soldiers near In-Tebezas, in the Kidal region. . Indeed, in an interview with Sputnik, he stated that no such intervention had yet been carried out successfully in Africa, referring in particular to a similar attempt by the US military in Mogadishu, Somalia, which reportedly ended in failure.",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "security_force"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-11-21T21:46:17.648116Z",
-    "updated_at": "2026-11-21T21:46:17.648116Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "security_force"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-11-21T21:46:17.648116Z",
-        "type": "event_created",
-        "source": "La Nouvelle Tribune (Bénin)"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "lanouvelletribune.info"
-    ],
-    "independent_source_count": 1,
-    "significance": "SIGNIFICANT",
-    "significance_reasons": [
-      "operational security event"
     ]
   },
   {
