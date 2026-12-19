@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T10:04:31.558536Z",
+  "generated_at": "2026-12-19T10:13:24.168286Z",
   "window_days": 30,
   "cutoff": "2026-11-19",
-  "reports": 692,
+  "reports": 694,
   "incident_reports": 185,
   "candidate_events": 118,
   "corroborated_events": 34,
@@ -34,7 +34,7 @@
     "air/drone strike": 2
   },
   "by_language": {
-    "fr": 566,
+    "fr": 568,
     "en": 81,
     "ar": 45
   },
@@ -81,13 +81,13 @@
       "count": 22
     },
     {
-      "source_code": "SRC-0004",
-      "source": "Studio Tamani",
-      "count": 17
-    },
-    {
       "source_code": "SRC-0011",
       "source": "LeFaso.net",
+      "count": 18
+    },
+    {
+      "source_code": "SRC-0004",
+      "source": "Studio Tamani",
       "count": 17
     },
     {
@@ -299,7 +299,7 @@
     },
     {
       "date": "2026-12-18",
-      "reports": 24,
+      "reports": 26,
       "events": 2
     },
     {
@@ -4306,6 +4306,24 @@
       "url": "https://fr.allafrica.com/stories/202612180188.html"
     },
     {
+      "published_at": "2026-12-18T08:26:49Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-19T10:11:55.686793Z",
+      "discovered_at": "2026-12-19T10:11:55.686793Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0034",
+      "source": "TV5MONDE Afrique",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Image Publié le 18 décembre 2026 Afrique Sahel: le Mali, le Niger et le Burkina Faso en passe de gagner leur pari diplomatique Malgré les sanctions, les menaces d'intervention militaire et les tentatives d'isolement, les régimes militaires du Mali, du Niger et du Burkina Faso…",
+      "url": "https://information.tv5monde.com/afrique/sahel-le-mali-le-niger-et-le-burkina-faso-en-passe-de-gagner-leur-pari-diplomatique-2849457"
+    },
+    {
       "published_at": "2026-12-18T08:01:47Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4394,6 +4412,24 @@
       "candidate_event": true,
       "title": "Mali: JNIM jihadists have maintained the blockade of Tonka for three weeks, while the army continues its operations",
       "url": "https://www.rfi.fr/fr/afrique/20261218-mali-les-jihadistes-du-jnim-maintiennent-le-blocus-de-tonka-depuis-trois-semaines-l-arm%C3%A9e-poursuit-ses-op%C3%A9rations"
+    },
+    {
+      "published_at": "2026-12-18T00:00:00Z",
+      "published_date_source": "visible-publication-label",
+      "published_time_precision": "date-only",
+      "collected_at": "2026-12-19T10:11:53.372488Z",
+      "discovered_at": "2026-12-19T10:11:53.372488Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0011",
+      "source": "LeFaso.net",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Arnaques en ligne : Orange Burkina Faso sensibilise ses clients sur les méthodes des fraudeurs et les dispositifs de protection",
+      "url": "https://lefaso.net/%E2%80%8EArnaques-en-ligne-Orange-Burkina-Faso-sensibilise-ses-clients-sur-les"
     },
     {
       "published_at": "2026-12-17T21:53:32Z",
@@ -4574,42 +4610,6 @@
       "candidate_event": true,
       "title": "Mali: Nasr al-Islam claims responsibility for an attack on the Russian African Corps in Gao",
       "url": "https://tig.mr/contents/article/65146"
-    },
-    {
-      "published_at": "2026-12-17T19:01:49Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T20:43:58.702465Z",
-      "discovered_at": "2026-12-17T20:43:58.702465Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0160",
-      "source": "Sahara Medias (صحراء ميديا)",
-      "language": "ar",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": "Gao",
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Mali: Jama'at Nasr al-Islam wal-Muslimin (JNIM) claims responsibility for an attack targeting the Russian Africa Corps in Gao",
-      "url": "https://saharamedias.net/271465/"
-    },
-    {
-      "published_at": "2026-12-17T18:47:35Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T20:44:00.172040Z",
-      "discovered_at": "2026-12-17T20:44:00.172040Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: The NHRC is concerned about the shrinking of civic space and the persistence of hereditary slavery",
-      "url": "https://malijet.com/actualite-politique-au-mali/313317-mali-la-cndh-sinquiete-du-recul-de-lespace-civique-et-de.html"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
