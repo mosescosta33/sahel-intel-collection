@@ -1492,6 +1492,131 @@
     ]
   },
   {
+    "id": "aa7b75d5b17a1c977bb3dd0fdba02bda3474b378",
+    "event_date": "2026-12-14",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2026-12-14T19:18:54Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-14T21:04:17.168555Z",
+    "actor": "State",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "clash",
+    "country": "Mali",
+    "city": "Bamako",
+    "lat": 12.6392,
+    "lng": -8.0029,
+    "locations": [
+      {
+        "name": "Bamako",
+        "country": "Mali",
+        "lat": 12.6392,
+        "lng": -8.0029,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Mali: Assimi Goïta equips the army with armoured vehicles and missiles capable of striking targets up to 300 km away",
+    "summary": "On Monday, 14 December 2026, at Sénou Air Base 101, the Transitional President, Head of State and Supreme Commander of the Armed Forces, Army General Assimi Goïta, presided over the official handover of a substantial consignment of military equipment to the Malian Armed Forces. Armoured vehicles, combat vehicles, artillery and logistical resources: the ceremony confirms a consistently pursued defence policy .",
+    "sources": [
+      "La Nouvelle Tribune (Bénin)",
+      "Bamada"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 2,
+    "report_urls": [
+      "https://lanouvelletribune.info/2026/12/mali-assimi-goita-dote-larmee-de-blindes-et-de-missiles-pouvant-frapper-jusqua-300-km/",
+      "https://bamada.net/defense-et-securite-a-senou-assimi-goita-remet-de-nouveaux-equipements-aux-fama-la-montee-en-puissance-de-larmee-malienne-se-confirme"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://lanouvelletribune.info/2026/12/mali-assimi-goita-dote-larmee-de-blindes-et-de-missiles-pouvant-frapper-jusqua-300-km/",
+        "source": "La Nouvelle Tribune (Bénin)",
+        "title": "Mali: Assimi Goïta equips the army with armoured vehicles and missiles capable of striking targets up to 300 km away",
+        "summary": "Mali is continuing to modernise its army. On Monday, 14 December 2026, the Transitional President, Army General Assimi Goïta, handed over new military equipment to the Malian Armed Forces (FAMa). This took place during a ceremony held at President Modibo Keïta Military Airport in Sénou, Bamako.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      },
+      {
+        "url": "https://bamada.net/defense-et-securite-a-senou-assimi-goita-remet-de-nouveaux-equipements-aux-fama-la-montee-en-puissance-de-larmee-malienne-se-confirme",
+        "source": "Bamada",
+        "title": "Defence and security: In Sénou, Assimi Goïta presents new equipment to the FAMa, confirming the growing strength of the Malian army",
+        "summary": "On Monday, 14 December 2026, at Sénou Air Base 101, the Transitional President, Head of State and Supreme Commander of the Armed Forces, Army General Assimi Goïta, presided over the official handover of a substantial consignment of military equipment to the Malian Armed Forces. Armoured vehicles, combat vehicles, artillery and logistical resources: the ceremony confirms a consistently pursued defence policy .",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-14T21:04:17.168555Z",
+    "updated_at": "2026-12-19T01:57:18.185362Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "security_force"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-14T21:04:17.168555Z",
+        "type": "event_created",
+        "source": "La Nouvelle Tribune (Bénin)"
+      },
+      {
+        "at": "2026-12-19T01:57:18.185362Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Bamada"
+      }
+    ],
+    "corroboration": "limited corroboration",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "lanouvelletribune.info",
+      "bamada.net"
+    ],
+    "independent_source_count": 2,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern"
+    ]
+  },
+  {
     "id": "1b7cd0daa678bf4030b148f9fe6b24da19fb0519",
     "event_date": "2026-12-14",
     "event_date_confidence": "explicit-text",
@@ -1949,102 +2074,6 @@
     "significance": "SIGNIFICANT",
     "significance_reasons": [
       "operational security event"
-    ]
-  },
-  {
-    "id": "aa7b75d5b17a1c977bb3dd0fdba02bda3474b378",
-    "event_date": "2026-12-14",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-calendar-date",
-    "published_at": "2026-12-14T19:18:54Z",
-    "published_date_source": "jsonld:datePublished",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-12-14T21:04:17.168555Z",
-    "actor": "State",
-    "perpetrator": null,
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [
-      "State"
-    ],
-    "parent_report_id": null,
-    "event_type": "clash",
-    "country": "Mali",
-    "city": "Bamako",
-    "lat": 12.6392,
-    "lng": -8.0029,
-    "locations": [
-      {
-        "name": "Bamako",
-        "country": "Mali",
-        "lat": 12.6392,
-        "lng": -8.0029,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Mali: Assimi Goïta equips the army with armoured vehicles and missiles capable of striking targets up to 300 km away",
-    "summary": "Mali is continuing to modernise its army. On Monday, 14 December 2026, the Transitional President, Army General Assimi Goïta, handed over new military equipment to the Malian Armed Forces (FAMa). This took place during a ceremony held at President Modibo Keïta Military Airport in Sénou, Bamako.",
-    "sources": [
-      "La Nouvelle Tribune (Bénin)"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://lanouvelletribune.info/2026/12/mali-assimi-goita-dote-larmee-de-blindes-et-de-missiles-pouvant-frapper-jusqua-300-km/"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://lanouvelletribune.info/2026/12/mali-assimi-goita-dote-larmee-de-blindes-et-de-missiles-pouvant-frapper-jusqua-300-km/",
-        "source": "La Nouvelle Tribune (Bénin)",
-        "title": "Mali: Assimi Goïta equips the army with armoured vehicles and missiles capable of striking targets up to 300 km away",
-        "summary": "Mali is continuing to modernise its army. On Monday, 14 December 2026, the Transitional President, Army General Assimi Goïta, handed over new military equipment to the Malian Armed Forces (FAMa). This took place during a ceremony held at President Modibo Keïta Military Airport in Sénou, Bamako.",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-12-14T21:04:17.168555Z",
-    "updated_at": "2026-12-14T21:04:17.168555Z",
-    "extraction_confidence": "low",
-    "victim_categories": [],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-12-14T21:04:17.168555Z",
-        "type": "event_created",
-        "source": "La Nouvelle Tribune (Bénin)"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "lanouvelletribune.info"
-    ],
-    "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "strategic/severe event pattern"
     ]
   },
   {
@@ -4091,7 +4120,7 @@
     ]
   },
   {
-    "id": "2acf336d762acaad262c047775b296881c971753",
+    "id": "0277503f9464a30f46a3239550b4734dbe4bdcfc",
     "event_date": "2026-12-11",
     "event_date_confidence": "explicit-text",
     "event_date_source": "relative-weekday",
@@ -4108,19 +4137,27 @@
     "parent_report_id": null,
     "event_type": "attack",
     "country": "Mali",
-    "city": null,
-    "lat": null,
-    "lng": null,
-    "locations": [],
+    "city": "Gao",
+    "lat": 16.2717,
+    "lng": -0.0447,
+    "locations": [
+      {
+        "name": "Gao",
+        "country": "Mali",
+        "lat": 16.2717,
+        "lng": -0.0447,
+        "confidence": "explicit-place"
+      }
+    ],
     "title": "Mali: The army announces the killing of 30 militants in an attack east of the town of Khai",
-    "summary": "مالي: الجيش يعلن مقتل 30 مسلحاً في هجوم شرقي مدينة خاي هيئة الأركان المالية تقول إن العملية نُفذت بالتعاون مع شركائها، ودمرت ثلاثين دراجة نارية وخمس مركبات تابعة للمسلحين. أعلنت هيئة الأركان العامة للقوات المسلحة المالية مقتل 30 مسلحاً وتدمير 30 دراجة نارية وخمس مركبات، خلال هجوم نفذه الجيش شرقي مدينة خاي. وقالت الهيئة في بيان مساء السبت إن العملية جرت بالتعاون مع شركائها، في إشارة إلى الفيلق الإفريقي الروسي.",
+    "summary": "Mali: The army announces the killing of 30 militants in an attack east of the city of Gao. The Malian General Staff says that the operation was carried out in cooperation with its partners, and that thirty motorcycles and five vehicles belonging to the militants were destroyed. The General Staff of the Malian Armed Forces announced the killing of 30 militants and the destruction of 30 motorcycles and five vehicles during an attack carried out by the army east of the city of Khai.",
     "sources": [
       "تكنت"
     ],
     "languages": [
       "ar"
     ],
-    "summary_language": "ar",
+    "summary_language": "en",
     "source_count": 1,
     "report_urls": [
       "https://tig.mr/contents/article/64899"
@@ -4130,9 +4167,9 @@
         "url": "https://tig.mr/contents/article/64899",
         "source": "تكنت",
         "title": "Mali: The army announces the killing of 30 militants in an attack east of the town of Khai",
-        "summary": "مالي: الجيش يعلن مقتل 30 مسلحاً في هجوم شرقي مدينة خاي هيئة الأركان المالية تقول إن العملية نُفذت بالتعاون مع شركائها، ودمرت ثلاثين دراجة نارية وخمس مركبات تابعة للمسلحين. أعلنت هيئة الأركان العامة للقوات المسلحة المالية مقتل 30 مسلحاً وتدمير 30 دراجة نارية وخمس مركبات، خلال هجوم نفذه الجيش شرقي مدينة خاي. وقالت الهيئة في بيان مساء السبت إن العملية جرت بالتعاون مع شركائها، في إشارة إلى الفيلق الإفريقي الروسي.",
-        "summary_basis": "source-excerpt",
-        "summary_language": "ar",
+        "summary": "Mali: The army announces the killing of 30 militants in an attack east of the city of Gao. The Malian General Staff says that the operation was carried out in cooperation with its partners, and that thirty motorcycles and five vehicles belonging to the militants were destroyed. The General Staff of the Malian Armed Forces announced the killing of 30 militants and the destruction of 30 motorcycles and five vehicles during an attack carried out by the army east of the city of Khai.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
         "fatalities_min": null,
         "fatalities_max": null,
         "injured_min": null,
@@ -4175,9 +4212,9 @@
       "tig.mr"
     ],
     "independent_source_count": 1,
-    "significance": "ROUTINE",
+    "significance": "SIGNIFICANT",
     "significance_reasons": [
-      "limited currently observed significance"
+      "operational security event"
     ]
   },
   {
