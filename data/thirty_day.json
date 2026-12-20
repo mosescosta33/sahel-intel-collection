@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-19T23:15:56.205793Z",
+  "generated_at": "2026-12-20T05:21:10.437547Z",
   "window_days": 30,
-  "cutoff": "2026-11-19",
-  "reports": 687,
-  "incident_reports": 182,
-  "candidate_events": 119,
-  "corroborated_events": 34,
-  "mapped_events": 97,
-  "mapped_locations": 169,
-  "distinct_sources": 96,
+  "cutoff": "2026-11-20",
+  "reports": 680,
+  "incident_reports": 179,
+  "candidate_events": 118,
+  "corroborated_events": 33,
+  "mapped_events": 96,
+  "mapped_locations": 168,
+  "distinct_sources": 97,
   "by_actor": {
     "State": 76,
     "JNIM": 20,
-    "Other": 19,
+    "Other": 18,
     "IS Sahel": 3,
     "Africa Corps/Wagner": 1
   },
   "by_country": {
-    "Mali": 105,
+    "Mali": 104,
     "Niger": 10,
     "Burkina Faso": 4
   },
@@ -28,18 +28,18 @@
     "clash": 8,
     "territorial seizure/blockade": 7,
     "offensive/campaign": 6,
-    "IED/explosion": 5,
+    "IED/explosion": 4,
     "civilian targeting": 3,
     "raid": 3,
     "air/drone strike": 2
   },
   "by_language": {
-    "fr": 560,
-    "en": 83,
-    "ar": 44
+    "fr": 552,
+    "en": 85,
+    "ar": 43
   },
   "by_confidence": {
-    "moderate": 60,
+    "moderate": 59,
     "low": 47,
     "moderate-high": 9,
     "high": 3
@@ -48,12 +48,12 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 95
+      "count": 92
     },
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 55
+      "count": 56
     },
     {
       "source_code": "SRC-0005",
@@ -68,12 +68,7 @@
     {
       "source_code": "SRC-0075",
       "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "count": 27
-    },
-    {
-      "source_code": "SRC-0001",
-      "source": "RFI Afrique",
-      "count": 22
+      "count": 25
     },
     {
       "source_code": "SRC-0014",
@@ -81,14 +76,14 @@
       "count": 22
     },
     {
-      "source_code": "SRC-0011",
-      "source": "LeFaso.net",
-      "count": 18
+      "source_code": "SRC-0001",
+      "source": "RFI Afrique",
+      "count": 21
     },
     {
-      "source_code": "SRC-0015",
-      "source": "ActuNiger",
-      "count": 16
+      "source_code": "SRC-0011",
+      "source": "LeFaso.net",
+      "count": 17
     },
     {
       "source_code": "SRC-0004",
@@ -96,9 +91,14 @@
       "count": 15
     },
     {
+      "source_code": "SRC-0015",
+      "source": "ActuNiger",
+      "count": 15
+    },
+    {
       "source_code": "SRC-0010",
       "source": "Burkina24",
-      "count": 15
+      "count": 14
     },
     {
       "source_code": "SRC-0012",
@@ -133,7 +133,7 @@
     },
     {
       "location": "Gao",
-      "count": 8
+      "count": 7
     },
     {
       "location": "Nioro du Sahel",
@@ -157,11 +157,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-20",
-      "reports": 19,
-      "events": 2
-    },
     {
       "date": "2026-11-21",
       "reports": 18,
@@ -294,17 +289,22 @@
     },
     {
       "date": "2026-12-17",
-      "reports": 43,
+      "reports": 44,
       "events": 5
     },
     {
       "date": "2026-12-18",
-      "reports": 26,
+      "reports": 27,
       "events": 2
     },
     {
       "date": "2026-12-19",
       "reports": 11,
+      "events": 0
+    },
+    {
+      "date": "2026-12-20",
+      "reports": 1,
       "events": 0
     }
   ],
@@ -3896,6 +3896,24 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2026-12-20T00:08:38Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T05:18:35.334182Z",
+      "discovered_at": "2026-12-20T05:18:35.334182Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Mali: Spain joins the Board of Directors of the International Training Centre for Peacekeeping Operations",
+      "url": "https://malijet.com/a_la_une_du_mali/313345-mali-lespagne-entre-au-conseil-dadministration-de-lecol.html"
+    },
+    {
       "published_at": "2026-12-19T18:00:58Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4472,6 +4490,24 @@
       "url": "https://www.alakhbar.info/6b24e84bc8a62e0001f6dfa6/"
     },
     {
+      "published_at": "2026-12-18T06:39:41.502000Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T05:18:46.527247Z",
+      "discovered_at": "2026-12-20T05:18:46.527247Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0042",
+      "source": "DW Africa (EN)",
+      "language": "en",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Support and opposition for EU aid for Mali, Burkina Faso and Niger",
+      "url": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135"
+    },
+    {
       "published_at": "2026-12-18T05:53:19Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4578,42 +4614,6 @@
       "candidate_event": true,
       "title": "Mali: A drone attack targets a Russian base at Gao Airport. A group linked to Al-Qaeda claims responsibility for the operation.",
       "url": "https://tunisie-telegraph.com/2026/12/%D9%85%D8%A7%D9%84%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A/"
-    },
-    {
-      "published_at": "2026-12-17T21:25:39Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-18T05:36:25.855944Z",
-      "discovered_at": "2026-12-18T05:36:25.855944Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0075",
-      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Ségou",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Military Region No. 2 of Ségou: Colonel Ibrahim Samassa takes command",
-      "url": "https://amap.ml/2026/12/17/region-militaire-n2-de-segou-le-colonel-ibrahim-samassa-prend-le-commandement/"
-    },
-    {
-      "published_at": "2026-12-17T20:23:34Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T20:43:57.096919Z",
-      "discovered_at": "2026-12-17T20:43:57.096919Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0092",
-      "source": "La Nouvelle Tribune (Bénin)",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Mali: Over 1,500 terrorists neutralised, the army reveals its tally from 1 November to 14 December",
-      "url": "https://lanouvelletribune.info/2026/12/mali-plus-de-1-500-terroristes-neutralises-larmee-devoile-son-bilan-du-1er-novembre-au-14-decembre/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."

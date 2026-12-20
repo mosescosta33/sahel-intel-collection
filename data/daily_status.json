@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "site_patch_version": "3.3.5",
   "reporting_date": "2026-12-20",
-  "generated_at": "2026-12-19T23:16:05.305994Z",
+  "generated_at": "2026-12-20T05:21:13.356928Z",
   "coverage": [
     "Mali",
     "Burkina Faso",
@@ -14,21 +14,21 @@
     "events_occurring_on_date": 0,
     "records_held_for_review": 0,
     "multi_source_events": 0,
-    "reports_collected_on_date": 0,
+    "reports_collected_on_date": 3,
     "reports_published_on_date": 0,
     "newly_discovered_older_events": 0,
     "events_awaiting_date_verification": 0,
-    "distinct_sources_collected": 0
+    "distinct_sources_collected": 3
   },
-  "executive_assessment": "The desk has too little reporting from 2026-12-20 to give a reliable account of activity in Mali, Burkina Faso, or Niger. There is no basis to infer that the region was quiet.",
+  "executive_assessment": "Reporting collected on 2026-12-20 does not yet support a clear account of a new incident in Mali, Burkina Faso, or Niger. The desk received 3 reports from 3 sources, but the automated incident record needs further review. This is not evidence of calm on the ground.",
   "briefing_sections": [
     {
       "heading": "Assessment",
-      "text": "The desk has too little reporting from 2026-12-20 to give a reliable account of activity in Mali, Burkina Faso, or Niger. There is no basis to infer that the region was quiet."
+      "text": "Reporting collected on 2026-12-20 does not yet support a clear account of a new incident in Mali, Burkina Faso, or Niger. The desk received 3 reports from 3 sources, but the automated incident record needs further review. This is not evidence of calm on the ground."
     },
     {
       "heading": "Mali",
-      "text": "No retained Mali report is recorded for this collection date. 0 fused candidate events currently carry this event date."
+      "text": "3 retained reports were collected for Mali. 0 fused candidate events currently carry this reporting date. Mali: Spain joins the Board of Directors of the International Training Centre for Peacekeeping Operations: Mali: Spain joins the Board of Directors of the Peacekeeping School The Alioune Blondin Bèye Peacekeeping School (EMP-ABB) has a new partner at its table. Its Board of Directors unanimously approved Spain's membership at its… Support and opposition for EU aid for Mali, Burkina Faso and Niger: Since the military coups in Mali, Burkina Faso and Niger between 2020 and 2023, relations between these Sahel countries and the European Union have deteriorated significantly. The military leaderships have terminated their… Mali Frees 18 Hostages as Militant Threat Grows Near Mining Belt: Mali’s army has freed 18 Chinese nationals abducted from mines in the country’s southwest, where expanding militant activity is raising security risks to mining operations in the West African nation as well as in neighboring…"
     },
     {
       "heading": "Burkina Faso",
@@ -48,7 +48,7 @@
   ],
   "significant_events": [],
   "what_changed_since_yesterday": [
-    "Collection volume: -16 retained report(s) versus 2026-12-19 (16 → 0).",
+    "Collection volume: -13 retained report(s) versus 2026-12-19 (16 → 3).",
     "Actor-level same-day fused event counts are unchanged from the previous date."
   ],
   "emerging_patterns": [
@@ -70,7 +70,7 @@
     "Niger": 0
   },
   "country_reporting_counts": {
-    "Mali": 0,
+    "Mali": 3,
     "Burkina Faso": 0,
     "Niger": 0
   },
@@ -103,7 +103,7 @@
   "country_profiles": {
     "Mali": {
       "events": 0,
-      "reports_collected": 0,
+      "reports_collected": 3,
       "actor_counts": {
         "JNIM": 0,
         "IS Sahel": 0,
@@ -136,29 +136,62 @@
     }
   },
   "country_article_summaries": {
-    "Mali": [],
+    "Mali": [
+      {
+        "id": "51bc19ad63a68727a52255ebbcb70bda868b2161",
+        "source": "Malijet",
+        "title": "Mali: Spain joins the Board of Directors of the International Training Centre for Peacekeeping Operations",
+        "summary": "Mali: Spain joins the Board of Directors of the Peacekeeping School The Alioune Blondin Bèye Peacekeeping School (EMP-ABB) has a new partner at its table. Its Board of Directors unanimously approved Spain's membership at its 36th session, which opened on Thursday, 17 December at the school's premises. The school also presented its annual report At least 2,500 soldiers, police officers and civilians have undergone its training, according to its Director General, Colonel Major Souleymane Sangaré.",
+        "url": "https://malijet.com/a_la_une_du_mali/313345-mali-lespagne-entre-au-conseil-dadministration-de-lecol.html",
+        "candidate_event": false,
+        "event_date": "2026-12-17"
+      },
+      {
+        "id": "6dfcaa499c5e83d91f94cf449fb382280f12fb72",
+        "source": "DW Africa (EN)",
+        "title": "Support and opposition for EU aid for Mali, Burkina Faso and Niger",
+        "summary": "Since the military coups in Mali, Burkina Faso and Niger between 2020 and 2023, relations between these Sahel countries and the European Union have deteriorated significantly. The military leaderships have terminated their defense agreements with France, while the European Union has suspended — or severely curtailed — security cooperation. Forming the Alliance of Sahel States (AES) bloc, the three juntas quickly distanced themselves from the EU as well as from regional partners.",
+        "url": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135",
+        "candidate_event": false,
+        "event_date": "2026-12-18"
+      },
+      {
+        "id": "cd974b86f72621b830b6bb5e6ba550760b0c2139",
+        "source": "Bloomberg (Africa Security & Markets)",
+        "title": "Mali Frees 18 Hostages as Militant Threat Grows Near Mining Belt",
+        "summary": "Mali’s army has freed 18 Chinese nationals abducted from mines in the country’s southwest, where expanding militant activity is raising security risks to mining operations in the West African nation as well as in neighboring Guinea and Senegal. The workers were seized on Dec. 11 from mining sites in Mali’s southern Sikasso region and released during a military operation two days later, the army said in a statement late Wednesday.",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/mali-frees-18-hostages-as-militant-threat-grows-near-mining-belt",
+        "candidate_event": false,
+        "event_date": "2026-12-16"
+      }
+    ],
     "Burkina Faso": [],
     "Niger": []
   },
   "collection_notes": {
-    "sources_total": 0,
-    "sources_success": 0,
-    "sources_failed": 0,
-    "sources_degraded": null,
-    "documents_discovered": 0,
-    "documents_retained": 0,
+    "sources_total": 215,
+    "sources_success": 188,
+    "sources_failed": 27,
+    "sources_degraded": 18,
+    "documents_discovered": 14888,
+    "documents_retained": 3,
     "report_target": 100,
-    "translations_attempted": 0,
-    "translations_success": 0,
+    "translations_attempted": 1,
+    "translations_success": 1,
     "translation_failures": 0,
     "collection_confidence": "LOW",
     "collection_confidence_reasons": [
-      "no completed collection run recorded for this date"
+      "188/215 source paths reached",
+      "27 failed source paths",
+      "18 degraded / 27 failed of 215 configured sources"
     ],
-    "reports_collected": 0,
+    "reports_collected": 3,
     "reports_published": 0,
-    "distinct_sources_collected": 0,
-    "language_counts": {}
+    "distinct_sources_collected": 3,
+    "language_counts": {
+      "fr": 1,
+      "en": 2
+    }
   },
-  "sultana_daily_text": "Good day. This is Sultana Al-Qahtani with the Sahel Desk.\n\nDaily bottom line for 2026-12-20: The desk has too little reporting from 2026-12-20 to give a reliable account of activity in Mali, Burkina Faso, or Niger. There is no basis to infer that the region was quiet.\n\nMali: 0 retained reports. No retained country-specific reports were collected for this desk date.\n\nBurkina Faso: 0 retained reports. No retained country-specific reports were collected for this desk date.\n\nNiger: 0 retained reports. No retained country-specific reports were collected for this desk date.\n\nActor picture: no same-day fused candidate events.\n\nWhat changed: Collection volume: -16 retained report(s) versus 2026-12-19 (16 → 0). Actor-level same-day fused event counts are unchanged from the previous date.\n\nIntelligence gaps: Collection confidence is low, so absence of reporting should not be interpreted as absence of activity.\n\nCollection confidence: LOW. no completed collection run recorded for this date\n\nAll retained source reports, including reports not promoted to the map, remain individually summarized in the intelligence feed and source records."
+  "sultana_daily_text": "Good day. This is Sultana Al-Qahtani with the Sahel Desk.\n\nDaily bottom line for 2026-12-20: Reporting collected on 2026-12-20 does not yet support a clear account of a new incident in Mali, Burkina Faso, or Niger. The desk received 3 reports from 3 sources, but the automated incident record needs further review. This is not evidence of calm on the ground.\n\nMali: 3 retained reports. 1. Mali: Spain joins the Board of Directors of the International Training Centre for Peacekeeping Operations. Mali: Spain joins the Board of Directors of the Peacekeeping School The Alioune Blondin Bèye Peacekeeping School (EMP-ABB) has a new partner at its table. Its Board of Directors unanimously approved Spain's membership at its 36th session, which opened on Thursday, 17 December at the school's premises. The school also presented its annual report At least 2,500 soldiers, police officers and civilians have undergone its training, according to its Director General, Colonel Major Souleymane Sangaré. 2. Support and opposition for EU aid for Mali, Burkina Faso and Niger. Since the military coups in Mali, Burkina Faso and Niger between 2020 and 2023, relations between these Sahel countries and the European Union have deteriorated significantly. The military leaderships have terminated their defense agreements with France, while the European Union has suspended — or severely curtailed — security cooperation. Forming the Alliance of Sahel States (AES) bloc, the three juntas quickly distanced themselves from the EU as well as from regional partners. 3. Mali Frees 18 Hostages as Militant Threat Grows Near Mining Belt. Mali’s army has freed 18 Chinese nationals abducted from mines in the country’s southwest, where expanding militant activity is raising security risks to mining operations in the West African nation as well as in neighboring Guinea and Senegal. The workers were seized on Dec. 11 from mining sites in Mali’s southern Sikasso region and released during a military operation two days later, the army said in a statement late Wednesday.\n\nBurkina Faso: 0 retained reports. No retained country-specific reports were collected for this desk date.\n\nNiger: 0 retained reports. No retained country-specific reports were collected for this desk date.\n\nActor picture: no same-day fused candidate events.\n\nWhat changed: Collection volume: -13 retained report(s) versus 2026-12-19 (16 → 3). Actor-level same-day fused event counts are unchanged from the previous date.\n\nIntelligence gaps: Collection confidence is low, so absence of reporting should not be interpreted as absence of activity.\n\nCollection confidence: LOW. 188/215 source paths reached 27 failed source paths 18 degraded / 27 failed of 215 configured sources\n\nAll retained source reports, including reports not promoted to the map, remain individually summarized in the intelligence feed and source records."
 }
