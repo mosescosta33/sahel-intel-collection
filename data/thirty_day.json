@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-20T14:45:42.438339Z",
+  "generated_at": "2026-12-20T20:17:22.935675Z",
   "window_days": 30,
   "cutoff": "2026-11-20",
-  "reports": 680,
-  "incident_reports": 181,
-  "candidate_events": 120,
+  "reports": 682,
+  "incident_reports": 185,
+  "candidate_events": 124,
   "corroborated_events": 33,
-  "mapped_events": 98,
-  "mapped_locations": 173,
+  "mapped_events": 99,
+  "mapped_locations": 174,
   "distinct_sources": 97,
   "by_actor": {
-    "State": 76,
+    "State": 78,
     "JNIM": 21,
-    "Other": 19,
+    "Other": 20,
     "IS Sahel": 3,
-    "Africa Corps/Wagner": 1
+    "Africa Corps/Wagner": 2
   },
   "by_country": {
-    "Mali": 106,
+    "Mali": 110,
     "Niger": 10,
     "Burkina Faso": 4
   },
   "by_event_type": {
-    "security operation": 49,
-    "attack": 25,
+    "security operation": 50,
+    "attack": 26,
     "kidnapping": 12,
     "clash": 8,
     "territorial seizure/blockade": 8,
     "offensive/campaign": 6,
     "IED/explosion": 4,
-    "civilian targeting": 3,
-    "raid": 3,
-    "air/drone strike": 2
+    "civilian targeting": 4,
+    "air/drone strike": 3,
+    "raid": 3
   },
   "by_language": {
-    "fr": 552,
-    "en": 84,
+    "fr": 553,
+    "en": 85,
     "ar": 44
   },
   "by_confidence": {
     "moderate": 60,
-    "low": 48,
+    "low": 52,
     "moderate-high": 9,
     "high": 3
   },
@@ -48,7 +48,7 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 92
+      "count": 91
     },
     {
       "source_code": "SRC-0006",
@@ -71,14 +71,14 @@
       "count": 25
     },
     {
-      "source_code": "SRC-0014",
-      "source": "Agence Nigérienne de Presse",
+      "source_code": "SRC-0001",
+      "source": "RFI Afrique",
       "count": 21
     },
     {
-      "source_code": "SRC-0001",
-      "source": "RFI Afrique",
-      "count": 20
+      "source_code": "SRC-0014",
+      "source": "Agence Nigérienne de Presse",
+      "count": 21
     },
     {
       "source_code": "SRC-0011",
@@ -109,7 +109,7 @@
   "top_locations": [
     {
       "location": "Mali",
-      "count": 22
+      "count": 25
     },
     {
       "location": "Kidal",
@@ -290,7 +290,7 @@
     {
       "date": "2026-12-17",
       "reports": 44,
-      "events": 5
+      "events": 6
     },
     {
       "date": "2026-12-18",
@@ -300,15 +300,330 @@
     {
       "date": "2026-12-19",
       "reports": 12,
-      "events": 1
+      "events": 4
     },
     {
       "date": "2026-12-20",
-      "reports": 7,
+      "reports": 12,
       "events": 0
     }
   ],
   "latest_events": [
+    {
+      "id": "857d542a48b523f3efde8f43aa804b4361ef0df8",
+      "event_date": "2026-12-19",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-20T15:48:53Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T20:15:01.385747Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Mali: The army is suspected of having killed ten civilians, including children",
+      "summary": "Ten civilians, including at least four children, were killed on Saturday in northern Mali, near the Mauritanian border, by strikes attributed to a Malian army drone, according to local officials, a relative of the victims and security sources. . Since 2012, Mali has been gripped by a profound security crisis fuelled in particular by violence from jihadist groups, as well as criminal gangs and Tuareg separatist movements.",
+      "sources": [
+        "La Croix (Afrique)"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.la-croix.com/international/mali-l-armee-soupconnee-davoir-tue-dix-civils-dont-des-enfants-20261220"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.la-croix.com/international/mali-l-armee-soupconnee-davoir-tue-dix-civils-dont-des-enfants-20261220",
+          "source": "La Croix (Afrique)",
+          "title": "Mali: The army is suspected of having killed ten civilians, including children",
+          "summary": "Ten civilians, including at least four children, were killed on Saturday in northern Mali, near the Mauritanian border, by strikes attributed to a Malian army drone, according to local officials, a relative of the victims and security sources. . Since 2012, Mali has been gripped by a profound security crisis fuelled in particular by violence from jihadist groups, as well as criminal gangs and Tuareg separatist movements.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": 10,
+          "fatalities_max": 10,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": true,
+          "casualty_claims": [
+            {
+              "kind": "fatalities",
+              "count": 10,
+              "victim_text": "civilians",
+              "claimant": "state/official source",
+              "status": "reported",
+              "evidence": "Mali: The army is suspected of having killed ten civilians, including children Ten civilians, including at least four children, were killed on Saturday in nor"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-20T20:15:01.385747Z",
+      "updated_at": "2026-12-20T20:15:01.385747Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian",
+        "armed_group"
+      ],
+      "civilian_targeting_flag": true,
+      "casualty_claims": [
+        {
+          "kind": "fatalities",
+          "count": 10,
+          "victim_text": "civilians",
+          "claimant": "state/official source",
+          "status": "reported",
+          "evidence": "Mali: The army is suspected of having killed ten civilians, including children Ten civilians, including at least four children, were killed on Saturday in nor",
+          "source": "La Croix (Afrique)"
+        }
+      ],
+      "fatalities_min": 10,
+      "fatalities_max": 10,
+      "fatalities_best": 10,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-20T20:15:01.385747Z",
+          "type": "event_created",
+          "source": "La Croix (Afrique)"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "la-croix.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "ROUTINE",
+      "significance_reasons": [
+        "limited currently observed significance"
+      ]
+    },
+    {
+      "id": "4f291b4dd617e47753b34795590c0b5b2c0b3cc2",
+      "event_date": "2026-12-19",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2026-12-20T20:01:33Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T20:15:00.865954Z",
+      "actor": "State",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "civilian targeting",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Mali: Ten civilians killed by a drone in Taoudenni; the deadly series continues near Mauritania",
+      "summary": "Ten civilians, including children, were killed on Saturday, 19 December 2026 by a drone strike in the Taoudénit region. This is the third such strike reported in fourteen months in the regions bordering Mauritania. The Malian General Staff acknowledges having \"engaged targets\", without mentioning any civilian casualties.",
+      "sources": [
+        "Afrik.com"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.afrik.com/mali-dix-civils-tues-par-un-drone-a-taoudenit-la-serie-meurtriere-continue-pres-de-la-mauritanie"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.afrik.com/mali-dix-civils-tues-par-un-drone-a-taoudenit-la-serie-meurtriere-continue-pres-de-la-mauritanie",
+          "source": "Afrik.com",
+          "title": "Mali: Ten civilians killed by a drone in Taoudenni; the deadly series continues near Mauritania",
+          "summary": "Ten civilians, including children, were killed on Saturday, 19 December 2026 by a drone strike in the Taoudénit region. This is the third such strike reported in fourteen months in the regions bordering Mauritania. The Malian General Staff acknowledges having \"engaged targets\", without mentioning any civilian casualties.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": 10,
+          "fatalities_max": 10,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian"
+          ],
+          "civilian_targeting_flag": true,
+          "casualty_claims": [
+            {
+              "kind": "fatalities",
+              "count": 10,
+              "victim_text": "civilians",
+              "claimant": "Afrik.com",
+              "status": "reported",
+              "evidence": "Mali: Ten civilians killed by a drone in Taoudenni; the deadly series continues near Mauritania Ten civilians, including child"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-20T20:15:00.865954Z",
+      "updated_at": "2026-12-20T20:15:00.865954Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian"
+      ],
+      "civilian_targeting_flag": true,
+      "casualty_claims": [
+        {
+          "kind": "fatalities",
+          "count": 10,
+          "victim_text": "civilians",
+          "claimant": "Afrik.com",
+          "status": "reported",
+          "evidence": "Mali: Ten civilians killed by a drone in Taoudenni; the deadly series continues near Mauritania Ten civilians, including child",
+          "source": "Afrik.com"
+        }
+      ],
+      "fatalities_min": 10,
+      "fatalities_max": 10,
+      "fatalities_best": 10,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-20T20:15:00.865954Z",
+          "type": "event_created",
+          "source": "Afrik.com"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "afrik.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
+      ]
+    },
+    {
+      "id": "4b91fd19012fbf1aeccb67ea40ec83853078335a",
+      "event_date": "2026-12-19",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-20T18:25:06Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T20:15:00.263203Z",
+      "actor": "Africa Corps/Wagner",
+      "perpetrator": "Africa Corps/Wagner",
+      "target": "State",
+      "claimant": null,
+      "supporting_force": "Africa Corps/Wagner",
+      "mentioned_actors": [
+        "Africa Corps/Wagner",
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "air/drone strike",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Mali: Ten civilians from the same family killed by a drone; the army and Africa Corps implicated",
+      "summary": "Ten civilians, all members of the same family, including a 10-day-old infant, were killed on Saturday, 19 December by a drone strike in the Taoudénit region of northern Mali, as they were fleeing towards the Mauritanian border. Survivors and local officials accuse the Malian army and its Russian partner, Africa Corps . A military source confirms that the army \"engaged targets\" in the area, and assures that an investigation is underway.",
+      "sources": [
+        "RFI Afrique"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause",
+          "source": "RFI Afrique",
+          "title": "Mali: Ten civilians from the same family killed by a drone; the army and Africa Corps implicated",
+          "summary": "Ten civilians, all members of the same family, including a 10-day-old infant, were killed on Saturday, 19 December by a drone strike in the Taoudénit region of northern Mali, as they were fleeing towards the Mauritanian border. Survivors and local officials accuse the Malian army and its Russian partner, Africa Corps . A military source confirms that the army \"engaged targets\" in the area, and assures that an investigation is underway.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-20T20:15:00.263203Z",
+      "updated_at": "2026-12-20T20:15:00.263203Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-20T20:15:00.263203Z",
+          "type": "event_created",
+          "source": "RFI Afrique"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "rfi.fr"
+      ],
+      "independent_source_count": 1,
+      "significance": "ROUTINE",
+      "significance_reasons": [
+        "limited currently observed significance"
+      ]
+    },
     {
       "id": "fe1f0cc5b972bcc385f4c766ba31c4e69bf388bb",
       "event_date": "2026-12-19",
@@ -619,6 +934,129 @@
       "significance": "MAJOR",
       "significance_reasons": [
         "multi-location activity"
+      ]
+    },
+    {
+      "id": "8e1c2bf1c9a020135337714e0aa3021f25e47d41",
+      "event_date": "2026-12-17",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "relative-weekday",
+      "published_at": "2026-12-20T17:31:53Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T20:15:00.303437Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "attack",
+      "country": "Mali",
+      "city": "Léré",
+      "lat": 15.7167,
+      "lng": -4.8333,
+      "locations": [
+        {
+          "name": "Léré",
+          "country": "Mali",
+          "lat": 15.7167,
+          "lng": -4.8333,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area…",
+      "summary": "Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area of Kaduna State. The attackers reportedly invaded the community on Thursday night, killing the Chairman of the Council of Ulamas, Sani Musa, popularly known as Ustaz, and his in-law, Abubakar Dan Agaji. Among those abducted were seven members of the late cleric’s family, including his wives and children, as well as a nursing mother and her infant from the household of one Alhaji Yahaya.",
+      "sources": [
+        "Daily Trust (Nigeria)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://dailytrust.com/bandits-kill-cleric-in-law-abduct-nursing-mother-in-kaduna-community/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://dailytrust.com/bandits-kill-cleric-in-law-abduct-nursing-mother-in-kaduna-community/",
+          "source": "Daily Trust (Nigeria)",
+          "title": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area…",
+          "summary": "Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area of Kaduna State. The attackers reportedly invaded the community on Thursday night, killing the Chairman of the Council of Ulamas, Sani Musa, popularly known as Ustaz, and his in-law, Abubakar Dan Agaji. Among those abducted were seven members of the late cleric’s family, including his wives and children, as well as a nursing mother and her infant from the household of one Alhaji Yahaya.",
+          "summary_basis": "source-excerpt",
+          "summary_language": "en",
+          "fatalities_min": 2,
+          "fatalities_max": 2,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "security_force",
+            "armed_group",
+            "religious_personnel"
+          ],
+          "civilian_targeting_flag": true,
+          "casualty_claims": [
+            {
+              "kind": "fatalities",
+              "count": 2,
+              "victim_text": "persons",
+              "claimant": "Daily Trust (Nigeria)",
+              "status": "reported",
+              "evidence": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-20T20:15:00.303437Z",
+      "updated_at": "2026-12-20T20:15:00.303437Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian",
+        "security_force",
+        "armed_group",
+        "religious_personnel"
+      ],
+      "civilian_targeting_flag": true,
+      "casualty_claims": [
+        {
+          "kind": "fatalities",
+          "count": 2,
+          "victim_text": "persons",
+          "claimant": "Daily Trust (Nigeria)",
+          "status": "reported",
+          "evidence": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local",
+          "source": "Daily Trust (Nigeria)"
+        }
+      ],
+      "fatalities_min": 2,
+      "fatalities_max": 2,
+      "fatalities_best": 2,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-20T20:15:00.303437Z",
+          "type": "event_created",
+          "source": "Daily Trust (Nigeria)"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "dailytrust.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "ROUTINE",
+      "significance_reasons": [
+        "limited currently observed significance"
       ]
     },
     {
@@ -3381,459 +3819,99 @@
         "strategic/severe event pattern",
         "multi-source corroboration"
       ]
-    },
-    {
-      "id": "13666b64e29833ed23983f2a6ee984e81c727a6a",
-      "event_date": "2026-12-13",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-12-17T16:49:06Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-17T20:44:01.350244Z",
-      "actor": "JNIM",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "kidnapping",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Mali: 18 Chinese nationals released by the army",
-      "summary": "In a statement, the Malian Army announced that it had freed them on Sunday, 13 December, during a special operation carried out at their places of detention. In addition to freeing the hostages, the Army also recovered two Hilux double-cab vehicles, three semi-automatic weapons, a TYT radio, and various items of equipment belonging to the armed terrorist groups.",
-      "sources": [
-        "L'Indépendant (Mali)"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://lindependant.ml/article/mali-18-ressortissants-chinois-liberes-par-larmee"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://lindependant.ml/article/mali-18-ressortissants-chinois-liberes-par-larmee",
-          "source": "L'Indépendant (Mali)",
-          "title": "Mali: 18 Chinese nationals released by the army",
-          "summary": "In a statement, the Malian Army announced that it had freed them on Sunday, 13 December, during a special operation carried out at their places of detention. In addition to freeing the hostages, the Army also recovered two Hilux double-cab vehicles, three semi-automatic weapons, a TYT radio, and various items of equipment belonging to the armed terrorist groups.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-17T20:44:01.350244Z",
-      "updated_at": "2026-12-17T20:44:01.350244Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-17T20:44:01.350244Z",
-          "type": "event_created",
-          "source": "L'Indépendant (Mali)"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "lindependant.ml"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
-    },
-    {
-      "id": "c861b0b710a17f16d7c6c10b7a72b0fe6de767a2",
-      "event_date": "2026-12-13",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-12-15T23:12:15Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-16T21:16:11.611067Z",
-      "actor": "JNIM",
-      "perpetrator": null,
-      "target": "IS Sahel",
-      "claimant": "IS Sahel",
-      "supporting_force": null,
-      "mentioned_actors": [
-        "IS Sahel",
-        "JNIM"
-      ],
-      "parent_report_id": null,
-      "event_type": "civilian targeting",
-      "country": "Mali",
-      "city": "Ménaka",
-      "lat": 15.9182,
-      "lng": 2.4022,
-      "locations": [
-        {
-          "name": "Ménaka",
-          "country": "Mali",
-          "lat": 15.9182,
-          "lng": 2.4022,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Mali: Several civilians killed in Ménaka, the Islamic State group in the Sahel is \"growing stronger\"",
-      "summary": "Mali: plusieurs civils tués à Ménaka, le groupe État islamique au Sahel est «de plus en plus fort» Traders returning from a weekly market were killed on Sunday, December 13, in the Ménaka region. No group has claimed responsibility for the attack, but local sources contacted by RFI unanimously accuse jihadists from the Islamic State in the Sahel (ISIS), who have controlled almost the entire region for several years and have recently inflicted several defeats on their rivals, the al-Qaeda-linked jihadist group JNIM.",
-      "sources": [
-        "Seneweb"
-      ],
-      "languages": [
-        "en"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.seneweb.com/en/news/Afrique/mali-plusieurs-civils-tues-a-menaka-le-groupe-etat-islamique-au-sahel-est-de-plus-en-plus-fort_n_999006574.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.seneweb.com/en/news/Afrique/mali-plusieurs-civils-tues-a-menaka-le-groupe-etat-islamique-au-sahel-est-de-plus-en-plus-fort_n_999006574.html",
-          "source": "Seneweb",
-          "title": "Mali: Several civilians killed in Ménaka, the Islamic State group in the Sahel is \"growing stronger\"",
-          "summary": "Mali: plusieurs civils tués à Ménaka, le groupe État islamique au Sahel est «de plus en plus fort» Traders returning from a weekly market were killed on Sunday, December 13, in the Ménaka region. No group has claimed responsibility for the attack, but local sources contacted by RFI unanimously accuse jihadists from the Islamic State in the Sahel (ISIS), who have controlled almost the entire region for several years and have recently inflicted several defeats on their rivals, the al-Qaeda-linked jihadist group JNIM.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "civilian",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": true,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-16T21:16:11.611067Z",
-      "updated_at": "2026-12-16T21:16:11.611067Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "civilian",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": true,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-16T21:16:11.611067Z",
-          "type": "event_created",
-          "source": "Seneweb"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "seneweb.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
-    },
-    {
-      "id": "96e8bf725e2d427d23390235b739286a121a83b8",
-      "event_date": "2026-12-13",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-year-corrected",
-      "published_at": "2026-12-16T15:04:18Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-16T21:16:01.793092Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "kidnapping",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Yanfolila: FAMa forces free 18 hostages...",
-      "summary": "Yanfolila: The FAMa free 18 Chinese hostages abducted from mining sites Abducted on 11 December from mining sites in Béréko and Zambala, in the cercle of Yanfolila, eighteen Chinese nationals were freed on 13 December by the Malian Armed Forces (FAMa) during a special operation. Good news from the Cercle of Yanfolila . On Sunday, 13 December 2020, the Malian Armed Forces (FAMa) freed eighteen Chinese nationals who had been abducted two days earlier by armed terrorist groups from mining sites located in Béréko and Zambala, in the Filamana district.",
-      "sources": [
-        "Maliweb"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.maliweb.net/insecurite/yanfolila-les-fama-liberent-18-otages-chinois-enleves-sur-des-sites-3122765.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.maliweb.net/insecurite/yanfolila-les-fama-liberent-18-otages-chinois-enleves-sur-des-sites-3122765.html",
-          "source": "Maliweb",
-          "title": "Yanfolila: FAMa forces free 18 hostages...",
-          "summary": "Yanfolila: The FAMa free 18 Chinese hostages abducted from mining sites Abducted on 11 December from mining sites in Béréko and Zambala, in the cercle of Yanfolila, eighteen Chinese nationals were freed on 13 December by the Malian Armed Forces (FAMa) during a special operation. Good news from the Cercle of Yanfolila . On Sunday, 13 December 2020, the Malian Armed Forces (FAMa) freed eighteen Chinese nationals who had been abducted two days earlier by armed terrorist groups from mining sites located in Béréko and Zambala, in the Filamana district.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-16T21:16:01.793092Z",
-      "updated_at": "2026-12-16T21:16:01.793092Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "security_force",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-16T21:16:01.793092Z",
-          "type": "event_created",
-          "source": "Maliweb"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "maliweb.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
-    },
-    {
-      "id": "5fa12f5bedb8197fa47182b5ed99b3747738659b",
-      "event_date": "2026-12-13",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": "2026-12-13T17:29:14Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-13T22:20:39.026020Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": "Africa Corps/Wagner",
-      "mentioned_actors": [
-        "State",
-        "Africa Corps/Wagner"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": "Léré",
-      "lat": 15.7167,
-      "lng": -4.8333,
-      "locations": [
-        {
-          "name": "Léré",
-          "country": "Mali",
-          "lat": 15.7167,
-          "lng": -4.8333,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Timbuktu",
-          "country": "Mali",
-          "lat": 16.7666,
-          "lng": -3.0026,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Sikasso",
-          "country": "Mali",
-          "lat": 11.31755,
-          "lng": -5.66654,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Koulikoro",
-          "country": "Mali",
-          "lat": 12.8628,
-          "lng": -7.5599,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Kayes",
-          "country": "Mali",
-          "lat": 14.4469,
-          "lng": -11.4445,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Ségou",
-          "country": "Mali",
-          "lat": 13.4317,
-          "lng": -6.2157,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Mali: The FAMa strike several positions...",
-      "summary": "Mali: The FAMa strike several terrorist positions in Léré, Kolondiéba and Timbuktu The Malian Armed Forces (FAMa) are continuing their operations to monitor and secure the national territory. On 12 and 13 December 2026, several airstrikes targeted the positions of armed groups and their logistical resources in the sectors of Léré, Kolondiéba and Timbuktu. According to the Armed Forces General Staff, these operations notably resulted in the destruction of three pick-up trucks and the neutralisation of their occupants.",
-      "sources": [
-        "Maliweb"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.maliweb.net/insecurite/mali-les-fama-frappent-plusieurs-positions-terroristes-a-lere-3122649.html",
-        "https://www.maliweb.net/insecurite/les-fama-et-lafrica-corps-frappent-des-groupes-terroristes-dans-cinq-3122740.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.maliweb.net/insecurite/mali-les-fama-frappent-plusieurs-positions-terroristes-a-lere-3122649.html",
-          "source": "Maliweb",
-          "title": "Mali: The FAMa strike several positions...",
-          "summary": "Mali: The FAMa strike several terrorist positions in Léré, Kolondiéba and Timbuktu The Malian Armed Forces (FAMa) are continuing their operations to monitor and secure the national territory. On 12 and 13 December 2026, several airstrikes targeted the positions of armed groups and their logistical resources in the sectors of Léré, Kolondiéba and Timbuktu. According to the Armed Forces General Staff, these operations notably resulted in the destruction of three pick-up trucks and the neutralisation of their occupants.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        },
-        {
-          "url": "https://www.maliweb.net/insecurite/les-fama-et-lafrica-corps-frappent-des-groupes-terroristes-dans-cinq-3122740.html",
-          "source": "Maliweb",
-          "title": "The FAMa and the Africa Corps strike...",
-          "summary": "The FAMa and the Africa Corps strike terrorist groups in five regions of the country The Malian Armed Forces (FAMa), with the support of specialists from the Africa Corps of the Russian Ministry of Defence, carried out a series of high-precision strikes on 13 and 14 December against positions of terrorist groups in the regions of Sikasso, Koulikoro, Kayes, Timbuktu and Ségou, as part of Operation Dougoukoloko.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-13T22:20:39.026020Z",
-      "updated_at": "2026-12-16T21:16:00.966387Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-13T22:20:39.026020Z",
-          "type": "event_created",
-          "source": "Maliweb"
-        },
-        {
-          "at": "2026-12-16T21:16:00.966387Z",
-          "type": "corroboration_or_geography_update",
-          "source": "Maliweb"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "maliweb.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "multi-location activity"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-20T20:01:33Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T20:15:00.865954Z",
+      "discovered_at": "2026-12-20T20:15:00.865954Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0039",
+      "source": "Afrik.com",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": "civilian targeting",
+      "candidate_event": true,
+      "title": "Mali: Ten civilians killed by a drone in Taoudenni; the deadly series continues near Mauritania",
+      "url": "https://www.afrik.com/mali-dix-civils-tues-par-un-drone-a-taoudenit-la-serie-meurtriere-continue-pres-de-la-mauritanie"
+    },
+    {
+      "published_at": "2026-12-20T18:25:06Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T20:15:00.263203Z",
+      "discovered_at": "2026-12-20T20:15:00.263203Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0001",
+      "source": "RFI Afrique",
+      "language": "fr",
+      "actor": "Africa Corps/Wagner",
+      "country": "Mali",
+      "city": null,
+      "event_type": "air/drone strike",
+      "candidate_event": true,
+      "title": "Mali: Ten civilians from the same family killed by a drone; the army and Africa Corps implicated",
+      "url": "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause"
+    },
+    {
+      "published_at": "2026-12-20T17:31:53Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T20:15:00.303437Z",
+      "discovered_at": "2026-12-20T20:15:00.303437Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0119",
+      "source": "Daily Trust (Nigeria)",
+      "language": "en",
+      "actor": "Other",
+      "country": "Mali",
+      "city": "Léré",
+      "event_type": "attack",
+      "candidate_event": true,
+      "title": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area…",
+      "url": "https://dailytrust.com/bandits-kill-cleric-in-law-abduct-nursing-mother-in-kaduna-community/"
+    },
+    {
+      "published_at": "2026-12-20T15:48:53Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T20:15:01.385747Z",
+      "discovered_at": "2026-12-20T20:15:01.385747Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0099",
+      "source": "La Croix (Afrique)",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Mali: The army is suspected of having killed ten civilians, including children",
+      "url": "https://www.la-croix.com/international/mali-l-armee-soupconnee-davoir-tue-dix-civils-dont-des-enfants-20261220"
+    },
+    {
+      "published_at": "2026-12-20T14:48:18Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T20:15:14.920041Z",
+      "discovered_at": "2026-12-20T20:15:14.920041Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0113",
+      "source": "CGTN Africa",
+      "language": "en",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Ten civilians, including children, killed in Mali military strike",
+      "url": "https://news.cgtn.com/news/2026-12-20/news-1T2iI9bxARi/p.html"
+    },
     {
       "published_at": "2026-12-20T13:25:44Z",
       "published_date_source": "jsonld:datePublished",
@@ -4463,96 +4541,6 @@
       "candidate_event": false,
       "title": "Niger: Over 50,000 Tramadol tablets seized at Niamey Airport",
       "url": "https://malijet.com/actualite-sur-afrique/313324-niger-plus-de-50-000-comprimes-de-tramadol-saisis-a-laero.html"
-    },
-    {
-      "published_at": "2026-12-18T10:02:51Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-18T13:28:15.660775Z",
-      "discovered_at": "2026-12-18T13:28:15.660775Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Kidal",
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Mali: The army announces three strikes against armed groups in two days",
-      "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313323-mali-larmee-annonce-trois-frappes-contre-des-groupes-arme.html"
-    },
-    {
-      "published_at": "2026-12-18T09:54:52Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-18T13:28:15.565632Z",
-      "discovered_at": "2026-12-18T13:28:15.565632Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: Police fines can no longer be paid in cash",
-      "url": "https://malijet.com/a_la_une_du_mali/313322-mali-les-contraventions-de-police-ne-se-paient-plus-en-esp.html"
-    },
-    {
-      "published_at": "2026-12-18T09:33:15Z",
-      "published_date_source": "opengraph",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-18T13:28:15.292079Z",
-      "discovered_at": "2026-12-18T13:28:15.292079Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0090",
-      "source": "AllAfrica (Édition Française)",
-      "language": "fr",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": "Timbuktu",
-      "event_type": "territorial seizure/blockade",
-      "candidate_event": true,
-      "title": "Mali: JNIM jihadists have maintained the blockade of Tonka for three weeks, while the army continues its operations",
-      "url": "https://fr.allafrica.com/stories/202612180188.html"
-    },
-    {
-      "published_at": "2026-12-18T08:26:49Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-19T10:11:55.686793Z",
-      "discovered_at": "2026-12-19T10:11:55.686793Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0034",
-      "source": "TV5MONDE Afrique",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Image Published on 18 December 2026 Africa Sahel: Mali, Niger and Burkina Faso on track to win their diplomatic gamble Despite sanctions, threats of military intervention and attempts at isolation, the military regimes of Mali, Niger and Burkina Faso…",
-      "url": "https://information.tv5monde.com/afrique/sahel-le-mali-le-niger-et-le-burkina-faso-en-passe-de-gagner-leur-pari-diplomatique-2849457"
-    },
-    {
-      "published_at": "2026-12-18T08:01:47Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-19T00:36:41.143770Z",
-      "discovered_at": "2026-12-19T00:36:41.143770Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0196",
-      "source": "Al-Akhbar Mauritania (الأخبار)",
-      "language": "ar",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: The army announces the killing of 1,500 militants in 6 weeks",
-      "url": "https://www.alakhbar.info/6b24e84bc8a62e0001f6dfa6/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."

@@ -1,5 +1,320 @@
 [
   {
+    "id": "857d542a48b523f3efde8f43aa804b4361ef0df8",
+    "event_date": "2026-12-19",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-20T15:48:53Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-20T20:15:01.385747Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": null,
+    "lat": null,
+    "lng": null,
+    "locations": [],
+    "title": "Mali: The army is suspected of having killed ten civilians, including children",
+    "summary": "Ten civilians, including at least four children, were killed on Saturday in northern Mali, near the Mauritanian border, by strikes attributed to a Malian army drone, according to local officials, a relative of the victims and security sources. . Since 2012, Mali has been gripped by a profound security crisis fuelled in particular by violence from jihadist groups, as well as criminal gangs and Tuareg separatist movements.",
+    "sources": [
+      "La Croix (Afrique)"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://www.la-croix.com/international/mali-l-armee-soupconnee-davoir-tue-dix-civils-dont-des-enfants-20261220"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.la-croix.com/international/mali-l-armee-soupconnee-davoir-tue-dix-civils-dont-des-enfants-20261220",
+        "source": "La Croix (Afrique)",
+        "title": "Mali: The army is suspected of having killed ten civilians, including children",
+        "summary": "Ten civilians, including at least four children, were killed on Saturday in northern Mali, near the Mauritanian border, by strikes attributed to a Malian army drone, according to local officials, a relative of the victims and security sources. . Since 2012, Mali has been gripped by a profound security crisis fuelled in particular by violence from jihadist groups, as well as criminal gangs and Tuareg separatist movements.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": 10,
+        "fatalities_max": 10,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 10,
+            "victim_text": "civilians",
+            "claimant": "state/official source",
+            "status": "reported",
+            "evidence": "Mali: The army is suspected of having killed ten civilians, including children Ten civilians, including at least four children, were killed on Saturday in nor"
+          }
+        ]
+      }
+    ],
+    "created_at": "2026-12-20T20:15:01.385747Z",
+    "updated_at": "2026-12-20T20:15:01.385747Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": true,
+    "casualty_claims": [
+      {
+        "kind": "fatalities",
+        "count": 10,
+        "victim_text": "civilians",
+        "claimant": "state/official source",
+        "status": "reported",
+        "evidence": "Mali: The army is suspected of having killed ten civilians, including children Ten civilians, including at least four children, were killed on Saturday in nor",
+        "source": "La Croix (Afrique)"
+      }
+    ],
+    "fatalities_min": 10,
+    "fatalities_max": 10,
+    "fatalities_best": 10,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-20T20:15:01.385747Z",
+        "type": "event_created",
+        "source": "La Croix (Afrique)"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "la-croix.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "ROUTINE",
+    "significance_reasons": [
+      "limited currently observed significance"
+    ]
+  },
+  {
+    "id": "4f291b4dd617e47753b34795590c0b5b2c0b3cc2",
+    "event_date": "2026-12-19",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2026-12-20T20:01:33Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-20T20:15:00.865954Z",
+    "actor": "State",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "civilian targeting",
+    "country": "Mali",
+    "city": null,
+    "lat": null,
+    "lng": null,
+    "locations": [],
+    "title": "Mali: Ten civilians killed by a drone in Taoudenni; the deadly series continues near Mauritania",
+    "summary": "Ten civilians, including children, were killed on Saturday, 19 December 2026 by a drone strike in the Taoudénit region. This is the third such strike reported in fourteen months in the regions bordering Mauritania. The Malian General Staff acknowledges having \"engaged targets\", without mentioning any civilian casualties.",
+    "sources": [
+      "Afrik.com"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://www.afrik.com/mali-dix-civils-tues-par-un-drone-a-taoudenit-la-serie-meurtriere-continue-pres-de-la-mauritanie"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.afrik.com/mali-dix-civils-tues-par-un-drone-a-taoudenit-la-serie-meurtriere-continue-pres-de-la-mauritanie",
+        "source": "Afrik.com",
+        "title": "Mali: Ten civilians killed by a drone in Taoudenni; the deadly series continues near Mauritania",
+        "summary": "Ten civilians, including children, were killed on Saturday, 19 December 2026 by a drone strike in the Taoudénit region. This is the third such strike reported in fourteen months in the regions bordering Mauritania. The Malian General Staff acknowledges having \"engaged targets\", without mentioning any civilian casualties.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": 10,
+        "fatalities_max": 10,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 10,
+            "victim_text": "civilians",
+            "claimant": "Afrik.com",
+            "status": "reported",
+            "evidence": "Mali: Ten civilians killed by a drone in Taoudenni; the deadly series continues near Mauritania Ten civilians, including child"
+          }
+        ]
+      }
+    ],
+    "created_at": "2026-12-20T20:15:00.865954Z",
+    "updated_at": "2026-12-20T20:15:00.865954Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian"
+    ],
+    "civilian_targeting_flag": true,
+    "casualty_claims": [
+      {
+        "kind": "fatalities",
+        "count": 10,
+        "victim_text": "civilians",
+        "claimant": "Afrik.com",
+        "status": "reported",
+        "evidence": "Mali: Ten civilians killed by a drone in Taoudenni; the deadly series continues near Mauritania Ten civilians, including child",
+        "source": "Afrik.com"
+      }
+    ],
+    "fatalities_min": 10,
+    "fatalities_max": 10,
+    "fatalities_best": 10,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-20T20:15:00.865954Z",
+        "type": "event_created",
+        "source": "Afrik.com"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "afrik.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "SIGNIFICANT",
+    "significance_reasons": [
+      "operational security event"
+    ]
+  },
+  {
+    "id": "4b91fd19012fbf1aeccb67ea40ec83853078335a",
+    "event_date": "2026-12-19",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-20T18:25:06Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-20T20:15:00.263203Z",
+    "actor": "Africa Corps/Wagner",
+    "perpetrator": "Africa Corps/Wagner",
+    "target": "State",
+    "claimant": null,
+    "supporting_force": "Africa Corps/Wagner",
+    "mentioned_actors": [
+      "Africa Corps/Wagner",
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "air/drone strike",
+    "country": "Mali",
+    "city": null,
+    "lat": null,
+    "lng": null,
+    "locations": [],
+    "title": "Mali: Ten civilians from the same family killed by a drone; the army and Africa Corps implicated",
+    "summary": "Ten civilians, all members of the same family, including a 10-day-old infant, were killed on Saturday, 19 December by a drone strike in the Taoudénit region of northern Mali, as they were fleeing towards the Mauritanian border. Survivors and local officials accuse the Malian army and its Russian partner, Africa Corps . A military source confirms that the army \"engaged targets\" in the area, and assures that an investigation is underway.",
+    "sources": [
+      "RFI Afrique"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause",
+        "source": "RFI Afrique",
+        "title": "Mali: Ten civilians from the same family killed by a drone; the army and Africa Corps implicated",
+        "summary": "Ten civilians, all members of the same family, including a 10-day-old infant, were killed on Saturday, 19 December by a drone strike in the Taoudénit region of northern Mali, as they were fleeing towards the Mauritanian border. Survivors and local officials accuse the Malian army and its Russian partner, Africa Corps . A military source confirms that the army \"engaged targets\" in the area, and assures that an investigation is underway.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-20T20:15:00.263203Z",
+    "updated_at": "2026-12-20T20:15:00.263203Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-20T20:15:00.263203Z",
+        "type": "event_created",
+        "source": "RFI Afrique"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "rfi.fr"
+    ],
+    "independent_source_count": 1,
+    "significance": "ROUTINE",
+    "significance_reasons": [
+      "limited currently observed significance"
+    ]
+  },
+  {
     "id": "fe1f0cc5b972bcc385f4c766ba31c4e69bf388bb",
     "event_date": "2026-12-19",
     "event_date_confidence": "publication-proxy",
@@ -309,6 +624,129 @@
     "significance": "MAJOR",
     "significance_reasons": [
       "multi-location activity"
+    ]
+  },
+  {
+    "id": "8e1c2bf1c9a020135337714e0aa3021f25e47d41",
+    "event_date": "2026-12-17",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "relative-weekday",
+    "published_at": "2026-12-20T17:31:53Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-20T20:15:00.303437Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "attack",
+    "country": "Mali",
+    "city": "Léré",
+    "lat": 15.7167,
+    "lng": -4.8333,
+    "locations": [
+      {
+        "name": "Léré",
+        "country": "Mali",
+        "lat": 15.7167,
+        "lng": -4.8333,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area…",
+    "summary": "Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area of Kaduna State. The attackers reportedly invaded the community on Thursday night, killing the Chairman of the Council of Ulamas, Sani Musa, popularly known as Ustaz, and his in-law, Abubakar Dan Agaji. Among those abducted were seven members of the late cleric’s family, including his wives and children, as well as a nursing mother and her infant from the household of one Alhaji Yahaya.",
+    "sources": [
+      "Daily Trust (Nigeria)"
+    ],
+    "languages": [
+      "en"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://dailytrust.com/bandits-kill-cleric-in-law-abduct-nursing-mother-in-kaduna-community/"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://dailytrust.com/bandits-kill-cleric-in-law-abduct-nursing-mother-in-kaduna-community/",
+        "source": "Daily Trust (Nigeria)",
+        "title": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area…",
+        "summary": "Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area of Kaduna State. The attackers reportedly invaded the community on Thursday night, killing the Chairman of the Council of Ulamas, Sani Musa, popularly known as Ustaz, and his in-law, Abubakar Dan Agaji. Among those abducted were seven members of the late cleric’s family, including his wives and children, as well as a nursing mother and her infant from the household of one Alhaji Yahaya.",
+        "summary_basis": "source-excerpt",
+        "summary_language": "en",
+        "fatalities_min": 2,
+        "fatalities_max": 2,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "security_force",
+          "armed_group",
+          "religious_personnel"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 2,
+            "victim_text": "persons",
+            "claimant": "Daily Trust (Nigeria)",
+            "status": "reported",
+            "evidence": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local"
+          }
+        ]
+      }
+    ],
+    "created_at": "2026-12-20T20:15:00.303437Z",
+    "updated_at": "2026-12-20T20:15:00.303437Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian",
+      "security_force",
+      "armed_group",
+      "religious_personnel"
+    ],
+    "civilian_targeting_flag": true,
+    "casualty_claims": [
+      {
+        "kind": "fatalities",
+        "count": 2,
+        "victim_text": "persons",
+        "claimant": "Daily Trust (Nigeria)",
+        "status": "reported",
+        "evidence": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local",
+        "source": "Daily Trust (Nigeria)"
+      }
+    ],
+    "fatalities_min": 2,
+    "fatalities_max": 2,
+    "fatalities_best": 2,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-20T20:15:00.303437Z",
+        "type": "event_created",
+        "source": "Daily Trust (Nigeria)"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "dailytrust.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "ROUTINE",
+    "significance_reasons": [
+      "limited currently observed significance"
     ]
   },
   {
