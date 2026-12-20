@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-20T20:17:22.935675Z",
+  "generated_at": "2026-12-20T23:47:59.602064Z",
   "window_days": 30,
   "cutoff": "2026-11-20",
-  "reports": 682,
-  "incident_reports": 185,
-  "candidate_events": 124,
-  "corroborated_events": 33,
-  "mapped_events": 99,
-  "mapped_locations": 174,
-  "distinct_sources": 97,
+  "reports": 688,
+  "incident_reports": 189,
+  "candidate_events": 127,
+  "corroborated_events": 34,
+  "mapped_events": 100,
+  "mapped_locations": 175,
+  "distinct_sources": 98,
   "by_actor": {
-    "State": 78,
+    "State": 81,
     "JNIM": 21,
     "Other": 20,
     "IS Sahel": 3,
     "Africa Corps/Wagner": 2
   },
   "by_country": {
-    "Mali": 110,
+    "Mali": 113,
     "Niger": 10,
     "Burkina Faso": 4
   },
@@ -28,19 +28,19 @@
     "clash": 8,
     "territorial seizure/blockade": 8,
     "offensive/campaign": 6,
+    "air/drone strike": 5,
     "IED/explosion": 4,
     "civilian targeting": 4,
-    "air/drone strike": 3,
-    "raid": 3
+    "raid": 4
   },
   "by_language": {
-    "fr": 553,
+    "fr": 558,
     "en": 85,
-    "ar": 44
+    "ar": 45
   },
   "by_confidence": {
-    "moderate": 60,
-    "low": 52,
+    "moderate": 61,
+    "low": 54,
     "moderate-high": 9,
     "high": 3
   },
@@ -48,7 +48,7 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 91
+      "count": 92
     },
     {
       "source_code": "SRC-0006",
@@ -63,7 +63,7 @@
     {
       "source_code": "SRC-0092",
       "source": "La Nouvelle Tribune (Bénin)",
-      "count": 30
+      "count": 31
     },
     {
       "source_code": "SRC-0075",
@@ -109,7 +109,7 @@
   "top_locations": [
     {
       "location": "Mali",
-      "count": 25
+      "count": 27
     },
     {
       "location": "Kidal",
@@ -121,7 +121,7 @@
     },
     {
       "location": "Timbuktu",
-      "count": 18
+      "count": 19
     },
     {
       "location": "Niono",
@@ -300,15 +300,326 @@
     {
       "date": "2026-12-19",
       "reports": 12,
-      "events": 4
+      "events": 6
     },
     {
       "date": "2026-12-20",
-      "reports": 12,
-      "events": 0
+      "reports": 18,
+      "events": 1
     }
   ],
   "latest_events": [
+    {
+      "id": "86055af3af41d403b022c895cf919563d2910fb4",
+      "event_date": "2026-12-20",
+      "event_date_confidence": "publication-proxy",
+      "event_date_source": "jsonld:datePublished",
+      "published_at": "2026-12-20T22:22:30Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T23:44:49.735607Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": "State",
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "air/drone strike",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "The Malian junta bans NGOs that criticise the authorities",
+      "summary": "To view this YouTube content, you must enable audience measurement and advertising cookies. An extension in your browser appears to be blocking the video player from loading. To view this content, you must disable or uninstall it.",
+      "sources": [
+        "France 24 Afrique (FR)"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261220-la-junte-malienne-interdit-les-ong-critiques-des-autorit%C3%A9s"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261220-la-junte-malienne-interdit-les-ong-critiques-des-autorit%C3%A9s",
+          "source": "France 24 Afrique (FR)",
+          "title": "The Malian junta bans NGOs that criticise the authorities",
+          "summary": "To view this YouTube content, you must enable audience measurement and advertising cookies. An extension in your browser appears to be blocking the video player from loading. To view this content, you must disable or uninstall it.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-20T23:44:49.735607Z",
+      "updated_at": "2026-12-20T23:44:49.735607Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-20T23:44:49.735607Z",
+          "type": "event_created",
+          "source": "France 24 Afrique (FR)"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "france24.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "ROUTINE",
+      "significance_reasons": [
+        "limited currently observed significance"
+      ]
+    },
+    {
+      "id": "065765f7c0ffacd1ffb5c6555eb04cdf5040aad1",
+      "event_date": "2026-12-19",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "relative-weekday",
+      "published_at": "2026-12-20T18:21:42Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T23:44:50.446281Z",
+      "actor": "State",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "raid",
+      "country": "Mali",
+      "city": "Timbuktu",
+      "lat": 16.7666,
+      "lng": -3.0026,
+      "locations": [
+        {
+          "name": "Timbuktu",
+          "country": "Mali",
+          "lat": 16.7666,
+          "lng": -3.0026,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Mali: 10 civilians, including children, killed in a drone strike near the Mauritanian border",
+      "summary": "Ten civilians, including children, were killed in a drone strike carried out by the Malian army in the Taoudenni region in the north of the country, near the border with Mauritania, according to Agence France-Presse (AFP), citing local officials, security sources and relatives of the victims. A local official told the agency that the strike took place on Saturday and targeted a vehicle carrying the victims in a residential area in the Hassi Badi Ould Sidlimin region, noting that the operation involved the Malian army and Russian personnel.",
+      "sources": [
+        "Sahara Medias (صحراء ميديا)"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://saharamedias.net/271660/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://saharamedias.net/271660/",
+          "source": "Sahara Medias (صحراء ميديا)",
+          "title": "Mali: 10 civilians, including children, killed in a drone strike near the Mauritanian border",
+          "summary": "Ten civilians, including children, were killed in a drone strike carried out by the Malian army in the Taoudenni region in the north of the country, near the border with Mauritania, according to Agence France-Presse (AFP), citing local officials, security sources and relatives of the victims. A local official told the agency that the strike took place on Saturday and targeted a vehicle carrying the victims in a residential area in the Hassi Badi Ould Sidlimin region, noting that the operation involved the Malian army and Russian personnel.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-20T23:44:50.446281Z",
+      "updated_at": "2026-12-20T23:44:50.446281Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-20T23:44:50.446281Z",
+          "type": "event_created",
+          "source": "Sahara Medias (صحراء ميديا)"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "saharamedias.net"
+      ],
+      "independent_source_count": 1,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
+      ]
+    },
+    {
+      "id": "8321b436b7cf27d676dade5be31020be0941c83a",
+      "event_date": "2026-12-19",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-20T20:40:45Z",
+      "published_date_source": "html:time",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T23:44:56.186757Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": "State",
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "air/drone strike",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Mali: Ten civilians, including children, killed in a drone strike near the Mauritanian border",
+      "summary": "Ten people, including several children, were killed on Saturday, 19 December, in a drone strike attributed to the Malian army, in the Taoudénit region of northern Mali, near the border with Mauritania. According to eyewitness accounts gathered by Agence France-Presse (AFP), the victims were inside a vehicle at the time of the attack. .",
+      "sources": [
+        "Sahel Intelligence",
+        "TV5MONDE Afrique"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 2,
+      "report_urls": [
+        "https://sahel-intelligence.com/45922-mali-dix-civils-dont-des-enfants-tues-dans-une-frappe-de-drone-pres-de-la-frontiere-mauritanienne.html",
+        "https://information.tv5monde.com/afrique/mali-au-moins-dix-civils-dont-des-enfants-tues-par-une-frappe-de-drone-de-larmee-pres-de-la-mauritanie-2849846"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://sahel-intelligence.com/45922-mali-dix-civils-dont-des-enfants-tues-dans-une-frappe-de-drone-pres-de-la-frontiere-mauritanienne.html",
+          "source": "Sahel Intelligence",
+          "title": "Mali: Ten civilians, including children, killed in a drone strike near the Mauritanian border",
+          "summary": "Ten people, including several children, were killed on Saturday, 19 December, in a drone strike attributed to the Malian army, in the Taoudénit region of northern Mali, near the border with Mauritania. According to eyewitness accounts gathered by Agence France-Presse (AFP), the victims were inside a vehicle at the time of the attack. .",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://information.tv5monde.com/afrique/mali-au-moins-dix-civils-dont-des-enfants-tues-par-une-frappe-de-drone-de-larmee-pres-de-la-mauritanie-2849846",
+          "source": "TV5MONDE Afrique",
+          "title": "Image Africa Mali: At least ten civilians, including children, killed by an army drone strike near Mauritania",
+          "summary": "Ten civilians, including several children, were killed on Saturday 19 December by a Malian army drone strike in the Taoudénit region, in the north of the country, near the Mauritanian border. According to a military source, the army \"engaged targets\" in the area and an investigation is underway. .",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-20T23:44:56.186757Z",
+      "updated_at": "2026-12-20T23:44:49.796331Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "civilian",
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-20T23:44:56.186757Z",
+          "type": "event_created",
+          "source": "Sahel Intelligence"
+        },
+        {
+          "at": "2026-12-20T23:44:49.796331Z",
+          "type": "corroboration_or_geography_update",
+          "source": "TV5MONDE Afrique"
+        }
+      ],
+      "corroboration": "limited corroboration",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "sahel-intelligence.com",
+        "information.tv5monde.com"
+      ],
+      "independent_source_count": 2,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
+      ]
+    },
     {
       "id": "857d542a48b523f3efde8f43aa804b4361ef0df8",
       "event_date": "2026-12-19",
@@ -3407,421 +3718,81 @@
       "significance_reasons": [
         "operational security event"
       ]
-    },
-    {
-      "id": "7edcccb573eb23d9e1893037ba0c685d4fb8d9cb",
-      "event_date": "2026-12-14",
-      "event_date_confidence": "publication-proxy",
-      "event_date_source": "jsonld:datePublished",
-      "published_at": "2026-12-14T02:00:02Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-14T03:54:24.289568Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "raid",
-      "country": "Mali",
-      "city": "Anéfis",
-      "lat": 18.0667,
-      "lng": 0.6167,
-      "locations": [
-        {
-          "name": "Anéfis",
-          "country": "Mali",
-          "lat": 18.0667,
-          "lng": 0.6167,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Kidal",
-          "country": "Mali",
-          "lat": 18.4411,
-          "lng": 1.4078,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "ANÉFIS: And the FAMa trap the enemy…",
-      "summary": "The victorious strategy of the Malian Army, implemented in Anefis, not only led to the defeat of the terrorist groups but also, and more importantly, enabled preparations for the assault on Kidal. A strategy that should be taught in military academies. In any military campaign, certain positions acquire a value that far exceeds their geographical significance.",
-      "sources": [
-        "Maliweb",
-        "Bamada"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 2,
-      "report_urls": [
-        "https://www.maliweb.net/armee/anefis-et-les-fama-piegent-lennemi-3122619.html",
-        "https://bamada.net/anefis-et-les-fama-piegent-lennemi"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.maliweb.net/armee/anefis-et-les-fama-piegent-lennemi-3122619.html",
-          "source": "Maliweb",
-          "title": "ANÉFIS: And the FAMa trap the enemy…",
-          "summary": "The victorious strategy of the Malian Army, implemented in Anéfis, not only led to the defeat of the terrorist groups but also, and above all, enabled preparations for the assault on Kidal. A strategy that should be taught in military academies. In any military campaign, certain positions acquire a value that far exceeds their geographical significance.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        },
-        {
-          "url": "https://bamada.net/anefis-et-les-fama-piegent-lennemi",
-          "source": "Bamada",
-          "title": "ANÉFIS: And the FAMa trap the enemy…",
-          "summary": "The victorious strategy of the Malian Army, implemented in Anefis, not only led to the defeat of the terrorist groups but also, and more importantly, enabled preparations for the assault on Kidal. A strategy that should be taught in military academies. In any military campaign, certain positions acquire a value that far exceeds their geographical significance.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-14T03:54:24.289568Z",
-      "updated_at": "2026-12-14T10:19:19.492288Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-14T03:54:24.289568Z",
-          "type": "event_created",
-          "source": "Maliweb"
-        },
-        {
-          "at": "2026-12-14T10:19:19.492288Z",
-          "type": "corroboration_or_geography_update",
-          "source": "Bamada"
-        }
-      ],
-      "corroboration": "limited corroboration",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "maliweb.net",
-        "bamada.net"
-      ],
-      "independent_source_count": 2,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "multi-location activity"
-      ]
-    },
-    {
-      "id": "815f2070d67ede6b976f030e9f7aaa8db5d32634",
-      "event_date": "2026-12-13",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-12-19T17:03:00Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-19T19:57:44.537135Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": "State",
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "kidnapping",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Mali: Eighteen Chinese nationals freed by the army after being kidnapped",
-      "summary": "By Temandang Gontran The Malian Armed Forces (FAMa) announced the release, on 13 December, of eighteen Chinese nationals who had been abducted two days earlier from mining sites in the Yanfolila Cercle, in southern Mali. Led by a special commando unit, the operation also resulted in the recovery of two stolen vehicles. According to a statement from the General Staff of the Armed Forces, the Chinese workers had been kidnapped on 11 December in the towns of Béréko and Zambala, a gold-mining area home to several mining companies.",
-      "sources": [
-        "Alwihda Info (Tchad)"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.alwihdainfo.com/mali-dix-huit-ressortissants-chinois-liberes-par-larmee-apres-leur-enlevement/"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.alwihdainfo.com/mali-dix-huit-ressortissants-chinois-liberes-par-larmee-apres-leur-enlevement/",
-          "source": "Alwihda Info (Tchad)",
-          "title": "Mali: Eighteen Chinese nationals freed by the army after being kidnapped",
-          "summary": "By Temandang Gontran The Malian Armed Forces (FAMa) announced the release, on 13 December, of eighteen Chinese nationals who had been abducted two days earlier from mining sites in the Yanfolila Cercle, in southern Mali. Led by a special commando unit, the operation also resulted in the recovery of two stolen vehicles. According to a statement from the General Staff of the Armed Forces, the Chinese workers had been kidnapped on 11 December in the towns of Béréko and Zambala, a gold-mining area home to several mining companies.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-19T19:57:44.537135Z",
-      "updated_at": "2026-12-19T19:57:44.537135Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-19T19:57:44.537135Z",
-          "type": "event_created",
-          "source": "Alwihda Info (Tchad)"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "alwihdainfo.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
-    },
-    {
-      "id": "463ddf4e2736d01595e1c0a76b491f969a9fdc5c",
-      "event_date": "2026-12-13",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-year-corrected",
-      "published_at": "2026-12-18T23:05:59Z",
-      "published_date_source": "jsonld:dateCreated",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-19T00:36:40.417162Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "kidnapping",
-      "country": "Mali",
-      "city": "Bamako",
-      "lat": 12.6392,
-      "lng": -8.0029,
-      "locations": [
-        {
-          "name": "Bamako",
-          "country": "Mali",
-          "lat": 12.6392,
-          "lng": -8.0029,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Mali: The army announces the release of 18 Chinese nationals kidnapped by terrorist groups",
-      "summary": "The Malian Armed Forces (FAMa) announced on Wednesday the release of eighteen (18) Chinese nationals who had been abducted from mining sites in the Yanfolila Cercle, in the south of the country, following a military operation carried out on 13 December. According to the Malian army, the Chinese nationals had been kidnapped on 11 December by armed groups described as \"terrorists\" (GAT), in the villages of Béréko and Zambala, which are part of the Filamana sub-prefecture.",
-      "sources": [
-        "ActuNiger",
-        "APAnews (FR)",
-        "Al Jazeera English",
-        "Associated Press Africa"
-      ],
-      "languages": [
-        "fr",
-        "en"
-      ],
-      "summary_language": "en",
-      "source_count": 4,
-      "report_urls": [
-        "https://www.actuniger.com/international/mali-larmee-annonce-la-liberation-de-18-ressortissants-chinois-kidnappes-par-des-groupes-terroristes.html",
-        "https://fr.apanews.net/security/mali-larmee-annonce-la-liberation-de-18-otages-chinois/",
-        "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
-        "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.actuniger.com/international/mali-larmee-annonce-la-liberation-de-18-ressortissants-chinois-kidnappes-par-des-groupes-terroristes.html",
-          "source": "ActuNiger",
-          "title": "Mali: The army announces the release of 18 Chinese nationals kidnapped by terrorist groups",
-          "summary": "The Malian Armed Forces (FAMa) announced on Wednesday the release of eighteen (18) Chinese nationals who had been abducted from mining sites in the Yanfolila Cercle, in the south of the country, following a military operation carried out on 13 December. According to the Malian army, the Chinese nationals had been kidnapped on 11 December by armed groups described as \"terrorists\" (GAT), in the villages of Béréko and Zambala, which are part of the Filamana sub-prefecture.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        },
-        {
-          "url": "https://fr.apanews.net/security/mali-larmee-annonce-la-liberation-de-18-otages-chinois/",
-          "source": "APAnews (FR)",
-          "title": "Mali: The army announces the release of 18 Chinese hostages",
-          "summary": "The Malian Armed Forces (FAMa) announced on Wednesday the release of 18 Chinese nationals who had been abducted from mining sites in the Yanfolila Cercle, in the south of the country, following a military operation carried out on 13 December. . According to the Malian army, the Chinese nationals had been kidnapped on 11 December by armed groups described as \"terrorists\", in the villages of Béréko and Zambala, which are part of the Filamana sub-prefecture.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
-          "source": "Al Jazeera English",
-          "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
-          "summary": "Malian troops have freed 18 Chinese nationals abducted last week from mining sites in the Filamana area of the country’s Yanfolila district, the military has said. The Chinese nationals were abducted by “armed terrorist groups” in the localities of Bereko and Zambala on Friday and were rescued two days later in a “special operation” conducted by Malian forces, it said in a statement on Wednesday.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        },
-        {
-          "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6",
-          "source": "Associated Press Africa",
-          "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group",
-          "summary": "BAMAKO, Mali (AP) — Mali’s military said Thursday it had rescued 18 Chinese mining workers unharmed after they were abducted by an armed group in the country’s south. Military spokesperson Senior Col. Bakary Bocar Maïga told The Associated Press that troops freed the workers Sunday, two days after they were kidnapped in simultaneous attacks on two Chinese-owned mining sites in the southern Bougouni region.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-19T00:36:40.417162Z",
-      "updated_at": "2026-12-17T20:44:05.908481Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "armed_group",
-        "security_force"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-19T00:36:40.417162Z",
-          "type": "event_created",
-          "source": "ActuNiger"
-        },
-        {
-          "at": "2026-12-16T21:16:06.922900Z",
-          "type": "corroboration_or_geography_update",
-          "source": "APAnews (FR)"
-        },
-        {
-          "at": "2026-12-17T06:06:23.101040Z",
-          "type": "corroboration_or_geography_update",
-          "source": "Al Jazeera English"
-        },
-        {
-          "at": "2026-12-17T20:44:05.908481Z",
-          "type": "corroboration_or_geography_update",
-          "source": "Associated Press Africa"
-        }
-      ],
-      "corroboration": "multi-source, multilingual",
-      "confidence": "high",
-      "independent_source_domains": [
-        "actuniger.com",
-        "fr.apanews.net",
-        "aljazeera.com",
-        "apnews.com"
-      ],
-      "independent_source_count": 4,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern",
-        "multi-source corroboration"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-20T22:22:30Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T23:44:49.735607Z",
+      "discovered_at": "2026-12-20T23:44:49.735607Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0002",
+      "source": "France 24 Afrique (FR)",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": "air/drone strike",
+      "candidate_event": true,
+      "title": "The Malian junta bans NGOs that criticise the authorities",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261220-la-junte-malienne-interdit-les-ong-critiques-des-autorit%C3%A9s"
+    },
+    {
+      "published_at": "2026-12-20T20:40:45Z",
+      "published_date_source": "html:time",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T23:44:56.186757Z",
+      "discovered_at": "2026-12-20T23:44:56.186757Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0216",
+      "source": "Sahel Intelligence",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": "air/drone strike",
+      "candidate_event": true,
+      "title": "Mali: Ten civilians, including children, killed in a drone strike near the Mauritanian border",
+      "url": "https://sahel-intelligence.com/45922-mali-dix-civils-dont-des-enfants-tues-dans-une-frappe-de-drone-pres-de-la-frontiere-mauritanienne.html"
+    },
+    {
+      "published_at": "2026-12-20T20:21:24Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T23:44:51.536246Z",
+      "discovered_at": "2026-12-20T23:44:51.536246Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0092",
+      "source": "La Nouvelle Tribune (Bénin)",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Defence: The AES sees in its Unified Force the beginnings of a federal army",
+      "url": "https://lanouvelletribune.info/2026/12/defense-laes-voit-dans-sa-force-unifiee-les-premices-dune-armee-federale/"
+    },
+    {
+      "published_at": "2026-12-20T20:20:43Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T23:44:49.796331Z",
+      "discovered_at": "2026-12-20T23:44:49.796331Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0034",
+      "source": "TV5MONDE Afrique",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": "air/drone strike",
+      "candidate_event": true,
+      "title": "Image Africa Mali: At least ten civilians, including children, killed by an army drone strike near Mauritania",
+      "url": "https://information.tv5monde.com/afrique/mali-au-moins-dix-civils-dont-des-enfants-tues-par-une-frappe-de-drone-de-larmee-pres-de-la-mauritanie-2849846"
+    },
     {
       "published_at": "2026-12-20T20:01:33Z",
       "published_date_source": "jsonld:datePublished",
@@ -3841,6 +3812,24 @@
       "url": "https://www.afrik.com/mali-dix-civils-tues-par-un-drone-a-taoudenit-la-serie-meurtriere-continue-pres-de-la-mauritanie"
     },
     {
+      "published_at": "2026-12-20T19:49:44Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T23:44:50.027760Z",
+      "discovered_at": "2026-12-20T23:44:50.027760Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": null,
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "MALI WAR COLLEGE: The Advisory Board holds its 5th session under the chairmanship of the Chief of the General Staff of the Armed Forces",
+      "url": "https://bamada.net/ecole-de-guerre-du-mali-le-conseil-dorientation-tient-sa-5%e1%b5%89-session-sous-la-presidence-du-chef-detat-major-general-des-armees"
+    },
+    {
       "published_at": "2026-12-20T18:25:06Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -3857,6 +3846,24 @@
       "candidate_event": true,
       "title": "Mali: Ten civilians from the same family killed by a drone; the army and Africa Corps implicated",
       "url": "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause"
+    },
+    {
+      "published_at": "2026-12-20T18:21:42Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T23:44:50.446281Z",
+      "discovered_at": "2026-12-20T23:44:50.446281Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0160",
+      "source": "Sahara Medias (صحراء ميديا)",
+      "language": "ar",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Timbuktu",
+      "event_type": "raid",
+      "candidate_event": true,
+      "title": "Mali: 10 civilians, including children, killed in a drone strike near the Mauritanian border",
+      "url": "https://saharamedias.net/271660/"
     },
     {
       "published_at": "2026-12-20T17:31:53Z",
@@ -4433,114 +4440,6 @@
       "candidate_event": false,
       "title": "Mali: Alassane Coulibaly, a supporter of Imam Dicko, moves from state security to prison",
       "url": "https://www.rfi.fr/fr/afrique/20261218-mali-alassane-coulibaly-soutien-de-l-imam-dicko-passe-de-la-s%C3%A9curit%C3%A9-d-%C3%A9tat-%C3%A0-la-prison"
-    },
-    {
-      "published_at": "2026-12-18T12:18:31Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-18T13:28:24.749762Z",
-      "discovered_at": "2026-12-18T13:28:24.749762Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0005",
-      "source": "Maliweb",
-      "language": "fr",
-      "actor": null,
-      "country": null,
-      "city": null,
-      "event_type": "offensive/campaign",
-      "candidate_event": false,
-      "title": "RCI/Illegal gold mining: 1,468 foreigners...",
-      "url": "https://www.maliweb.net/international/rciorpaillage-illegal-1-468-etrangers-en-voie-dexpulsion-3122873.html"
-    },
-    {
-      "published_at": "2026-12-18T12:12:09Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-18T13:28:15.771067Z",
-      "discovered_at": "2026-12-18T13:28:15.771067Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0010",
-      "source": "Burkina24",
-      "language": "fr",
-      "actor": "State",
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "The Ouagadougou Mobile Gendarmerie Group (GMO) focuses on psychosocial support and family resilience for its members",
-      "url": "https://burkina24.com/2026/12/18/le-groupement-mobile-de-gendarmerie-de-ouagadougou-gmo-mise-sur-le-soutien-psychosocial-et-la-resilience-familiale-de-ses-elements/"
-    },
-    {
-      "published_at": "2026-12-18T11:40:24Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-18T13:28:19.558737Z",
-      "discovered_at": "2026-12-18T13:28:19.558737Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0005",
-      "source": "Maliweb",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: Paying police fines in cash is now prohibited",
-      "url": "https://www.maliweb.net/communique-391/mali-le-paiement-des-contraventions-de-police-en-especes-desormais-3122860.html"
-    },
-    {
-      "published_at": "2026-12-18T10:51:14Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-18T13:28:15.481604Z",
-      "discovered_at": "2026-12-18T13:28:15.481604Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Kidal",
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Securing the territory: review of precision strikes carried out by the FAMa in Diabaly, Kidal and Anéfis",
-      "url": "https://bamada.net/securisation-du-territoire-bilan-des-frappes-de-precision-menees-par-les-fama-a-diabaly-kidal-et-anefis"
-    },
-    {
-      "published_at": "2026-12-18T10:30:10Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-19T00:36:31.340283Z",
-      "discovered_at": "2026-12-19T00:36:31.340283Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0188",
-      "source": "Libreinfo.net",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: Payment of police fines in cash is now prohibited",
-      "url": "https://libreinfo.net/mali-le-paiement-des-contraventions-de-police-en-especes-desormais-interdit/"
-    },
-    {
-      "published_at": "2026-12-18T10:25:55Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-18T15:11:38.709101Z",
-      "discovered_at": "2026-12-18T15:11:38.709101Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "law enforcement",
-      "candidate_event": false,
-      "title": "Niger: Over 50,000 Tramadol tablets seized at Niamey Airport",
-      "url": "https://malijet.com/actualite-sur-afrique/313324-niger-plus-de-50-000-comprimes-de-tramadol-saisis-a-laero.html"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
