@@ -1253,6 +1253,142 @@
     ]
   },
   {
+    "id": "2842ab81b51f99cc1378a62d53161dc1d77199cd",
+    "event_date": "2026-12-15",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-18T04:10:35Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-20T12:58:08.414477Z",
+    "actor": "JNIM",
+    "perpetrator": "JNIM",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "JNIM"
+    ],
+    "parent_report_id": null,
+    "event_type": "territorial seizure/blockade",
+    "country": "Mali",
+    "city": "Diré",
+    "lat": 16.2833,
+    "lng": -3.4167,
+    "locations": [
+      {
+        "name": "Diré",
+        "country": "Mali",
+        "lat": 16.2833,
+        "lng": -3.4167,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Goundam",
+        "country": "Mali",
+        "lat": 16.4167,
+        "lng": -3.6667,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Timbuktu",
+        "country": "Mali",
+        "lat": 16.7666,
+        "lng": -3.0026,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Mali: JNIM jihadists have maintained the blockade of Tonka for three weeks, while the army continues its operations",
+    "summary": "Nearly three weeks after the start of the blockade, Tonka market is deserted. Traders who usually come from Diré, Goundam, Niafunké or Timbuktu no longer dare to travel. Even the pirogues no longer pass through .",
+    "sources": [
+      "AOL.com"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://www.aol.com/articles/mali-jihadistes-jnim-maintiennent-blocus-041035000.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.aol.com/articles/mali-jihadistes-jnim-maintiennent-blocus-041035000.html",
+        "source": "AOL.com",
+        "title": "Mali: JNIM jihadists have maintained the blockade of Tonka for three weeks, while the army continues its operations",
+        "summary": "Nearly three weeks after the start of the blockade, Tonka market is deserted. Traders who usually come from Diré, Goundam, Niafunké or Timbuktu no longer dare to travel. Even the pirogues no longer pass through .",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": 19,
+        "fatalities_max": 19,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 19,
+            "victim_text": "civilians",
+            "claimant": "state/official source",
+            "status": "reported",
+            "evidence": "ts in the early days of the blockade. . Also read Mali: In Tonka, under jihadist blockade, at least 19 civilians killed by JNIM and by the army Mines, drones, patrols According to several residents of Tonka or the surro"
+          }
+        ]
+      }
+    ],
+    "created_at": "2026-12-20T12:58:08.414477Z",
+    "updated_at": "2026-12-20T12:58:08.414477Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "civilian",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": true,
+    "casualty_claims": [
+      {
+        "kind": "fatalities",
+        "count": 19,
+        "victim_text": "civilians",
+        "claimant": "state/official source",
+        "status": "reported",
+        "evidence": "ts in the early days of the blockade. . Also read Mali: In Tonka, under jihadist blockade, at least 19 civilians killed by JNIM and by the army Mines, drones, patrols According to several residents of Tonka or the surro",
+        "source": "AOL.com"
+      }
+    ],
+    "fatalities_min": 19,
+    "fatalities_max": 19,
+    "fatalities_best": 19,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-20T12:58:08.414477Z",
+        "type": "event_created",
+        "source": "AOL.com"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "aol.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern",
+      "multi-location activity"
+    ]
+  },
+  {
     "id": "aeea4a5363306d0626344ed427d6d7298967269b",
     "event_date": "2026-12-15",
     "event_date_confidence": "explicit-text",
