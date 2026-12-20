@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-20T13:00:49.246681Z",
+  "generated_at": "2026-12-20T14:45:42.438339Z",
   "window_days": 30,
   "cutoff": "2026-11-20",
-  "reports": 679,
-  "incident_reports": 180,
-  "candidate_events": 119,
+  "reports": 680,
+  "incident_reports": 181,
+  "candidate_events": 120,
   "corroborated_events": 33,
-  "mapped_events": 97,
-  "mapped_locations": 171,
+  "mapped_events": 98,
+  "mapped_locations": 173,
   "distinct_sources": 97,
   "by_actor": {
     "State": 76,
     "JNIM": 21,
-    "Other": 18,
+    "Other": 19,
     "IS Sahel": 3,
     "Africa Corps/Wagner": 1
   },
   "by_country": {
-    "Mali": 105,
+    "Mali": 106,
     "Niger": 10,
     "Burkina Faso": 4
   },
   "by_event_type": {
     "security operation": 49,
-    "attack": 24,
+    "attack": 25,
     "kidnapping": 12,
     "clash": 8,
     "territorial seizure/blockade": 8,
@@ -36,11 +36,11 @@
   "by_language": {
     "fr": 552,
     "en": 84,
-    "ar": 43
+    "ar": 44
   },
   "by_confidence": {
     "moderate": 60,
-    "low": 47,
+    "low": 48,
     "moderate-high": 9,
     "high": 3
   },
@@ -53,7 +53,7 @@
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 58
+      "count": 59
     },
     {
       "source_code": "SRC-0005",
@@ -71,14 +71,14 @@
       "count": 25
     },
     {
-      "source_code": "SRC-0001",
-      "source": "RFI Afrique",
-      "count": 21
-    },
-    {
       "source_code": "SRC-0014",
       "source": "Agence Nigérienne de Presse",
       "count": 21
+    },
+    {
+      "source_code": "SRC-0001",
+      "source": "RFI Afrique",
+      "count": 20
     },
     {
       "source_code": "SRC-0011",
@@ -120,11 +120,11 @@
       "count": 19
     },
     {
-      "location": "Niono",
-      "count": 17
+      "location": "Timbuktu",
+      "count": 18
     },
     {
-      "location": "Timbuktu",
+      "location": "Niono",
       "count": 17
     },
     {
@@ -299,16 +299,125 @@
     },
     {
       "date": "2026-12-19",
-      "reports": 11,
-      "events": 0
+      "reports": 12,
+      "events": 1
     },
     {
       "date": "2026-12-20",
-      "reports": 6,
+      "reports": 7,
       "events": 0
     }
   ],
   "latest_events": [
+    {
+      "id": "fe1f0cc5b972bcc385f4c766ba31c4e69bf388bb",
+      "event_date": "2026-12-19",
+      "event_date_confidence": "publication-proxy",
+      "event_date_source": "feed",
+      "published_at": "2026-12-19T01:42:12Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T14:43:56.595679Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "attack",
+      "country": "Mali",
+      "city": "Timbuktu",
+      "lat": 16.7666,
+      "lng": -3.0026,
+      "locations": [
+        {
+          "name": "Timbuktu",
+          "country": "Mali",
+          "lat": 16.7666,
+          "lng": -3.0026,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Ber",
+          "country": "Mali",
+          "lat": 16.7667,
+          "lng": -3.0167,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Mali: An attack kills one peacekeeper and injures four others",
+      "summary": "Al-Mithaq/Al-Nahar: A soldier from the peacekeeping force in Mali was killed and four others were seriously injured in an attack near Timbuktu in the north of the country, according to the United Nations Mission (MINUSMA). MINUSMA wrote in a tweet that a patrol \"came under a complex attack\" near the town of Ber, where \"an improvised explosive device detonated before the patrol came under direct fire\".",
+      "sources": [
+        "mithak.com"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://mithak.com/%D9%85%D8%A7%D9%84%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%8A%D8%B3%D9%81%D8%B1-%D8%B9%D9%86-%D9%85%D9%82%D8%AA%D9%84-%D8%AC%D9%86%D8%AF%D9%8A-%D9%85%D9%86-%D9%82%D9%88%D8%A7%D8%AA-%D8%AD%D9%81%D8%B8/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://mithak.com/%D9%85%D8%A7%D9%84%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%8A%D8%B3%D9%81%D8%B1-%D8%B9%D9%86-%D9%85%D9%82%D8%AA%D9%84-%D8%AC%D9%86%D8%AF%D9%8A-%D9%85%D9%86-%D9%82%D9%88%D8%A7%D8%AA-%D8%AD%D9%81%D8%B8/",
+          "source": "mithak.com",
+          "title": "Mali: An attack kills one peacekeeper and injures four others",
+          "summary": "Al-Mithaq/Al-Nahar: A soldier from the peacekeeping force in Mali was killed and four others were seriously injured in an attack near Timbuktu in the north of the country, according to the United Nations Mission (MINUSMA). MINUSMA wrote in a tweet that a patrol \"came under a complex attack\" near the town of Ber, where \"an improvised explosive device detonated before the patrol came under direct fire\".",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "security_force",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-20T14:43:56.595679Z",
+      "updated_at": "2026-12-20T14:43:56.595679Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian",
+        "security_force",
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-20T14:43:56.595679Z",
+          "type": "event_created",
+          "source": "mithak.com"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "mithak.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "multi-location activity"
+      ]
+    },
     {
       "id": "ca3e248fed908166dd9eb9cfbcda9050d14ff291",
       "event_date": "2026-12-18",
@@ -3722,128 +3831,27 @@
       "significance_reasons": [
         "multi-location activity"
       ]
-    },
-    {
-      "id": "4892c775c56fabdc1680e2cc34db2cb114a5f5f3",
-      "event_date": "2026-12-13",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-year-corrected",
-      "published_at": "2026-12-16T14:39:42Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-16T21:16:01.190453Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "kidnapping",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Yanfolila: The FAMa (Malian Armed Forces) free eighteen Chinese hostages and recover two double-cab Hilux vehicles...",
-      "summary": "Eighteen Chinese nationals, abducted by Armed Terrorist Groups (ATGs) from mining sites in the localities of Béréko and Zambala (Filamana sub-prefecture, Yanfolila cercle) on Friday, 11 December, were released on Sunday, 13 December 2020, during a special operation led by the Malian Armed Forces (FAMa). . The FAMa also recovered two Hilux double-cab vehicles, three semi-automatic weapons, a TYT radio and various items of equipment from the GATs.",
-      "sources": [
-        "Maliweb",
-        "Bamada"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 2,
-      "report_urls": [
-        "https://www.maliweb.net/armee/yanfolila-les-fama-liberent-dix-huit-otages-chinois-et-recuperent-3122762.html",
-        "https://bamada.net/yanfolila-les-fama-liberent-dix-huit-otages-chinois-et-recuperent-deux-vehicules-hilux-double-cabine"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.maliweb.net/armee/yanfolila-les-fama-liberent-dix-huit-otages-chinois-et-recuperent-3122762.html",
-          "source": "Maliweb",
-          "title": "Yanfolila: The FAMa (Malian Armed Forces) free eighteen Chinese hostages and recover two double-cab Hilux vehicles...",
-          "summary": "Yanfolila: FAMa frees eighteen Chinese hostages and recovers two double-cab Hilux vehicles. Eighteen Chinese nationals, abducted by Armed Terrorist Groups (ATGs) from mining sites in the localities of Béréko and Zambala (Filamana sub-prefecture, Yanfolila Cercle) on Friday, 11 December, were freed on Sunday, 13 December 2020, during a special operation led by the Malian Armed Forces (FAMa).",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        },
-        {
-          "url": "https://bamada.net/yanfolila-les-fama-liberent-dix-huit-otages-chinois-et-recuperent-deux-vehicules-hilux-double-cabine",
-          "source": "Bamada",
-          "title": "YANFOLILA: The FAMa free eighteen Chinese hostages and recover two double-cab Hilux vehicles",
-          "summary": "Eighteen Chinese nationals, abducted by Armed Terrorist Groups (ATGs) from mining sites in the localities of Béréko and Zambala (Filamana sub-prefecture, Yanfolila cercle) on Friday, 11 December, were released on Sunday, 13 December 2020, during a special operation led by the Malian Armed Forces (FAMa). . The FAMa also recovered two Hilux double-cab vehicles, three semi-automatic weapons, a TYT radio and various items of equipment from the GATs.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-16T21:16:01.190453Z",
-      "updated_at": "2026-12-16T21:16:00.409972Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-16T21:16:01.190453Z",
-          "type": "event_created",
-          "source": "Maliweb"
-        },
-        {
-          "at": "2026-12-16T21:16:00.409972Z",
-          "type": "corroboration_or_geography_update",
-          "source": "Bamada"
-        }
-      ],
-      "corroboration": "limited corroboration",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "maliweb.net",
-        "bamada.net"
-      ],
-      "independent_source_count": 2,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-20T13:25:44Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T14:43:52.890165Z",
+      "discovered_at": "2026-12-20T14:43:52.890165Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": null,
+      "country": null,
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Kobala Coura: Women march against an assailant who is terrorising the village",
+      "url": "https://malijet.com/la_societe_malienne_aujourdhui/313351-kobala-coura-des-femmes-marchent-contre-un-agresseur-qui-t.html"
+    },
     {
       "published_at": "2026-12-20T12:34:05Z",
       "published_date_source": "jsonld:datePublished",
@@ -4149,6 +4157,24 @@
       "candidate_event": false,
       "title": "Strengthening and modernising the national defence force: Assimi Goïta presides over the handover of equipment and...",
       "url": "https://www.maliweb.net/armee/renforcement-et-modernisation-de-loutil-de-defense-national-assimi-3122861.html"
+    },
+    {
+      "published_at": "2026-12-19T01:42:12Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T14:43:56.595679Z",
+      "discovered_at": "2026-12-20T14:43:56.595679Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0215",
+      "source": "mithak.com",
+      "language": "ar",
+      "actor": "Other",
+      "country": "Mali",
+      "city": "Timbuktu",
+      "event_type": "attack",
+      "candidate_event": true,
+      "title": "Mali: An attack kills one peacekeeper and injures four others",
+      "url": "https://mithak.com/%D9%85%D8%A7%D9%84%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%8A%D8%B3%D9%81%D8%B1-%D8%B9%D9%86-%D9%85%D9%82%D8%AA%D9%84-%D8%AC%D9%86%D8%AF%D9%8A-%D9%85%D9%86-%D9%82%D9%88%D8%A7%D8%AA-%D8%AD%D9%81%D8%B8/"
     },
     {
       "published_at": "2026-12-18T23:05:59Z",
@@ -4527,42 +4553,6 @@
       "candidate_event": false,
       "title": "Mali: The army announces the killing of 1,500 militants in 6 weeks",
       "url": "https://www.alakhbar.info/6b24e84bc8a62e0001f6dfa6/"
-    },
-    {
-      "published_at": "2026-12-18T06:39:41.502000Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-20T05:18:46.527247Z",
-      "discovered_at": "2026-12-20T05:18:46.527247Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0042",
-      "source": "DW Africa (EN)",
-      "language": "en",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Support and opposition for EU aid for Mali, Burkina Faso and Niger",
-      "url": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135"
-    },
-    {
-      "published_at": "2026-12-18T05:53:19Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-18T13:28:16.284575Z",
-      "discovered_at": "2026-12-18T13:28:16.284575Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0012",
-      "source": "Sidwaya",
-      "language": "fr",
-      "actor": "State",
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Strengthening psychosocial support: equipped gendarmes",
-      "url": "https://www.sidwaya.info/2026/12/18/renforcement-du-soutien-psychosocial-des-pandores-outilles/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
