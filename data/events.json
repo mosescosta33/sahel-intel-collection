@@ -306,18 +306,20 @@
     "lng": null,
     "locations": [],
     "title": "Mali: Ten civilians, including children, killed in a drone strike near the Mauritanian border",
-    "summary": "Ten people, including several children, were killed on Saturday, 19 December, in a drone strike attributed to the Malian army, in the Taoudénit region of northern Mali, near the border with Mauritania. According to eyewitness accounts gathered by Agence France-Presse (AFP), the victims were inside a vehicle at the time of the attack. .",
+    "summary": "Since 2012, Mali has been gripped by a severe security crisis fuelled in particular by violence from jihadists, as well as community-based criminal gangs and Tuareg separatist movements. . Skip ad Skip ad Ten civilians, including at least four children, were killed on Saturday in northern Mali, near the Mauritanian border, by drone strikes carried out by the Malian army, AFP learned from local officials, a relative of the victims and security sources.",
     "sources": [
       "Sahel Intelligence",
+      "Le Figaro (Section Afrique)",
       "TV5MONDE Afrique"
     ],
     "languages": [
       "fr"
     ],
     "summary_language": "en",
-    "source_count": 2,
+    "source_count": 3,
     "report_urls": [
       "https://sahel-intelligence.com/45922-mali-dix-civils-dont-des-enfants-tues-dans-une-frappe-de-drone-pres-de-la-frontiere-mauritanienne.html",
+      "https://www.lefigaro.fr/international/mali-dix-civils-dont-des-enfants-tues-dans-une-frappe-de-drone-de-l-armee-20261221",
       "https://information.tv5monde.com/afrique/mali-au-moins-dix-civils-dont-des-enfants-tues-par-une-frappe-de-drone-de-larmee-pres-de-la-mauritanie-2849846"
     ],
     "report_summaries": [
@@ -336,6 +338,26 @@
         "abducted_max": null,
         "victim_categories": [
           "civilian"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      },
+      {
+        "url": "https://www.lefigaro.fr/international/mali-dix-civils-dont-des-enfants-tues-dans-une-frappe-de-drone-de-l-armee-20261221",
+        "source": "Le Figaro (Section Afrique)",
+        "title": "Mali: Ten civilians, including children, killed in an army drone strike",
+        "summary": "Since 2012, Mali has been gripped by a severe security crisis fuelled in particular by violence from jihadists, as well as community-based criminal gangs and Tuareg separatist movements. . Skip ad Skip ad Ten civilians, including at least four children, were killed on Saturday in northern Mali, near the Mauritanian border, by drone strikes carried out by the Malian army, AFP learned from local officials, a relative of the victims and security sources.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "armed_group"
         ],
         "civilian_targeting_flag": false,
         "casualty_claims": []
@@ -385,21 +407,28 @@
         "source": "Sahel Intelligence"
       },
       {
+        "at": "2026-12-21T10:15:59.748893Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Le Figaro (Section Afrique)"
+      },
+      {
         "at": "2026-12-20T23:44:49.796331Z",
         "type": "corroboration_or_geography_update",
         "source": "TV5MONDE Afrique"
       }
     ],
-    "corroboration": "limited corroboration",
-    "confidence": "moderate",
+    "corroboration": "multi-source",
+    "confidence": "moderate-high",
     "independent_source_domains": [
       "sahel-intelligence.com",
+      "lefigaro.fr",
       "information.tv5monde.com"
     ],
-    "independent_source_count": 2,
-    "significance": "SIGNIFICANT",
+    "independent_source_count": 3,
+    "significance": "MAJOR",
     "significance_reasons": [
-      "operational security event"
+      "strategic/severe event pattern",
+      "multi-source corroboration"
     ]
   },
   {
@@ -823,6 +852,121 @@
     "independent_source_count": 1,
     "significance": "MAJOR",
     "significance_reasons": [
+      "multi-location activity"
+    ]
+  },
+  {
+    "id": "cad773d088cbca16473fc753beaded54c7169ff8",
+    "event_date": "2026-12-18",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2026-12-21T10:01:13Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-21T10:16:02.134912Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Bamako",
+    "lat": 12.6392,
+    "lng": -8.0029,
+    "locations": [
+      {
+        "name": "Bamako",
+        "country": "Mali",
+        "lat": 12.6392,
+        "lng": -8.0029,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Ségou",
+        "country": "Mali",
+        "lat": 13.4317,
+        "lng": -6.2157,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Mopti",
+        "country": "Mali",
+        "lat": 14.4843,
+        "lng": -4.1829,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Dogofri and Tonka: FAMa neutralise terrorists",
+    "summary": "Bamako, 21 December (AMAP) The General Staff of the Armed Forces informs the nation that the Malian Armed Forces (FAMa) successfully carried out targeted operations against armed terrorist groups on 17 and 18 December 2026. According to the statement, on Thursday, 17 December 2026, in Dogofri in the Ségou Region, a terrorist camp located 11 km north-east of Dogofri was struck with precision by FAMa aircraft.",
+    "sources": [
+      "AMAP (Agence Malienne de Presse et de Publicité)"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://amap.ml/2026/12/21/dogofri-et-tonka-les-fama-neutralisent-des-terroristes/"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://amap.ml/2026/12/21/dogofri-et-tonka-les-fama-neutralisent-des-terroristes/",
+        "source": "AMAP (Agence Malienne de Presse et de Publicité)",
+        "title": "Dogofri and Tonka: FAMa neutralise terrorists",
+        "summary": "Bamako, 21 December (AMAP) The General Staff of the Armed Forces informs the nation that the Malian Armed Forces (FAMa) successfully carried out targeted operations against armed terrorist groups on 17 and 18 December 2026. According to the statement, on Thursday, 17 December 2026, in Dogofri in the Ségou Region, a terrorist camp located 11 km north-east of Dogofri was struck with precision by FAMa aircraft.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-21T10:16:02.134912Z",
+    "updated_at": "2026-12-21T10:16:02.134912Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-21T10:16:02.134912Z",
+        "type": "event_created",
+        "source": "AMAP (Agence Malienne de Presse et de Publicité)"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "amap.ml"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern",
       "multi-location activity"
     ]
   },

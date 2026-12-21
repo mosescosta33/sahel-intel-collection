@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-21T05:56:24.517932Z",
+  "generated_at": "2026-12-21T10:19:07.775233Z",
   "window_days": 30,
   "cutoff": "2026-11-21",
-  "reports": 687,
-  "incident_reports": 189,
-  "candidate_events": 126,
+  "reports": 690,
+  "incident_reports": 191,
+  "candidate_events": 127,
   "corroborated_events": 34,
-  "mapped_events": 99,
-  "mapped_locations": 174,
+  "mapped_events": 100,
+  "mapped_locations": 177,
   "distinct_sources": 100,
   "by_actor": {
-    "State": 80,
+    "State": 81,
     "Other": 21,
     "JNIM": 20,
     "IS Sahel": 3,
     "Africa Corps/Wagner": 2
   },
   "by_country": {
-    "Mali": 112,
+    "Mali": 113,
     "Niger": 10,
     "Burkina Faso": 4
   },
   "by_event_type": {
-    "security operation": 50,
+    "security operation": 51,
     "attack": 26,
     "kidnapping": 12,
     "clash": 8,
@@ -34,26 +34,26 @@
     "raid": 4
   },
   "by_language": {
-    "fr": 556,
+    "fr": 559,
     "en": 86,
     "ar": 45
   },
   "by_confidence": {
     "moderate": 62,
     "low": 53,
-    "moderate-high": 8,
+    "moderate-high": 9,
     "high": 3
   },
   "top_sources": [
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 92
+      "count": 93
     },
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 58
+      "count": 59
     },
     {
       "source_code": "SRC-0005",
@@ -68,7 +68,7 @@
     {
       "source_code": "SRC-0075",
       "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "count": 25
+      "count": 26
     },
     {
       "source_code": "SRC-0001",
@@ -117,7 +117,7 @@
     },
     {
       "location": "Bamako",
-      "count": 19
+      "count": 20
     },
     {
       "location": "Timbuktu",
@@ -140,20 +140,20 @@
       "count": 7
     },
     {
+      "location": "Ségou",
+      "count": 7
+    },
+    {
       "location": "Tillabéri",
       "count": 7
     },
     {
+      "location": "Mopti",
+      "count": 6
+    },
+    {
       "location": "Ménaka",
       "count": 6
-    },
-    {
-      "location": "Ségou",
-      "count": 6
-    },
-    {
-      "location": "Douentza",
-      "count": 5
     }
   ],
   "daily": [
@@ -290,7 +290,7 @@
     {
       "date": "2026-12-18",
       "reports": 28,
-      "events": 2
+      "events": 3
     },
     {
       "date": "2026-12-19",
@@ -304,7 +304,7 @@
     },
     {
       "date": "2026-12-21",
-      "reports": 3,
+      "reports": 8,
       "events": 1
     }
   ],
@@ -616,18 +616,20 @@
       "lng": null,
       "locations": [],
       "title": "Mali: Ten civilians, including children, killed in a drone strike near the Mauritanian border",
-      "summary": "Ten people, including several children, were killed on Saturday, 19 December, in a drone strike attributed to the Malian army, in the Taoudénit region of northern Mali, near the border with Mauritania. According to eyewitness accounts gathered by Agence France-Presse (AFP), the victims were inside a vehicle at the time of the attack. .",
+      "summary": "Since 2012, Mali has been gripped by a severe security crisis fuelled in particular by violence from jihadists, as well as community-based criminal gangs and Tuareg separatist movements. . Skip ad Skip ad Ten civilians, including at least four children, were killed on Saturday in northern Mali, near the Mauritanian border, by drone strikes carried out by the Malian army, AFP learned from local officials, a relative of the victims and security sources.",
       "sources": [
         "Sahel Intelligence",
+        "Le Figaro (Section Afrique)",
         "TV5MONDE Afrique"
       ],
       "languages": [
         "fr"
       ],
       "summary_language": "en",
-      "source_count": 2,
+      "source_count": 3,
       "report_urls": [
         "https://sahel-intelligence.com/45922-mali-dix-civils-dont-des-enfants-tues-dans-une-frappe-de-drone-pres-de-la-frontiere-mauritanienne.html",
+        "https://www.lefigaro.fr/international/mali-dix-civils-dont-des-enfants-tues-dans-une-frappe-de-drone-de-l-armee-20261221",
         "https://information.tv5monde.com/afrique/mali-au-moins-dix-civils-dont-des-enfants-tues-par-une-frappe-de-drone-de-larmee-pres-de-la-mauritanie-2849846"
       ],
       "report_summaries": [
@@ -646,6 +648,26 @@
           "abducted_max": null,
           "victim_categories": [
             "civilian"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://www.lefigaro.fr/international/mali-dix-civils-dont-des-enfants-tues-dans-une-frappe-de-drone-de-l-armee-20261221",
+          "source": "Le Figaro (Section Afrique)",
+          "title": "Mali: Ten civilians, including children, killed in an army drone strike",
+          "summary": "Since 2012, Mali has been gripped by a severe security crisis fuelled in particular by violence from jihadists, as well as community-based criminal gangs and Tuareg separatist movements. . Skip ad Skip ad Ten civilians, including at least four children, were killed on Saturday in northern Mali, near the Mauritanian border, by drone strikes carried out by the Malian army, AFP learned from local officials, a relative of the victims and security sources.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "armed_group"
           ],
           "civilian_targeting_flag": false,
           "casualty_claims": []
@@ -695,21 +717,28 @@
           "source": "Sahel Intelligence"
         },
         {
+          "at": "2026-12-21T10:15:59.748893Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Le Figaro (Section Afrique)"
+        },
+        {
           "at": "2026-12-20T23:44:49.796331Z",
           "type": "corroboration_or_geography_update",
           "source": "TV5MONDE Afrique"
         }
       ],
-      "corroboration": "limited corroboration",
-      "confidence": "moderate",
+      "corroboration": "multi-source",
+      "confidence": "moderate-high",
       "independent_source_domains": [
         "sahel-intelligence.com",
+        "lefigaro.fr",
         "information.tv5monde.com"
       ],
-      "independent_source_count": 2,
-      "significance": "SIGNIFICANT",
+      "independent_source_count": 3,
+      "significance": "MAJOR",
       "significance_reasons": [
-        "operational security event"
+        "strategic/severe event pattern",
+        "multi-source corroboration"
       ]
     },
     {
@@ -1133,6 +1162,121 @@
       "independent_source_count": 1,
       "significance": "MAJOR",
       "significance_reasons": [
+        "multi-location activity"
+      ]
+    },
+    {
+      "id": "cad773d088cbca16473fc753beaded54c7169ff8",
+      "event_date": "2026-12-18",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2026-12-21T10:01:13Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-21T10:16:02.134912Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": "Bamako",
+      "lat": 12.6392,
+      "lng": -8.0029,
+      "locations": [
+        {
+          "name": "Bamako",
+          "country": "Mali",
+          "lat": 12.6392,
+          "lng": -8.0029,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Ségou",
+          "country": "Mali",
+          "lat": 13.4317,
+          "lng": -6.2157,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Mopti",
+          "country": "Mali",
+          "lat": 14.4843,
+          "lng": -4.1829,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Dogofri and Tonka: FAMa neutralise terrorists",
+      "summary": "Bamako, 21 December (AMAP) The General Staff of the Armed Forces informs the nation that the Malian Armed Forces (FAMa) successfully carried out targeted operations against armed terrorist groups on 17 and 18 December 2026. According to the statement, on Thursday, 17 December 2026, in Dogofri in the Ségou Region, a terrorist camp located 11 km north-east of Dogofri was struck with precision by FAMa aircraft.",
+      "sources": [
+        "AMAP (Agence Malienne de Presse et de Publicité)"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://amap.ml/2026/12/21/dogofri-et-tonka-les-fama-neutralisent-des-terroristes/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://amap.ml/2026/12/21/dogofri-et-tonka-les-fama-neutralisent-des-terroristes/",
+          "source": "AMAP (Agence Malienne de Presse et de Publicité)",
+          "title": "Dogofri and Tonka: FAMa neutralise terrorists",
+          "summary": "Bamako, 21 December (AMAP) The General Staff of the Armed Forces informs the nation that the Malian Armed Forces (FAMa) successfully carried out targeted operations against armed terrorist groups on 17 and 18 December 2026. According to the statement, on Thursday, 17 December 2026, in Dogofri in the Ségou Region, a terrorist camp located 11 km north-east of Dogofri was struck with precision by FAMa aircraft.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-21T10:16:02.134912Z",
+      "updated_at": "2026-12-21T10:16:02.134912Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-21T10:16:02.134912Z",
+          "type": "event_created",
+          "source": "AMAP (Agence Malienne de Presse et de Publicité)"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "amap.ml"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern",
         "multi-location activity"
       ]
     },
@@ -3654,105 +3798,99 @@
       "significance_reasons": [
         "operational security event"
       ]
-    },
-    {
-      "id": "348fcc5a26ded2fc32a60c303f9a2d036a83c643",
-      "event_date": "2026-12-14",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-12-14T15:32:47Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-14T21:04:16.638475Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": "Bamako",
-      "lat": 12.6392,
-      "lng": -8.0029,
-      "locations": [
-        {
-          "name": "Bamako",
-          "country": "Mali",
-          "lat": 12.6392,
-          "lng": -8.0029,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Mali: The army is equipped with new armoured vehicles and missiles capable of hitting a target 300 km away",
-      "summary": "Mali: The army is equipped with new armoured vehicles and missiles capable of striking a target 300 km away In Mali, on Monday, 14 December, at Président Modibo Keïta Military Airport in Sénou, the Transitional President, Army General Assimi Goïta, handed over new military equipment consisting of armoured vehicles, artillery system batteries and missiles capable of striking the enemy at a distance of 120 or 300 km, i.e., a distance equivalent to that of Bamako-Bla.",
-      "sources": [
-        "Maliweb"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.maliweb.net/armee/mali-larmee-dotee-de-nouveaux-blindes-et-de-missiles-capables-de-3122680.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.maliweb.net/armee/mali-larmee-dotee-de-nouveaux-blindes-et-de-missiles-capables-de-3122680.html",
-          "source": "Maliweb",
-          "title": "Mali: The army is equipped with new armoured vehicles and missiles capable of hitting a target 300 km away",
-          "summary": "Mali: The army is equipped with new armoured vehicles and missiles capable of striking a target 300 km away In Mali, on Monday, 14 December, at Président Modibo Keïta Military Airport in Sénou, the Transitional President, Army General Assimi Goïta, handed over new military equipment consisting of armoured vehicles, artillery system batteries and missiles capable of striking the enemy at a distance of 120 or 300 km, i.e., a distance equivalent to that of Bamako-Bla.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-14T21:04:16.638475Z",
-      "updated_at": "2026-12-14T21:04:16.638475Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-14T21:04:16.638475Z",
-          "type": "event_created",
-          "source": "Maliweb"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "maliweb.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-21T10:01:13Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-21T10:16:02.134912Z",
+      "discovered_at": "2026-12-21T10:16:02.134912Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0075",
+      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Dogofri and Tonka: FAMa neutralise terrorists",
+      "url": "https://amap.ml/2026/12/21/dogofri-et-tonka-les-fama-neutralisent-des-terroristes/"
+    },
+    {
+      "published_at": "2026-12-21T09:35:05Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-21T10:16:00.052648Z",
+      "discovered_at": "2026-12-21T10:16:00.052648Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Raid in Dabanani: tonnes of counterfeit medicines seized",
+      "url": "https://malijet.com/la_sante_au_mali/313360-nuit-de-descente-a-dabanani-des-tonnes-de-faux-medicaments.html"
+    },
+    {
+      "published_at": "2026-12-21T07:47:20Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-21T10:16:00.392285Z",
+      "discovered_at": "2026-12-21T10:16:00.392285Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Focus: Many wishes!",
+      "url": "https://bamada.net/focus-voeux-pluriels"
+    },
+    {
+      "published_at": "2026-12-21T06:23:16Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-21T10:15:59.748893Z",
+      "discovered_at": "2026-12-21T10:15:59.748893Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0096",
+      "source": "Le Figaro (Section Afrique)",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": "air/drone strike",
+      "candidate_event": true,
+      "title": "Mali: Ten civilians, including children, killed in an army drone strike",
+      "url": "https://www.lefigaro.fr/international/mali-dix-civils-dont-des-enfants-tues-dans-une-frappe-de-drone-de-l-armee-20261221"
+    },
+    {
+      "published_at": "2026-12-21T06:06:12Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-21T10:16:04.877410Z",
+      "discovered_at": "2026-12-21T10:16:04.877410Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0038",
+      "source": "APAnews (FR)",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Mali: Spain joins the Board of Directors of the International Peacekeeping Training Centre",
+      "url": "https://fr.apanews.net/diplomacy/mali-lespagne-rejoint-le-conseil-dadministration-de-lecole-de-maintien-de-la-paix/"
+    },
     {
       "published_at": "2026-12-21T05:10:00Z",
       "published_date_source": "jsonld:datePublished",
@@ -4382,96 +4520,6 @@
       "candidate_event": true,
       "title": "Precision strikes by the FAMa: ammunition depot hit in Dogofri, position neutralised in Tonka",
       "url": "https://bamada.net/frappes-de-precision-des-fama-depot-de-munitions-touche-a-dogofri-position-neutralisee-a-tonka"
-    },
-    {
-      "published_at": "2026-12-18T19:40:08Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-18T20:40:18.029147Z",
-      "discovered_at": "2026-12-18T20:40:18.029147Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Ségou",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "HANDOVER OF COMMAND: Colonel Ibrahim SAMASSA takes over command of Military Region No. 2",
-      "url": "https://bamada.net/passation-de-commandement-le-colonel-ibrahim-samassa-prend-les-commandes-de-la-region-militaire-n-2"
-    },
-    {
-      "published_at": "2026-12-18T18:47:15Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-18T20:40:18.981482Z",
-      "discovered_at": "2026-12-18T20:40:18.981482Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0177",
-      "source": "L'Observateur Paalga",
-      "language": "fr",
-      "actor": "State",
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Ouagadougou Mobile Gendarmerie Group: Psychosocial support and military parenting at the heart of a 72-hour workshop",
-      "url": "https://www.lobspaalga.com/2026/12/18/groupement-de-gendarmerie-mobile-de-ouagadougou-le-soutien-psychosocial-et-la-parentalite-militaire-au-coeur-dun-atelier-de-72h/"
-    },
-    {
-      "published_at": "2026-12-18T18:47:08Z",
-      "published_date_source": "jsonld:dateCreated",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-19T00:36:42.834204Z",
-      "discovered_at": "2026-12-19T00:36:42.834204Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0015",
-      "source": "ActuNiger",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Zinder",
-      "event_type": "law enforcement",
-      "candidate_event": false,
-      "title": "Fight against drugs: two suspects arrested with more than 14,000 tablets and capsules in Matamèye",
-      "url": "https://www.actuniger.com/societe/lutte-contre-la-drogue-deux-suspects-interpelles-avec-plus-de-14-000-comprimes-et-gelules-a-matameye.html"
-    },
-    {
-      "published_at": "2026-12-18T16:28:02Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-18T20:40:18.343745Z",
-      "discovered_at": "2026-12-18T20:40:18.343745Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0004",
-      "source": "Studio Tamani",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: Cash payment of fines prohibited",
-      "url": "https://www.studiotamani.org/211734-mali-fin-du-paiement-en-especes-des-contraventions"
-    },
-    {
-      "published_at": "2026-12-18T15:26:51Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-18T20:40:19.699159Z",
-      "discovered_at": "2026-12-18T20:40:19.699159Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0085",
-      "source": "Seneweb",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali is digitalising the payment of police fines",
-      "url": "https://www.seneweb.com/fr/news/Afrique/le-mali-digitalise-les-paiements-de-contraventions-de-police_n_999006810.html"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."

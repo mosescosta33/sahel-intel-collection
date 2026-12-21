@@ -1,7 +1,10 @@
 /* Interactive map for the existing Sahel Intel frontend. No collector changes required. */
 (() => {
   'use strict';
+  // Free, keyless basemaps only. CARTO's raster tiles were removed: since late
+  // 2026 they draw an "API KEY REQUIRED" watermark on every tile unless a key is sent.
   const STYLE_ROOT = 'https://tiles.openfreemap.org/styles/';
+  const VERSATILES_STYLES = {positron:'graybeard', bright:'colorful', dark:'eclipse'};
   const STYLES = new Set(['positron', 'bright', 'dark']);
   const AES = new Set(['Mali', 'Burkina Faso', 'Niger']);
   const empty = () => ({type:'FeatureCollection',features:[]});
@@ -112,24 +115,27 @@
       b.onclick=retryStreetMap;el.append(' ',b);
     }
   }
-  // Basemap chain: OpenFreeMap vector style first; if that style cannot be fetched
-  // (blocked, rate-limited, slow), switch to CARTO raster tiles, which need no style
-  // download. Only if both fail does the offline SVG compatibility map open.
-  function backupStyle(name){
-    const variant=name==='dark'?'dark_all':'light_all';
+  // Basemap chain, all free and keyless: OpenFreeMap vector style (one retry) ->
+  // VersaTiles vector style -> OpenStreetMap raster tiles (no style download).
+  // Only if all of them fail does the offline SVG compatibility map open.
+  const BASEMAPS=['openfreemap','versatiles','osm'];
+  function basemapStyle(index,name){
+    const provider=BASEMAPS[index];
+    if(provider==='openfreemap')return STYLE_ROOT+name;
+    if(provider==='versatiles')return `https://tiles.versatiles.org/assets/styles/${VERSATILES_STYLES[name]||'graybeard'}/style.json`;
     return {version:8,
-      sources:{carto:{type:'raster',tileSize:256,maxzoom:19,
-        tiles:['a','b','c','d'].map(sd=>`https://${sd}.basemaps.cartocdn.com/${variant}/{z}/{x}/{y}.png`),
-        attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors © <a href="https://carto.com/attributions">CARTO</a>'}},
-      layers:[{id:'carto',type:'raster',source:'carto'}]};
+      sources:{osm:{type:'raster',tileSize:256,maxzoom:19,
+        tiles:['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
+        attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}},
+      layers:[{id:'osm',type:'raster',source:'osm'}]};
   }
-  let basemap='primary', styleTries=0, fallbackReason='', contextTimer, tileOk=false, tileErrors=0;
+  let basemap=0, styleTries=0, fallbackReason='', contextTimer, tileOk=false, tileErrors=0;
   function useBackupBasemap(reason){
     if(!map||fallback)return;
-    if(basemap==='backup'){activateFallback(reason);return}
-    console.warn('Primary basemap unavailable, switching to backup tiles:',reason);
-    basemap='backup';layersReady=false;tileOk=false;tileErrors=0;
-    try{map.setStyle(backupStyle(styleName),{diff:false})}catch(error){activateFallback('backup style failed: '+(error?.message||error));return}
+    if(basemap>=BASEMAPS.length-1){activateFallback(reason);return}
+    console.warn(`Basemap ${BASEMAPS[basemap]} unavailable, switching to ${BASEMAPS[basemap+1]}:`,reason);
+    basemap++;layersReady=false;tileOk=false;tileErrors=0;
+    try{map.setStyle(basemapStyle(basemap,styleName),{diff:false})}catch(error){useBackupBasemap('style failed: '+(error?.message||error));return}
     armTimeout();
   }
   function activateFallback(reason){
@@ -144,7 +150,7 @@
     if(lastState&&callbacks)render(lastState,callbacks);
   }
   function retryStreetMap(){
-    fallback=false;basemap='primary';styleTries=0;tileOk=false;tileErrors=0;layersReady=false;svgView=[0,0,1000,560];
+    fallback=false;basemap=0;styleTries=0;tileOk=false;tileErrors=0;layersReady=false;svgView=[0,0,1000,560];
     const style=byId('mapStyle');if(style)style.disabled=false;
     const host=byId('map');if(host)host.replaceChildren();
     status('Loading street map…');
@@ -161,7 +167,7 @@
     const host=byId('map');if(!host)return;
     if(!controlsBound){
       controlsBound=true;bindSearch();bindTimeline();
-      byId('mapStyle').onchange=e=>{if(!STYLES.has(e.target.value)||!map)return;styleName=e.target.value;layersReady=false;basemap='primary';styleTries=0;tileOk=false;tileErrors=0;map.setStyle(STYLE_ROOT+styleName);armTimeout()};
+      byId('mapStyle').onchange=e=>{if(!STYLES.has(e.target.value)||!map)return;styleName=e.target.value;layersReady=false;styleTries=0;tileOk=false;tileErrors=0;map.setStyle(basemapStyle(basemap,styleName),{diff:false});armTimeout()};
       byId('mapMarkersLayer').onchange=e=>{showMarkers=e.target.checked;applyVisibility()};
     }
     if(map||fallback)return;
@@ -170,7 +176,7 @@
       return;
     }
     try{
-      map=new maplibregl.Map({container:host,style:STYLE_ROOT+styleName,center:[0.1,16.1],zoom:4,attributionControl:true,maxZoom:16});
+      map=new maplibregl.Map({container:host,style:basemapStyle(basemap,styleName),center:[0.1,16.1],zoom:4,attributionControl:true,maxZoom:16});
       map.addControl(new maplibregl.NavigationControl({showCompass:false}),'bottom-right');
       map.fitBounds(startBounds,{padding:32,duration:0});
 
@@ -185,14 +191,13 @@
       map.on('error',e=>{
         console.warn('Map resource error',e.error||e);
         if(!map)return;
-        if(map.isStyleLoaded()){
-          // A few missing tiles are normal. Every tile failing while none has loaded
-          // means the tile server is unreachable: move down the basemap chain.
-          if(e.tile||e.sourceId){tileErrors++;if(!tileOk&&tileErrors>=6)useBackupBasemap('tiles unreachable')}
-          return;
-        }
+        // A few missing tiles are normal (also while a raster style is still settling,
+        // when isStyleLoaded() can be false). Every tile failing while none has loaded
+        // means the tile server is unreachable: move down the basemap chain.
+        if(e.tile||e.sourceId){tileErrors++;if(!tileOk&&tileErrors>=6)useBackupBasemap('tiles unreachable');return}
+        if(map.isStyleLoaded())return;
         // The style document itself failed. Retry once (transient on reload), then switch provider.
-        if(basemap==='primary'&&styleTries<1){styleTries++;layersReady=false;setTimeout(()=>{if(map&&!map.isStyleLoaded()&&basemap==='primary')map.setStyle(STYLE_ROOT+styleName)},1500);return}
+        if(basemap===0&&styleTries<1){styleTries++;layersReady=false;setTimeout(()=>{if(map&&!map.isStyleLoaded()&&basemap===0)map.setStyle(basemapStyle(0,styleName))},1500);return}
         useBackupBasemap('style failed: '+(e.error?.message||e.error?.status||'error'));
       });
       // A lost GPU context is normally restored by the browser within a moment
@@ -214,7 +219,7 @@
         return;
       }
       useBackupBasemap('style load timed out');
-    },basemap==='primary'?10000:15000);
+    },basemap===0?10000:15000);
   }
   const projectFallback=(lng,lat)=>[(Number(lng)+17.8)/34.2*1000,(25-Number(lat))/16*560];
   function focusFallback(lng,lat){const [x,y]=projectFallback(lng,lat);svgView=[x-125,y-70,250,140];renderFallback()}
