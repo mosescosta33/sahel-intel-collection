@@ -1,5 +1,97 @@
 [
   {
+    "id": "f3fe7dde0e195f632887a17e0e270b087321999f",
+    "event_date": "2026-12-21",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": null,
+    "published_date_source": "unresolved",
+    "published_time_precision": "unresolved",
+    "collected_at": "2026-12-21T05:54:21.612610Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "air/drone strike",
+    "country": "Mali",
+    "city": null,
+    "lat": null,
+    "lng": null,
+    "locations": [],
+    "title": "Mali: At least ten civilians, including children, killed by an army drone strike near Mauritania",
+    "summary": "21/12/2026 00:30 - Mali: At least ten civilians, including children, killed by an army drone strike near Mauritania TV5 MONDE AFRIQUE - Ten civilians, including several children, were killed on Saturday, 19 December, by a Malian army drone strike in the Taoudénit region, in the north of the country, near the Mauritanian border. According to a military source, the army \"engaged targets\" in the area and an investigation is underway.",
+    "sources": [
+      "Cridem (Carrefour de la République Democratique)"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://cridem.org/C_Info.php?article=799582"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://cridem.org/C_Info.php?article=799582",
+        "source": "Cridem (Carrefour de la République Democratique)",
+        "title": "Mali: At least ten civilians, including children, killed by an army drone strike near Mauritania",
+        "summary": "21/12/2026 00:30 - Mali: At least ten civilians, including children, killed by an army drone strike near Mauritania TV5 MONDE AFRIQUE - Ten civilians, including several children, were killed on Saturday, 19 December, by a Malian army drone strike in the Taoudénit region, in the north of the country, near the Mauritanian border. According to a military source, the army \"engaged targets\" in the area and an investigation is underway.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-21T05:54:21.612610Z",
+    "updated_at": "2026-12-21T05:54:21.612610Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-21T05:54:21.612610Z",
+        "type": "event_created",
+        "source": "Cridem (Carrefour de la République Democratique)"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "cridem.org"
+    ],
+    "independent_source_count": 1,
+    "significance": "ROUTINE",
+    "significance_reasons": [
+      "limited currently observed significance"
+    ]
+  },
+  {
     "id": "86055af3af41d403b022c895cf919563d2910fb4",
     "event_date": "2026-12-20",
     "event_date_confidence": "publication-proxy",
@@ -1803,6 +1895,165 @@
     "significance": "MAJOR",
     "significance_reasons": [
       "strategic/severe event pattern"
+    ]
+  },
+  {
+    "id": "779bf798fcc151ac4a2a64994bf45a768ed9560c",
+    "event_date": "2026-12-16",
+    "event_date_confidence": "publication-proxy",
+    "event_date_source": "jsonld:datePublished",
+    "published_at": "2026-12-16T14:44:56Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-16T21:16:06.922900Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "kidnapping",
+    "country": "Mali",
+    "city": "Bamako",
+    "lat": 12.6392,
+    "lng": -8.0029,
+    "locations": [
+      {
+        "name": "Bamako",
+        "country": "Mali",
+        "lat": 12.6392,
+        "lng": -8.0029,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Mali: The army announces the release of 18 Chinese hostages",
+    "summary": "The Malian Armed Forces (FAMa) announced on Wednesday the release of 18 Chinese nationals who had been abducted from mining sites in the Yanfolila Cercle, in the south of the country, following a military operation carried out on 13 December. . According to the Malian army, the Chinese nationals had been kidnapped on 11 December by armed groups described as \"terrorists\", in the villages of Béréko and Zambala, which are part of the Filamana sub-prefecture.",
+    "sources": [
+      "APAnews (FR)",
+      "Al Jazeera English",
+      "Associated Press Africa"
+    ],
+    "languages": [
+      "fr",
+      "en"
+    ],
+    "summary_language": "en",
+    "source_count": 3,
+    "report_urls": [
+      "https://fr.apanews.net/security/mali-larmee-annonce-la-liberation-de-18-otages-chinois/",
+      "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+      "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://fr.apanews.net/security/mali-larmee-annonce-la-liberation-de-18-otages-chinois/",
+        "source": "APAnews (FR)",
+        "title": "Mali: The army announces the release of 18 Chinese hostages",
+        "summary": "The Malian Armed Forces (FAMa) announced on Wednesday the release of 18 Chinese nationals who had been abducted from mining sites in the Yanfolila Cercle, in the south of the country, following a military operation carried out on 13 December. . According to the Malian army, the Chinese nationals had been kidnapped on 11 December by armed groups described as \"terrorists\", in the villages of Béréko and Zambala, which are part of the Filamana sub-prefecture.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+        "source": "Al Jazeera English",
+        "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+        "summary": "Malian troops have freed 18 Chinese nationals abducted last week from mining sites in the Filamana area of the country’s Yanfolila district, the military has said. The Chinese nationals were abducted by “armed terrorist groups” in the localities of Bereko and Zambala on Friday and were rescued two days later in a “special operation” conducted by Malian forces, it said in a statement on Wednesday.",
+        "summary_basis": "source-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      },
+      {
+        "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6",
+        "source": "Associated Press Africa",
+        "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group",
+        "summary": "BAMAKO, Mali (AP) — Mali’s military said Thursday it had rescued 18 Chinese mining workers unharmed after they were abducted by an armed group in the country’s south. Military spokesperson Senior Col. Bakary Bocar Maïga told The Associated Press that troops freed the workers Sunday, two days after they were kidnapped in simultaneous attacks on two Chinese-owned mining sites in the southern Bougouni region.",
+        "summary_basis": "source-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-16T21:16:06.922900Z",
+    "updated_at": "2026-12-17T20:44:05.908481Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "armed_group",
+      "security_force"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-16T21:16:06.922900Z",
+        "type": "event_created",
+        "source": "APAnews (FR)"
+      },
+      {
+        "at": "2026-12-17T06:06:23.101040Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Al Jazeera English"
+      },
+      {
+        "at": "2026-12-17T20:44:05.908481Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Associated Press Africa"
+      }
+    ],
+    "corroboration": "multi-source, multilingual",
+    "confidence": "high",
+    "independent_source_domains": [
+      "fr.apanews.net",
+      "aljazeera.com",
+      "apnews.com"
+    ],
+    "independent_source_count": 3,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern",
+      "multi-source corroboration"
     ]
   },
   {
@@ -3636,192 +3887,6 @@
     ]
   },
   {
-    "id": "463ddf4e2736d01595e1c0a76b491f969a9fdc5c",
-    "event_date": "2026-12-13",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-year-corrected",
-    "published_at": "2026-12-18T23:05:59Z",
-    "published_date_source": "jsonld:dateCreated",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-12-19T00:36:40.417162Z",
-    "actor": "State",
-    "perpetrator": "State",
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [
-      "State"
-    ],
-    "parent_report_id": null,
-    "event_type": "kidnapping",
-    "country": "Mali",
-    "city": "Bamako",
-    "lat": 12.6392,
-    "lng": -8.0029,
-    "locations": [
-      {
-        "name": "Bamako",
-        "country": "Mali",
-        "lat": 12.6392,
-        "lng": -8.0029,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Mali: The army announces the release of 18 Chinese nationals kidnapped by terrorist groups",
-    "summary": "The Malian Armed Forces (FAMa) announced on Wednesday the release of eighteen (18) Chinese nationals who had been abducted from mining sites in the Yanfolila Cercle, in the south of the country, following a military operation carried out on 13 December. According to the Malian army, the Chinese nationals had been kidnapped on 11 December by armed groups described as \"terrorists\" (GAT), in the villages of Béréko and Zambala, which are part of the Filamana sub-prefecture.",
-    "sources": [
-      "ActuNiger",
-      "APAnews (FR)",
-      "Al Jazeera English",
-      "Associated Press Africa"
-    ],
-    "languages": [
-      "fr",
-      "en"
-    ],
-    "summary_language": "en",
-    "source_count": 4,
-    "report_urls": [
-      "https://www.actuniger.com/international/mali-larmee-annonce-la-liberation-de-18-ressortissants-chinois-kidnappes-par-des-groupes-terroristes.html",
-      "https://fr.apanews.net/security/mali-larmee-annonce-la-liberation-de-18-otages-chinois/",
-      "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
-      "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://www.actuniger.com/international/mali-larmee-annonce-la-liberation-de-18-ressortissants-chinois-kidnappes-par-des-groupes-terroristes.html",
-        "source": "ActuNiger",
-        "title": "Mali: The army announces the release of 18 Chinese nationals kidnapped by terrorist groups",
-        "summary": "The Malian Armed Forces (FAMa) announced on Wednesday the release of eighteen (18) Chinese nationals who had been abducted from mining sites in the Yanfolila Cercle, in the south of the country, following a military operation carried out on 13 December. According to the Malian army, the Chinese nationals had been kidnapped on 11 December by armed groups described as \"terrorists\" (GAT), in the villages of Béréko and Zambala, which are part of the Filamana sub-prefecture.",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      },
-      {
-        "url": "https://fr.apanews.net/security/mali-larmee-annonce-la-liberation-de-18-otages-chinois/",
-        "source": "APAnews (FR)",
-        "title": "Mali: The army announces the release of 18 Chinese hostages",
-        "summary": "The Malian Armed Forces (FAMa) announced on Wednesday the release of 18 Chinese nationals who had been abducted from mining sites in the Yanfolila Cercle, in the south of the country, following a military operation carried out on 13 December. . According to the Malian army, the Chinese nationals had been kidnapped on 11 December by armed groups described as \"terrorists\", in the villages of Béréko and Zambala, which are part of the Filamana sub-prefecture.",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      },
-      {
-        "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
-        "source": "Al Jazeera English",
-        "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
-        "summary": "Malian troops have freed 18 Chinese nationals abducted last week from mining sites in the Filamana area of the country’s Yanfolila district, the military has said. The Chinese nationals were abducted by “armed terrorist groups” in the localities of Bereko and Zambala on Friday and were rescued two days later in a “special operation” conducted by Malian forces, it said in a statement on Wednesday.",
-        "summary_basis": "source-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "security_force",
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      },
-      {
-        "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6",
-        "source": "Associated Press Africa",
-        "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group",
-        "summary": "BAMAKO, Mali (AP) — Mali’s military said Thursday it had rescued 18 Chinese mining workers unharmed after they were abducted by an armed group in the country’s south. Military spokesperson Senior Col. Bakary Bocar Maïga told The Associated Press that troops freed the workers Sunday, two days after they were kidnapped in simultaneous attacks on two Chinese-owned mining sites in the southern Bougouni region.",
-        "summary_basis": "source-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "security_force",
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-12-19T00:36:40.417162Z",
-    "updated_at": "2026-12-17T20:44:05.908481Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "armed_group",
-      "security_force"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-12-19T00:36:40.417162Z",
-        "type": "event_created",
-        "source": "ActuNiger"
-      },
-      {
-        "at": "2026-12-16T21:16:06.922900Z",
-        "type": "corroboration_or_geography_update",
-        "source": "APAnews (FR)"
-      },
-      {
-        "at": "2026-12-17T06:06:23.101040Z",
-        "type": "corroboration_or_geography_update",
-        "source": "Al Jazeera English"
-      },
-      {
-        "at": "2026-12-17T20:44:05.908481Z",
-        "type": "corroboration_or_geography_update",
-        "source": "Associated Press Africa"
-      }
-    ],
-    "corroboration": "multi-source, multilingual",
-    "confidence": "high",
-    "independent_source_domains": [
-      "actuniger.com",
-      "fr.apanews.net",
-      "aljazeera.com",
-      "apnews.com"
-    ],
-    "independent_source_count": 4,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "strategic/severe event pattern",
-      "multi-source corroboration"
-    ]
-  },
-  {
     "id": "13666b64e29833ed23983f2a6ee984e81c727a6a",
     "event_date": "2026-12-13",
     "event_date_confidence": "explicit-text",
@@ -4009,100 +4074,6 @@
     "confidence": "low",
     "independent_source_domains": [
       "seneweb.com"
-    ],
-    "independent_source_count": 1,
-    "significance": "SIGNIFICANT",
-    "significance_reasons": [
-      "operational security event"
-    ]
-  },
-  {
-    "id": "96e8bf725e2d427d23390235b739286a121a83b8",
-    "event_date": "2026-12-13",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-year-corrected",
-    "published_at": "2026-12-16T15:04:18Z",
-    "published_date_source": "jsonld:datePublished",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-12-16T21:16:01.793092Z",
-    "actor": "State",
-    "perpetrator": "State",
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [
-      "State"
-    ],
-    "parent_report_id": null,
-    "event_type": "kidnapping",
-    "country": "Mali",
-    "city": null,
-    "lat": null,
-    "lng": null,
-    "locations": [],
-    "title": "Yanfolila: FAMa forces free 18 hostages...",
-    "summary": "Yanfolila: The FAMa free 18 Chinese hostages abducted from mining sites Abducted on 11 December from mining sites in Béréko and Zambala, in the cercle of Yanfolila, eighteen Chinese nationals were freed on 13 December by the Malian Armed Forces (FAMa) during a special operation. Good news from the Cercle of Yanfolila . On Sunday, 13 December 2020, the Malian Armed Forces (FAMa) freed eighteen Chinese nationals who had been abducted two days earlier by armed terrorist groups from mining sites located in Béréko and Zambala, in the Filamana district.",
-    "sources": [
-      "Maliweb"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://www.maliweb.net/insecurite/yanfolila-les-fama-liberent-18-otages-chinois-enleves-sur-des-sites-3122765.html"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://www.maliweb.net/insecurite/yanfolila-les-fama-liberent-18-otages-chinois-enleves-sur-des-sites-3122765.html",
-        "source": "Maliweb",
-        "title": "Yanfolila: FAMa forces free 18 hostages...",
-        "summary": "Yanfolila: The FAMa free 18 Chinese hostages abducted from mining sites Abducted on 11 December from mining sites in Béréko and Zambala, in the cercle of Yanfolila, eighteen Chinese nationals were freed on 13 December by the Malian Armed Forces (FAMa) during a special operation. Good news from the Cercle of Yanfolila . On Sunday, 13 December 2020, the Malian Armed Forces (FAMa) freed eighteen Chinese nationals who had been abducted two days earlier by armed terrorist groups from mining sites located in Béréko and Zambala, in the Filamana district.",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "security_force",
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-12-16T21:16:01.793092Z",
-    "updated_at": "2026-12-16T21:16:01.793092Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "security_force",
-      "armed_group"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-12-16T21:16:01.793092Z",
-        "type": "event_created",
-        "source": "Maliweb"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "maliweb.net"
     ],
     "independent_source_count": 1,
     "significance": "SIGNIFICANT",
@@ -5322,6 +5293,147 @@
       "tig.mr"
     ],
     "independent_source_count": 1,
+    "significance": "SIGNIFICANT",
+    "significance_reasons": [
+      "operational security event"
+    ]
+  },
+  {
+    "id": "5ee6c45c3ed7657ac47b77e7d4473cc63c99cb07",
+    "event_date": "2026-12-11",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2026-12-21T01:30:02Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-21T05:54:19.690263Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "kidnapping",
+    "country": "Mali",
+    "city": null,
+    "lat": null,
+    "lng": null,
+    "locations": [],
+    "title": "The Malian Armed Forces (FAMA) release 18 nationals...",
+    "summary": "Yanfolila: The FAMa free 18 Chinese hostages abducted from mining sites Abducted on 11 December from mining sites in Béréko and Zambala, in the cercle of Yanfolila, eighteen Chinese nationals were freed on 13 December by the Malian Armed Forces (FAMa) during a special operation. Good news from the Cercle of Yanfolila . On Sunday, 13 December 2020, the Malian Armed Forces (FAMa) freed eighteen Chinese nationals who had been abducted two days earlier by armed terrorist groups from mining sites located in Béréko and Zambala, in the Filamana district.",
+    "sources": [
+      "Maliweb",
+      "ActuNiger"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 2,
+    "report_urls": [
+      "https://www.maliweb.net/insecurite/les-fama-liberent-18-ressortissants-chinois-3122962.html",
+      "https://www.maliweb.net/insecurite/yanfolila-les-fama-liberent-18-otages-chinois-enleves-sur-des-sites-3122765.html",
+      "https://www.actuniger.com/international/mali-larmee-annonce-la-liberation-de-18-ressortissants-chinois-kidnappes-par-des-groupes-terroristes.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.maliweb.net/insecurite/les-fama-liberent-18-ressortissants-chinois-3122962.html",
+        "source": "Maliweb",
+        "title": "The Malian Armed Forces (FAMA) release 18 nationals...",
+        "summary": "The Malian Armed Forces (FAMA) free 18 Chinese nationals Abducted from mining sites in Yanfolila, the hostages were freed after two days in captivity, during a special operation based on intelligence and unit coordination. The Malian Armed Forces have freed 18 Chinese nationals who were abducted on Friday, 11 December 2026 by armed terrorist groups at mining sites in Béréko and Zamana, in the cercle of Yanfolila.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      },
+      {
+        "url": "https://www.maliweb.net/insecurite/yanfolila-les-fama-liberent-18-otages-chinois-enleves-sur-des-sites-3122765.html",
+        "source": "Maliweb",
+        "title": "Yanfolila: FAMa forces free 18 hostages...",
+        "summary": "Yanfolila: The FAMa free 18 Chinese hostages abducted from mining sites Abducted on 11 December from mining sites in Béréko and Zambala, in the cercle of Yanfolila, eighteen Chinese nationals were freed on 13 December by the Malian Armed Forces (FAMa) during a special operation. Good news from the Cercle of Yanfolila . On Sunday, 13 December 2020, the Malian Armed Forces (FAMa) freed eighteen Chinese nationals who had been abducted two days earlier by armed terrorist groups from mining sites located in Béréko and Zambala, in the Filamana district.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      },
+      {
+        "url": "https://www.actuniger.com/international/mali-larmee-annonce-la-liberation-de-18-ressortissants-chinois-kidnappes-par-des-groupes-terroristes.html",
+        "source": "ActuNiger",
+        "title": "Mali: The army announces the release of 18 Chinese nationals kidnapped by terrorist groups",
+        "summary": "The Malian Armed Forces (FAMa) announced on Wednesday the release of eighteen (18) Chinese nationals who had been abducted from mining sites in the Yanfolila Cercle, in the south of the country, following a military operation carried out on 13 December. According to the Malian army, the Chinese nationals had been kidnapped on 11 December by armed groups described as \"terrorists\" (GAT), in the villages of Béréko and Zambala, which are part of the Filamana sub-prefecture.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-21T05:54:19.690263Z",
+    "updated_at": "2026-12-19T00:36:40.417162Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "armed_group",
+      "security_force"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-21T05:54:19.690263Z",
+        "type": "event_created",
+        "source": "Maliweb"
+      },
+      {
+        "at": "2026-12-19T00:36:40.417162Z",
+        "type": "corroboration_or_geography_update",
+        "source": "ActuNiger"
+      }
+    ],
+    "corroboration": "limited corroboration",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "maliweb.net",
+      "actuniger.com"
+    ],
+    "independent_source_count": 2,
     "significance": "SIGNIFICANT",
     "significance_reasons": [
       "operational security event"

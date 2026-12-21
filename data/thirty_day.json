@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-20T23:47:59.602064Z",
+  "generated_at": "2026-12-21T05:56:24.517932Z",
   "window_days": 30,
-  "cutoff": "2026-11-20",
-  "reports": 688,
+  "cutoff": "2026-11-21",
+  "reports": 687,
   "incident_reports": 189,
-  "candidate_events": 127,
+  "candidate_events": 126,
   "corroborated_events": 34,
-  "mapped_events": 100,
-  "mapped_locations": 175,
-  "distinct_sources": 98,
+  "mapped_events": 99,
+  "mapped_locations": 174,
+  "distinct_sources": 100,
   "by_actor": {
-    "State": 81,
-    "JNIM": 21,
-    "Other": 20,
+    "State": 80,
+    "Other": 21,
+    "JNIM": 20,
     "IS Sahel": 3,
     "Africa Corps/Wagner": 2
   },
   "by_country": {
-    "Mali": 113,
+    "Mali": 112,
     "Niger": 10,
     "Burkina Faso": 4
   },
@@ -26,7 +26,7 @@
     "attack": 26,
     "kidnapping": 12,
     "clash": 8,
-    "territorial seizure/blockade": 8,
+    "territorial seizure/blockade": 7,
     "offensive/campaign": 6,
     "air/drone strike": 5,
     "IED/explosion": 4,
@@ -34,14 +34,14 @@
     "raid": 4
   },
   "by_language": {
-    "fr": 558,
-    "en": 85,
+    "fr": 556,
+    "en": 86,
     "ar": 45
   },
   "by_confidence": {
-    "moderate": 61,
-    "low": 54,
-    "moderate-high": 9,
+    "moderate": 62,
+    "low": 53,
+    "moderate-high": 8,
     "high": 3
   },
   "top_sources": [
@@ -53,7 +53,7 @@
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 59
+      "count": 58
     },
     {
       "source_code": "SRC-0005",
@@ -63,7 +63,7 @@
     {
       "source_code": "SRC-0092",
       "source": "La Nouvelle Tribune (Bénin)",
-      "count": 31
+      "count": 30
     },
     {
       "source_code": "SRC-0075",
@@ -83,7 +83,7 @@
     {
       "source_code": "SRC-0011",
       "source": "LeFaso.net",
-      "count": 17
+      "count": 16
     },
     {
       "source_code": "SRC-0004",
@@ -121,7 +121,7 @@
     },
     {
       "location": "Timbuktu",
-      "count": 19
+      "count": 18
     },
     {
       "location": "Niono",
@@ -157,11 +157,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-21",
-      "reports": 18,
-      "events": 5
-    },
     {
       "date": "2026-11-22",
       "reports": 9,
@@ -260,7 +255,7 @@
     {
       "date": "2026-12-11",
       "reports": 25,
-      "events": 8
+      "events": 9
     },
     {
       "date": "2026-12-12",
@@ -270,7 +265,7 @@
     {
       "date": "2026-12-13",
       "reports": 23,
-      "events": 13
+      "events": 11
     },
     {
       "date": "2026-12-14",
@@ -285,7 +280,7 @@
     {
       "date": "2026-12-16",
       "reports": 30,
-      "events": 5
+      "events": 6
     },
     {
       "date": "2026-12-17",
@@ -306,9 +301,106 @@
       "date": "2026-12-20",
       "reports": 18,
       "events": 1
+    },
+    {
+      "date": "2026-12-21",
+      "reports": 3,
+      "events": 1
     }
   ],
   "latest_events": [
+    {
+      "id": "f3fe7dde0e195f632887a17e0e270b087321999f",
+      "event_date": "2026-12-21",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": null,
+      "published_date_source": "unresolved",
+      "published_time_precision": "unresolved",
+      "collected_at": "2026-12-21T05:54:21.612610Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "air/drone strike",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Mali: At least ten civilians, including children, killed by an army drone strike near Mauritania",
+      "summary": "21/12/2026 00:30 - Mali: At least ten civilians, including children, killed by an army drone strike near Mauritania TV5 MONDE AFRIQUE - Ten civilians, including several children, were killed on Saturday, 19 December, by a Malian army drone strike in the Taoudénit region, in the north of the country, near the Mauritanian border. According to a military source, the army \"engaged targets\" in the area and an investigation is underway.",
+      "sources": [
+        "Cridem (Carrefour de la République Democratique)"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://cridem.org/C_Info.php?article=799582"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://cridem.org/C_Info.php?article=799582",
+          "source": "Cridem (Carrefour de la République Democratique)",
+          "title": "Mali: At least ten civilians, including children, killed by an army drone strike near Mauritania",
+          "summary": "21/12/2026 00:30 - Mali: At least ten civilians, including children, killed by an army drone strike near Mauritania TV5 MONDE AFRIQUE - Ten civilians, including several children, were killed on Saturday, 19 December, by a Malian army drone strike in the Taoudénit region, in the north of the country, near the Mauritanian border. According to a military source, the army \"engaged targets\" in the area and an investigation is underway.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-21T05:54:21.612610Z",
+      "updated_at": "2026-12-21T05:54:21.612610Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian",
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-21T05:54:21.612610Z",
+          "type": "event_created",
+          "source": "Cridem (Carrefour de la République Democratique)"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "cridem.org"
+      ],
+      "independent_source_count": 1,
+      "significance": "ROUTINE",
+      "significance_reasons": [
+        "limited currently observed significance"
+      ]
+    },
     {
       "id": "86055af3af41d403b022c895cf919563d2910fb4",
       "event_date": "2026-12-20",
@@ -2116,6 +2208,165 @@
       ]
     },
     {
+      "id": "779bf798fcc151ac4a2a64994bf45a768ed9560c",
+      "event_date": "2026-12-16",
+      "event_date_confidence": "publication-proxy",
+      "event_date_source": "jsonld:datePublished",
+      "published_at": "2026-12-16T14:44:56Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-16T21:16:06.922900Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "kidnapping",
+      "country": "Mali",
+      "city": "Bamako",
+      "lat": 12.6392,
+      "lng": -8.0029,
+      "locations": [
+        {
+          "name": "Bamako",
+          "country": "Mali",
+          "lat": 12.6392,
+          "lng": -8.0029,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Mali: The army announces the release of 18 Chinese hostages",
+      "summary": "The Malian Armed Forces (FAMa) announced on Wednesday the release of 18 Chinese nationals who had been abducted from mining sites in the Yanfolila Cercle, in the south of the country, following a military operation carried out on 13 December. . According to the Malian army, the Chinese nationals had been kidnapped on 11 December by armed groups described as \"terrorists\", in the villages of Béréko and Zambala, which are part of the Filamana sub-prefecture.",
+      "sources": [
+        "APAnews (FR)",
+        "Al Jazeera English",
+        "Associated Press Africa"
+      ],
+      "languages": [
+        "fr",
+        "en"
+      ],
+      "summary_language": "en",
+      "source_count": 3,
+      "report_urls": [
+        "https://fr.apanews.net/security/mali-larmee-annonce-la-liberation-de-18-otages-chinois/",
+        "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+        "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://fr.apanews.net/security/mali-larmee-annonce-la-liberation-de-18-otages-chinois/",
+          "source": "APAnews (FR)",
+          "title": "Mali: The army announces the release of 18 Chinese hostages",
+          "summary": "The Malian Armed Forces (FAMa) announced on Wednesday the release of 18 Chinese nationals who had been abducted from mining sites in the Yanfolila Cercle, in the south of the country, following a military operation carried out on 13 December. . According to the Malian army, the Chinese nationals had been kidnapped on 11 December by armed groups described as \"terrorists\", in the villages of Béréko and Zambala, which are part of the Filamana sub-prefecture.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+          "source": "Al Jazeera English",
+          "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+          "summary": "Malian troops have freed 18 Chinese nationals abducted last week from mining sites in the Filamana area of the country’s Yanfolila district, the military has said. The Chinese nationals were abducted by “armed terrorist groups” in the localities of Bereko and Zambala on Friday and were rescued two days later in a “special operation” conducted by Malian forces, it said in a statement on Wednesday.",
+          "summary_basis": "source-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "security_force",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6",
+          "source": "Associated Press Africa",
+          "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group",
+          "summary": "BAMAKO, Mali (AP) — Mali’s military said Thursday it had rescued 18 Chinese mining workers unharmed after they were abducted by an armed group in the country’s south. Military spokesperson Senior Col. Bakary Bocar Maïga told The Associated Press that troops freed the workers Sunday, two days after they were kidnapped in simultaneous attacks on two Chinese-owned mining sites in the southern Bougouni region.",
+          "summary_basis": "source-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "security_force",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-16T21:16:06.922900Z",
+      "updated_at": "2026-12-17T20:44:05.908481Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "armed_group",
+        "security_force"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-16T21:16:06.922900Z",
+          "type": "event_created",
+          "source": "APAnews (FR)"
+        },
+        {
+          "at": "2026-12-17T06:06:23.101040Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Al Jazeera English"
+        },
+        {
+          "at": "2026-12-17T20:44:05.908481Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Associated Press Africa"
+        }
+      ],
+      "corroboration": "multi-source, multilingual",
+      "confidence": "high",
+      "independent_source_domains": [
+        "fr.apanews.net",
+        "aljazeera.com",
+        "apnews.com"
+      ],
+      "independent_source_count": 3,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern",
+        "multi-source corroboration"
+      ]
+    },
+    {
       "id": "f6b29ae120ebe6baa7b8ed7a8c7a757b6a64de3e",
       "event_date": "2026-12-16",
       "event_date_confidence": "explicit-text",
@@ -3499,228 +3750,63 @@
       "significance_reasons": [
         "strategic/severe event pattern"
       ]
-    },
-    {
-      "id": "e7bcaa29566f173b33784245f8a2a76ed02a7dad",
-      "event_date": "2026-12-14",
-      "event_date_confidence": "publication-proxy",
-      "event_date_source": "jsonld:datePublished",
-      "published_at": "2026-12-14T14:51:28Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-14T21:04:15.209953Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "kidnapping",
-      "country": "Mali",
-      "city": "Bamako",
-      "lat": 12.6392,
-      "lng": -8.0029,
-      "locations": [
-        {
-          "name": "Bamako",
-          "country": "Mali",
-          "lat": 12.6392,
-          "lng": -8.0029,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Mali: Another pro-democracy activist abducted by State Security",
-      "summary": "Alassane Coulibaly is a supporter of Imam Mahmoud Dicko, former President of the High Islamic Council of Mali, who has become an opponent of the Transitional government. He was abducted in August, but it was only this weekend that his family decided, via a statement dated 11 December, to make his disappearance public. Alassane Coulibaly was abducted on 27 August 2026 outside his electronics shop in the Niamakoro Kourani neighbourhood of Bamako.",
-      "sources": [
-        "RFI Afrique",
-        "AllAfrica (Édition Française)"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 2,
-      "report_urls": [
-        "https://www.rfi.fr/fr/afrique/20261214-mali-nouvel-enl%C3%A8vement-d-un-militant-prod%C3%A9mocratie-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat",
-        "https://fr.allafrica.com/stories/202612140705.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.rfi.fr/fr/afrique/20261214-mali-nouvel-enl%C3%A8vement-d-un-militant-prod%C3%A9mocratie-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat",
-          "source": "RFI Afrique",
-          "title": "Mali: Another pro-democracy activist abducted by State Security",
-          "summary": "Alassane Coulibaly is a supporter of Imam Mahmoud Dicko, former President of the High Islamic Council of Mali, who has become an opponent of the Transitional Government. He was abducted in August, but it was only this weekend that his family decided, via a statement dated 11 December, to make his disappearance public. .",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "religious_personnel"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        },
-        {
-          "url": "https://fr.allafrica.com/stories/202612140705.html",
-          "source": "AllAfrica (Édition Française)",
-          "title": "Mali: Another pro-democracy activist abducted by State Security",
-          "summary": "Alassane Coulibaly is a supporter of Imam Mahmoud Dicko, former President of the High Islamic Council of Mali, who has become an opponent of the Transitional government. He was abducted in August, but it was only this weekend that his family decided, via a statement dated 11 December, to make his disappearance public. Alassane Coulibaly was abducted on 27 August 2026 outside his electronics shop in the Niamakoro Kourani neighbourhood of Bamako.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "religious_personnel"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-14T21:04:15.209953Z",
-      "updated_at": "2026-12-14T21:04:15.246087Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "religious_personnel"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-14T21:04:15.209953Z",
-          "type": "event_created",
-          "source": "RFI Afrique"
-        },
-        {
-          "at": "2026-12-14T21:04:15.246087Z",
-          "type": "corroboration_or_geography_update",
-          "source": "AllAfrica (Édition Française)"
-        }
-      ],
-      "corroboration": "limited corroboration",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "rfi.fr",
-        "fr.allafrica.com"
-      ],
-      "independent_source_count": 2,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern"
-      ]
-    },
-    {
-      "id": "d06860f4637fd69a2c843aaf20844b9c3b9fdf16",
-      "event_date": "2026-12-14",
-      "event_date_confidence": "publication-proxy",
-      "event_date_source": "jsonld:datePublished",
-      "published_at": "2026-12-14T09:20:02Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-14T10:19:24.046806Z",
-      "actor": "JNIM",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "JNIM"
-      ],
-      "parent_report_id": null,
-      "event_type": "clash",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "HCUA, CMA, FLA, JNIM, ISGS: The real...",
-      "summary": "HCUA, CMA, FLA, JNIM, ISGS: The True Faces of Terrorism Behind the armed clashes and disinformation campaigns, our security forces are confronted with a hybrid ecosystem where separatists, terrorist groups, local intermediaries, actors in exile, mercenaries, and foreign networks converge. .",
-      "sources": [
-        "Maliweb"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.maliweb.net/insecurite/hcua-cma-fla-jnim-eigs-les-vrais-visages-du-terrorisme-3122630.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.maliweb.net/insecurite/hcua-cma-fla-jnim-eigs-les-vrais-visages-du-terrorisme-3122630.html",
-          "source": "Maliweb",
-          "title": "HCUA, CMA, FLA, JNIM, ISGS: The real...",
-          "summary": "HCUA, CMA, FLA, JNIM, ISGS: The True Faces of Terrorism Behind the armed clashes and disinformation campaigns, our security forces are confronted with a hybrid ecosystem where separatists, terrorist groups, local intermediaries, actors in exile, mercenaries, and foreign networks converge. .",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-14T10:19:24.046806Z",
-      "updated_at": "2026-12-14T10:19:24.046806Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "security_force",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-14T10:19:24.046806Z",
-          "type": "event_created",
-          "source": "Maliweb"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "maliweb.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-21T05:10:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-21T05:54:22.129090Z",
+      "discovered_at": "2026-12-21T05:54:22.129090Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0040",
+      "source": "Mondafrique",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "offensive/campaign",
+      "candidate_event": false,
+      "title": "Best of Macron (6/11): Franco-Ukrainian axis against Mali",
+      "url": "https://mondafrique.com/politique/best-of-macron-6-11-axe-franco-ukrainien-contre-le-mali/"
+    },
+    {
+      "published_at": "2026-12-21T04:02:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-21T05:54:20.285096Z",
+      "discovered_at": "2026-12-21T05:54:20.285096Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0209",
+      "source": "JoyOnline (Ghana)",
+      "language": "en",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": null,
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Shatta Wale slams Stonebwoy over Wode Maya comment",
+      "url": "https://www.myjoyonline.com/shatta-wale-slams-stonebwoy-over-wode-maya-comment/"
+    },
+    {
+      "published_at": "2026-12-21T01:30:02Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-21T05:54:19.690263Z",
+      "discovered_at": "2026-12-21T05:54:19.690263Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": "kidnapping",
+      "candidate_event": true,
+      "title": "The Malian Armed Forces (FAMA) release 18 nationals...",
+      "url": "https://www.maliweb.net/insecurite/les-fama-liberent-18-ressortissants-chinois-3122962.html"
+    },
     {
       "published_at": "2026-12-20T22:22:30Z",
       "published_date_source": "jsonld:datePublished",
@@ -4386,60 +4472,6 @@
       "candidate_event": false,
       "title": "Mali is digitalising the payment of police fines",
       "url": "https://www.seneweb.com/fr/news/Afrique/le-mali-digitalise-les-paiements-de-contraventions-de-police_n_999006810.html"
-    },
-    {
-      "published_at": "2026-12-18T14:25:53Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-19T00:36:34.029650Z",
-      "discovered_at": "2026-12-19T00:36:34.029650Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0186",
-      "source": "Sahelien.com",
-      "language": "fr",
-      "actor": "State",
-      "country": null,
-      "city": null,
-      "event_type": "kidnapping",
-      "candidate_event": false,
-      "title": "Sahel Roundup: 14–18 December 2026",
-      "url": "https://sahelien.com/le-recap-sahel-du-14-au-18-decembre-2026/"
-    },
-    {
-      "published_at": "2026-12-18T14:12:47Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-18T20:40:21.054288Z",
-      "discovered_at": "2026-12-18T20:40:21.054288Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0005",
-      "source": "Maliweb",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "\"Sovereignty is not a slogan, but a sacrifice\": The leader of Niger expresses his wishes...",
-      "url": "https://www.maliweb.net/international/la-souverainete-nest-pas-un-slogan-mais-un-sacrifice-le-dirigeant-du-3122876.html"
-    },
-    {
-      "published_at": "2026-12-18T12:33:01Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-18T13:28:15.417924Z",
-      "discovered_at": "2026-12-18T13:28:15.417924Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0001",
-      "source": "RFI Afrique",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": null,
-      "event_type": "kidnapping",
-      "candidate_event": false,
-      "title": "Mali: Alassane Coulibaly, a supporter of Imam Dicko, moves from state security to prison",
-      "url": "https://www.rfi.fr/fr/afrique/20261218-mali-alassane-coulibaly-soutien-de-l-imam-dicko-passe-de-la-s%C3%A9curit%C3%A9-d-%C3%A9tat-%C3%A0-la-prison"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
