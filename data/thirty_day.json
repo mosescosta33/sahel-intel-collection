@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-22T11:53:20.349023Z",
+  "generated_at": "2026-12-22T19:36:15.124368Z",
   "window_days": 30,
   "cutoff": "2026-11-22",
-  "reports": 731,
-  "incident_reports": 203,
-  "candidate_events": 138,
-  "corroborated_events": 33,
-  "mapped_events": 101,
-  "mapped_locations": 173,
-  "distinct_sources": 109,
+  "reports": 750,
+  "incident_reports": 208,
+  "candidate_events": 142,
+  "corroborated_events": 35,
+  "mapped_events": 105,
+  "mapped_locations": 178,
+  "distinct_sources": 113,
   "by_actor": {
-    "State": 87,
-    "Other": 25,
+    "State": 89,
+    "Other": 27,
     "JNIM": 20,
     "IS Sahel": 4,
     "Africa Corps/Wagner": 2
   },
   "by_country": {
-    "Mali": 123,
-    "Niger": 10,
+    "Mali": 126,
+    "Niger": 11,
     "Burkina Faso": 5
   },
   "by_event_type": {
-    "security operation": 55,
-    "attack": 25,
+    "security operation": 57,
+    "attack": 26,
     "kidnapping": 20,
-    "clash": 9,
+    "clash": 10,
     "territorial seizure/blockade": 7,
     "air/drone strike": 5,
     "offensive/campaign": 5,
@@ -34,13 +34,13 @@
     "raid": 4
   },
   "by_language": {
-    "fr": 577,
-    "en": 98,
-    "ar": 56
+    "fr": 593,
+    "en": 102,
+    "ar": 55
   },
   "by_confidence": {
-    "low": 63,
-    "moderate": 63,
+    "moderate": 66,
+    "low": 64,
     "moderate-high": 9,
     "high": 3
   },
@@ -48,12 +48,12 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 96
+      "count": 95
     },
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 60
+      "count": 61
     },
     {
       "source_code": "SRC-0005",
@@ -68,7 +68,12 @@
     {
       "source_code": "SRC-0075",
       "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "count": 24
+      "count": 25
+    },
+    {
+      "source_code": "SRC-0014",
+      "source": "Agence Nigérienne de Presse",
+      "count": 22
     },
     {
       "source_code": "SRC-0001",
@@ -76,19 +81,14 @@
       "count": 21
     },
     {
-      "source_code": "SRC-0014",
-      "source": "Agence Nigérienne de Presse",
-      "count": 21
+      "source_code": "SRC-0004",
+      "source": "Studio Tamani",
+      "count": 17
     },
     {
       "source_code": "SRC-0011",
       "source": "LeFaso.net",
       "count": 17
-    },
-    {
-      "source_code": "SRC-0004",
-      "source": "Studio Tamani",
-      "count": 16
     },
     {
       "source_code": "SRC-0015",
@@ -101,9 +101,9 @@
       "count": 15
     },
     {
-      "source_code": "SRC-0012",
-      "source": "Sidwaya",
-      "count": 14
+      "source_code": "SRC-0034",
+      "source": "TV5MONDE Afrique",
+      "count": 15
     }
   ],
   "top_locations": [
@@ -116,11 +116,11 @@
       "count": 20
     },
     {
-      "location": "Kidal",
-      "count": 18
+      "location": "Timbuktu",
+      "count": 19
     },
     {
-      "location": "Timbuktu",
+      "location": "Kidal",
       "count": 18
     },
     {
@@ -133,10 +133,14 @@
     },
     {
       "location": "Gao",
-      "count": 7
+      "count": 8
     },
     {
       "location": "Nioro du Sahel",
+      "count": 7
+    },
+    {
+      "location": "Ségou",
       "count": 7
     },
     {
@@ -145,10 +149,6 @@
     },
     {
       "location": "Mopti",
-      "count": 6
-    },
-    {
-      "location": "Ségou",
       "count": 6
     },
     {
@@ -270,7 +270,7 @@
     {
       "date": "2026-12-15",
       "reports": 32,
-      "events": 3
+      "events": 4
     },
     {
       "date": "2026-12-16",
@@ -279,12 +279,12 @@
     },
     {
       "date": "2026-12-17",
-      "reports": 44,
+      "reports": 46,
       "events": 6
     },
     {
       "date": "2026-12-18",
-      "reports": 28,
+      "reports": 30,
       "events": 3
     },
     {
@@ -294,18 +294,18 @@
     },
     {
       "date": "2026-12-20",
-      "reports": 18,
-      "events": 9
+      "reports": 19,
+      "events": 10
     },
     {
       "date": "2026-12-21",
-      "reports": 43,
-      "events": 6
+      "reports": 46,
+      "events": 7
     },
     {
       "date": "2026-12-22",
-      "reports": 21,
-      "events": 3
+      "reports": 35,
+      "events": 4
     }
   ],
   "latest_events": [
@@ -342,15 +342,17 @@
       "title": "Ouagadougou: Over 100 small houses destroyed in an operation against prostitution",
       "summary": "The Ministry of Security has launched a major operation to dismantle organised prostitution sites in the Zongo district, on the western outskirts of Ouagadougou. More than a hundred small houses used for this activity have been destroyed, as part of the fight against practices deemed detrimental to the safety and peace of mind of the population. .",
       "sources": [
-        "Libreinfo.net"
+        "Libreinfo.net",
+        "Studio Yafa"
       ],
       "languages": [
         "fr"
       ],
       "summary_language": "en",
-      "source_count": 1,
+      "source_count": 2,
       "report_urls": [
-        "https://libreinfo.net/ouagadougou-plus-de-100-maisonnettes-detruites-dans-une-operation-contre-la-prostitution/"
+        "https://libreinfo.net/ouagadougou-plus-de-100-maisonnettes-detruites-dans-une-operation-contre-la-prostitution/",
+        "https://www.studioyafa.bf/22025-ouagadougou-plus-de-100-maisonnettes-servant-de-maisons-closes-detruites-a-zongo"
       ],
       "report_summaries": [
         {
@@ -369,10 +371,27 @@
           "victim_categories": [],
           "civilian_targeting_flag": false,
           "casualty_claims": []
+        },
+        {
+          "url": "https://www.studioyafa.bf/22025-ouagadougou-plus-de-100-maisonnettes-servant-de-maisons-closes-detruites-a-zongo",
+          "source": "Studio Yafa",
+          "title": "Ouagadougou: Over 100 small buildings used as brothels destroyed in Zongo",
+          "summary": "More than a hundred small houses used for organised prostitution activities have been demolished in the Zongo district of Ouagadougou. According to the authorities, this action aims to put an end to drug use, banditry and other forms of crime. The authorities have announced that other similar sites will also be identified and dismantled.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
         }
       ],
       "created_at": "2026-12-22T11:49:28.481247Z",
-      "updated_at": "2026-12-22T11:49:28.481247Z",
+      "updated_at": "2026-12-22T19:32:11.707109Z",
       "extraction_confidence": "low",
       "victim_categories": [],
       "civilian_targeting_flag": false,
@@ -390,17 +409,121 @@
           "at": "2026-12-22T11:49:28.481247Z",
           "type": "event_created",
           "source": "Libreinfo.net"
+        },
+        {
+          "at": "2026-12-22T19:32:11.707109Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Studio Yafa"
+        }
+      ],
+      "corroboration": "limited corroboration",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "libreinfo.net",
+        "studioyafa.bf"
+      ],
+      "independent_source_count": 2,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern"
+      ]
+    },
+    {
+      "id": "da38ffb5752d3544b70ab6b4cca08c044de3bc89",
+      "event_date": "2026-12-22",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2026-12-22T18:06:37Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-22T19:32:11.477227Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "clash",
+      "country": "Niger",
+      "city": "Zinder",
+      "lat": 13.80716,
+      "lng": 8.9881,
+      "locations": [
+        {
+          "name": "Zinder",
+          "country": "Niger",
+          "lat": 13.80716,
+          "lng": 8.9881,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Zinder 47th edition of the National Kokowa Sabre: The Minister of Youth, Sports and Culture chairs the technical meeting and the draw for the bouts",
+      "summary": "Zinder, 22 Dec (ANP) – The Minister of Youth, Sports and Culture, Mr Sidi Mohamed Almahamoud, chaired the technical meeting and the draw for the Kokowa 2026 traditional wrestling matches on Tuesday, 22 December 2026. This meeting was attended by the Governor of the Zinder Region, the Honourable Sultan of Damagaram, the President of Fenilutte, members of the National and Regional Organising Committees, coaches, heads of delegation, heads of the Defence and Security Forces (FDS), and several participants.",
+      "sources": [
+        "Agence Nigérienne de Presse"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://anp.ne/zinder-47e-edition-du-sabre-national-kokowa-le-ministre-de-la-jeunesse-des-sports-et-de-la-culture-preside-la-reunion-technique-et-le-tirage-au-sort-des-combats/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://anp.ne/zinder-47e-edition-du-sabre-national-kokowa-le-ministre-de-la-jeunesse-des-sports-et-de-la-culture-preside-la-reunion-technique-et-le-tirage-au-sort-des-combats/",
+          "source": "Agence Nigérienne de Presse",
+          "title": "Zinder 47th edition of the National Kokowa Sabre: The Minister of Youth, Sports and Culture chairs the technical meeting and the draw for the bouts",
+          "summary": "Zinder, 22 Dec (ANP) – The Minister of Youth, Sports and Culture, Mr Sidi Mohamed Almahamoud, chaired the technical meeting and the draw for the Kokowa 2026 traditional wrestling matches on Tuesday, 22 December 2026. This meeting was attended by the Governor of the Zinder Region, the Honourable Sultan of Damagaram, the President of Fenilutte, members of the National and Regional Organising Committees, coaches, heads of delegation, heads of the Defence and Security Forces (FDS), and several participants.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "security_force"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-22T19:32:11.477227Z",
+      "updated_at": "2026-12-22T19:32:11.477227Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "security_force"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-22T19:32:11.477227Z",
+          "type": "event_created",
+          "source": "Agence Nigérienne de Presse"
         }
       ],
       "corroboration": "single-source",
       "confidence": "low",
       "independent_source_domains": [
-        "libreinfo.net"
+        "anp.ne"
       ],
       "independent_source_count": 1,
-      "significance": "MAJOR",
+      "significance": "ROUTINE",
       "significance_reasons": [
-        "strategic/severe event pattern"
+        "limited currently observed significance"
       ]
     },
     {
@@ -605,6 +728,244 @@
       ]
     },
     {
+      "id": "68875e442e99160e0240639364e5da87d6e1369d",
+      "event_date": "2026-12-21",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-year-corrected",
+      "published_at": "2026-12-22T12:45:41Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-22T19:32:10.643786Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "attack",
+      "country": "Mali",
+      "city": "Gao",
+      "lat": 16.2717,
+      "lng": -0.0447,
+      "locations": [
+        {
+          "name": "Gao",
+          "country": "Mali",
+          "lat": 16.2717,
+          "lng": -0.0447,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Ansongo",
+          "country": "Mali",
+          "lat": 15.6667,
+          "lng": 0.5,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Attack on fairground workers in Gao",
+      "summary": "On Monday, 21 December 2020, unidentified armed men attacked several vehicles carrying market traders in the Ansongo Cercle. During the attack, the driver of one of the vehicles and his apprentice were seriously injured by gunfire. They were evacuated to Gao Regional Hospital for treatment.",
+      "sources": [
+        "Studio Tamani"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.studiotamani.org/211825-attaque-contre-des-forains-a-gao"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.studiotamani.org/211825-attaque-contre-des-forains-a-gao",
+          "source": "Studio Tamani",
+          "title": "Attack on fairground workers in Gao",
+          "summary": "On Monday, 21 December 2020, unidentified armed men attacked several vehicles carrying market traders in the Ansongo Cercle. During the attack, the driver of one of the vehicles and his apprentice were seriously injured by gunfire. They were evacuated to Gao Regional Hospital for treatment.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-22T19:32:10.643786Z",
+      "updated_at": "2026-12-22T19:32:10.643786Z",
+      "extraction_confidence": "low",
+      "victim_categories": [],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-22T19:32:10.643786Z",
+          "type": "event_created",
+          "source": "Studio Tamani"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "studiotamani.org"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "multi-location activity"
+      ]
+    },
+    {
+      "id": "33476bc2e64772eb97c74795c6b4a1639ac502b5",
+      "event_date": "2026-12-21",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "relative-weekday",
+      "published_at": "2026-12-21T18:44:35Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-22T11:49:39.706027Z",
+      "actor": "State",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "kidnapping",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Algeria says 6 Chinese nationals freed after kidnapping in Mali",
+      "summary": "The Chinese nationals, who were said to be in good health, were kidnapped more than a year ago by militants affiliated with Islamic State Six Chinese nationals kidnapped more than a year ago in Mali by militants affiliated with Islamic State in the Sahel have been handed over to Algerian authorities, the Algerian defence ministry said on Monday. The six were taken into the care of the Algerian army after an “intelligence operation”, the ministry said in a statement.",
+      "sources": [
+        "South China Morning Post (Africa)",
+        "Africanews"
+      ],
+      "languages": [
+        "en"
+      ],
+      "summary_language": "en",
+      "source_count": 2,
+      "report_urls": [
+        "https://www.scmp.com/news/china/article/3378900/algeria-says-6-chinese-nationals-freed-after-mali-kidnapping",
+        "https://www.scmp.com/news/china/article/3378900/algeria-says-6-chinese-nationals-freed-after-mali-kidnapping?module=top_story&pgtype=homepage",
+        "https://www.africanews.com/2026/12/22/algeria-says-six-chinese-nationals-freed-after-mali-kidnapping/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.scmp.com/news/china/article/3378900/algeria-says-6-chinese-nationals-freed-after-mali-kidnapping",
+          "source": "South China Morning Post (Africa)",
+          "title": "Algeria says 6 Chinese nationals freed after kidnapping in Mali",
+          "summary": "Members of the group held for more than a year by militants are in good health, defence ministry says Six Chinese nationals kidnapped more than a year ago in Mali by militants affiliated with Islamic State in the Sahel have been handed over to Algerian authorities, the Algerian defence ministry said on Monday. The six were taken into the care of the Algerian army after an “intelligence operation”, the ministry said in a statement.",
+          "summary_basis": "source-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://www.scmp.com/news/china/article/3378900/algeria-says-6-chinese-nationals-freed-after-mali-kidnapping?module=top_story&pgtype=homepage",
+          "source": "South China Morning Post (Africa)",
+          "title": "Algeria says 6 Chinese nationals freed after Mali kidnapping",
+          "summary": "The Chinese nationals, who were said to be in good health, were kidnapped more than a year ago by militants affiliated with Islamic State Six Chinese nationals kidnapped more than a year ago in Mali by militants affiliated with Islamic State in the Sahel have been handed over to Algerian authorities, the Algerian defence ministry said on Monday. The six were taken into the care of the Algerian army after an “intelligence operation”, the ministry said in a statement.",
+          "summary_basis": "source-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://www.africanews.com/2026/12/22/algeria-says-six-chinese-nationals-freed-after-mali-kidnapping/",
+          "source": "Africanews",
+          "title": "Algeria says six Chinese nationals freed after Mali kidnapping",
+          "summary": "Six Chinese nationals kidnapped more than a year ago in Mali by militants affiliated with the Islamic State (IS) group in the Sahel have been handed over to Algerian authorities, the Algerian defence ministry said Monday. The six were taken into the care of the Algerian army after an \"intelligence operation\", the ministry said in a statement. It did not specify the circumstances of their release or the identities of their captors but said they were in good health.",
+          "summary_basis": "source-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-22T11:49:39.706027Z",
+      "updated_at": "2026-12-22T19:32:10.078782Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-22T11:49:39.706027Z",
+          "type": "event_created",
+          "source": "South China Morning Post (Africa)"
+        },
+        {
+          "at": "2026-12-22T19:32:10.078782Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Africanews"
+        }
+      ],
+      "corroboration": "limited corroboration",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "scmp.com",
+        "africanews.com"
+      ],
+      "independent_source_count": 2,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
+      ]
+    },
+    {
       "id": "418d73376c8357af81003148f9b75a22877b1f7a",
       "event_date": "2026-12-21",
       "event_date_confidence": "explicit-text",
@@ -687,116 +1048,6 @@
       "confidence": "low",
       "independent_source_domains": [
         "aps.dz"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
-    },
-    {
-      "id": "33476bc2e64772eb97c74795c6b4a1639ac502b5",
-      "event_date": "2026-12-21",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "relative-weekday",
-      "published_at": "2026-12-21T18:44:35Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T11:49:39.706027Z",
-      "actor": "State",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "kidnapping",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Algeria says 6 Chinese nationals freed after kidnapping in Mali",
-      "summary": "The Chinese nationals, who were said to be in good health, were kidnapped more than a year ago by militants affiliated with Islamic State Six Chinese nationals kidnapped more than a year ago in Mali by militants affiliated with Islamic State in the Sahel have been handed over to Algerian authorities, the Algerian defence ministry said on Monday. The six were taken into the care of the Algerian army after an “intelligence operation”, the ministry said in a statement.",
-      "sources": [
-        "South China Morning Post (Africa)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.scmp.com/news/china/article/3378900/algeria-says-6-chinese-nationals-freed-after-mali-kidnapping",
-        "https://www.scmp.com/news/china/article/3378900/algeria-says-6-chinese-nationals-freed-after-mali-kidnapping?module=top_story&pgtype=homepage"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.scmp.com/news/china/article/3378900/algeria-says-6-chinese-nationals-freed-after-mali-kidnapping",
-          "source": "South China Morning Post (Africa)",
-          "title": "Algeria says 6 Chinese nationals freed after kidnapping in Mali",
-          "summary": "Members of the group held for more than a year by militants are in good health, defence ministry says Six Chinese nationals kidnapped more than a year ago in Mali by militants affiliated with Islamic State in the Sahel have been handed over to Algerian authorities, the Algerian defence ministry said on Monday. The six were taken into the care of the Algerian army after an “intelligence operation”, the ministry said in a statement.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        },
-        {
-          "url": "https://www.scmp.com/news/china/article/3378900/algeria-says-6-chinese-nationals-freed-after-mali-kidnapping?module=top_story&pgtype=homepage",
-          "source": "South China Morning Post (Africa)",
-          "title": "Algeria says 6 Chinese nationals freed after Mali kidnapping",
-          "summary": "The Chinese nationals, who were said to be in good health, were kidnapped more than a year ago by militants affiliated with Islamic State Six Chinese nationals kidnapped more than a year ago in Mali by militants affiliated with Islamic State in the Sahel have been handed over to Algerian authorities, the Algerian defence ministry said on Monday. The six were taken into the care of the Algerian army after an “intelligence operation”, the ministry said in a statement.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-22T11:49:39.706027Z",
-      "updated_at": "2026-12-22T02:19:13.452601Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-22T11:49:39.706027Z",
-          "type": "event_created",
-          "source": "South China Morning Post (Africa)"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "scmp.com"
       ],
       "independent_source_count": 1,
       "significance": "SIGNIFICANT",
@@ -1166,6 +1417,106 @@
       "significance": "ROUTINE",
       "significance_reasons": [
         "limited currently observed significance"
+      ]
+    },
+    {
+      "id": "b7b74e88669919ad571f9de54e9b6f4480588db7",
+      "event_date": "2026-12-20",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2026-12-22T17:06:29Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-22T19:32:10.276967Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": "Ségou",
+      "lat": 13.4317,
+      "lng": -6.2157,
+      "locations": [
+        {
+          "name": "Ségou",
+          "country": "Mali",
+          "lat": 13.4317,
+          "lng": -6.2157,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Mali: The MAF strike two terrorist bases in the Ségou region",
+      "summary": "Mali: The FAMA strike two terrorist bases in the Ségou region In Mali, the Army, assisted by its Russian partner, carried out strikes against two major terrorist bases on the night of 19–20 December 2026. The information was made public in a statement from the General Staff of the Armed Forces. These terrorist bases are located 22 km northeast and 50 km northwest of Nampala (a town in the Ségou region) respectively.",
+      "sources": [
+        "Seneweb"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.seneweb.com/fr/news/Afrique/mali-les-fama-frappent-deux-bases-terroristes-dans-la-region-de-segou_n_999007154.html"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.seneweb.com/fr/news/Afrique/mali-les-fama-frappent-deux-bases-terroristes-dans-la-region-de-segou_n_999007154.html",
+          "source": "Seneweb",
+          "title": "Mali: The MAF strike two terrorist bases in the Ségou region",
+          "summary": "Mali: The FAMA strike two terrorist bases in the Ségou region In Mali, the Army, assisted by its Russian partner, carried out strikes against two major terrorist bases on the night of 19–20 December 2026. The information was made public in a statement from the General Staff of the Armed Forces. These terrorist bases are located 22 km northeast and 50 km northwest of Nampala (a town in the Ségou region) respectively.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-22T19:32:10.276967Z",
+      "updated_at": "2026-12-22T19:32:10.276967Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-22T19:32:10.276967Z",
+          "type": "event_created",
+          "source": "Seneweb"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "seneweb.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern"
       ]
     },
     {
@@ -2999,318 +3350,225 @@
       "significance_reasons": [
         "multi-location activity"
       ]
-    },
-    {
-      "id": "8e1c2bf1c9a020135337714e0aa3021f25e47d41",
-      "event_date": "2026-12-17",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "relative-weekday",
-      "published_at": "2026-12-20T17:31:53Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-20T20:15:00.303437Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "attack",
-      "country": "Mali",
-      "city": "Léré",
-      "lat": 15.7167,
-      "lng": -4.8333,
-      "locations": [
-        {
-          "name": "Léré",
-          "country": "Mali",
-          "lat": 15.7167,
-          "lng": -4.8333,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area…",
-      "summary": "Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area of Kaduna State. The attackers reportedly invaded the community on Thursday night, killing the Chairman of the Council of Ulamas, Sani Musa, popularly known as Ustaz, and his in-law, Abubakar Dan Agaji. Among those abducted were seven members of the late cleric’s family, including his wives and children, as well as a nursing mother and her infant from the household of one Alhaji Yahaya.",
-      "sources": [
-        "Daily Trust (Nigeria)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://dailytrust.com/bandits-kill-cleric-in-law-abduct-nursing-mother-in-kaduna-community/"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://dailytrust.com/bandits-kill-cleric-in-law-abduct-nursing-mother-in-kaduna-community/",
-          "source": "Daily Trust (Nigeria)",
-          "title": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area…",
-          "summary": "Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area of Kaduna State. The attackers reportedly invaded the community on Thursday night, killing the Chairman of the Council of Ulamas, Sani Musa, popularly known as Ustaz, and his in-law, Abubakar Dan Agaji. Among those abducted were seven members of the late cleric’s family, including his wives and children, as well as a nursing mother and her infant from the household of one Alhaji Yahaya.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "en",
-          "fatalities_min": 2,
-          "fatalities_max": 2,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "civilian",
-            "security_force",
-            "armed_group",
-            "religious_personnel"
-          ],
-          "civilian_targeting_flag": true,
-          "casualty_claims": [
-            {
-              "kind": "fatalities",
-              "count": 2,
-              "victim_text": "persons",
-              "claimant": "Daily Trust (Nigeria)",
-              "status": "reported",
-              "evidence": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local"
-            }
-          ]
-        }
-      ],
-      "created_at": "2026-12-20T20:15:00.303437Z",
-      "updated_at": "2026-12-20T20:15:00.303437Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "civilian",
-        "security_force",
-        "armed_group",
-        "religious_personnel"
-      ],
-      "civilian_targeting_flag": true,
-      "casualty_claims": [
-        {
-          "kind": "fatalities",
-          "count": 2,
-          "victim_text": "persons",
-          "claimant": "Daily Trust (Nigeria)",
-          "status": "reported",
-          "evidence": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local",
-          "source": "Daily Trust (Nigeria)"
-        }
-      ],
-      "fatalities_min": 2,
-      "fatalities_max": 2,
-      "fatalities_best": 2,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-20T20:15:00.303437Z",
-          "type": "event_created",
-          "source": "Daily Trust (Nigeria)"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "dailytrust.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "ROUTINE",
-      "significance_reasons": [
-        "limited currently observed significance"
-      ]
-    },
-    {
-      "id": "e5f2e8df484ae9d319511fa7b5a4dc60dd26ca2e",
-      "event_date": "2026-12-17",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-12-19T08:35:55Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-19T10:00:55.916313Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Mali: The army announces that at least seven \"terrorists\" have been neutralised near Dogofri and Tonka",
-      "summary": ". The Malian Armed Forces (FAMa) claim to have neutralised at least seven \"terrorists\" during two operations carried out on Thursday and Friday. The toll, which is still provisional, was communicated by the military hierarchy.",
-      "sources": [
-        "Malijet"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://malijet.com/actualte_dans_les_regions_du_mali/313335-mali-larmee-annonce-au-moins-sept-terroristes-neutral.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313335-mali-larmee-annonce-au-moins-sept-terroristes-neutral.html",
-          "source": "Malijet",
-          "title": "Mali: The army announces that at least seven \"terrorists\" have been neutralised near Dogofri and Tonka",
-          "summary": ". The Malian Armed Forces (FAMa) claim to have neutralised at least seven \"terrorists\" during two operations carried out on Thursday and Friday. The toll, which is still provisional, was communicated by the military hierarchy.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-19T10:00:55.916313Z",
-      "updated_at": "2026-12-19T10:00:55.916313Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "security_force",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-19T10:00:55.916313Z",
-          "type": "event_created",
-          "source": "Malijet"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "malijet.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
-    },
-    {
-      "id": "9619af6c4781ee7ee459af4d239eb53283635724",
-      "event_date": "2026-12-17",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": "2026-12-18T20:28:20Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-19T00:16:58.213889Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Precision strikes by the FAMa: ammunition depot hit in Dogofri, position neutralised in Tonka",
-      "summary": "The General Staff of the Armed Forces informs the nation that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. On Thursday, 17 December 2026, a terrorist camp was struck with precision eleven (11) kilometres north-east of Dogofri.",
-      "sources": [
-        "Bamada"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://bamada.net/frappes-de-precision-des-fama-depot-de-munitions-touche-a-dogofri-position-neutralisee-a-tonka"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://bamada.net/frappes-de-precision-des-fama-depot-de-munitions-touche-a-dogofri-position-neutralisee-a-tonka",
-          "source": "Bamada",
-          "title": "Precision strikes by the FAMa: ammunition depot hit in Dogofri, position neutralised in Tonka",
-          "summary": "The General Staff of the Armed Forces informs the nation that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. On Thursday, 17 December 2026, a terrorist camp was struck with precision eleven (11) kilometres north-east of Dogofri.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-19T00:16:58.213889Z",
-      "updated_at": "2026-12-19T00:16:58.213889Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-19T00:16:58.213889Z",
-          "type": "event_created",
-          "source": "Bamada"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "bamada.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "ROUTINE",
-      "significance_reasons": [
-        "limited currently observed significance"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-22T18:58:02Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-22T19:32:10.441846Z",
+      "discovered_at": "2026-12-22T19:32:10.441846Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0064",
+      "source": "Africa Defense Forum (ADF Magazine)",
+      "language": "en",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Benin Signals More Aggressive Counterterrorism Approach",
+      "url": "https://adf-magazine.com/2026/12/benin-signals-more-aggressive-counterterrorism-approach/"
+    },
+    {
+      "published_at": "2026-12-22T18:40:46Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-22T19:32:18.568923Z",
+      "discovered_at": "2026-12-22T19:32:18.568923Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0034",
+      "source": "TV5MONDE Afrique",
+      "language": "fr",
+      "actor": null,
+      "country": null,
+      "city": null,
+      "event_type": "kidnapping",
+      "candidate_event": false,
+      "title": "Algeria announces the release of six Chinese hostages in the Sahel",
+      "url": "https://information.tv5monde.com/international/lalgerie-annonce-la-liberation-de-six-otages-chinois-au-sahel-2850077"
+    },
+    {
+      "published_at": "2026-12-22T18:16:52Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-22T19:32:20.281719Z",
+      "discovered_at": "2026-12-22T19:32:20.281719Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Koulikoro",
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Fana: At least 17 people killed in a fire near a petrol station",
+      "url": "https://malijet.com/les_faits_divers_au_mali/313385-fana-au-moins-17-morts-dans-un-incendie-pres-dune-station.html"
+    },
+    {
+      "published_at": "2026-12-22T18:06:37Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-22T19:32:11.477227Z",
+      "discovered_at": "2026-12-22T19:32:11.477227Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0014",
+      "source": "Agence Nigérienne de Presse",
+      "language": "fr",
+      "actor": "Other",
+      "country": "Niger",
+      "city": "Zinder",
+      "event_type": "clash",
+      "candidate_event": true,
+      "title": "Zinder 47th edition of the National Kokowa Sabre: The Minister of Youth, Sports and Culture chairs the technical meeting and the draw for the bouts",
+      "url": "https://anp.ne/zinder-47e-edition-du-sabre-national-kokowa-le-ministre-de-la-jeunesse-des-sports-et-de-la-culture-preside-la-reunion-technique-et-le-tirage-au-sort-des-combats/"
+    },
+    {
+      "published_at": "2026-12-22T17:21:12Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-22T19:32:12.870987Z",
+      "discovered_at": "2026-12-22T19:32:12.870987Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0075",
+      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Ségou",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Dioila: 18 dead and 22 injured in a road accident in Fana",
+      "url": "https://amap.ml/2026/12/22/dioila-18-morts-et-22-blesses-dans-un-accident-de-la-circulation-a-fana/"
+    },
+    {
+      "published_at": "2026-12-22T17:06:29Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-22T19:32:10.276967Z",
+      "discovered_at": "2026-12-22T19:32:10.276967Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0085",
+      "source": "Seneweb",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Ségou",
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Mali: The MAF strike two terrorist bases in the Ségou region",
+      "url": "https://www.seneweb.com/fr/news/Afrique/mali-les-fama-frappent-deux-bases-terroristes-dans-la-region-de-segou_n_999007154.html"
+    },
+    {
+      "published_at": "2026-12-22T16:35:30Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-22T19:32:11.171833Z",
+      "discovered_at": "2026-12-22T19:32:11.171833Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0007",
+      "source": "Journal du Mali",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Control of associations: The government withdraws 22 receipts",
+      "url": "https://journaldumali.com/controle-des-associations-le-gouvernement-retire-22-recepisses/"
+    },
+    {
+      "published_at": "2026-12-22T15:58:21Z",
+      "published_date_source": "opengraph",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-22T19:32:19.522467Z",
+      "discovered_at": "2026-12-22T19:32:19.522467Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0121",
+      "source": "AllAfrica (English Edition)",
+      "language": "en",
+      "actor": null,
+      "country": "Niger",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Nigeria: 'They Are Already Communicating With Terrorists' - - FG Raises Alarm Over 20,000 Nigerien Migrants",
+      "url": "https://allafrica.com/stories/202612220520.html"
+    },
+    {
+      "published_at": "2026-12-22T14:23:18Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-22T19:32:11.707109Z",
+      "discovered_at": "2026-12-22T19:32:11.707109Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0178",
+      "source": "Studio Yafa",
+      "language": "fr",
+      "actor": "Other",
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Ouagadougou: Over 100 small buildings used as brothels destroyed in Zongo",
+      "url": "https://www.studioyafa.bf/22025-ouagadougou-plus-de-100-maisonnettes-servant-de-maisons-closes-detruites-a-zongo"
+    },
+    {
+      "published_at": "2026-12-22T13:00:44Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-22T19:32:13.799082Z",
+      "discovered_at": "2026-12-22T19:32:13.799082Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0209",
+      "source": "JoyOnline (Ghana)",
+      "language": "en",
+      "actor": "State",
+      "country": "Niger",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "url": "https://www.myjoyonline.com/nigeria-shuts-border-crossings-after-influx-of-arabs-expelled-from-niger-2/"
+    },
+    {
+      "published_at": "2026-12-22T12:45:41Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-22T19:32:10.643786Z",
+      "discovered_at": "2026-12-22T19:32:10.643786Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0004",
+      "source": "Studio Tamani",
+      "language": "fr",
+      "actor": "Other",
+      "country": "Mali",
+      "city": "Gao",
+      "event_type": "attack",
+      "candidate_event": true,
+      "title": "Attack on fairground workers in Gao",
+      "url": "https://www.studiotamani.org/211825-attaque-contre-des-forains-a-gao"
+    },
+    {
+      "published_at": "2026-12-22T12:04:53Z",
+      "published_date_source": "opengraph",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-22T19:32:17.421446Z",
+      "discovered_at": "2026-12-22T19:32:17.421446Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0073",
+      "source": "Ouestaf News",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Burkina Faso: How cyber militias help control public debate online (Interview)",
+      "url": "https://www.ouestaf.com/burkina-faso-comment-les-cybermilices-contribuent-a-controler-le-debat-public-en-ligne-interview/"
+    },
     {
       "published_at": "2026-12-22T11:23:55Z",
       "published_date_source": "jsonld:datePublished",
@@ -3600,6 +3858,24 @@
       "url": "https://allafrica.com/stories/202612220117.html"
     },
     {
+      "published_at": "2026-12-22T05:19:58Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-22T19:32:20.960552Z",
+      "discovered_at": "2026-12-22T19:32:20.960552Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0216",
+      "source": "Africtelegraph",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": null,
+      "event_type": "kidnapping",
+      "candidate_event": false,
+      "title": "Algiers secures the release of six Chinese hostages kidnapped in Mali",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYVhMZFBpM3JzTENxV09HbVc3TkJMbGRVcklGSFdwN3Nfc2dWd0NpYWIwcXd2NjFDQzk3d3RfbHo3ODlGZFM5RXdBUjRYU2NtbEpKYkxDRWxjYnRpOFZiRk52UE9abVlVU2VtbWpPeTJxMDJadEFaeFF0dFR3cVpBMzRNUDB3RmhfTkE?oc=5"
+    },
+    {
       "published_at": "2026-12-22T05:00:01Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -3690,6 +3966,24 @@
       "url": "https://www.actuniger.com/societe/arabes-mahamid-abuja-ferme-certains-de-ses-corridors-frontaliers-avec-le-niger-face-a-lafflux-au-nigeria-des-personnes-expulsees-par-niamey.html"
     },
     {
+      "published_at": "2026-12-22T00:00:00Z",
+      "published_date_source": "url",
+      "published_time_precision": "date-only",
+      "collected_at": "2026-12-22T19:32:20.434415Z",
+      "discovered_at": "2026-12-22T19:32:20.434415Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0010",
+      "source": "Burkina24",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": null,
+      "event_type": "clash",
+      "candidate_event": false,
+      "title": "\"We Will Win\" | AES: Franklin Nyamsi analyses the achievements and challenges of three years of sovereignist momentum",
+      "url": "https://burkina24.com/2026/12/22/nous-vaincrons-aes-franklin-nyamsi-analyse-les-acquis-et-les-defis-de-trois-ans-de-dynamique-souverainiste/"
+    },
+    {
       "published_at": "2026-12-21T23:41:35Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -3762,274 +4056,22 @@
       "url": "https://lanouvelletribune.info/2026/12/mali-apres-la-liberation-de-18-otages-chinois-par-les-fama-six-autres-recuperes-par-lalgerie/"
     },
     {
-      "published_at": "2026-12-21T21:58:06Z",
+      "published_at": "2026-12-21T22:14:27Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T02:19:12.373296Z",
-      "discovered_at": "2026-12-22T02:19:12.373296Z",
+      "collected_at": "2026-12-22T19:32:16.890393Z",
+      "discovered_at": "2026-12-22T19:32:16.890393Z",
       "timestamp_integrity": "complete",
-      "source_code": "SRC-0001",
-      "source": "RFI Afrique",
+      "source_code": "SRC-0186",
+      "source": "Sahelien.com",
       "language": "fr",
-      "actor": "Other",
-      "country": "Mali",
-      "city": null,
-      "event_type": "kidnapping",
-      "candidate_event": true,
-      "title": "Six Chinese nationals kidnapped over a year ago in Mali handed over to the Algerian authorities",
-      "url": "https://www.rfi.fr/fr/en-bref/20261221-six-chinois-enlev%C3%A9s-il-y-a-plus-d-un-an-au-mali-remis-aux-autorit%C3%A9s-alg%C3%A9riennes"
-    },
-    {
-      "published_at": "2026-12-21T21:57:52Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T02:19:10.551640Z",
-      "discovered_at": "2026-12-22T02:19:10.551640Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0081",
-      "source": "Le Pays (Burkina Faso)",
-      "language": "fr",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": null,
-      "event_type": "IED/explosion",
-      "candidate_event": false,
-      "title": "DETECTION OF A CASE OF ANTHRAX IN BURKINA FASO: Addressing, above all, the challenge of illegal slaughter",
-      "url": "https://lepays.bf/detection-dun-cas-de-charbon-bacterien-au-burkina-faso-relever-surtout-le-defi-de-labattage-clandestin/"
-    },
-    {
-      "published_at": "2026-12-21T21:36:41.712000Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T02:19:14.226094Z",
-      "discovered_at": "2026-12-22T02:19:14.226094Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0112",
-      "source": "CNN International (Africa)",
-      "language": "en",
-      "actor": null,
-      "country": "Mali",
-      "city": "Gao",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Jade Gao/AFP/Getty Images",
-      "url": "https://www.cnn.com/2026/12/21/politics/chip-smuggling-bill-passed"
-    },
-    {
-      "published_at": "2026-12-21T21:29:27Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T02:19:13.364013Z",
-      "discovered_at": "2026-12-22T02:19:13.364013Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0115",
-      "source": "The Premium Times (Nigeria)",
-      "language": "en",
-      "actor": null,
-      "country": "Niger",
-      "city": "Diffa",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Nigeria shuts borders with Niger over suspected terrorists’ exploitation of migrant influx",
-      "url": "https://www.premiumtimesng.com/news/top-news/933984-nigeria-shuts-borders-with-niger-over-suspected-terrorists-exploitation-of-migrant-influx.html"
-    },
-    {
-      "published_at": "2026-12-21T21:21:07Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T02:19:15.174009Z",
-      "discovered_at": "2026-12-22T02:19:15.174009Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0020",
-      "source": "Associated Press Africa",
-      "language": "en",
-      "actor": null,
-      "country": "Niger",
-      "city": null,
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Nigeria closes border crossings with Niger after an influx of Arab nomads",
-      "url": "https://apnews.com/article/nigeria-niger-border-closure-nomads-sahel-security-ff8f023560b1520124050f85604036a1"
-    },
-    {
-      "published_at": "2026-12-21T20:19:30Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T02:19:12.151764Z",
-      "discovered_at": "2026-12-22T02:19:12.151764Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0030",
-      "source": "France 24 Arabic",
-      "language": "ar",
       "actor": "State",
       "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Algeria: The army announces the handover of six Chinese nationals kidnapped by the \"Islamic State\" in Mali",
-      "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D9%8A%D8%A9/20261221-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D8%B3%D8%AA%D9%84%D8%A7%D9%85-6-%D8%B1%D9%87%D8%A7%D8%A6%D9%86-%D8%B5%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D8%AE%D8%B7%D9%81-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9-%D9%85%D8%A7%D9%84%D9%8A-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84"
-    },
-    {
-      "published_at": "2026-12-21T19:53:45Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T02:19:09.256320Z",
-      "discovered_at": "2026-12-22T02:19:09.256320Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0160",
-      "source": "Sahara Medias (صحراء ميديا)",
-      "language": "ar",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
+      "city": "Timbuktu",
       "event_type": "security operation",
-      "candidate_event": false,
-      "title": "Mali: The army bombs two bases of armed groups north of Nampala",
-      "url": "https://saharamedias.net/271804/"
-    },
-    {
-      "published_at": "2026-12-21T19:50:33Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T02:19:08.401485Z",
-      "discovered_at": "2026-12-22T02:19:08.401485Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0164",
-      "source": "Echorouk Online (الشروق أونلاين)",
-      "language": "en",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "kidnapping",
       "candidate_event": true,
-      "title": "Algeria Receives Six Chinese Nationals Who Had Been Kidnapped In Mali For Over A Year",
-      "url": "https://www.echoroukonline.com/algeria-receives-six-chinese-nationals-who-had-been-kidnapped-in-mali-for-over-a-year"
-    },
-    {
-      "published_at": "2026-12-21T19:43:05Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T02:19:08.787324Z",
-      "discovered_at": "2026-12-22T02:19:08.787324Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "Illegal gold mining: who protects the dredgers?",
-      "url": "https://malijet.com/editorial/313375-orpaillage-clandestin-qui-protege-les-dragues.html"
-    },
-    {
-      "published_at": "2026-12-21T18:44:35Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T11:49:39.706027Z",
-      "discovered_at": "2026-12-22T11:49:39.706027Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0114",
-      "source": "South China Morning Post (Africa)",
-      "language": "en",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "kidnapping",
-      "candidate_event": true,
-      "title": "Algeria says 6 Chinese nationals freed after kidnapping in Mali",
-      "url": "https://www.scmp.com/news/china/article/3378900/algeria-says-6-chinese-nationals-freed-after-mali-kidnapping"
-    },
-    {
-      "published_at": "2026-12-21T18:44:35Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T02:19:13.452601Z",
-      "discovered_at": "2026-12-22T02:19:13.452601Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0114",
-      "source": "South China Morning Post (Africa)",
-      "language": "en",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "kidnapping",
-      "candidate_event": true,
-      "title": "Algeria says 6 Chinese nationals freed after Mali kidnapping",
-      "url": "https://www.scmp.com/news/china/article/3378900/algeria-says-6-chinese-nationals-freed-after-mali-kidnapping?module=top_story&pgtype=homepage"
-    },
-    {
-      "published_at": "2026-12-21T18:39:00Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T02:19:23.521597Z",
-      "discovered_at": "2026-12-22T02:19:23.521597Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0215",
-      "source": "بوابة الوسط",
-      "language": "ar",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "شاهد.. الجزائر تتسلم 6 صينيين خطفهم تنظيم تابع لـ«داعش» في مالي",
-      "url": "https://alwasat.ly/news/489257"
-    },
-    {
-      "published_at": "2026-12-21T17:59:04Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T02:19:23.684311Z",
-      "discovered_at": "2026-12-22T02:19:23.684311Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0215",
-      "source": "ميدل ايست اونلاين",
-      "language": "ar",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "الجزائر تستعيد ستة صينيين من قبضة داعش في مالي",
-      "url": "https://middle-east-online.com/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B3%D8%AA%D8%A9-%D8%B5%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D9%85%D9%86-%D9%82%D8%A8%D8%B6%D8%A9-%D8%AF%D8%A7%D8%B9%D8%B4-%D9%81%D9%8A-%D9%85%D8%A7%D9%84%D9%8A"
-    },
-    {
-      "published_at": "2026-12-21T17:55:32Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-21T18:04:31.011440Z",
-      "discovered_at": "2026-12-21T18:04:31.011440Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0060",
-      "source": "Al-Quds Al-Arabi",
-      "language": "ar",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Algeria receives six Chinese hostages kidnapped by an ISIS-affiliated group in Mali",
-      "url": "https://www.alquds.co.uk/%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1-%d8%aa%d8%aa%d8%b3%d9%84%d9%85-%d8%b3%d8%aa%d8%a9-%d8%b1%d9%87%d8%a7%d8%a6%d9%86-%d8%b5%d9%8a%d9%86%d9%8a%d9%8a%d9%86-%d8%a7%d8%ae%d8%aa%d8%b7%d9%81%d8%aa/"
-    },
-    {
-      "published_at": "2026-12-21T16:07:44Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-21T18:04:31.527279Z",
-      "discovered_at": "2026-12-21T18:04:31.527279Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0056",
-      "source": "Asharq Al-Awsat",
-      "language": "ar",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Algeria receives 6 Chinese nationals kidnapped by ISIS in Mali",
-      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5355316-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA%D8%AA%D8%B3%D9%84%D9%85-6-%D8%B5%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D8%A7%D8%AE%D8%AA%D8%B7%D9%81%D9%87%D9%85-%D8%AF%D8%A7%D8%B9%D8%B4-%D9%81%D9%8A-%D9%85%D8%A7%D9%84%D9%8A"
+      "title": "Mali: At least three people killed in two attacks on public places in Tonka",
+      "url": "https://sahelien.com/mali-au-moins-trois-morts-dans-deux-attaques-contre-des-lieux-publics-a-tonka/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
