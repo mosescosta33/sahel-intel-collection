@@ -1,11 +1,7 @@
 {
-  "generated_at": "2026-12-22T19:36:15.124358Z",
+  "generated_at": "2026-12-23T00:42:09.788506Z",
   "series": {
     "JNIM": [
-      {
-        "date": "2026-06-26",
-        "count": 0
-      },
       {
         "date": "2026-06-27",
         "count": 0
@@ -720,14 +716,14 @@
       },
       {
         "date": "2026-12-22",
+        "count": 1
+      },
+      {
+        "date": "2026-12-23",
         "count": 0
       }
     ],
     "IS Sahel": [
-      {
-        "date": "2026-06-26",
-        "count": 0
-      },
       {
         "date": "2026-06-27",
         "count": 0
@@ -1443,13 +1439,13 @@
       {
         "date": "2026-12-22",
         "count": 0
+      },
+      {
+        "date": "2026-12-23",
+        "count": 0
       }
     ],
     "State": [
-      {
-        "date": "2026-06-26",
-        "count": 0
-      },
       {
         "date": "2026-06-27",
         "count": 0
@@ -2165,13 +2161,13 @@
       {
         "date": "2026-12-22",
         "count": 1
+      },
+      {
+        "date": "2026-12-23",
+        "count": 0
       }
     ],
     "Africa Corps/Wagner": [
-      {
-        "date": "2026-06-26",
-        "count": 0
-      },
       {
         "date": "2026-06-27",
         "count": 0
@@ -2887,14 +2883,18 @@
       {
         "date": "2026-12-22",
         "count": 0
+      },
+      {
+        "date": "2026-12-23",
+        "count": 0
       }
     ]
   },
   "trends_7d": {
     "JNIM": {
-      "current": 4,
-      "previous": 5,
-      "change_pct": -20.0
+      "current": 2,
+      "previous": 8,
+      "change_pct": -75.0
     },
     "IS Sahel": {
       "current": 2,
@@ -2902,9 +2902,9 @@
       "change_pct": null
     },
     "State": {
-      "current": 26,
+      "current": 23,
       "previous": 25,
-      "change_pct": 4.0
+      "change_pct": -8.0
     },
     "Africa Corps/Wagner": {
       "current": 2,
@@ -2914,24 +2914,24 @@
   },
   "trends_30d": {
     "JNIM": {
-      "current": 19,
+      "current": 20,
       "previous": 11,
-      "change_pct": 72.7
+      "change_pct": 81.8
     },
     "IS Sahel": {
       "current": 4,
-      "previous": 3,
-      "change_pct": 33.3
+      "previous": 1,
+      "change_pct": 300.0
     },
     "State": {
-      "current": 88,
-      "previous": 59,
-      "change_pct": 49.2
+      "current": 85,
+      "previous": 61,
+      "change_pct": 39.3
     },
     "Africa Corps/Wagner": {
       "current": 11,
-      "previous": 7,
-      "change_pct": 57.1
+      "previous": 6,
+      "change_pct": 83.3
     }
   },
   "method_note": "Counts are fused candidate events extracted from monitored open-source reporting. Africa Corps/Wagner is an involvement series and can overlap State activity when Russian personnel are coded as a supporting force. These are not independently verified incident counts; changes can reflect both real-world activity and reporting/collection effects."

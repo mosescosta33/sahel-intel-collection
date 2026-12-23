@@ -1,5 +1,105 @@
 [
   {
+    "id": "0c3ddf23fd92d3fd9c7f3406b3d1015bc4e8b4a3",
+    "event_date": "2026-12-22",
+    "event_date_confidence": "publication-proxy",
+    "event_date_source": "feed",
+    "published_at": "2026-12-22T19:28:27Z",
+    "published_date_source": "feed",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-23T00:39:38.330192Z",
+    "actor": "JNIM",
+    "perpetrator": null,
+    "target": "JNIM",
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "JNIM"
+    ],
+    "parent_report_id": null,
+    "event_type": "attack",
+    "country": "Mali",
+    "city": "Bamako",
+    "lat": 12.6392,
+    "lng": -8.0029,
+    "locations": [
+      {
+        "name": "Bamako",
+        "country": "Mali",
+        "lat": 12.6392,
+        "lng": -8.0029,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Mali’s Roads of Life Under Attack",
+    "summary": "For more than a year, Malian authorities have worked to end a fuel blockade imposed by the al-Qaida-affiliated Jama’at Nusrat al-Islam wal-Muslimin (JNIM) terror group, which frequently attacks tankers bound for Bamako. Mali’s government welcomed more than 900 fuel tankers into Bamako under military escort on September 14. Driving alongside Malian soldiers were Russia’s Africa [...] The post Mali’s Roads of Life Under Attack appeared first on Africa Defense Forum .",
+    "sources": [
+      "Africa Defense Forum (ADF Magazine)"
+    ],
+    "languages": [
+      "en"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://adf-magazine.com/2026/12/malis-roads-of-life-under-attack/"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://adf-magazine.com/2026/12/malis-roads-of-life-under-attack/",
+        "source": "Africa Defense Forum (ADF Magazine)",
+        "title": "Mali’s Roads of Life Under Attack",
+        "summary": "For more than a year, Malian authorities have worked to end a fuel blockade imposed by the al-Qaida-affiliated Jama’at Nusrat al-Islam wal-Muslimin (JNIM) terror group, which frequently attacks tankers bound for Bamako. Mali’s government welcomed more than 900 fuel tankers into Bamako under military escort on September 14. Driving alongside Malian soldiers were Russia’s Africa [...] The post Mali’s Roads of Life Under Attack appeared first on Africa Defense Forum .",
+        "summary_basis": "source-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-23T00:39:38.330192Z",
+    "updated_at": "2026-12-23T00:39:38.330192Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "security_force"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-23T00:39:38.330192Z",
+        "type": "event_created",
+        "source": "Africa Defense Forum (ADF Magazine)"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "adf-magazine.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern"
+    ]
+  },
+  {
     "id": "5f40c81a8fbb7522181a9b689e17f193671148cf",
     "event_date": "2026-12-22",
     "event_date_confidence": "publication-proxy",
@@ -455,17 +555,19 @@
       }
     ],
     "title": "Attack on fairground workers in Gao",
-    "summary": "On Monday, 21 December 2020, unidentified armed men attacked several vehicles carrying market traders in the Ansongo Cercle. During the attack, the driver of one of the vehicles and his apprentice were seriously injured by gunfire. They were evacuated to Gao Regional Hospital for treatment.",
+    "summary": "On Monday, 21 December 2026, unidentified armed men attacked several vehicles transporting market traders in the Ansongo Cercle. During the attack, the driver of one of the vehicles and his apprentice were seriously injured by gunfire. They were evacuated to the regional hospital in Gao to receive treatment.",
     "sources": [
-      "Studio Tamani"
+      "Studio Tamani",
+      "Bamada"
     ],
     "languages": [
       "fr"
     ],
     "summary_language": "en",
-    "source_count": 1,
+    "source_count": 2,
     "report_urls": [
-      "https://www.studiotamani.org/211825-attaque-contre-des-forains-a-gao"
+      "https://www.studiotamani.org/211825-attaque-contre-des-forains-a-gao",
+      "https://bamada.net/attaque-contre-des-forains-a-gao"
     ],
     "report_summaries": [
       {
@@ -484,10 +586,27 @@
         "victim_categories": [],
         "civilian_targeting_flag": false,
         "casualty_claims": []
+      },
+      {
+        "url": "https://bamada.net/attaque-contre-des-forains-a-gao",
+        "source": "Bamada",
+        "title": "Attack on fairground workers in Gao",
+        "summary": "On Monday, 21 December 2026, unidentified armed men attacked several vehicles transporting market traders in the Ansongo Cercle. During the attack, the driver of one of the vehicles and his apprentice were seriously injured by gunfire. They were evacuated to the regional hospital in Gao to receive treatment.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
       }
     ],
     "created_at": "2026-12-22T19:32:10.643786Z",
-    "updated_at": "2026-12-22T19:32:10.643786Z",
+    "updated_at": "2026-12-23T00:39:38.434624Z",
     "extraction_confidence": "low",
     "victim_categories": [],
     "civilian_targeting_flag": false,
@@ -505,14 +624,20 @@
         "at": "2026-12-22T19:32:10.643786Z",
         "type": "event_created",
         "source": "Studio Tamani"
+      },
+      {
+        "at": "2026-12-23T00:39:38.434624Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Bamada"
       }
     ],
-    "corroboration": "single-source",
-    "confidence": "low",
+    "corroboration": "limited corroboration",
+    "confidence": "moderate",
     "independent_source_domains": [
-      "studiotamani.org"
+      "studiotamani.org",
+      "bamada.net"
     ],
-    "independent_source_count": 1,
+    "independent_source_count": 2,
     "significance": "MAJOR",
     "significance_reasons": [
       "multi-location activity"
@@ -5921,6 +6046,98 @@
     "significance": "MAJOR",
     "significance_reasons": [
       "multi-location activity"
+    ]
+  },
+  {
+    "id": "c79b3fabdc4325843fea11ead234055329be8b01",
+    "event_date": "2026-12-13",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-21T23:30:59Z",
+    "published_date_source": "jsonld:dateCreated",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-23T00:39:48.357228Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": "State",
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "kidnapping",
+    "country": "Mali",
+    "city": null,
+    "lat": null,
+    "lng": null,
+    "locations": [],
+    "title": "Algeria: The army announces the recovery of six Chinese hostages who had been abducted over a year ago by ISGS in northern Mali",
+    "summary": "In a statement issued on Monday, the Algerian Ministry of National Defence announced the “rescue” of six (6) Chinese nationals, who had been abducted over a year ago by a terrorist group affiliated with Islamic State (ISGS, formerly ISGS), in northern Mali. According to the same source, the six hostages were received and released on Sunday, following a special operation that mobilised the security services of the National People's Army (ANP).",
+    "sources": [
+      "ActuNiger"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://www.actuniger.com/international/algerie-larmee-annonce-la-recuperation-de-six-otages-chinois-enleves-depuis-plus-dun-an-par-leis-dans-le-nord-du-mali.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.actuniger.com/international/algerie-larmee-annonce-la-recuperation-de-six-otages-chinois-enleves-depuis-plus-dun-an-par-leis-dans-le-nord-du-mali.html",
+        "source": "ActuNiger",
+        "title": "Algeria: The army announces the recovery of six Chinese hostages who had been abducted over a year ago by ISGS in northern Mali",
+        "summary": "In a statement issued on Monday, the Algerian Ministry of National Defence announced the “rescue” of six (6) Chinese nationals, who had been abducted over a year ago by a terrorist group affiliated with Islamic State (ISGS, formerly ISGS), in northern Mali. According to the same source, the six hostages were received and released on Sunday, following a special operation that mobilised the security services of the National People's Army (ANP).",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-23T00:39:48.357228Z",
+    "updated_at": "2026-12-23T00:39:48.357228Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-23T00:39:48.357228Z",
+        "type": "event_created",
+        "source": "ActuNiger"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "actuniger.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "SIGNIFICANT",
+    "significance_reasons": [
+      "operational security event"
     ]
   },
   {
