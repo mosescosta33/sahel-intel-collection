@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-23T00:42:09.788518Z",
+  "generated_at": "2026-12-23T08:41:49.651759Z",
   "window_days": 30,
   "cutoff": "2026-11-23",
-  "reports": 751,
-  "incident_reports": 211,
-  "candidate_events": 142,
+  "reports": 743,
+  "incident_reports": 206,
+  "candidate_events": 140,
   "corroborated_events": 36,
-  "mapped_events": 104,
-  "mapped_locations": 176,
-  "distinct_sources": 115,
+  "mapped_events": 102,
+  "mapped_locations": 174,
+  "distinct_sources": 113,
   "by_actor": {
     "State": 88,
-    "Other": 28,
+    "Other": 26,
     "JNIM": 20,
     "IS Sahel": 4,
     "Africa Corps/Wagner": 2
   },
   "by_country": {
     "Mali": 126,
-    "Niger": 11,
+    "Niger": 9,
     "Burkina Faso": 5
   },
   "by_event_type": {
     "security operation": 56,
     "attack": 27,
     "kidnapping": 21,
-    "clash": 10,
+    "clash": 8,
     "territorial seizure/blockade": 6,
     "air/drone strike": 5,
     "offensive/campaign": 5,
@@ -34,13 +34,13 @@
     "raid": 4
   },
   "by_language": {
-    "fr": 594,
-    "en": 101,
-    "ar": 56
+    "fr": 584,
+    "en": 102,
+    "ar": 57
   },
   "by_confidence": {
     "moderate": 66,
-    "low": 64,
+    "low": 62,
     "moderate-high": 9,
     "high": 3
   },
@@ -48,17 +48,17 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 96
+      "count": 95
     },
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 61
+      "count": 60
     },
     {
       "source_code": "SRC-0005",
       "source": "Maliweb",
-      "count": 55
+      "count": 53
     },
     {
       "source_code": "SRC-0092",
@@ -88,12 +88,7 @@
     {
       "source_code": "SRC-0015",
       "source": "ActuNiger",
-      "count": 17
-    },
-    {
-      "source_code": "SRC-0011",
-      "source": "LeFaso.net",
-      "count": 15
+      "count": 16
     },
     {
       "source_code": "SRC-0017",
@@ -101,9 +96,14 @@
       "count": 15
     },
     {
-      "source_code": "SRC-0034",
-      "source": "TV5MONDE Afrique",
+      "source_code": "SRC-0085",
+      "source": "Seneweb",
       "count": 15
+    },
+    {
+      "source_code": "SRC-0011",
+      "source": "LeFaso.net",
+      "count": 14
     }
   ],
   "top_locations": [
@@ -274,12 +274,12 @@
     },
     {
       "date": "2026-12-17",
-      "reports": 46,
+      "reports": 45,
       "events": 6
     },
     {
       "date": "2026-12-18",
-      "reports": 30,
+      "reports": 28,
       "events": 3
     },
     {
@@ -289,7 +289,7 @@
     },
     {
       "date": "2026-12-20",
-      "reports": 19,
+      "reports": 18,
       "events": 10
     },
     {
@@ -299,12 +299,12 @@
     },
     {
       "date": "2026-12-22",
-      "reports": 40,
-      "events": 5
+      "reports": 38,
+      "events": 3
     },
     {
       "date": "2026-12-23",
-      "reports": 0,
+      "reports": 1,
       "events": 0
     }
   ],
@@ -529,104 +529,6 @@
       ]
     },
     {
-      "id": "da38ffb5752d3544b70ab6b4cca08c044de3bc89",
-      "event_date": "2026-12-22",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": "2026-12-22T18:06:37Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T19:32:11.477227Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "clash",
-      "country": "Niger",
-      "city": "Zinder",
-      "lat": 13.80716,
-      "lng": 8.9881,
-      "locations": [
-        {
-          "name": "Zinder",
-          "country": "Niger",
-          "lat": 13.80716,
-          "lng": 8.9881,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Zinder 47th edition of the National Kokowa Sabre: The Minister of Youth, Sports and Culture chairs the technical meeting and the draw for the bouts",
-      "summary": "Zinder, 22 Dec (ANP) – The Minister of Youth, Sports and Culture, Mr Sidi Mohamed Almahamoud, chaired the technical meeting and the draw for the Kokowa 2026 traditional wrestling matches on Tuesday, 22 December 2026. This meeting was attended by the Governor of the Zinder Region, the Honourable Sultan of Damagaram, the President of Fenilutte, members of the National and Regional Organising Committees, coaches, heads of delegation, heads of the Defence and Security Forces (FDS), and several participants.",
-      "sources": [
-        "Agence Nigérienne de Presse"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://anp.ne/zinder-47e-edition-du-sabre-national-kokowa-le-ministre-de-la-jeunesse-des-sports-et-de-la-culture-preside-la-reunion-technique-et-le-tirage-au-sort-des-combats/"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://anp.ne/zinder-47e-edition-du-sabre-national-kokowa-le-ministre-de-la-jeunesse-des-sports-et-de-la-culture-preside-la-reunion-technique-et-le-tirage-au-sort-des-combats/",
-          "source": "Agence Nigérienne de Presse",
-          "title": "Zinder 47th edition of the National Kokowa Sabre: The Minister of Youth, Sports and Culture chairs the technical meeting and the draw for the bouts",
-          "summary": "Zinder, 22 Dec (ANP) – The Minister of Youth, Sports and Culture, Mr Sidi Mohamed Almahamoud, chaired the technical meeting and the draw for the Kokowa 2026 traditional wrestling matches on Tuesday, 22 December 2026. This meeting was attended by the Governor of the Zinder Region, the Honourable Sultan of Damagaram, the President of Fenilutte, members of the National and Regional Organising Committees, coaches, heads of delegation, heads of the Defence and Security Forces (FDS), and several participants.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-22T19:32:11.477227Z",
-      "updated_at": "2026-12-22T19:32:11.477227Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "security_force"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-22T19:32:11.477227Z",
-          "type": "event_created",
-          "source": "Agence Nigérienne de Presse"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "anp.ne"
-      ],
-      "independent_source_count": 1,
-      "significance": "ROUTINE",
-      "significance_reasons": [
-        "limited currently observed significance"
-      ]
-    },
-    {
       "id": "3a5fc97d6d34b6d4d6219de17290924048a3b6c2",
       "event_date": "2026-12-22",
       "event_date_confidence": "explicit-text",
@@ -731,100 +633,6 @@
       "significance": "MAJOR",
       "significance_reasons": [
         "multi-location activity"
-      ]
-    },
-    {
-      "id": "92dffe48168dd9bdd53db43bb7e44b320ae949e1",
-      "event_date": "2026-12-22",
-      "event_date_confidence": "publication-proxy",
-      "event_date_source": "html:time",
-      "published_at": "2026-12-22T03:19:00Z",
-      "published_date_source": "html:time",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T02:19:10.451884Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "clash",
-      "country": "Niger",
-      "city": "Zinder",
-      "lat": 13.80716,
-      "lng": 8.9881,
-      "locations": [
-        {
-          "name": "Zinder",
-          "country": "Niger",
-          "lat": 13.80716,
-          "lng": 8.9881,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Zinder in the grip of popular fervour and Kokowa fever: the people, impatient, already ready to thrill to the rhythm of the fights",
-      "summary": "On the eve of the official opening of the 47th edition of the Sabre National, Zinder 2026, the capital of Damagaram is gripped by the excitement and fervour of kokowa. The atmosphere is already palpable throughout the city. This morning, when the authorities visited for the technical handover of the renovated Langa Langa arena, fans of this popular sport turned out in large numbers.",
-      "sources": [
-        "Le Sahel"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.lesahel.org/zinder-sous-la-ferveur-populaire-et-la-fievre-du-kokowa-la-population-impatiente-deja-prete-a-vibrer-au-rythme-des-combats/"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.lesahel.org/zinder-sous-la-ferveur-populaire-et-la-fievre-du-kokowa-la-population-impatiente-deja-prete-a-vibrer-au-rythme-des-combats/",
-          "source": "Le Sahel",
-          "title": "Zinder in the grip of popular fervour and Kokowa fever: the people, impatient, already ready to thrill to the rhythm of the fights",
-          "summary": "On the eve of the official opening of the 47th edition of the Sabre National, Zinder 2026, the capital of Damagaram is gripped by the excitement and fervour of kokowa. The atmosphere is already palpable throughout the city. This morning, when the authorities visited for the technical handover of the renovated Langa Langa arena, fans of this popular sport turned out in large numbers.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-22T02:19:10.451884Z",
-      "updated_at": "2026-12-22T02:19:10.451884Z",
-      "extraction_confidence": "low",
-      "victim_categories": [],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-22T02:19:10.451884Z",
-          "type": "event_created",
-          "source": "Le Sahel"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "lesahel.org"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern"
       ]
     },
     {
@@ -3372,9 +3180,253 @@
       "significance_reasons": [
         "operational security event"
       ]
+    },
+    {
+      "id": "58beba544a8626e821d39cbb931226632e2e38a0",
+      "event_date": "2026-12-18",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2026-12-18T10:51:14Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-18T13:28:15.481604Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": "Kidal",
+      "lat": 18.4411,
+      "lng": 1.4078,
+      "locations": [
+        {
+          "name": "Kidal",
+          "country": "Mali",
+          "lat": 18.4411,
+          "lng": 1.4078,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Anéfis",
+          "country": "Mali",
+          "lat": 18.0667,
+          "lng": 0.6167,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Securing the territory: review of precision strikes carried out by the FAMa in Diabaly, Kidal and Anéfis",
+      "summary": "Military pressure is not easing across the entire national territory. In a statement released on Friday, 18 December 2026 through the Directorate of Information and Public Relations of the Armed Forces (DIRPA), the General Staff of the Armed Forces, under the command of General Élisée Jean Dao, presented a new, particularly telling interim assessment of Operation Dougoukoloko.",
+      "sources": [
+        "Bamada"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://bamada.net/securisation-du-territoire-bilan-des-frappes-de-precision-menees-par-les-fama-a-diabaly-kidal-et-anefis"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://bamada.net/securisation-du-territoire-bilan-des-frappes-de-precision-menees-par-les-fama-a-diabaly-kidal-et-anefis",
+          "source": "Bamada",
+          "title": "Securing the territory: review of precision strikes carried out by the FAMa in Diabaly, Kidal and Anéfis",
+          "summary": "Military pressure is not easing across the entire national territory. In a statement released on Friday, 18 December 2026 through the Directorate of Information and Public Relations of the Armed Forces (DIRPA), the General Staff of the Armed Forces, under the command of General Élisée Jean Dao, presented a new, particularly telling interim assessment of Operation Dougoukoloko.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-18T13:28:15.481604Z",
+      "updated_at": "2026-12-18T13:28:15.481604Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-18T13:28:15.481604Z",
+          "type": "event_created",
+          "source": "Bamada"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "bamada.net"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "multi-location activity"
+      ]
+    },
+    {
+      "id": "8e1c2bf1c9a020135337714e0aa3021f25e47d41",
+      "event_date": "2026-12-17",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "relative-weekday",
+      "published_at": "2026-12-20T17:31:53Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-20T20:15:00.303437Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "attack",
+      "country": "Mali",
+      "city": "Léré",
+      "lat": 15.7167,
+      "lng": -4.8333,
+      "locations": [
+        {
+          "name": "Léré",
+          "country": "Mali",
+          "lat": 15.7167,
+          "lng": -4.8333,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area…",
+      "summary": "Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area of Kaduna State. The attackers reportedly invaded the community on Thursday night, killing the Chairman of the Council of Ulamas, Sani Musa, popularly known as Ustaz, and his in-law, Abubakar Dan Agaji. Among those abducted were seven members of the late cleric’s family, including his wives and children, as well as a nursing mother and her infant from the household of one Alhaji Yahaya.",
+      "sources": [
+        "Daily Trust (Nigeria)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://dailytrust.com/bandits-kill-cleric-in-law-abduct-nursing-mother-in-kaduna-community/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://dailytrust.com/bandits-kill-cleric-in-law-abduct-nursing-mother-in-kaduna-community/",
+          "source": "Daily Trust (Nigeria)",
+          "title": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area…",
+          "summary": "Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area of Kaduna State. The attackers reportedly invaded the community on Thursday night, killing the Chairman of the Council of Ulamas, Sani Musa, popularly known as Ustaz, and his in-law, Abubakar Dan Agaji. Among those abducted were seven members of the late cleric’s family, including his wives and children, as well as a nursing mother and her infant from the household of one Alhaji Yahaya.",
+          "summary_basis": "source-excerpt",
+          "summary_language": "en",
+          "fatalities_min": 2,
+          "fatalities_max": 2,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "security_force",
+            "armed_group",
+            "religious_personnel"
+          ],
+          "civilian_targeting_flag": true,
+          "casualty_claims": [
+            {
+              "kind": "fatalities",
+              "count": 2,
+              "victim_text": "persons",
+              "claimant": "Daily Trust (Nigeria)",
+              "status": "reported",
+              "evidence": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-20T20:15:00.303437Z",
+      "updated_at": "2026-12-20T20:15:00.303437Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian",
+        "security_force",
+        "armed_group",
+        "religious_personnel"
+      ],
+      "civilian_targeting_flag": true,
+      "casualty_claims": [
+        {
+          "kind": "fatalities",
+          "count": 2,
+          "victim_text": "persons",
+          "claimant": "Daily Trust (Nigeria)",
+          "status": "reported",
+          "evidence": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local",
+          "source": "Daily Trust (Nigeria)"
+        }
+      ],
+      "fatalities_min": 2,
+      "fatalities_max": 2,
+      "fatalities_best": 2,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-20T20:15:00.303437Z",
+          "type": "event_created",
+          "source": "Daily Trust (Nigeria)"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "dailytrust.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "ROUTINE",
+      "significance_reasons": [
+        "limited currently observed significance"
+      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-23T04:38:34Z",
+      "published_date_source": "opengraph",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-23T08:39:10.470759Z",
+      "discovered_at": "2026-12-23T08:39:10.470759Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0121",
+      "source": "AllAfrica (English Edition)",
+      "language": "en",
+      "actor": "State",
+      "country": "Niger",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Nigeria: Nigeria Closes Border Crossings As Niger Expels Mahamid Arabs",
+      "url": "https://allafrica.com/stories/202612230010.html"
+    },
     {
       "published_at": "2026-12-22T21:13:16Z",
       "published_date_source": "jsonld:datePublished",
@@ -3493,11 +3545,11 @@
       "source_code": "SRC-0014",
       "source": "Agence Nigérienne de Presse",
       "language": "fr",
-      "actor": "Other",
+      "actor": null,
       "country": "Niger",
       "city": "Zinder",
-      "event_type": "clash",
-      "candidate_event": true,
+      "event_type": null,
+      "candidate_event": false,
       "title": "Zinder 47th edition of the National Kokowa Sabre: The Minister of Youth, Sports and Culture chairs the technical meeting and the draw for the bouts",
       "url": "https://anp.ne/zinder-47e-edition-du-sabre-national-kokowa-le-ministre-de-la-jeunesse-des-sports-et-de-la-culture-preside-la-reunion-technique-et-le-tirage-au-sort-des-combats/"
     },
@@ -3536,24 +3588,6 @@
       "candidate_event": true,
       "title": "Mali: The MAF strike two terrorist bases in the Ségou region",
       "url": "https://www.seneweb.com/fr/news/Afrique/mali-les-fama-frappent-deux-bases-terroristes-dans-la-region-de-segou_n_999007154.html"
-    },
-    {
-      "published_at": "2026-12-22T16:35:30Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T19:32:11.171833Z",
-      "discovered_at": "2026-12-22T19:32:11.171833Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0007",
-      "source": "Journal du Mali",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Control of associations: The government withdraws 22 receipts",
-      "url": "https://journaldumali.com/controle-des-associations-le-gouvernement-retire-22-recepisses/"
     },
     {
       "published_at": "2026-12-22T15:58:21Z",
@@ -3626,6 +3660,24 @@
       "candidate_event": true,
       "title": "Attack on fairground workers in Gao",
       "url": "https://www.studiotamani.org/211825-attaque-contre-des-forains-a-gao"
+    },
+    {
+      "published_at": "2026-12-22T12:24:48Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-23T08:39:28.153313Z",
+      "discovered_at": "2026-12-23T08:39:28.153313Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0062",
+      "source": "Al Mayadeen Arabic",
+      "language": "ar",
+      "actor": null,
+      "country": "Mali",
+      "city": null,
+      "event_type": "IED/explosion",
+      "candidate_event": false,
+      "title": "Mali: At least 9 people killed in bus explosion in central part of the country",
+      "url": "https://www.almayadeen.net/news/politics/%D9%85%D8%A7%D9%84%D9%8A%3A-%D9%85%D9%82%D8%AA%D9%84-9-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%82%D9%84-%D9%81%D9%8A-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AD%D8%A7%D9%81%D9%84%D8%A9-%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF"
     },
     {
       "published_at": "2026-12-22T12:04:53Z",
@@ -3952,24 +4004,6 @@
       "url": "https://allafrica.com/stories/202612220117.html"
     },
     {
-      "published_at": "2026-12-22T05:19:58Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T19:32:20.960552Z",
-      "discovered_at": "2026-12-22T19:32:20.960552Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0216",
-      "source": "Africtelegraph",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": null,
-      "event_type": "kidnapping",
-      "candidate_event": false,
-      "title": "Algiers secures the release of six Chinese hostages kidnapped in Mali",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYVhMZFBpM3JzTENxV09HbVc3TkJMbGRVcklGSFdwN3Nfc2dWd0NpYWIwcXd2NjFDQzk3d3RfbHo3ODlGZFM5RXdBUjRYU2NtbEpKYkxDRWxjYnRpOFZiRk52UE9abVlVU2VtbWpPeTJxMDJadEFaeFF0dFR3cVpBMzRNUDB3RmhfTkE?oc=5"
-    },
-    {
       "published_at": "2026-12-22T05:00:01Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4015,11 +4049,11 @@
       "source_code": "SRC-0017",
       "source": "Le Sahel",
       "language": "fr",
-      "actor": "Other",
+      "actor": null,
       "country": "Niger",
       "city": "Zinder",
-      "event_type": "clash",
-      "candidate_event": true,
+      "event_type": null,
+      "candidate_event": false,
       "title": "Zinder in the grip of popular fervour and Kokowa fever: the people, impatient, already ready to thrill to the rhythm of the fights",
       "url": "https://www.lesahel.org/zinder-sous-la-ferveur-populaire-et-la-fievre-du-kokowa-la-population-impatiente-deja-prete-a-vibrer-au-rythme-des-combats/"
     },
@@ -4036,7 +4070,7 @@
       "actor": null,
       "country": "Niger",
       "city": "Zinder",
-      "event_type": "clash",
+      "event_type": null,
       "candidate_event": false,
       "title": "Kokowa 2026: Zinder's Langa-Langa Arena is getting a facelift and preparing to host the 47th edition of the National Sabre Tournament",
       "url": "https://www.lesahel.org/kokowa-2026-larene-langa-langa-de-zinder-fait-peau-neuve-et-se-prepare-a-accueillir-la-47e-edition-du-sabre-national/"
@@ -4060,24 +4094,6 @@
       "url": "https://bamada.net/contraventions-de-police-au-mali-largent-liquide-cest-fini-desormais-on-paie-par-mobile-money-ou-par-tresorpay"
     },
     {
-      "published_at": "2026-12-22T01:57:37Z",
-      "published_date_source": "jsonld:dateCreated",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T02:19:12.602764Z",
-      "discovered_at": "2026-12-22T02:19:12.602764Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0015",
-      "source": "ActuNiger",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mahamid Arabs: Abuja closes some of its border crossings with Niger in response to the influx into Nigeria of people expelled by Niamey",
-      "url": "https://www.actuniger.com/societe/arabes-mahamid-abuja-ferme-certains-de-ses-corridors-frontaliers-avec-le-niger-face-a-lafflux-au-nigeria-des-personnes-expulsees-par-niamey.html"
-    },
-    {
       "published_at": "2026-12-22T00:00:00Z",
       "published_date_source": "url",
       "published_time_precision": "date-only",
@@ -4094,6 +4110,24 @@
       "candidate_event": false,
       "title": "\"We Will Win\" | AES: Franklin Nyamsi analyses the achievements and challenges of three years of sovereignist momentum",
       "url": "https://burkina24.com/2026/12/22/nous-vaincrons-aes-franklin-nyamsi-analyse-les-acquis-et-les-defis-de-trois-ans-de-dynamique-souverainiste/"
+    },
+    {
+      "published_at": "2026-12-21T23:41:35Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-22T02:19:13.677974Z",
+      "discovered_at": "2026-12-22T02:19:13.677974Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0118",
+      "source": "Punch Newspapers (Nigeria)",
+      "language": "en",
+      "actor": null,
+      "country": "Niger",
+      "city": null,
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Expelled Arabs: FG seals borders, deploys task force",
+      "url": "https://punchng.com/expelled-arabs-fg-seals-borders-deploys-task-force/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
