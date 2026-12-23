@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T08:41:49.651759Z",
+  "generated_at": "2026-12-23T11:41:48.400214Z",
   "window_days": 30,
   "cutoff": "2026-11-23",
-  "reports": 743,
+  "reports": 746,
   "incident_reports": 206,
   "candidate_events": 140,
   "corroborated_events": 36,
   "mapped_events": 102,
   "mapped_locations": 174,
-  "distinct_sources": 113,
+  "distinct_sources": 112,
   "by_actor": {
     "State": 88,
     "Other": 26,
@@ -34,8 +34,8 @@
     "raid": 4
   },
   "by_language": {
-    "fr": 584,
-    "en": 102,
+    "fr": 588,
+    "en": 101,
     "ar": 57
   },
   "by_confidence": {
@@ -48,17 +48,17 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 95
+      "count": 94
     },
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 60
+      "count": 61
     },
     {
       "source_code": "SRC-0005",
       "source": "Maliweb",
-      "count": 53
+      "count": 54
     },
     {
       "source_code": "SRC-0092",
@@ -68,7 +68,7 @@
     {
       "source_code": "SRC-0075",
       "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "count": 25
+      "count": 27
     },
     {
       "source_code": "SRC-0014",
@@ -289,7 +289,7 @@
     },
     {
       "date": "2026-12-20",
-      "reports": 18,
+      "reports": 19,
       "events": 10
     },
     {
@@ -299,12 +299,12 @@
     },
     {
       "date": "2026-12-22",
-      "reports": 38,
+      "reports": 39,
       "events": 3
     },
     {
       "date": "2026-12-23",
-      "reports": 1,
+      "reports": 4,
       "events": 0
     }
   ],
@@ -3410,6 +3410,60 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2026-12-23T10:34:27Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-23T11:39:34.154056Z",
+      "discovered_at": "2026-12-23T11:39:34.154056Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Mali: 18 people burnt to death and 22 injured...",
+      "url": "https://www.maliweb.net/faits-divers/mali-18-morts-calcines-et-22-blesses-dans-un-terrible-incendie-de-bus-3123068.html"
+    },
+    {
+      "published_at": "2026-12-23T10:11:19Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-23T11:39:33.224806Z",
+      "discovered_at": "2026-12-23T11:39:33.224806Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0075",
+      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Belgium: A new cyberattack targets a school IT services company",
+      "url": "https://amap.ml/2026/12/23/belgique-une-nouvelle-cyberattaque-vise-une-entreprise-de-services-informatiques-scolaires/"
+    },
+    {
+      "published_at": "2026-12-23T09:56:57Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-23T11:39:33.268580Z",
+      "discovered_at": "2026-12-23T11:39:33.268580Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0075",
+      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "kidnapping",
+      "candidate_event": false,
+      "title": "Nigeria: Over 30 villagers killed in armed attacks in Zamfara State",
+      "url": "https://amap.ml/2026/12/23/nigeria-plus-de-30-villageois-tues-dans-des-attaques-armees-dans-letat-de-zamfara/"
+    },
+    {
       "published_at": "2026-12-23T04:38:34Z",
       "published_date_source": "opengraph",
       "published_time_precision": "datetime",
@@ -3588,6 +3642,24 @@
       "candidate_event": true,
       "title": "Mali: The MAF strike two terrorist bases in the Ségou region",
       "url": "https://www.seneweb.com/fr/news/Afrique/mali-les-fama-frappent-deux-bases-terroristes-dans-la-region-de-segou_n_999007154.html"
+    },
+    {
+      "published_at": "2026-12-22T16:35:30Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-23T11:39:31.816636Z",
+      "discovered_at": "2026-12-23T11:39:31.816636Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0007",
+      "source": "Journal du Mali",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Control of associations: The government withdraws 22 receipts",
+      "url": "https://journaldumali.com/controle-des-associations-le-gouvernement-retire-22-recepisses/"
     },
     {
       "published_at": "2026-12-22T15:58:21Z",
@@ -4056,78 +4128,6 @@
       "candidate_event": false,
       "title": "Zinder in the grip of popular fervour and Kokowa fever: the people, impatient, already ready to thrill to the rhythm of the fights",
       "url": "https://www.lesahel.org/zinder-sous-la-ferveur-populaire-et-la-fievre-du-kokowa-la-population-impatiente-deja-prete-a-vibrer-au-rythme-des-combats/"
-    },
-    {
-      "published_at": "2026-12-22T03:19:00Z",
-      "published_date_source": "html:time",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T02:19:10.397296Z",
-      "discovered_at": "2026-12-22T02:19:10.397296Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0017",
-      "source": "Le Sahel",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Zinder",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Kokowa 2026: Zinder's Langa-Langa Arena is getting a facelift and preparing to host the 47th edition of the National Sabre Tournament",
-      "url": "https://www.lesahel.org/kokowa-2026-larene-langa-langa-de-zinder-fait-peau-neuve-et-se-prepare-a-accueillir-la-47e-edition-du-sabre-national/"
-    },
-    {
-      "published_at": "2026-12-22T02:20:37Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T11:49:28.639340Z",
-      "discovered_at": "2026-12-22T11:49:28.639340Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Police fines in Mali: cash is a thing of the past. From now on, payments will be made by mobile money or TresorPay",
-      "url": "https://bamada.net/contraventions-de-police-au-mali-largent-liquide-cest-fini-desormais-on-paie-par-mobile-money-ou-par-tresorpay"
-    },
-    {
-      "published_at": "2026-12-22T00:00:00Z",
-      "published_date_source": "url",
-      "published_time_precision": "date-only",
-      "collected_at": "2026-12-22T19:32:20.434415Z",
-      "discovered_at": "2026-12-22T19:32:20.434415Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0010",
-      "source": "Burkina24",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": null,
-      "event_type": "clash",
-      "candidate_event": false,
-      "title": "\"We Will Win\" | AES: Franklin Nyamsi analyses the achievements and challenges of three years of sovereignist momentum",
-      "url": "https://burkina24.com/2026/12/22/nous-vaincrons-aes-franklin-nyamsi-analyse-les-acquis-et-les-defis-de-trois-ans-de-dynamique-souverainiste/"
-    },
-    {
-      "published_at": "2026-12-21T23:41:35Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T02:19:13.677974Z",
-      "discovered_at": "2026-12-22T02:19:13.677974Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0118",
-      "source": "Punch Newspapers (Nigeria)",
-      "language": "en",
-      "actor": null,
-      "country": "Niger",
-      "city": null,
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Expelled Arabs: FG seals borders, deploys task force",
-      "url": "https://punchng.com/expelled-arabs-fg-seals-borders-deploys-task-force/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
