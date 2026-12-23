@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-23T11:41:48.400214Z",
+  "generated_at": "2026-12-23T19:15:38.368543Z",
   "window_days": 30,
   "cutoff": "2026-11-23",
-  "reports": 746,
-  "incident_reports": 206,
-  "candidate_events": 140,
-  "corroborated_events": 36,
-  "mapped_events": 102,
-  "mapped_locations": 174,
-  "distinct_sources": 112,
+  "reports": 747,
+  "incident_reports": 209,
+  "candidate_events": 141,
+  "corroborated_events": 37,
+  "mapped_events": 103,
+  "mapped_locations": 175,
+  "distinct_sources": 114,
   "by_actor": {
     "State": 88,
-    "Other": 26,
+    "Other": 27,
     "JNIM": 20,
     "IS Sahel": 4,
     "Africa Corps/Wagner": 2
   },
   "by_country": {
-    "Mali": 126,
+    "Mali": 127,
     "Niger": 9,
     "Burkina Faso": 5
   },
   "by_event_type": {
     "security operation": 56,
     "attack": 27,
-    "kidnapping": 21,
+    "kidnapping": 22,
     "clash": 8,
     "territorial seizure/blockade": 6,
     "air/drone strike": 5,
@@ -34,36 +34,36 @@
     "raid": 4
   },
   "by_language": {
-    "fr": 588,
+    "fr": 590,
     "en": 101,
-    "ar": 57
+    "ar": 56
   },
   "by_confidence": {
     "moderate": 66,
     "low": 62,
-    "moderate-high": 9,
+    "moderate-high": 10,
     "high": 3
   },
   "top_sources": [
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 94
+      "count": 96
     },
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 61
+      "count": 62
     },
     {
       "source_code": "SRC-0005",
       "source": "Maliweb",
-      "count": 54
+      "count": 52
     },
     {
       "source_code": "SRC-0092",
       "source": "La Nouvelle Tribune (Bénin)",
-      "count": 30
+      "count": 31
     },
     {
       "source_code": "SRC-0075",
@@ -83,17 +83,12 @@
     {
       "source_code": "SRC-0004",
       "source": "Studio Tamani",
-      "count": 17
+      "count": 18
     },
     {
       "source_code": "SRC-0015",
       "source": "ActuNiger",
       "count": 16
-    },
-    {
-      "source_code": "SRC-0017",
-      "source": "Le Sahel",
-      "count": 15
     },
     {
       "source_code": "SRC-0085",
@@ -103,6 +98,11 @@
     {
       "source_code": "SRC-0011",
       "source": "LeFaso.net",
+      "count": 14
+    },
+    {
+      "source_code": "SRC-0012",
+      "source": "Sidwaya",
       "count": 14
     }
   ],
@@ -269,7 +269,7 @@
     },
     {
       "date": "2026-12-16",
-      "reports": 30,
+      "reports": 31,
       "events": 6
     },
     {
@@ -300,15 +300,159 @@
     {
       "date": "2026-12-22",
       "reports": 39,
-      "events": 3
+      "events": 4
     },
     {
       "date": "2026-12-23",
-      "reports": 4,
+      "reports": 13,
       "events": 0
     }
   ],
   "latest_events": [
+    {
+      "id": "e595c74c17bc55918a49019daa094148e85b4236",
+      "event_date": "2026-12-22",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-23T13:01:03Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-23T19:11:57.971028Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "kidnapping",
+      "country": "Mali",
+      "city": "Bourem",
+      "lat": 16.9667,
+      "lng": -0.35,
+      "locations": [
+        {
+          "name": "Bourem",
+          "country": "Mali",
+          "lat": 16.9667,
+          "lng": -0.35,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Bourem: A school headteacher kidnapped by armed men",
+      "summary": "Abdoulaye Alassane Baby, known as \"Rougeot\", headteacher of the Tin-Fanda school, was kidnapped on Tuesday 22 December by unidentified armed men. The incident took place in Agamhor, in the Cercle of Almoustrat, in the north of the country. Studio Tamani, which reported the news, states that it is still not known how or why he was targeted.",
+      "sources": [
+        "Studio Tamani",
+        "Bamada",
+        "Malijet"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 3,
+      "report_urls": [
+        "https://www.studiotamani.org/211895-bourem-un-directeur-decole-enleve-par-des-hommes-armes",
+        "https://bamada.net/bourem-un-directeur-decole-enleve-par-des-hommes-armes",
+        "https://malijet.com/flash-info/313404-mali-un-directeur-decole-enleve-dans-la-zone-de-bourem.html"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.studiotamani.org/211895-bourem-un-directeur-decole-enleve-par-des-hommes-armes",
+          "source": "Studio Tamani",
+          "title": "Bourem: A school headteacher kidnapped by armed men",
+          "summary": "A school headteacher kidnapped in the Bourem Cercle. Abdoulaye Alassane Baby, known as Rougeot, headteacher of the school in Tin-Fanda, was kidnapped on Tuesday, 22 December in Agamhor, in the cercle of Almoustrat, by unidentified armed men. The circumstances and motives behind this kidnapping remain unknown.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://bamada.net/bourem-un-directeur-decole-enleve-par-des-hommes-armes",
+          "source": "Bamada",
+          "title": "Bourem: A school principal kidnapped by armed men",
+          "summary": "A school headteacher kidnapped in the Bourem Cercle. Abdoulaye Alassane Baby, known as Rougeot, headteacher of the school in Tin-Fanda, was kidnapped on Tuesday 22 December in Agamhor, in the cercle of Almoustrat, by unidentified armed men. The circumstances and motives behind this kidnapping remain unknown.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://malijet.com/flash-info/313404-mali-un-directeur-decole-enleve-dans-la-zone-de-bourem.html",
+          "source": "Malijet",
+          "title": "Mali: A school headteacher kidnapped in the Bourem area",
+          "summary": "Abdoulaye Alassane Baby, known as \"Rougeot\", headteacher of the Tin-Fanda school, was kidnapped on Tuesday 22 December by unidentified armed men. The incident took place in Agamhor, in the Cercle of Almoustrat, in the north of the country. Studio Tamani, which reported the news, states that it is still not known how or why he was targeted.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-23T19:11:57.971028Z",
+      "updated_at": "2026-12-23T19:11:58.113525Z",
+      "extraction_confidence": "low",
+      "victim_categories": [],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-23T19:11:57.971028Z",
+          "type": "event_created",
+          "source": "Studio Tamani"
+        },
+        {
+          "at": "2026-12-23T19:11:57.770479Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Bamada"
+        },
+        {
+          "at": "2026-12-23T19:11:58.113525Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Malijet"
+        }
+      ],
+      "corroboration": "multi-source",
+      "confidence": "moderate-high",
+      "independent_source_domains": [
+        "studiotamani.org",
+        "bamada.net",
+        "malijet.com"
+      ],
+      "independent_source_count": 3,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "multi-source corroboration"
+      ]
+    },
     {
       "id": "0c3ddf23fd92d3fd9c7f3406b3d1015bc4e8b4a3",
       "event_date": "2026-12-22",
@@ -3283,132 +3427,171 @@
       "significance_reasons": [
         "multi-location activity"
       ]
-    },
-    {
-      "id": "8e1c2bf1c9a020135337714e0aa3021f25e47d41",
-      "event_date": "2026-12-17",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "relative-weekday",
-      "published_at": "2026-12-20T17:31:53Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-20T20:15:00.303437Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "attack",
-      "country": "Mali",
-      "city": "Léré",
-      "lat": 15.7167,
-      "lng": -4.8333,
-      "locations": [
-        {
-          "name": "Léré",
-          "country": "Mali",
-          "lat": 15.7167,
-          "lng": -4.8333,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area…",
-      "summary": "Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area of Kaduna State. The attackers reportedly invaded the community on Thursday night, killing the Chairman of the Council of Ulamas, Sani Musa, popularly known as Ustaz, and his in-law, Abubakar Dan Agaji. Among those abducted were seven members of the late cleric’s family, including his wives and children, as well as a nursing mother and her infant from the household of one Alhaji Yahaya.",
-      "sources": [
-        "Daily Trust (Nigeria)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://dailytrust.com/bandits-kill-cleric-in-law-abduct-nursing-mother-in-kaduna-community/"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://dailytrust.com/bandits-kill-cleric-in-law-abduct-nursing-mother-in-kaduna-community/",
-          "source": "Daily Trust (Nigeria)",
-          "title": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area…",
-          "summary": "Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local Government Area of Kaduna State. The attackers reportedly invaded the community on Thursday night, killing the Chairman of the Council of Ulamas, Sani Musa, popularly known as Ustaz, and his in-law, Abubakar Dan Agaji. Among those abducted were seven members of the late cleric’s family, including his wives and children, as well as a nursing mother and her infant from the household of one Alhaji Yahaya.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "en",
-          "fatalities_min": 2,
-          "fatalities_max": 2,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "civilian",
-            "security_force",
-            "armed_group",
-            "religious_personnel"
-          ],
-          "civilian_targeting_flag": true,
-          "casualty_claims": [
-            {
-              "kind": "fatalities",
-              "count": 2,
-              "victim_text": "persons",
-              "claimant": "Daily Trust (Nigeria)",
-              "status": "reported",
-              "evidence": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local"
-            }
-          ]
-        }
-      ],
-      "created_at": "2026-12-20T20:15:00.303437Z",
-      "updated_at": "2026-12-20T20:15:00.303437Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "civilian",
-        "security_force",
-        "armed_group",
-        "religious_personnel"
-      ],
-      "civilian_targeting_flag": true,
-      "casualty_claims": [
-        {
-          "kind": "fatalities",
-          "count": 2,
-          "victim_text": "persons",
-          "claimant": "Daily Trust (Nigeria)",
-          "status": "reported",
-          "evidence": "Bandits kill cleric, in-law, abduct nursing mother in Kaduna community Bandits have killed two persons and abducted more than 20 residents in an attack on Jama’ar Iya community in Garu Ward, Lere Local",
-          "source": "Daily Trust (Nigeria)"
-        }
-      ],
-      "fatalities_min": 2,
-      "fatalities_max": 2,
-      "fatalities_best": 2,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-20T20:15:00.303437Z",
-          "type": "event_created",
-          "source": "Daily Trust (Nigeria)"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "dailytrust.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "ROUTINE",
-      "significance_reasons": [
-        "limited currently observed significance"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-23T20:32:02.073000Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-23T19:12:01.306581Z",
+      "discovered_at": "2026-12-23T19:12:01.306581Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0194",
+      "source": "Anadolu Afrique (FR)",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": null,
+      "event_type": "kidnapping",
+      "candidate_event": false,
+      "title": "Algeria hands over six Chinese hostages held in Mali to the Chinese Embassy in Algiers",
+      "url": "https://www.aa.com.tr/fr/monde/l-alg%C3%A9rie-remet-%C3%A0-l-ambassade-de-chine-%C3%A0-alger-six-otages-chinois-retenus-au-mali/4169036"
+    },
+    {
+      "published_at": "2026-12-23T18:53:24Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-23T19:12:02.985274Z",
+      "discovered_at": "2026-12-23T19:12:02.985274Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0092",
+      "source": "La Nouvelle Tribune (Bénin)",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "ECOWAS Summit: ECOWAS, common bank, security, decisions taken in Ouagadougou",
+      "url": "https://lanouvelletribune.info/2026/12/sommet-de-laes-cedeao-banque-commune-securite-les-decisions-prises-a-ouagadougou/"
+    },
+    {
+      "published_at": "2026-12-23T18:19:09Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-23T19:11:57.641954Z",
+      "discovered_at": "2026-12-23T19:11:57.641954Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Private security in Mali: The Ministry takes a tougher stance on uniforms, weapons and licences",
+      "url": "https://bamada.net/securite-privee-mali-ministere-controle-uniformes-armes-agrements"
+    },
+    {
+      "published_at": "2026-12-23T17:41:54Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-23T19:11:56.910613Z",
+      "discovered_at": "2026-12-23T19:11:56.910613Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Mali: A gold mining site set on fire by armed men in the cercle of Yanfolila",
+      "url": "https://malijet.com/flash-info/313405-mali-un-site-dorpaillage-incendie-par-des-hommes-armes-da.html"
+    },
+    {
+      "published_at": "2026-12-23T17:01:31Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-23T19:11:57.936282Z",
+      "discovered_at": "2026-12-23T19:11:57.936282Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0004",
+      "source": "Studio Tamani",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Mali: A bus fire in Fana reignites the debate on road safety",
+      "url": "https://www.studiotamani.org/211936-mali-lincendie-dun-car-a-fana-relance-le-debat-sur-la-securite-routiere"
+    },
+    {
+      "published_at": "2026-12-23T16:50:16Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-23T19:11:58.113525Z",
+      "discovered_at": "2026-12-23T19:11:58.113525Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": "Other",
+      "country": "Mali",
+      "city": "Bourem",
+      "event_type": "kidnapping",
+      "candidate_event": true,
+      "title": "Mali: A school headteacher kidnapped in the Bourem area",
+      "url": "https://malijet.com/flash-info/313404-mali-un-directeur-decole-enleve-dans-la-zone-de-bourem.html"
+    },
+    {
+      "published_at": "2026-12-23T16:44:23Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-23T19:11:57.770479Z",
+      "discovered_at": "2026-12-23T19:11:57.770479Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "Other",
+      "country": "Mali",
+      "city": "Bourem",
+      "event_type": "kidnapping",
+      "candidate_event": true,
+      "title": "Bourem: A school principal kidnapped by armed men",
+      "url": "https://bamada.net/bourem-un-directeur-decole-enleve-par-des-hommes-armes"
+    },
+    {
+      "published_at": "2026-12-23T13:58:26Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-23T19:12:08.321964Z",
+      "discovered_at": "2026-12-23T19:12:08.321964Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0038",
+      "source": "APAnews (FR)",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Mali: 18 people killed in a bus fire in Fana",
+      "url": "https://fr.apanews.net/tv/mali-18-morts-dans-lincendie-dun-bus-a-fana-2/"
+    },
+    {
+      "published_at": "2026-12-23T13:01:03Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-23T19:11:57.971028Z",
+      "discovered_at": "2026-12-23T19:11:57.971028Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0004",
+      "source": "Studio Tamani",
+      "language": "fr",
+      "actor": "Other",
+      "country": "Mali",
+      "city": "Bourem",
+      "event_type": "kidnapping",
+      "candidate_event": true,
+      "title": "Bourem: A school headteacher kidnapped by armed men",
+      "url": "https://www.studiotamani.org/211895-bourem-un-directeur-decole-enleve-par-des-hommes-armes"
+    },
     {
       "published_at": "2026-12-23T10:34:27Z",
       "published_date_source": "jsonld:datePublished",
@@ -3966,168 +4149,6 @@
       "candidate_event": false,
       "title": "Nigeria shuts some Niger border crossings over refugee influx",
       "url": "https://www.trtworld.com/article/8d3eae87f148"
-    },
-    {
-      "published_at": "2026-12-22T08:13:29Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T11:49:28.481247Z",
-      "discovered_at": "2026-12-22T11:49:28.481247Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0188",
-      "source": "Libreinfo.net",
-      "language": "fr",
-      "actor": "Other",
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Ouagadougou: Over 100 small houses destroyed in an operation against prostitution",
-      "url": "https://libreinfo.net/ouagadougou-plus-de-100-maisonnettes-detruites-dans-une-operation-contre-la-prostitution/"
-    },
-    {
-      "published_at": "2026-12-22T07:47:25.577000Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T11:49:34.488761Z",
-      "discovered_at": "2026-12-22T11:49:34.488761Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0195",
-      "source": "Anadolu Africa (EN)",
-      "language": "en",
-      "actor": null,
-      "country": "Niger",
-      "city": null,
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Nigeria closes Niger border crossings amid migrant influx, security fears",
-      "url": "https://www.aa.com.tr/en/africa/nigeria-closes-niger-border-crossings-amid-migrant-influx-security-fears/4166696"
-    },
-    {
-      "published_at": "2026-12-22T07:03:41Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T11:49:29.418125Z",
-      "discovered_at": "2026-12-22T11:49:29.418125Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0012",
-      "source": "Sidwaya",
-      "language": "fr",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "Fight against prostitution: brothels closed down in Zongo",
-      "url": "https://www.sidwaya.info/2026/12/22/lutte-contre-la-prostitution-des-maisons-closes-demantelees-a-zongo/"
-    },
-    {
-      "published_at": "2026-12-22T07:01:55.194000Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T11:49:35.142249Z",
-      "discovered_at": "2026-12-22T11:49:35.142249Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0094",
-      "source": "TRT Français",
-      "language": "fr",
-      "actor": null,
-      "country": null,
-      "city": null,
-      "event_type": "kidnapping",
-      "candidate_event": false,
-      "title": "Algiers frees six Chinese nationals kidnapped by an ISIS-affiliated terrorist group in the Sahel",
-      "url": "https://www.trtfrancais.com/article/1830f8eec37b"
-    },
-    {
-      "published_at": "2026-12-22T06:52:56Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T11:49:33.008857Z",
-      "discovered_at": "2026-12-22T11:49:33.008857Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0198",
-      "source": "TSA (Tout sur l'Algérie - Afrique)",
-      "language": "fr",
-      "actor": null,
-      "country": null,
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "Road accidents: Three people killed in a pile-up in Djelfa",
-      "url": "https://www.tsa-algerie.com/accidents-de-la-route-trois-morts-dans-un-carambolage-a-djelfa/"
-    },
-    {
-      "published_at": "2026-12-22T06:44:58Z",
-      "published_date_source": "opengraph",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T11:49:33.620749Z",
-      "discovered_at": "2026-12-22T11:49:33.620749Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0121",
-      "source": "AllAfrica (English Edition)",
-      "language": "en",
-      "actor": null,
-      "country": "Niger",
-      "city": "Diffa",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Nigeria: Nigeria Shuts Borders With Niger Over Suspected Terrorists' Exploitation of Migrant Influx",
-      "url": "https://allafrica.com/stories/202612220117.html"
-    },
-    {
-      "published_at": "2026-12-22T05:00:01Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T11:49:28.118822Z",
-      "discovered_at": "2026-12-22T11:49:28.118822Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0053",
-      "source": "Human Rights Watch Africa",
-      "language": "en",
-      "actor": "State",
-      "country": "Niger",
-      "city": "Diffa",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Niger: Arab Community Faces Mass Expulsion",
-      "url": "https://www.hrw.org/news/2026/12/22/niger-arab-community-faces-mass-expulsion"
-    },
-    {
-      "published_at": "2026-12-22T05:00:00Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-23T00:39:42.944841Z",
-      "discovered_at": "2026-12-23T00:39:42.944841Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0097",
-      "source": "Libération (CheckNews/Afrique)",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Diffa",
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "Sahel \"The police confiscated our identity cards and ordered us to leave\": The Mahamid Arabs expelled from Niger",
-      "url": "https://www.liberation.fr/international/afrique/les-policiers-ont-confisque-nos-cartes-didentite-et-nous-ont-ordonne-de-partir-les-arabes-mahamid-chasses-du-niger-20261222_OTB6YCAGWBAXHGLDUL6ZLOOEFM/"
-    },
-    {
-      "published_at": "2026-12-22T03:19:00Z",
-      "published_date_source": "html:time",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T02:19:10.451884Z",
-      "discovered_at": "2026-12-22T02:19:10.451884Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0017",
-      "source": "Le Sahel",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Zinder",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Zinder in the grip of popular fervour and Kokowa fever: the people, impatient, already ready to thrill to the rhythm of the fights",
-      "url": "https://www.lesahel.org/zinder-sous-la-ferveur-populaire-et-la-fievre-du-kokowa-la-population-impatiente-deja-prete-a-vibrer-au-rythme-des-combats/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."

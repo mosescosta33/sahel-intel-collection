@@ -1,5 +1,149 @@
 [
   {
+    "id": "e595c74c17bc55918a49019daa094148e85b4236",
+    "event_date": "2026-12-22",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-23T13:01:03Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-23T19:11:57.971028Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "kidnapping",
+    "country": "Mali",
+    "city": "Bourem",
+    "lat": 16.9667,
+    "lng": -0.35,
+    "locations": [
+      {
+        "name": "Bourem",
+        "country": "Mali",
+        "lat": 16.9667,
+        "lng": -0.35,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Bourem: A school headteacher kidnapped by armed men",
+    "summary": "Abdoulaye Alassane Baby, known as \"Rougeot\", headteacher of the Tin-Fanda school, was kidnapped on Tuesday 22 December by unidentified armed men. The incident took place in Agamhor, in the Cercle of Almoustrat, in the north of the country. Studio Tamani, which reported the news, states that it is still not known how or why he was targeted.",
+    "sources": [
+      "Studio Tamani",
+      "Bamada",
+      "Malijet"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 3,
+    "report_urls": [
+      "https://www.studiotamani.org/211895-bourem-un-directeur-decole-enleve-par-des-hommes-armes",
+      "https://bamada.net/bourem-un-directeur-decole-enleve-par-des-hommes-armes",
+      "https://malijet.com/flash-info/313404-mali-un-directeur-decole-enleve-dans-la-zone-de-bourem.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.studiotamani.org/211895-bourem-un-directeur-decole-enleve-par-des-hommes-armes",
+        "source": "Studio Tamani",
+        "title": "Bourem: A school headteacher kidnapped by armed men",
+        "summary": "A school headteacher kidnapped in the Bourem Cercle. Abdoulaye Alassane Baby, known as Rougeot, headteacher of the school in Tin-Fanda, was kidnapped on Tuesday, 22 December in Agamhor, in the cercle of Almoustrat, by unidentified armed men. The circumstances and motives behind this kidnapping remain unknown.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      },
+      {
+        "url": "https://bamada.net/bourem-un-directeur-decole-enleve-par-des-hommes-armes",
+        "source": "Bamada",
+        "title": "Bourem: A school principal kidnapped by armed men",
+        "summary": "A school headteacher kidnapped in the Bourem Cercle. Abdoulaye Alassane Baby, known as Rougeot, headteacher of the school in Tin-Fanda, was kidnapped on Tuesday 22 December in Agamhor, in the cercle of Almoustrat, by unidentified armed men. The circumstances and motives behind this kidnapping remain unknown.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      },
+      {
+        "url": "https://malijet.com/flash-info/313404-mali-un-directeur-decole-enleve-dans-la-zone-de-bourem.html",
+        "source": "Malijet",
+        "title": "Mali: A school headteacher kidnapped in the Bourem area",
+        "summary": "Abdoulaye Alassane Baby, known as \"Rougeot\", headteacher of the Tin-Fanda school, was kidnapped on Tuesday 22 December by unidentified armed men. The incident took place in Agamhor, in the Cercle of Almoustrat, in the north of the country. Studio Tamani, which reported the news, states that it is still not known how or why he was targeted.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-23T19:11:57.971028Z",
+    "updated_at": "2026-12-23T19:11:58.113525Z",
+    "extraction_confidence": "low",
+    "victim_categories": [],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-23T19:11:57.971028Z",
+        "type": "event_created",
+        "source": "Studio Tamani"
+      },
+      {
+        "at": "2026-12-23T19:11:57.770479Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Bamada"
+      },
+      {
+        "at": "2026-12-23T19:11:58.113525Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Malijet"
+      }
+    ],
+    "corroboration": "multi-source",
+    "confidence": "moderate-high",
+    "independent_source_domains": [
+      "studiotamani.org",
+      "bamada.net",
+      "malijet.com"
+    ],
+    "independent_source_count": 3,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "multi-source corroboration"
+    ]
+  },
+  {
     "id": "0c3ddf23fd92d3fd9c7f3406b3d1015bc4e8b4a3",
     "event_date": "2026-12-22",
     "event_date_confidence": "publication-proxy",
@@ -3875,9 +4019,10 @@
       }
     ],
     "title": "Mali: The army announces the release of 18 Chinese hostages",
-    "summary": "The Malian Armed Forces (FAMa) announced on Wednesday the release of 18 Chinese nationals who had been abducted from mining sites in the Yanfolila Cercle, in the south of the country, following a military operation carried out on 13 December. . According to the Malian army, the Chinese nationals had been kidnapped on 11 December by armed groups described as \"terrorists\", in the villages of Béréko and Zambala, which are part of the Filamana sub-prefecture.",
+    "summary": "Kinshasa, 16 December 2026 (ACP).- The Malian Armed Forces (FAMA) announced on Wednesday the release of 18 Chinese nationals who had been abducted from mining sites in Yanfolila, in the south of the country, following a military operation carried out on 13 December, according to international media reports. . \"The Chinese nationals had been kidnapped on 11 December by armed groups described as terrorists in the localities of Béréko and Zambala, which are part of the Filamana sub-prefecture.",
     "sources": [
       "APAnews (FR)",
+      "ACP | Agence Congolaise de Presse",
       "Al Jazeera English",
       "Associated Press Africa"
     ],
@@ -3886,9 +4031,10 @@
       "en"
     ],
     "summary_language": "en",
-    "source_count": 3,
+    "source_count": 4,
     "report_urls": [
       "https://fr.apanews.net/security/mali-larmee-annonce-la-liberation-de-18-otages-chinois/",
+      "https://acp.cd/diplomatie/mali-larmee-annonce-la-liberation-de-18-otages-chinois/",
       "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
       "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6"
     ],
@@ -3898,6 +4044,25 @@
         "source": "APAnews (FR)",
         "title": "Mali: The army announces the release of 18 Chinese hostages",
         "summary": "The Malian Armed Forces (FAMa) announced on Wednesday the release of 18 Chinese nationals who had been abducted from mining sites in the Yanfolila Cercle, in the south of the country, following a military operation carried out on 13 December. . According to the Malian army, the Chinese nationals had been kidnapped on 11 December by armed groups described as \"terrorists\", in the villages of Béréko and Zambala, which are part of the Filamana sub-prefecture.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      },
+      {
+        "url": "https://acp.cd/diplomatie/mali-larmee-annonce-la-liberation-de-18-otages-chinois/",
+        "source": "ACP | Agence Congolaise de Presse",
+        "title": "Mali: The army announces the release of 18 Chinese hostages",
+        "summary": "Kinshasa, 16 December 2026 (ACP).- The Malian Armed Forces (FAMA) announced on Wednesday the release of 18 Chinese nationals who had been abducted from mining sites in Yanfolila, in the south of the country, following a military operation carried out on 13 December, according to international media reports. . \"The Chinese nationals had been kidnapped on 11 December by armed groups described as terrorists in the localities of Béréko and Zambala, which are part of the Filamana sub-prefecture.",
         "summary_basis": "translated-excerpt",
         "summary_language": "en",
         "fatalities_min": null,
@@ -3977,6 +4142,11 @@
         "source": "APAnews (FR)"
       },
       {
+        "at": "2026-12-23T19:12:24.192674Z",
+        "type": "corroboration_or_geography_update",
+        "source": "ACP | Agence Congolaise de Presse"
+      },
+      {
         "at": "2026-12-17T06:06:23.101040Z",
         "type": "corroboration_or_geography_update",
         "source": "Al Jazeera English"
@@ -3991,10 +4161,11 @@
     "confidence": "high",
     "independent_source_domains": [
       "fr.apanews.net",
+      "acp.cd",
       "aljazeera.com",
       "apnews.com"
     ],
-    "independent_source_count": 3,
+    "independent_source_count": 4,
     "significance": "MAJOR",
     "significance_reasons": [
       "strategic/severe event pattern",
