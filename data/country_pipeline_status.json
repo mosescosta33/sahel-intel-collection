@@ -1,39 +1,39 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T00:37:22.005357Z",
-  "run_id": "4e635b5b5b14acd7bf67d705e6cfa9027516cb5d",
+  "generated_at": "2026-12-24T09:31:27.580801Z",
+  "run_id": "726ad96612ef2ab631753a0060d812225808ba86",
   "pipelines": {
     "Mali": {
       "sources": 14,
-      "discovered": 788,
-      "included": 4,
-      "excluded": 45,
-      "errors": 0,
-      "duplicates": 0,
-      "pending": 0,
-      "status": "DEGRADED",
-      "reached_sources": 12,
-      "failed_sources": 2,
-      "note": "Mali lane; 10 priority query terms configured"
-    },
-    "Burkina Faso": {
-      "sources": 14,
-      "discovered": 709,
+      "discovered": 708,
       "included": 2,
-      "excluded": 43,
+      "excluded": 45,
       "errors": 1,
       "duplicates": 0,
       "pending": 0,
       "status": "DEGRADED",
       "reached_sources": 11,
       "failed_sources": 3,
+      "note": "Mali lane; 10 priority query terms configured"
+    },
+    "Burkina Faso": {
+      "sources": 14,
+      "discovered": 706,
+      "included": 3,
+      "excluded": 32,
+      "errors": 2,
+      "duplicates": 0,
+      "pending": 0,
+      "status": "DEGRADED",
+      "reached_sources": 12,
+      "failed_sources": 2,
       "note": "Burkina Faso lane; 8 priority query terms configured"
     },
     "Niger": {
       "sources": 10,
-      "discovered": 471,
-      "included": 1,
-      "excluded": 33,
+      "discovered": 462,
+      "included": 3,
+      "excluded": 37,
       "errors": 0,
       "duplicates": 0,
       "pending": 0,
@@ -43,16 +43,16 @@
       "note": "Niger lane; 8 priority query terms configured"
     },
     "Regional": {
-      "sources": 176,
-      "discovered": 12932,
+      "sources": 177,
+      "discovered": 13626,
       "included": 0,
-      "excluded": 22,
-      "errors": 0,
+      "excluded": 23,
+      "errors": 1,
       "duplicates": 0,
       "pending": 0,
       "status": "DEGRADED",
       "reached_sources": 154,
-      "failed_sources": 22,
+      "failed_sources": 23,
       "note": "Regional/cross-border lane; 7 priority query terms configured"
     }
   }
