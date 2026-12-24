@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-23T19:15:38.368543Z",
+  "generated_at": "2026-12-24T00:37:15.975031Z",
   "window_days": 30,
-  "cutoff": "2026-11-23",
-  "reports": 747,
-  "incident_reports": 209,
-  "candidate_events": 141,
-  "corroborated_events": 37,
-  "mapped_events": 103,
-  "mapped_locations": 175,
-  "distinct_sources": 114,
+  "cutoff": "2026-11-24",
+  "reports": 752,
+  "incident_reports": 210,
+  "candidate_events": 139,
+  "corroborated_events": 35,
+  "mapped_events": 102,
+  "mapped_locations": 174,
+  "distinct_sources": 116,
   "by_actor": {
-    "State": 88,
+    "State": 85,
     "Other": 27,
     "JNIM": 20,
-    "IS Sahel": 4,
+    "IS Sahel": 5,
     "Africa Corps/Wagner": 2
   },
   "by_country": {
-    "Mali": 127,
+    "Mali": 125,
     "Niger": 9,
     "Burkina Faso": 5
   },
   "by_event_type": {
-    "security operation": 56,
+    "security operation": 54,
     "attack": 27,
-    "kidnapping": 22,
-    "clash": 8,
+    "kidnapping": 23,
+    "clash": 7,
     "territorial seizure/blockade": 6,
     "air/drone strike": 5,
     "offensive/campaign": 5,
@@ -34,12 +34,12 @@
     "raid": 4
   },
   "by_language": {
-    "fr": 590,
+    "fr": 595,
     "en": 101,
     "ar": 56
   },
   "by_confidence": {
-    "moderate": 66,
+    "moderate": 64,
     "low": 62,
     "moderate-high": 10,
     "high": 3
@@ -48,7 +48,7 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 96
+      "count": 98
     },
     {
       "source_code": "SRC-0006",
@@ -93,7 +93,7 @@
     {
       "source_code": "SRC-0085",
       "source": "Seneweb",
-      "count": 15
+      "count": 16
     },
     {
       "source_code": "SRC-0011",
@@ -109,7 +109,7 @@
   "top_locations": [
     {
       "location": "Mali",
-      "count": 38
+      "count": 37
     },
     {
       "location": "Bamako",
@@ -121,7 +121,7 @@
     },
     {
       "location": "Kidal",
-      "count": 17
+      "count": 16
     },
     {
       "location": "Niono",
@@ -157,11 +157,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-24",
-      "reports": 17,
-      "events": 9
-    },
     {
       "date": "2026-11-25",
       "reports": 42,
@@ -290,11 +285,11 @@
     {
       "date": "2026-12-20",
       "reports": 19,
-      "events": 10
+      "events": 11
     },
     {
       "date": "2026-12-21",
-      "reports": 47,
+      "reports": 48,
       "events": 7
     },
     {
@@ -304,7 +299,12 @@
     },
     {
       "date": "2026-12-23",
-      "reports": 13,
+      "reports": 17,
+      "events": 0
+    },
+    {
+      "date": "2026-12-24",
+      "reports": 0,
       "events": 0
     }
   ],
@@ -1494,6 +1494,94 @@
       "significance": "ROUTINE",
       "significance_reasons": [
         "limited currently observed significance"
+      ]
+    },
+    {
+      "id": "00652704988398a5d2c72dd7344d9f51a16e3593",
+      "event_date": "2026-12-20",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-21T15:22:25Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-24T00:34:45.487675Z",
+      "actor": "IS Sahel",
+      "perpetrator": null,
+      "target": "IS Sahel",
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "IS Sahel"
+      ],
+      "parent_report_id": null,
+      "event_type": "kidnapping",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Mali: Six Chinese hostages rescued by Algerian intelligence services after more than a year in captivity",
+      "summary": "Six Chinese nationals, who were abducted over a year ago in northern Mali by an armed group affiliated with the Islamic State organisation in the Sahel, were rescued on Sunday, 20 December, by the security services of the Algerian army, the Ministry of National Defence (MDN) announced on Monday. The Ministry attributed their release to a \"high-quality intelligence operation\", without specifying the circumstances of their handover to the Algerian authorities or the place of their detention.",
+      "sources": [
+        "Twala"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://twala.info/fr/fil-actualite/mali-otages-chinois-services-renseignement-algeriens/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://twala.info/fr/fil-actualite/mali-otages-chinois-services-renseignement-algeriens/",
+          "source": "Twala",
+          "title": "Mali: Six Chinese hostages rescued by Algerian intelligence services after more than a year in captivity",
+          "summary": "Six Chinese nationals, who were abducted over a year ago in northern Mali by an armed group affiliated with the Islamic State organisation in the Sahel, were rescued on Sunday, 20 December, by the security services of the Algerian army, the Ministry of National Defence (MDN) announced on Monday. The Ministry attributed their release to a \"high-quality intelligence operation\", without specifying the circumstances of their handover to the Algerian authorities or the place of their detention.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-24T00:34:45.487675Z",
+      "updated_at": "2026-12-24T00:34:45.487675Z",
+      "extraction_confidence": "low",
+      "victim_categories": [],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-24T00:34:45.487675Z",
+          "type": "event_created",
+          "source": "Twala"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "twala.info"
+      ],
+      "independent_source_count": 1,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
       ]
     },
     {
@@ -3324,112 +3412,45 @@
       "significance_reasons": [
         "operational security event"
       ]
-    },
-    {
-      "id": "58beba544a8626e821d39cbb931226632e2e38a0",
-      "event_date": "2026-12-18",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": "2026-12-18T10:51:14Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-18T13:28:15.481604Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": "Kidal",
-      "lat": 18.4411,
-      "lng": 1.4078,
-      "locations": [
-        {
-          "name": "Kidal",
-          "country": "Mali",
-          "lat": 18.4411,
-          "lng": 1.4078,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Anéfis",
-          "country": "Mali",
-          "lat": 18.0667,
-          "lng": 0.6167,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Securing the territory: review of precision strikes carried out by the FAMa in Diabaly, Kidal and Anéfis",
-      "summary": "Military pressure is not easing across the entire national territory. In a statement released on Friday, 18 December 2026 through the Directorate of Information and Public Relations of the Armed Forces (DIRPA), the General Staff of the Armed Forces, under the command of General Élisée Jean Dao, presented a new, particularly telling interim assessment of Operation Dougoukoloko.",
-      "sources": [
-        "Bamada"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://bamada.net/securisation-du-territoire-bilan-des-frappes-de-precision-menees-par-les-fama-a-diabaly-kidal-et-anefis"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://bamada.net/securisation-du-territoire-bilan-des-frappes-de-precision-menees-par-les-fama-a-diabaly-kidal-et-anefis",
-          "source": "Bamada",
-          "title": "Securing the territory: review of precision strikes carried out by the FAMa in Diabaly, Kidal and Anéfis",
-          "summary": "Military pressure is not easing across the entire national territory. In a statement released on Friday, 18 December 2026 through the Directorate of Information and Public Relations of the Armed Forces (DIRPA), the General Staff of the Armed Forces, under the command of General Élisée Jean Dao, presented a new, particularly telling interim assessment of Operation Dougoukoloko.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-18T13:28:15.481604Z",
-      "updated_at": "2026-12-18T13:28:15.481604Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-18T13:28:15.481604Z",
-          "type": "event_created",
-          "source": "Bamada"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "bamada.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "multi-location activity"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-23T20:47:34Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-24T00:34:30.789427Z",
+      "discovered_at": "2026-12-24T00:34:30.789427Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0085",
+      "source": "Seneweb",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Abdourahmane Tiani: 'Africa's tragedy is not just that it encountered France, but...'",
+      "url": "https://www.seneweb.com/fr/news/Afrique/abdourahmane-tiani-le-drame-de-lafrique-nest-pas-uniquement-davoir-rencontre-la-france-mais_n_999007291.html"
+    },
+    {
+      "published_at": "2026-12-23T20:44:51Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-24T00:34:31.157065Z",
+      "discovered_at": "2026-12-24T00:34:31.157065Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0203",
+      "source": "Presidence du Mali (Portail Officiel)",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "END OF THE 3RD COLLEGE OF HEADS OF STATE OF THE AES: General of the Army Abdourahamane TIANI assumes the presidency of the Confederation",
+      "url": "https://koulouba.ml/fin-du-3%e1%b5%89-college-des-chefs-detat-de-laes-le-general-darmee-abdourahamane-tiani-prend-la-presidence-de-la-confederation/"
+    },
     {
       "published_at": "2026-12-23T20:32:02.073000Z",
       "published_date_source": "jsonld:datePublished",
@@ -3447,6 +3468,42 @@
       "candidate_event": false,
       "title": "Algeria hands over six Chinese hostages held in Mali to the Chinese Embassy in Algiers",
       "url": "https://www.aa.com.tr/fr/monde/l-alg%C3%A9rie-remet-%C3%A0-l-ambassade-de-chine-%C3%A0-alger-six-otages-chinois-retenus-au-mali/4169036"
+    },
+    {
+      "published_at": "2026-12-23T20:19:12Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-24T00:34:25.579595Z",
+      "discovered_at": "2026-12-24T00:34:25.579595Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": null,
+      "event_type": "kidnapping",
+      "candidate_event": false,
+      "title": "Algeria hands over six Chinese hostages held in Mali to the Chinese Embassy in Algiers",
+      "url": "https://bamada.net/lalgerie-remet-a-lambassade-de-chine-a-alger-six-otages-chinois-retenus-au-mali"
+    },
+    {
+      "published_at": "2026-12-23T19:57:12Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-24T00:34:25.503970Z",
+      "discovered_at": "2026-12-24T00:34:25.503970Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Mali: A bus fire in Fana reignites the debate on road safety",
+      "url": "https://bamada.net/mali-lincendie-dun-car-a-fana-relance-le-debat-sur-la-securite-routiere"
     },
     {
       "published_at": "2026-12-23T18:53:24Z",
@@ -4077,78 +4134,6 @@
       "candidate_event": true,
       "title": "Tessalit, San, Gourma-Rharous: The army announces three strikes in two days",
       "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313381-tessalit-san-gourma-rharous-larmee-annonce-trois-frappe.html"
-    },
-    {
-      "published_at": "2026-12-22T09:59:29Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T11:49:34.289162Z",
-      "discovered_at": "2026-12-22T11:49:34.289162Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": null,
-      "country": null,
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "YANFOLILA: Two dangerous robbers arrested by BMI officers",
-      "url": "https://bamada.net/yanfolila-deux-redoutables-braqueurs-arretes-par-les-elements-de-la-bmi"
-    },
-    {
-      "published_at": "2026-12-22T09:13:47Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T11:49:32.095581Z",
-      "discovered_at": "2026-12-22T11:49:32.095581Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0021",
-      "source": "BBC Africa",
-      "language": "en",
-      "actor": "State",
-      "country": "Niger",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "published_at": "2026-12-22T09:13:47Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T11:49:33.273211Z",
-      "discovered_at": "2026-12-22T11:49:33.273211Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0021",
-      "source": "BBC Africa",
-      "language": "en",
-      "actor": "State",
-      "country": "Niger",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say. 2 hrs ago Africa",
-      "url": "https://www.bbc.com/news/articles/cxvgg3pz8zl2o"
-    },
-    {
-      "published_at": "2026-12-22T08:24:00.606000Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T11:49:33.901538Z",
-      "discovered_at": "2026-12-22T11:49:33.901538Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0106",
-      "source": "TRT World (Africa)",
-      "language": "en",
-      "actor": null,
-      "country": "Niger",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Nigeria shuts some Niger border crossings over refugee influx",
-      "url": "https://www.trtworld.com/article/8d3eae87f148"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
