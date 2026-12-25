@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-25T11:48:13.354821Z",
+  "generated_at": "2026-12-25T18:55:42.692048Z",
   "window_days": 30,
   "cutoff": "2026-11-25",
-  "reports": 766,
-  "incident_reports": 215,
-  "candidate_events": 142,
-  "corroborated_events": 38,
-  "mapped_events": 103,
-  "mapped_locations": 169,
+  "reports": 767,
+  "incident_reports": 217,
+  "candidate_events": 145,
+  "corroborated_events": 40,
+  "mapped_events": 105,
+  "mapped_locations": 173,
   "distinct_sources": 126,
   "by_actor": {
     "State": 83,
-    "Other": 30,
-    "JNIM": 21,
+    "Other": 32,
+    "JNIM": 22,
     "IS Sahel": 6,
     "Africa Corps/Wagner": 2
   },
   "by_country": {
-    "Mali": 122,
-    "Burkina Faso": 12,
+    "Mali": 123,
+    "Burkina Faso": 14,
     "Niger": 8
   },
   "by_event_type": {
-    "security operation": 54,
-    "kidnapping": 26,
+    "security operation": 55,
+    "kidnapping": 27,
     "attack": 25,
-    "civilian targeting": 7,
+    "civilian targeting": 8,
     "clash": 7,
     "air/drone strike": 6,
     "territorial seizure/blockade": 6,
@@ -36,11 +36,11 @@
   "by_language": {
     "fr": 594,
     "en": 108,
-    "ar": 64
+    "ar": 65
   },
   "by_confidence": {
+    "moderate": 66,
     "low": 64,
-    "moderate": 63,
     "moderate-high": 10,
     "high": 5
   },
@@ -48,12 +48,12 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 91
+      "count": 92
     },
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 59
+      "count": 61
     },
     {
       "source_code": "SRC-0005",
@@ -83,7 +83,12 @@
     {
       "source_code": "SRC-0004",
       "source": "Studio Tamani",
-      "count": 17
+      "count": 18
+    },
+    {
+      "source_code": "SRC-0011",
+      "source": "LeFaso.net",
+      "count": 16
     },
     {
       "source_code": "SRC-0085",
@@ -91,25 +96,20 @@
       "count": 16
     },
     {
-      "source_code": "SRC-0011",
-      "source": "LeFaso.net",
-      "count": 15
-    },
-    {
       "source_code": "SRC-0017",
       "source": "Le Sahel",
       "count": 15
     },
     {
-      "source_code": "SRC-0012",
-      "source": "Sidwaya",
+      "source_code": "SRC-0010",
+      "source": "Burkina24",
       "count": 14
     }
   ],
   "top_locations": [
     {
       "location": "Mali",
-      "count": 39
+      "count": 40
     },
     {
       "location": "Bamako",
@@ -128,6 +128,10 @@
       "count": 11
     },
     {
+      "location": "Ouagadougou",
+      "count": 9
+    },
+    {
       "location": "Gao",
       "count": 8
     },
@@ -140,8 +144,8 @@
       "count": 8
     },
     {
-      "location": "Ouagadougou",
-      "count": 7
+      "location": "Fada N'Gourma",
+      "count": 6
     },
     {
       "location": "Mopti",
@@ -150,10 +154,6 @@
     {
       "location": "Tillabéri",
       "count": 6
-    },
-    {
-      "location": "Douentza",
-      "count": 5
     }
   ],
   "daily": [
@@ -285,11 +285,11 @@
     {
       "date": "2026-12-21",
       "reports": 50,
-      "events": 12
+      "events": 13
     },
     {
       "date": "2026-12-22",
-      "reports": 41,
+      "reports": 42,
       "events": 5
     },
     {
@@ -299,16 +299,243 @@
     },
     {
       "date": "2026-12-24",
-      "reports": 37,
+      "reports": 38,
       "events": 1
     },
     {
       "date": "2026-12-25",
-      "reports": 12,
-      "events": 1
+      "reports": 27,
+      "events": 3
     }
   ],
   "latest_events": [
+    {
+      "id": "e9d037fca2cb58c2885efe71145b4140cdb998e0",
+      "event_date": "2026-12-25",
+      "event_date_confidence": "publication-proxy",
+      "event_date_source": "jsonld:datePublished",
+      "published_at": "2026-12-25T12:56:20Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T18:53:08.941893Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "kidnapping",
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "lat": 12.3714,
+      "lng": -1.5197,
+      "locations": [
+        {
+          "name": "Ouagadougou",
+          "country": "Burkina Faso",
+          "lat": 12.3714,
+          "lng": -1.5197,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Image Publié le 25 décembre 2026 Afrique Burkina: un influent pasteur enlevé par des \"hommes armés\" à Ouagadougou, selon sa communauté Un influent pasteur et président des Assemblées de Dieu au Burkina Faso a été enlevé fin novembre à Ouagadougou par des \"hommes armés non identifiés\"…",
+      "summary": "Le chef de la junte militaire du Burkina Faso, le capitaine Ibrahim Traoré (c), le 4 mars 2023 à Ouagadougou Un influent pasteur et président des Assemblées de Dieu au Burkina Faso a été enlevé fin novembre à Ouagadougou par des \"hommes armés non identifiés\", a annoncé sa communauté dans un communiqué jeudi soir. Le Burkina est dirigé depuis quatre ans par la junte autoritaire du capitaine Ibrahim Traoré qui revendique de ne pas être une démocratie et réprime toute voix critique.",
+      "sources": [
+        "TV5MONDE Afrique"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "fr",
+      "source_count": 1,
+      "report_urls": [
+        "https://information.tv5monde.com/afrique/burkina-un-influent-pasteur-enleve-par-des-hommes-armes-ouagadougou-selon-sa-communaute-2850349"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://information.tv5monde.com/afrique/burkina-un-influent-pasteur-enleve-par-des-hommes-armes-ouagadougou-selon-sa-communaute-2850349",
+          "source": "TV5MONDE Afrique",
+          "title": "Image Publié le 25 décembre 2026 Afrique Burkina: un influent pasteur enlevé par des \"hommes armés\" à Ouagadougou, selon sa communauté Un influent pasteur et président des Assemblées de Dieu au Burkina Faso a été enlevé fin novembre à Ouagadougou par des \"hommes armés non identifiés\"…",
+          "summary": "Le chef de la junte militaire du Burkina Faso, le capitaine Ibrahim Traoré (c), le 4 mars 2023 à Ouagadougou Un influent pasteur et président des Assemblées de Dieu au Burkina Faso a été enlevé fin novembre à Ouagadougou par des \"hommes armés non identifiés\", a annoncé sa communauté dans un communiqué jeudi soir. Le Burkina est dirigé depuis quatre ans par la junte autoritaire du capitaine Ibrahim Traoré qui revendique de ne pas être une démocratie et réprime toute voix critique.",
+          "summary_basis": "source-excerpt",
+          "summary_language": "fr",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "security_force",
+            "religious_personnel"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-25T18:53:08.941893Z",
+      "updated_at": "2026-12-25T18:53:08.941893Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "security_force",
+        "religious_personnel"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-25T18:53:08.941893Z",
+          "type": "event_created",
+          "source": "TV5MONDE Afrique"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "information.tv5monde.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern"
+      ]
+    },
+    {
+      "id": "0065e1ec589aca96f2b7498b9a68da5a23cc7956",
+      "event_date": "2026-12-25",
+      "event_date_confidence": "publication-proxy",
+      "event_date_source": "jsonld:datePublished",
+      "published_at": "2026-12-25T11:29:47Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T18:53:08.511158Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "civilian targeting",
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "lat": 12.3714,
+      "lng": -1.5197,
+      "locations": [
+        {
+          "name": "Ouagadougou",
+          "country": "Burkina Faso",
+          "lat": 12.3714,
+          "lng": -1.5197,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Fada N'Gourma",
+          "country": "Burkina Faso",
+          "lat": 12.0616,
+          "lng": 0.3584,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "At least 30 civilians killed in eastern Burkina Faso attack",
+      "summary": "Burkinabe gendarmes patrol near the barracks of the Presidential Security Regiment (RSP) in Ouagadougou, Burkina Faso, on September 29, 2015. /VCG At least 30 civilians, including women and children, were killed in a gun attack in eastern Burkina Faso on Monday, local sources told AFP on Thursday. The attackers, who stormed the villages on motorcycles, rounded up women and children in small groups before opening fire.",
+      "sources": [
+        "CGTN Africa"
+      ],
+      "languages": [
+        "en"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://newsaf.cgtn.com/news/2026-12-25/At-least-30-civilians-killed-in-eastern-Burkina-Faso-attack-1TabovhbO1y/p.html"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://newsaf.cgtn.com/news/2026-12-25/At-least-30-civilians-killed-in-eastern-Burkina-Faso-attack-1TabovhbO1y/p.html",
+          "source": "CGTN Africa",
+          "title": "At least 30 civilians killed in eastern Burkina Faso attack",
+          "summary": "Burkinabe gendarmes patrol near the barracks of the Presidential Security Regiment (RSP) in Ouagadougou, Burkina Faso, on September 29, 2015. /VCG At least 30 civilians, including women and children, were killed in a gun attack in eastern Burkina Faso on Monday, local sources told AFP on Thursday. The attackers, who stormed the villages on motorcycles, rounded up women and children in small groups before opening fire.",
+          "summary_basis": "source-excerpt",
+          "summary_language": "en",
+          "fatalities_min": 30,
+          "fatalities_max": 30,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "security_force"
+          ],
+          "civilian_targeting_flag": true,
+          "casualty_claims": [
+            {
+              "kind": "fatalities",
+              "count": 30,
+              "victim_text": "civilians",
+              "claimant": "CGTN Africa",
+              "status": "reported",
+              "evidence": "At least 30 civilians killed in eastern Burkina Faso attack Burkinabe gendarmes patrol near the barracks of the Presidential Sec"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-25T18:53:08.511158Z",
+      "updated_at": "2026-12-25T18:53:08.511158Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian",
+        "security_force"
+      ],
+      "civilian_targeting_flag": true,
+      "casualty_claims": [
+        {
+          "kind": "fatalities",
+          "count": 30,
+          "victim_text": "civilians",
+          "claimant": "CGTN Africa",
+          "status": "reported",
+          "evidence": "At least 30 civilians killed in eastern Burkina Faso attack Burkinabe gendarmes patrol near the barracks of the Presidential Sec",
+          "source": "CGTN Africa"
+        }
+      ],
+      "fatalities_min": 30,
+      "fatalities_max": 30,
+      "fatalities_best": 30,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-25T18:53:08.511158Z",
+          "type": "event_created",
+          "source": "CGTN Africa"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "newsaf.cgtn.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern",
+        "multi-location activity"
+      ]
+    },
     {
       "id": "01193fd568d99ad1ca7c758527a36107daa4dbae",
       "event_date": "2026-12-25",
@@ -1303,6 +1530,305 @@
       ]
     },
     {
+      "id": "5f615eb9881150ed32dd100da1c64c6d4da1835e",
+      "event_date": "2026-12-21",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "relative-weekday",
+      "published_at": "2026-12-22T22:58:12Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T18:53:19.750136Z",
+      "actor": "JNIM",
+      "perpetrator": "JNIM",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "JNIM"
+      ],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "القاعدة تعلن مسؤوليتها عن الهجوم المسلح الذي استهدف مدينة “نيورو”، الواقعة على الحدود بين مالي وموريتانيا",
+      "summary": "ميثاق /أخبارنا المغربية أعلنت جماعة “نصرة الإسلام والمسلمين”، التابعة لتنظيم “القاعدة”، ، في ليلة الإثنين-الثلاثاء. مسؤوليتها عن الهجوم المسلح الذي استهدف مدينة “نيورو”، الواقعة على الحدود بين مالي وموريتانيا وقالت الجماعة قي البلاغ الذي اطلعت عليه “أخبارنا” أن الهجوم لم يكن موجها بشكل مباشر إلى الشاحنات المغربية ال30 التي كانت محملة بالخضر والفواكه والمتجهة نحو دول إفريقية، بل استهدف المعبر الحدودي، على حد تعبير البلاغ.",
+      "sources": [
+        "mithak.com"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "summary_language": "ar",
+      "source_count": 1,
+      "report_urls": [
+        "https://mithak.com/%D8%A7%D9%84%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%AA%D9%87%D8%A7-%D8%B9%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D9%85%D8%B3/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://mithak.com/%D8%A7%D9%84%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%AA%D9%87%D8%A7-%D8%B9%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D9%85%D8%B3/",
+          "source": "mithak.com",
+          "title": "القاعدة تعلن مسؤوليتها عن الهجوم المسلح الذي استهدف مدينة “نيورو”، الواقعة على الحدود بين مالي وموريتانيا",
+          "summary": "ميثاق /أخبارنا المغربية أعلنت جماعة “نصرة الإسلام والمسلمين”، التابعة لتنظيم “القاعدة”، ، في ليلة الإثنين-الثلاثاء. مسؤوليتها عن الهجوم المسلح الذي استهدف مدينة “نيورو”، الواقعة على الحدود بين مالي وموريتانيا وقالت الجماعة قي البلاغ الذي اطلعت عليه “أخبارنا” أن الهجوم لم يكن موجها بشكل مباشر إلى الشاحنات المغربية ال30 التي كانت محملة بالخضر والفواكه والمتجهة نحو دول إفريقية، بل استهدف المعبر الحدودي، على حد تعبير البلاغ.",
+          "summary_basis": "source-excerpt",
+          "summary_language": "ar",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-25T18:53:19.750136Z",
+      "updated_at": "2026-12-25T18:53:19.750136Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "civilian"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-25T18:53:19.750136Z",
+          "type": "event_created",
+          "source": "mithak.com"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "mithak.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "ROUTINE",
+      "significance_reasons": [
+        "limited currently observed significance"
+      ]
+    },
+    {
+      "id": "661e105f38e21eb5ecbf2987ab6d560da53f66e6",
+      "event_date": "2026-12-21",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-24T13:12:06Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-24T18:57:55.015514Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "civilian targeting",
+      "country": "Burkina Faso",
+      "city": "Fada N'Gourma",
+      "lat": 12.0616,
+      "lng": 0.3584,
+      "locations": [
+        {
+          "name": "Fada N'Gourma",
+          "country": "Burkina Faso",
+          "lat": 12.0616,
+          "lng": 0.3584,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Dori",
+          "country": "Burkina Faso",
+          "lat": 14.0354,
+          "lng": -0.0345,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Burkina Faso: At least 30 civilians killed by \"armed men\" in the east of the country",
+      "summary": "Des soldats burkinabè patrouillent à bord d’un pick-up près de Dori, le 3 février 2020 Au moins 30 civils, dont des femmes et des enfants, ont été tués lundi par des \"hommes armés\" non identifiés dans un village près de Fada N'Gourma, dans l'est du Burkina Faso, a appris l'AFP jeudi de sources locales. Le Burkina, dirigé par une junte depuis un coup d'Etat en 2022, est confronté depuis plus d'une décennie aux violences de groupes jihadistes affiliés à Al-Qaïda et au groupe Etat islamique, qui ont fait des milliers de morts.",
+      "sources": [
+        "Le Figaro (Section Afrique)",
+        "TV5MONDE Afrique"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 2,
+      "report_urls": [
+        "https://www.lefigaro.fr/international/burkina-faso-au-moins-30-civils-tues-par-des-hommes-armes-dans-l-est-du-pays-20261224",
+        "https://information.tv5monde.com/afrique/burkina-au-moins-30-civils-tues-par-des-hommes-armes-dans-lest-2850293"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.lefigaro.fr/international/burkina-faso-au-moins-30-civils-tues-par-des-hommes-armes-dans-l-est-du-pays-20261224",
+          "source": "Le Figaro (Section Afrique)",
+          "title": "Burkina Faso: At least 30 civilians killed by \"armed men\" in the east of the country",
+          "summary": "Armed men killed at least 30 civilians, including women and children, on Monday 21 December in the village of Madéni, in the east of Burkina Faso. Some survivors report a death toll of more than 50 . Skip ad Skip ad At least 30 civilians, including women and children, were killed on Monday by unidentified \"armed men\" in a village near Fada N'Gourma, in eastern Burkina Faso, AFP learned on Thursday from local sources.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": 30,
+          "fatalities_max": 30,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": true,
+          "casualty_claims": [
+            {
+              "kind": "fatalities",
+              "count": 30,
+              "victim_text": "civilians",
+              "claimant": "Le Figaro (Section Afrique)",
+              "status": "reported",
+              "evidence": "Burkina Faso: At least 30 civilians killed by \"armed men\" in the east of the country Burkina Faso: at least 30 civilians killed by \"armed men\""
+            },
+            {
+              "kind": "fatalities",
+              "count": 30,
+              "victim_text": "people",
+              "claimant": "armed-group claim",
+              "status": "reported",
+              "evidence": "he Islamic State group for over a decade, resulting in thousands of deaths. On Monday, \"armed men\" \"killed at least 30 people, including women and children, in Madeni (East)\", a resident of Fada N'Gourma told AFP, where, acco"
+            }
+          ]
+        },
+        {
+          "url": "https://information.tv5monde.com/afrique/burkina-au-moins-30-civils-tues-par-des-hommes-armes-dans-lest-2850293",
+          "source": "TV5MONDE Afrique",
+          "title": "Image Publié le 24 décembre 2026 Afrique Burkina : au moins 30 civils tués par des \"hommes armés\" dans l'est Au moins 30 civils, dont des femmes et des enfants, ont été tués lundi par des \"hommes armés\" non identifiés dans un village près de Fada N'Gourma,…",
+          "summary": "Des soldats burkinabè patrouillent à bord d’un pick-up près de Dori, le 3 février 2020 Au moins 30 civils, dont des femmes et des enfants, ont été tués lundi par des \"hommes armés\" non identifiés dans un village près de Fada N'Gourma, dans l'est du Burkina Faso, a appris l'AFP jeudi de sources locales. Le Burkina, dirigé par une junte depuis un coup d'Etat en 2022, est confronté depuis plus d'une décennie aux violences de groupes jihadistes affiliés à Al-Qaïda et au groupe Etat islamique, qui ont fait des milliers de morts.",
+          "summary_basis": "source-excerpt",
+          "summary_language": "fr",
+          "fatalities_min": 30,
+          "fatalities_max": 30,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "security_force"
+          ],
+          "civilian_targeting_flag": true,
+          "casualty_claims": [
+            {
+              "kind": "fatalities",
+              "count": 30,
+              "victim_text": "civils",
+              "claimant": "TV5MONDE Afrique",
+              "status": "reported",
+              "evidence": "Image Publié le 24 décembre 2026 Afrique Burkina : au moins 30 civils tués par des \"hommes armés\" dans l'est Au moins 30 civils, dont des femmes et des enfants, ont été tués"
+            },
+            {
+              "kind": "fatalities",
+              "count": 30,
+              "victim_text": "personnes",
+              "claimant": "armed-group claim",
+              "status": "reported",
+              "evidence": "ïda et au groupe Etat islamique, qui ont fait des milliers de morts. Lundi, des \"hommes armés\" ont \"tué au moins 30 personnes, dont des femmes et des enfants, à Madéni (Est)\", a indiqué à l'AFP un habitant de Fada N'Gourma, o"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-24T18:57:55.015514Z",
+      "updated_at": "2026-12-25T18:53:08.778708Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian",
+        "armed_group",
+        "security_force"
+      ],
+      "civilian_targeting_flag": true,
+      "casualty_claims": [
+        {
+          "kind": "fatalities",
+          "count": 30,
+          "victim_text": "civilians",
+          "claimant": "Le Figaro (Section Afrique)",
+          "status": "reported",
+          "evidence": "Burkina Faso: At least 30 civilians killed by \"armed men\" in the east of the country Burkina Faso: at least 30 civilians killed by \"armed men\"",
+          "source": "Le Figaro (Section Afrique)"
+        },
+        {
+          "kind": "fatalities",
+          "count": 30,
+          "victim_text": "people",
+          "claimant": "armed-group claim",
+          "status": "reported",
+          "evidence": "he Islamic State group for over a decade, resulting in thousands of deaths. On Monday, \"armed men\" \"killed at least 30 people, including women and children, in Madeni (East)\", a resident of Fada N'Gourma told AFP, where, acco",
+          "source": "Le Figaro (Section Afrique)"
+        },
+        {
+          "kind": "fatalities",
+          "count": 30,
+          "victim_text": "civils",
+          "claimant": "TV5MONDE Afrique",
+          "status": "reported",
+          "evidence": "Image Publié le 24 décembre 2026 Afrique Burkina : au moins 30 civils tués par des \"hommes armés\" dans l'est Au moins 30 civils, dont des femmes et des enfants, ont été tués",
+          "source": "TV5MONDE Afrique"
+        },
+        {
+          "kind": "fatalities",
+          "count": 30,
+          "victim_text": "personnes",
+          "claimant": "armed-group claim",
+          "status": "reported",
+          "evidence": "ïda et au groupe Etat islamique, qui ont fait des milliers de morts. Lundi, des \"hommes armés\" ont \"tué au moins 30 personnes, dont des femmes et des enfants, à Madéni (Est)\", a indiqué à l'AFP un habitant de Fada N'Gourma, o",
+          "source": "TV5MONDE Afrique"
+        }
+      ],
+      "fatalities_min": 30,
+      "fatalities_max": 30,
+      "fatalities_best": 30,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-24T18:57:55.015514Z",
+          "type": "event_created",
+          "source": "Le Figaro (Section Afrique)"
+        },
+        {
+          "at": "2026-12-25T18:53:08.778708Z",
+          "type": "corroboration_or_geography_update",
+          "source": "TV5MONDE Afrique"
+        }
+      ],
+      "corroboration": "limited corroboration",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "lefigaro.fr",
+        "information.tv5monde.com"
+      ],
+      "independent_source_count": 2,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "multi-location activity"
+      ]
+    },
+    {
       "id": "78ed267aec8618eea5f192d6c7d811c2c9fc4fb2",
       "event_date": "2026-12-21",
       "event_date_confidence": "explicit-text",
@@ -1980,142 +2506,6 @@
       "significance": "MAJOR",
       "significance_reasons": [
         "multi-source corroboration"
-      ]
-    },
-    {
-      "id": "661e105f38e21eb5ecbf2987ab6d560da53f66e6",
-      "event_date": "2026-12-21",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-12-24T13:12:06Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T18:57:55.015514Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "civilian targeting",
-      "country": "Burkina Faso",
-      "city": "Fada N'Gourma",
-      "lat": 12.0616,
-      "lng": 0.3584,
-      "locations": [
-        {
-          "name": "Fada N'Gourma",
-          "country": "Burkina Faso",
-          "lat": 12.0616,
-          "lng": 0.3584,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Burkina Faso: At least 30 civilians killed by \"armed men\" in the east of the country",
-      "summary": "Armed men killed at least 30 civilians, including women and children, on Monday 21 December in the village of Madéni, in the east of Burkina Faso. Some survivors report a death toll of more than 50 . Skip ad Skip ad At least 30 civilians, including women and children, were killed on Monday by unidentified \"armed men\" in a village near Fada N'Gourma, in eastern Burkina Faso, AFP learned on Thursday from local sources.",
-      "sources": [
-        "Le Figaro (Section Afrique)"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.lefigaro.fr/international/burkina-faso-au-moins-30-civils-tues-par-des-hommes-armes-dans-l-est-du-pays-20261224"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.lefigaro.fr/international/burkina-faso-au-moins-30-civils-tues-par-des-hommes-armes-dans-l-est-du-pays-20261224",
-          "source": "Le Figaro (Section Afrique)",
-          "title": "Burkina Faso: At least 30 civilians killed by \"armed men\" in the east of the country",
-          "summary": "Armed men killed at least 30 civilians, including women and children, on Monday 21 December in the village of Madéni, in the east of Burkina Faso. Some survivors report a death toll of more than 50 . Skip ad Skip ad At least 30 civilians, including women and children, were killed on Monday by unidentified \"armed men\" in a village near Fada N'Gourma, in eastern Burkina Faso, AFP learned on Thursday from local sources.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": 30,
-          "fatalities_max": 30,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "civilian",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": true,
-          "casualty_claims": [
-            {
-              "kind": "fatalities",
-              "count": 30,
-              "victim_text": "civilians",
-              "claimant": "Le Figaro (Section Afrique)",
-              "status": "reported",
-              "evidence": "Burkina Faso: At least 30 civilians killed by \"armed men\" in the east of the country Burkina Faso: at least 30 civilians killed by \"armed men\""
-            },
-            {
-              "kind": "fatalities",
-              "count": 30,
-              "victim_text": "people",
-              "claimant": "armed-group claim",
-              "status": "reported",
-              "evidence": "he Islamic State group for over a decade, resulting in thousands of deaths. On Monday, \"armed men\" \"killed at least 30 people, including women and children, in Madeni (East)\", a resident of Fada N'Gourma told AFP, where, acco"
-            }
-          ]
-        }
-      ],
-      "created_at": "2026-12-24T18:57:55.015514Z",
-      "updated_at": "2026-12-24T18:57:55.015514Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "civilian",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": true,
-      "casualty_claims": [
-        {
-          "kind": "fatalities",
-          "count": 30,
-          "victim_text": "civilians",
-          "claimant": "Le Figaro (Section Afrique)",
-          "status": "reported",
-          "evidence": "Burkina Faso: At least 30 civilians killed by \"armed men\" in the east of the country Burkina Faso: at least 30 civilians killed by \"armed men\"",
-          "source": "Le Figaro (Section Afrique)"
-        },
-        {
-          "kind": "fatalities",
-          "count": 30,
-          "victim_text": "people",
-          "claimant": "armed-group claim",
-          "status": "reported",
-          "evidence": "he Islamic State group for over a decade, resulting in thousands of deaths. On Monday, \"armed men\" \"killed at least 30 people, including women and children, in Madeni (East)\", a resident of Fada N'Gourma told AFP, where, acco",
-          "source": "Le Figaro (Section Afrique)"
-        }
-      ],
-      "fatalities_min": 30,
-      "fatalities_max": 30,
-      "fatalities_best": 30,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-24T18:57:55.015514Z",
-          "type": "event_created",
-          "source": "Le Figaro (Section Afrique)"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "lefigaro.fr"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
       ]
     },
     {
@@ -3510,298 +3900,225 @@
       "significance_reasons": [
         "strategic/severe event pattern"
       ]
-    },
-    {
-      "id": "fd344a324de1a2e718ba3542d4aff01c2caf3500",
-      "event_date": "2026-12-20",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-year-corrected",
-      "published_at": "2026-12-22T10:16:59Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T11:49:28.518050Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": "Tessalit",
-      "lat": 20.2,
-      "lng": 1.0,
-      "locations": [
-        {
-          "name": "Tessalit",
-          "country": "Mali",
-          "lat": 20.2,
-          "lng": 1.0,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Gourma-Rharous",
-          "country": "Mali",
-          "lat": 16.8833,
-          "lng": -1.9333,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Operation Dougoukoloko: FAMa carry out targeted strikes in Tessalit, San and Gourma-Rharous",
-      "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On the evening of Sunday, 20 December 2020, surveillance operations led to the identification of two (02) pick-up vehicles belonging to armed terrorist groups and camouflaged in the Tessalit area.",
-      "sources": [
-        "Bamada"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://bamada.net/operation-dougoukoloko-les-fama-menent-des-frappes-ciblees-a-tessalit-san-et-gourma-rharous"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://bamada.net/operation-dougoukoloko-les-fama-menent-des-frappes-ciblees-a-tessalit-san-et-gourma-rharous",
-          "source": "Bamada",
-          "title": "Operation Dougoukoloko: FAMa carry out targeted strikes in Tessalit, San and Gourma-Rharous",
-          "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On the evening of Sunday, 20 December 2020, surveillance operations led to the identification of two (02) pick-up vehicles belonging to armed terrorist groups and camouflaged in the Tessalit area.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-22T11:49:28.518050Z",
-      "updated_at": "2026-12-22T11:49:28.518050Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-22T11:49:28.518050Z",
-          "type": "event_created",
-          "source": "Bamada"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "bamada.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "multi-location activity"
-      ]
-    },
-    {
-      "id": "975caac3c5a00fd75b916f3a657e15e1417c48aa",
-      "event_date": "2026-12-20",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-12-21T19:50:33Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T02:19:08.401485Z",
-      "actor": "State",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "kidnapping",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Algeria Receives Six Chinese Nationals Who Had Been Kidnapped In Mali For Over A Year",
-      "summary": "On Sunday, December 20, through the Army Security Services of the General Staff of the National People’s Army, Algeria received, in a special intelligence operation, six Chinese nationals who had been kidnapped for more than a year by an armed terrorist group affiliated with the “Islamic State” in the Sahel region of Mali. According to a statement from the Ministry of National Defense, the individuals in question are: Liu Qijiang, Zhou Wohong, Pan Daiwei, Huang Tianfu, Tu Hongdi, and Zhou Yongyuan.",
-      "sources": [
-        "Echorouk Online (الشروق أونلاين)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.echoroukonline.com/algeria-receives-six-chinese-nationals-who-had-been-kidnapped-in-mali-for-over-a-year"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.echoroukonline.com/algeria-receives-six-chinese-nationals-who-had-been-kidnapped-in-mali-for-over-a-year",
-          "source": "Echorouk Online (الشروق أونلاين)",
-          "title": "Algeria Receives Six Chinese Nationals Who Had Been Kidnapped In Mali For Over A Year",
-          "summary": "On Sunday, December 20, through the Army Security Services of the General Staff of the National People’s Army, Algeria received, in a special intelligence operation, six Chinese nationals who had been kidnapped for more than a year by an armed terrorist group affiliated with the “Islamic State” in the Sahel region of Mali. According to a statement from the Ministry of National Defense, the individuals in question are: Liu Qijiang, Zhou Wohong, Pan Daiwei, Huang Tianfu, Tu Hongdi, and Zhou Yongyuan.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-22T02:19:08.401485Z",
-      "updated_at": "2026-12-22T02:19:08.401485Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-22T02:19:08.401485Z",
-          "type": "event_created",
-          "source": "Echorouk Online (الشروق أونلاين)"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "echoroukonline.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
-    },
-    {
-      "id": "534bb8f2cad87e4f1cdf961ac46abf51313c0bde",
-      "event_date": "2026-12-20",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": "2026-12-21T10:50:01Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-21T18:04:34.550006Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Mali: Two major terrorist bases...",
-      "summary": "Mali: Two major terrorist bases destroyed by the FAMa near Nampala As part of Operation Doungoukoloko, the Malian Armed Forces (FAMa) carried out precision strikes against two major bases of armed terrorist groups on the night of 19–20 December 2026. The two sites, located in the vicinity of Nampala, were identified through the use of intelligence. .",
-      "sources": [
-        "Maliweb"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.maliweb.net/insecurite/mali-deux-importantes-bases-terroristes-detruites-par-les-fama-pres-3122994.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.maliweb.net/insecurite/mali-deux-importantes-bases-terroristes-detruites-par-les-fama-pres-3122994.html",
-          "source": "Maliweb",
-          "title": "Mali: Two major terrorist bases...",
-          "summary": "Mali: Two major terrorist bases destroyed by the FAMa near Nampala As part of Operation Doungoukoloko, the Malian Armed Forces (FAMa) carried out precision strikes against two major bases of armed terrorist groups on the night of 19–20 December 2026. The two sites, located in the vicinity of Nampala, were identified through the use of intelligence. .",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-21T18:04:34.550006Z",
-      "updated_at": "2026-12-21T18:04:34.550006Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-21T18:04:34.550006Z",
-          "type": "event_created",
-          "source": "Maliweb"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "maliweb.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-25T19:53:00Z",
+      "published_date_source": "html:time",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T18:53:11.346770Z",
+      "discovered_at": "2026-12-25T18:53:11.346770Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0017",
+      "source": "Le Sahel",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": null,
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "À la Présidence de la République : le Chef de l’Etat reçoit le ministre algérien de la Défense en visite de travail au Niger",
+      "url": "https://www.lesahel.org/a-la-presidence-de-la-republique-le-chef-de-letat-recoit-le-ministre-algerien-de-la-defense-en-visite-de-travail-au-niger/"
+    },
+    {
+      "published_at": "2026-12-25T17:53:16Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T18:53:09.258642Z",
+      "discovered_at": "2026-12-25T18:53:09.258642Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Niger-Algérie : une délégation de haut niveau à Niamey pour renforcer le partenariat stratégique",
+      "url": "https://malijet.com/actualite-sur-afrique/313436-niger-algerie-une-delegation-de-haut-niveau-a-niamey-pour.html"
+    },
+    {
+      "published_at": "2026-12-25T17:43:43Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T18:53:14.224800Z",
+      "discovered_at": "2026-12-25T18:53:14.224800Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0092",
+      "source": "La Nouvelle Tribune (Bénin)",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Au Mali, Goïta soigne le départ à la retraite de ses soldats",
+      "url": "https://lanouvelletribune.info/2026/12/au-mali-goita-soigne-le-depart-a-la-retraite-de-ses-soldats/"
+    },
+    {
+      "published_at": "2026-12-25T16:33:31Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T18:53:13.363920Z",
+      "discovered_at": "2026-12-25T18:53:13.363920Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Niger–Algérie : une visite historique à Niamey scelle le renforcement d’un partenariat souverain et stratégique",
+      "url": "https://bamada.net/cooperation-niger-algerie-tiani-recoit-said-chanegriha-niamey"
+    },
+    {
+      "published_at": "2026-12-25T16:28:25Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T18:53:09.028991Z",
+      "discovered_at": "2026-12-25T18:53:09.028991Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Kayes",
+      "event_type": "law enforcement",
+      "candidate_event": false,
+      "title": "Kayes : il tue son collègue pour une dette de 2 000 FCFA",
+      "url": "https://malijet.com/les_faits_divers_au_mali/313433-kayes-il-tue-son-collegue-pour-une-dette-de-2-000-fcfa.html"
+    },
+    {
+      "published_at": "2026-12-25T16:00:25Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T18:53:13.769531Z",
+      "discovered_at": "2026-12-25T18:53:13.769531Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0192",
+      "source": "Alwihda Info (Tchad)",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Niger-Algérie : le général Saïd Chanegriha en visite officielle à Niamey",
+      "url": "https://www.alwihdainfo.com/niger-algerie-le-general-said-chanegriha-en-visite-officielle-a-niamey/"
+    },
+    {
+      "published_at": "2026-12-25T15:42:15Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T18:53:14.764916Z",
+      "discovered_at": "2026-12-25T18:53:14.764916Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0056",
+      "source": "Asharq Al-Awsat",
+      "language": "ar",
+      "actor": "State",
+      "country": "Niger",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "رئيس أركان الجيش الجزائري يزور النيجر لتعزيز التعاون العسكري",
+      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5356856-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A3%D8%B1%D9%83%D8%A7%D9%86-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A-%D9%8A%D8%B2%D9%88%D8%B1-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A"
+    },
+    {
+      "published_at": "2026-12-25T15:40:48Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T18:53:09.877092Z",
+      "discovered_at": "2026-12-25T18:53:09.877092Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0092",
+      "source": "La Nouvelle Tribune (Bénin)",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Niger : après l'accord militaire d'octobre, le chef de l'armée algérienne reçu par Tiani à Niamey",
+      "url": "https://lanouvelletribune.info/2026/12/niger-apres-laccord-militaire-doctobre-le-chef-de-larmee-algerienne-recu-par-tiani-a-niamey/"
+    },
+    {
+      "published_at": "2026-12-25T15:30:01Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T18:53:08.870485Z",
+      "discovered_at": "2026-12-25T18:53:08.870485Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0085",
+      "source": "Seneweb",
+      "language": "fr",
+      "actor": "Other",
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "kidnapping",
+      "candidate_event": true,
+      "title": "Burkina: un influent pasteur enlevé par des \"hommes armés\" à Ouagadougou, selon sa communauté",
+      "url": "https://www.seneweb.com/fr/news/Afrique/burkina-un-influent-pasteur-enleve-par-des-hommes-armes-a-ouagadougou-selon-sa-communaute_n_999007412.html"
+    },
+    {
+      "published_at": "2026-12-25T12:56:20Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T18:53:08.941893Z",
+      "discovered_at": "2026-12-25T18:53:08.941893Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0034",
+      "source": "TV5MONDE Afrique",
+      "language": "fr",
+      "actor": "Other",
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "kidnapping",
+      "candidate_event": true,
+      "title": "Image Publié le 25 décembre 2026 Afrique Burkina: un influent pasteur enlevé par des \"hommes armés\" à Ouagadougou, selon sa communauté Un influent pasteur et président des Assemblées de Dieu au Burkina Faso a été enlevé fin novembre à Ouagadougou par des \"hommes armés non identifiés\"…",
+      "url": "https://information.tv5monde.com/afrique/burkina-un-influent-pasteur-enleve-par-des-hommes-armes-ouagadougou-selon-sa-communaute-2850349"
+    },
+    {
+      "published_at": "2026-12-25T12:51:54Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T18:53:10.846049Z",
+      "discovered_at": "2026-12-25T18:53:10.846049Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0004",
+      "source": "Studio Tamani",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Ségou",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Ségou : lancement de patrouilles mixtes pour sécuriser les fêtes de fin d’année",
+      "url": "https://www.studiotamani.org/211995-segou-lancement-de-patrouilles-mixtes-pour-securiser-les-fetes-de-fin-dannee"
+    },
+    {
+      "published_at": "2026-12-25T12:06:24Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T18:53:16.327535Z",
+      "discovered_at": "2026-12-25T18:53:16.327535Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": null,
+      "event_type": "clash",
+      "candidate_event": false,
+      "title": "Tchad : nouveaux affrontements entre...",
+      "url": "https://www.maliweb.net/international/tchad-nouveaux-affrontements-entre-larmee-et-boko-haram-dans-la-3123174.html"
+    },
     {
       "published_at": "2026-12-25T11:31:27Z",
       "published_date_source": "html:time",
@@ -3819,6 +4136,24 @@
       "candidate_event": true,
       "title": "Burkina Faso: At least 30 civilians killed in deadly attack near Fada N'Gourma",
       "url": "https://sahel-intelligence.com/46001-burkina-faso-au-moins-30-civils-tues-dans-une-attaque-meurtriere-pres-de-fada-ngourma.html"
+    },
+    {
+      "published_at": "2026-12-25T11:29:47Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T18:53:08.511158Z",
+      "discovered_at": "2026-12-25T18:53:08.511158Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0113",
+      "source": "CGTN Africa",
+      "language": "en",
+      "actor": "Other",
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "civilian targeting",
+      "candidate_event": true,
+      "title": "At least 30 civilians killed in eastern Burkina Faso attack",
+      "url": "https://newsaf.cgtn.com/news/2026-12-25/At-least-30-civilians-killed-in-eastern-Burkina-Faso-attack-1TabovhbO1y/p.html"
     },
     {
       "published_at": "2026-12-25T11:28:15Z",
@@ -3947,6 +4282,24 @@
       "url": "https://news.cgtn.com/news/2026-12-25/news-1TafFNtpodi/p.html"
     },
     {
+      "published_at": "2026-12-25T08:13:44Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T18:53:09.176592Z",
+      "discovered_at": "2026-12-25T18:53:09.176592Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0010",
+      "source": "Burkina24",
+      "language": "fr",
+      "actor": null,
+      "country": null,
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Noël en toute sécurité routière : L’ONASER veille au grain",
+      "url": "https://burkina24.com/2026/12/25/noel-en-toute-securite-routiere-lonaser-veille-au-grain/"
+    },
+    {
       "published_at": "2026-12-25T05:09:00Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4017,6 +4370,24 @@
       "candidate_event": false,
       "title": "Final Communiqué of the Third Ordinary Session of the College of Heads of State of the Confederation of Sahel States (AES)",
       "url": "https://www.lesahel.org/communique-final-de-la-troisieme-session-ordinaire-du-college-des-chefs-detat-de-la-confederation-des-etats-du-sahel-aes/"
+    },
+    {
+      "published_at": "2026-12-25T00:00:00Z",
+      "published_date_source": "visible-publication-label",
+      "published_time_precision": "date-only",
+      "collected_at": "2026-12-25T18:53:09.594046Z",
+      "discovered_at": "2026-12-25T18:53:09.594046Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0011",
+      "source": "LeFaso.net",
+      "language": "fr",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": "Fada N'Gourma",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Burkina/Justice : Trois VDP condamnés en appel à 11 ans de prison, dont 6 ferme, à Fada N’Gourma",
+      "url": "https://lefaso.net/Burkina-Justice-Trois-VDP-condamnes-en-appel-a-11-ans-de-prison-dont-6-ferme-a"
     },
     {
       "published_at": "2026-12-24T22:30:19Z",
@@ -4251,276 +4622,6 @@
       "candidate_event": false,
       "title": "Burkina Faso: Three VDPs sentenced on appeal to eleven years in prison, including six years without parole",
       "url": "https://www.wakatsera.com/burkina-trois-vdp-condamnes-en-appel-a-onze-ans-de-prison-dont-six-ferme/"
-    },
-    {
-      "published_at": "2026-12-24T14:19:50Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T18:57:55.528498Z",
-      "discovered_at": "2026-12-24T18:57:55.528498Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0014",
-      "source": "Agence Nigérienne de Presse",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Dosso",
-      "event_type": "law enforcement",
-      "candidate_event": false,
-      "title": "Dosso: The OCRTIS dismantles a network of traffickers and seizes more than 55 million CFA francs worth of narcotics",
-      "url": "https://anp.ne/dosso-locrtis-demantele-un-reseau-de-trafiquants-et-saisit-plus-de-55-millions-de-fcfa-de-stupefiants/"
-    },
-    {
-      "published_at": "2026-12-24T13:41:38Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T18:57:57.794168Z",
-      "discovered_at": "2026-12-24T18:57:57.794168Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0099",
-      "source": "La Croix (Afrique)",
-      "language": "fr",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": "Fada N'Gourma",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Burkina Faso: At least 30 civilians killed by \"armed men\" in the east of the country",
-      "url": "https://www.la-croix.com/international/burkina-faso-au-moins-30-civils-ont-ete-tues-par-des-hommes-armes-dans-l-est-du-pays-20261224"
-    },
-    {
-      "published_at": "2026-12-24T13:24:53Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T18:57:54.238330Z",
-      "discovered_at": "2026-12-24T18:57:54.238330Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0188",
-      "source": "Libreinfo.net",
-      "language": "fr",
-      "actor": "State",
-      "country": "Burkina Faso",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Christmas 2026: The Evangelical Church calls on Burkinabe people to be peacemakers",
-      "url": "https://libreinfo.net/noel-2026-leglise-evangelique-appelle-les-burkinabe-a-etre-des-artisans-de-paix/"
-    },
-    {
-      "published_at": "2026-12-24T13:18:40Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T18:58:05.454426Z",
-      "discovered_at": "2026-12-24T18:58:05.454426Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0062",
-      "source": "Al Mayadeen Arabic",
-      "language": "ar",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "AFP, citing local sources: At least 30 civilians killed in an attack by gunmen in eastern Burkina Faso",
-      "url": "https://www.almayadeen.net/latestnews/2026/12/24/%D8%A3-%D9%81-%D8%A8-%D9%86%D9%82%D9%84%D8%A7-%D8%B9%D9%86-%D9%85%D8%B5%D8%A7%D8%AF%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9-%D9%85%D9%82%D8%AA%D9%84-30-%D9%85%D8%AF%D9%86%D9%8A%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%82%D9%84-%D9%81%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%86%D9%81"
-    },
-    {
-      "published_at": "2026-12-24T13:12:06Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T18:57:55.015514Z",
-      "discovered_at": "2026-12-24T18:57:55.015514Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0096",
-      "source": "Le Figaro (Section Afrique)",
-      "language": "fr",
-      "actor": "Other",
-      "country": "Burkina Faso",
-      "city": "Fada N'Gourma",
-      "event_type": "civilian targeting",
-      "candidate_event": true,
-      "title": "Burkina Faso: At least 30 civilians killed by \"armed men\" in the east of the country",
-      "url": "https://www.lefigaro.fr/international/burkina-faso-au-moins-30-civils-tues-par-des-hommes-armes-dans-l-est-du-pays-20261224"
-    },
-    {
-      "published_at": "2026-12-24T13:00:28.714929Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T18:58:05.520862Z",
-      "discovered_at": "2026-12-24T18:58:05.520862Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0215",
-      "source": "إرم نيوز",
-      "language": "ar",
-      "actor": "State",
-      "country": "Burkina Faso",
-      "city": "Fada N'Gourma",
-      "event_type": "attack",
-      "candidate_event": true,
-      "title": "At least 30 civilians killed in armed attack in eastern Burkina Faso",
-      "url": "https://www.eremnews.com/news/world/4l6fn1n"
-    },
-    {
-      "published_at": "2026-12-24T12:18:53Z",
-      "published_date_source": "opengraph",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T18:58:04.313029Z",
-      "discovered_at": "2026-12-24T18:58:04.313029Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0121",
-      "source": "AllAfrica (English Edition)",
-      "language": "en",
-      "actor": null,
-      "country": null,
-      "city": null,
-      "event_type": "kidnapping",
-      "candidate_event": false,
-      "title": "West Africa: Ambassador Guangli Applauds Algeria's Leading Role in Sahel Security, Stability",
-      "url": "https://allafrica.com/stories/202612240387.html"
-    },
-    {
-      "published_at": "2026-12-24T12:04:10Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T18:57:54.115963Z",
-      "discovered_at": "2026-12-24T18:57:54.115963Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0192",
-      "source": "Alwihda Info (Tchad)",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Operation Dougoukoloko: The FAMa announce the neutralisation of several terrorists in Tinzaouatène and Konna",
-      "url": "https://www.alwihdainfo.com/operation-dougoukoloko-les-fama-annoncent-la-neutralisation-de-plusieurs-terroristes-a-tinzaouatene-et-konna/"
-    },
-    {
-      "published_at": "2026-12-24T12:00:14Z",
-      "published_date_source": "jsonld:uploadDate",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T18:57:54.297144Z",
-      "discovered_at": "2026-12-24T18:57:54.297144Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0023",
-      "source": "Al Jazeera English",
-      "language": "en",
-      "actor": "State",
-      "country": "Burkina Faso",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss"
-    },
-    {
-      "published_at": "2026-12-24T11:22:19Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T11:43:58.425142Z",
-      "discovered_at": "2026-12-24T11:43:58.425142Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0012",
-      "source": "Sidwaya",
-      "language": "fr",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": "Dédougou",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Dédougou: The 5th Military Region brings comfort to the nation's wards through a Christmas tree",
-      "url": "https://www.sidwaya.info/2026/12/24/dedougou-la-5e-region-militaire-apporte-du-reconfort-aux-pupilles-de-la-nation-a-travers-un-arbre-de-noel/"
-    },
-    {
-      "published_at": "2026-12-24T10:56:35Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T11:43:57.706843Z",
-      "discovered_at": "2026-12-24T11:43:57.706843Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Operation Dougoukoloko: FAMa strike terrorist groups in Tinzaouatène and Konna",
-      "url": "https://bamada.net/operation-dougoukoloko-les-fama-frappent-des-groupes-terroristes-a-tinzaouatene-et-konna"
-    },
-    {
-      "published_at": "2026-12-24T10:45:46Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T11:44:01.427659Z",
-      "discovered_at": "2026-12-24T11:44:01.427659Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0079",
-      "source": "L'Essor",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "Climate governance in Mali: Why should children move from being victims to being decision-makers?",
-      "url": "https://www.lessor.ml/posts/gouvernance-climatique-au-mali-pourquoi-les-enfants-doivent-ils-passer-du-statut-de-victimes-a-celui-dacteurs-de-la-decision-6b2cf7da84bb3"
-    },
-    {
-      "published_at": "2026-12-24T10:28:00Z",
-      "published_date_source": "html:time",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T09:28:12.562023Z",
-      "discovered_at": "2026-12-24T09:28:12.562023Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0017",
-      "source": "Le Sahel",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Military Prytaneum of Niamey: Graduation of the 31st class",
-      "url": "https://www.lesahel.org/prytanee-militaire-de-niamey-bapteme-de-la-31e-promotion/"
-    },
-    {
-      "published_at": "2026-12-24T10:03:00Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T11:43:57.368099Z",
-      "discovered_at": "2026-12-24T11:43:57.368099Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Mali: The army announces two strikes against armed groups near Tinzaouatène and Konna",
-      "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313415-mali-larmee-annonce-deux-frappes-contre-des-groupes-armes.html"
-    },
-    {
-      "published_at": "2026-12-24T09:44:30Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T11:43:57.649222Z",
-      "discovered_at": "2026-12-24T11:43:57.649222Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Ségou",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: A joint patrol deployed to Ségou to ensure safety during the festivities",
-      "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313414-mali-une-patrouille-mixte-deployee-a-segou-pour-securiser.html"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
