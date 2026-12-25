@@ -1,5 +1,105 @@
 [
   {
+    "id": "01193fd568d99ad1ca7c758527a36107daa4dbae",
+    "event_date": "2026-12-25",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-25T11:20:08Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-25T11:44:22.275125Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "kidnapping",
+    "country": "Burkina Faso",
+    "city": "Ouagadougou",
+    "lat": 12.3714,
+    "lng": -1.5197,
+    "locations": [
+      {
+        "name": "Ouagadougou",
+        "country": "Burkina Faso",
+        "lat": 12.3714,
+        "lng": -1.5197,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Burkina Faso: An influential pastor kidnapped by \"armed men\" in Ouagadougou",
+    "summary": "An influential pastor and president of the Assemblies of God in Burkina Faso was abducted in late November in Ouagadougou by \"unidentified armed men\", his community announced in a statement on the evening of Thursday, 25 December. For four years, Burkina Faso has been ruled by the authoritarian junta of Captain Ibrahim Traoré, who claims not to be a democracy and suppresses all critical voices.",
+    "sources": [
+      "La Croix (Afrique)"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://www.la-croix.com/religion/burkina-faso-un-influent-pasteur-enleve-par-des-hommes-armes-a-ouagadougou-20261225"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.la-croix.com/religion/burkina-faso-un-influent-pasteur-enleve-par-des-hommes-armes-a-ouagadougou-20261225",
+        "source": "La Croix (Afrique)",
+        "title": "Burkina Faso: An influential pastor kidnapped by \"armed men\" in Ouagadougou",
+        "summary": "An influential pastor and president of the Assemblies of God in Burkina Faso was abducted in late November in Ouagadougou by \"unidentified armed men\", his community announced in a statement on the evening of Thursday, 25 December. For four years, Burkina Faso has been ruled by the authoritarian junta of Captain Ibrahim Traoré, who claims not to be a democracy and suppresses all critical voices.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group",
+          "religious_personnel"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-25T11:44:22.275125Z",
+    "updated_at": "2026-12-25T11:44:22.275125Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "armed_group",
+      "religious_personnel"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-25T11:44:22.275125Z",
+        "type": "event_created",
+        "source": "La Croix (Afrique)"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "la-croix.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern"
+    ]
+  },
+  {
     "id": "bcdf4619c837a78f7f67bc806f38872f677d1058",
     "event_date": "2026-12-24",
     "event_date_confidence": "publication-proxy",
@@ -33,16 +133,19 @@
     "summary": "At least 30 civilians were killed in an attack carried out by armed men in eastern Burkina Faso, according to Agence France-Presse, citing local sources. No further details were immediately available about the perpetrators of the attack or the circumstances surrounding it, at a time when Burkina Faso, particularly its eastern regions, is experiencing frequent attacks attributed to militant armed groups targeting both civilians and security forces.",
     "sources": [
       "Youm7 (اليوم السابع)",
-      "صحيفة أحوال الإلكترونية"
+      "صحيفة أحوال الإلكترونية",
+      "CGTN Africa"
     ],
     "languages": [
-      "ar"
+      "ar",
+      "en"
     ],
     "summary_language": "en",
-    "source_count": 2,
+    "source_count": 3,
     "report_urls": [
       "https://www.youm7.com/story/2026/12/24/%D9%85%D9%82%D8%AA%D9%84-30-%D9%85%D8%AF%D9%86%D9%8A%D8%A7%D9%8B-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%82%D9%84-%D9%81%D9%89-%D9%87%D8%AC%D9%88%D9%85-%D9%85%D8%B3%D9%84%D8%AD-%D8%B4%D8%B1%D9%82%D9%89-%D8%A8%D9%88%D8%B1%D9%83%D9%8A%D9%86%D8%A7/7667636",
-      "https://ahwal.sa/archives/297867"
+      "https://ahwal.sa/archives/297867",
+      "https://news.cgtn.com/news/2026-12-25/news-1TafFNtpodi/p.html"
     ],
     "report_summaries": [
       {
@@ -102,10 +205,38 @@
             "evidence": "At least 30 civilians killed in armed attack on village in eastern Burkina Faso Ahwal – Follow-ups: At least 30 civilians, inclu"
           }
         ]
+      },
+      {
+        "url": "https://news.cgtn.com/news/2026-12-25/news-1TafFNtpodi/p.html",
+        "source": "CGTN Africa",
+        "title": "Attack in eastern Burkina Faso leaves at least 30 civilians dead: CMG",
+        "summary": "By continuing to browse our site you agree to our use of cookies, revised Privacy Policy and Terms of Use. You can change your cookie settings through your browser.",
+        "summary_basis": "source-excerpt",
+        "summary_language": "en",
+        "fatalities_min": 30,
+        "fatalities_max": 30,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 30,
+            "victim_text": "civilians",
+            "claimant": "CGTN Africa",
+            "status": "reported",
+            "evidence": "Attack in eastern Burkina Faso leaves at least 30 civilians dead: CMG By continuing to browse our site you agree to our use of cookies, revised Privacy Policy and T"
+          }
+        ]
       }
     ],
     "created_at": "2026-12-24T18:57:54.356470Z",
-    "updated_at": "2026-12-25T00:26:29.475683Z",
+    "updated_at": "2026-12-25T11:44:28.586675Z",
     "extraction_confidence": "low",
     "victim_categories": [
       "civilian",
@@ -131,6 +262,15 @@
         "status": "reported",
         "evidence": "At least 30 civilians killed in armed attack on village in eastern Burkina Faso Ahwal – Follow-ups: At least 30 civilians, inclu",
         "source": "صحيفة أحوال الإلكترونية"
+      },
+      {
+        "kind": "fatalities",
+        "count": 30,
+        "victim_text": "civilians",
+        "claimant": "CGTN Africa",
+        "status": "reported",
+        "evidence": "Attack in eastern Burkina Faso leaves at least 30 civilians dead: CMG By continuing to browse our site you agree to our use of cookies, revised Privacy Policy and T",
+        "source": "CGTN Africa"
       }
     ],
     "fatalities_min": 30,
@@ -151,18 +291,24 @@
         "at": "2026-12-25T00:26:29.475683Z",
         "type": "corroboration_or_geography_update",
         "source": "صحيفة أحوال الإلكترونية"
+      },
+      {
+        "at": "2026-12-25T11:44:28.586675Z",
+        "type": "corroboration_or_geography_update",
+        "source": "CGTN Africa"
       }
     ],
-    "corroboration": "limited corroboration",
-    "confidence": "moderate",
+    "corroboration": "multi-source, multilingual",
+    "confidence": "high",
     "independent_source_domains": [
       "youm7.com",
-      "ahwal.sa"
+      "ahwal.sa",
+      "news.cgtn.com"
     ],
-    "independent_source_count": 2,
-    "significance": "SIGNIFICANT",
+    "independent_source_count": 3,
+    "significance": "MAJOR",
     "significance_reasons": [
-      "operational security event"
+      "multi-source corroboration"
     ]
   },
   {
@@ -847,6 +993,220 @@
     ]
   },
   {
+    "id": "78ed267aec8618eea5f192d6c7d811c2c9fc4fb2",
+    "event_date": "2026-12-21",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "relative-weekday",
+    "published_at": "2026-12-24T16:08:44Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-25T00:26:22.201569Z",
+    "actor": "State",
+    "perpetrator": null,
+    "target": "State",
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "civilian targeting",
+    "country": "Burkina Faso",
+    "city": "Fada N'Gourma",
+    "lat": 12.0616,
+    "lng": 0.3584,
+    "locations": [
+      {
+        "name": "Fada N'Gourma",
+        "country": "Burkina Faso",
+        "lat": 12.0616,
+        "lng": 0.3584,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "At least 30 civilians killed by armed men in eastern Burkina Faso, local sources say",
+    "summary": "At least 30 civilians, including women and children, were killed on Monday by unidentified “armed men” in a village in eastern Burkina Faso, local sources told AFP on Thursday. “Some survivors speak of more than 50 dead,” said a resident of Fada N’Gourma, a nearby town where locals have taken refuge. “Armed men on motorcycles, wearing (Burkinabe) army uniforms, burst into the village on Monday morning,” a resident said, citing the account of a survivor.",
+    "sources": [
+      "Africanews",
+      "News Central TV (Nigeria)",
+      "Sahel Intelligence"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 3,
+    "report_urls": [
+      "https://www.africanews.com/2026/12/24/at-least-30-civilians-killed-by-armed-men-in-eastern-burkina-faso-local-sources-say/",
+      "https://newscentraltv.com/30-civilians-killed-in-burkina-faso-attack/",
+      "https://sahel-intelligence.com/46001-burkina-faso-au-moins-30-civils-tues-dans-une-attaque-meurtriere-pres-de-fada-ngourma.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.africanews.com/2026/12/24/at-least-30-civilians-killed-by-armed-men-in-eastern-burkina-faso-local-sources-say/",
+        "source": "Africanews",
+        "title": "At least 30 civilians killed by armed men in eastern Burkina Faso, local sources say",
+        "summary": "At least 30 civilians, including women and children, have been killed in eastern Burkina Faso, local sources reported on Thursday. The massacre was perpetrated by armed men wearing army uniforms, according to eyewitness accounts. \"Armed men on motorcycles, wearing (Burkinabe) army uniforms, burst into the village on Monday morning,\" a resident said, citing the account of a survivor.",
+        "summary_basis": "source-excerpt",
+        "summary_language": "en",
+        "fatalities_min": 30,
+        "fatalities_max": 30,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 30,
+            "victim_text": "civilians",
+            "claimant": "Africanews",
+            "status": "reported",
+            "evidence": "At least 30 civilians killed by armed men in eastern Burkina Faso, local sources say At least 30 civilians, including women and"
+          }
+        ]
+      },
+      {
+        "url": "https://newscentraltv.com/30-civilians-killed-in-burkina-faso-attack/",
+        "source": "News Central TV (Nigeria)",
+        "title": "30 Civilians Killed in Burkina Faso Attack",
+        "summary": "At least 30 civilians, including women and children, were killed on Monday by unidentified “armed men” in a village in eastern Burkina Faso, local sources told AFP on Thursday. “Some survivors speak of more than 50 dead,” said a resident of Fada N’Gourma, a nearby town where locals have taken refuge. “Armed men on motorcycles, wearing (Burkinabe) army uniforms, burst into the village on Monday morning,” a resident said, citing the account of a survivor.",
+        "summary_basis": "source-excerpt",
+        "summary_language": "en",
+        "fatalities_min": 30,
+        "fatalities_max": 30,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 30,
+            "victim_text": "Civilians",
+            "claimant": "News Central TV (Nigeria)",
+            "status": "reported",
+            "evidence": "30 Civilians Killed in Burkina Faso Attack At least 30 civilians, including women and children, were killed on Monday b"
+          }
+        ]
+      },
+      {
+        "url": "https://sahel-intelligence.com/46001-burkina-faso-au-moins-30-civils-tues-dans-une-attaque-meurtriere-pres-de-fada-ngourma.html",
+        "source": "Sahel Intelligence",
+        "title": "Burkina Faso: At least 30 civilians killed in deadly attack near Fada N'Gourma",
+        "summary": "A new tragedy has struck the east of Burkina Faso. At least 30 civilians, including women and children, were killed on Monday in an attack by unidentified armed men in the village of Madéni, located about 20 kilometres southeast of Fada N'Gourma. .",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": 30,
+        "fatalities_max": 30,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 30,
+            "victim_text": "civilians",
+            "claimant": "Sahel Intelligence",
+            "status": "reported",
+            "evidence": "Burkina Faso: At least 30 civilians killed in deadly attack near Fada N'Gourma A new tragedy has struck the east of Burkina Faso. At least 30"
+          }
+        ]
+      }
+    ],
+    "created_at": "2026-12-25T00:26:22.201569Z",
+    "updated_at": "2026-12-25T11:44:29.894572Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": true,
+    "casualty_claims": [
+      {
+        "kind": "fatalities",
+        "count": 30,
+        "victim_text": "civilians",
+        "claimant": "Africanews",
+        "status": "reported",
+        "evidence": "At least 30 civilians killed by armed men in eastern Burkina Faso, local sources say At least 30 civilians, including women and",
+        "source": "Africanews"
+      },
+      {
+        "kind": "fatalities",
+        "count": 30,
+        "victim_text": "Civilians",
+        "claimant": "News Central TV (Nigeria)",
+        "status": "reported",
+        "evidence": "30 Civilians Killed in Burkina Faso Attack At least 30 civilians, including women and children, were killed on Monday b",
+        "source": "News Central TV (Nigeria)"
+      },
+      {
+        "kind": "fatalities",
+        "count": 30,
+        "victim_text": "civilians",
+        "claimant": "Sahel Intelligence",
+        "status": "reported",
+        "evidence": "Burkina Faso: At least 30 civilians killed in deadly attack near Fada N'Gourma A new tragedy has struck the east of Burkina Faso. At least 30",
+        "source": "Sahel Intelligence"
+      }
+    ],
+    "fatalities_min": 30,
+    "fatalities_max": 30,
+    "fatalities_best": 30,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": true,
+    "revision_history": [
+      {
+        "at": "2026-12-25T00:26:22.201569Z",
+        "type": "event_created",
+        "source": "Africanews"
+      },
+      {
+        "at": "2026-12-25T00:26:22.573546Z",
+        "type": "corroboration_or_geography_update",
+        "source": "News Central TV (Nigeria)"
+      },
+      {
+        "at": "2026-12-25T11:44:29.894572Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Sahel Intelligence"
+      }
+    ],
+    "corroboration": "multi-source, multilingual",
+    "confidence": "high",
+    "independent_source_domains": [
+      "africanews.com",
+      "newscentraltv.com",
+      "sahel-intelligence.com"
+    ],
+    "independent_source_count": 3,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "multi-source corroboration"
+    ]
+  },
+  {
     "id": "a62ef769dd1c2047a5a58059eadd2356a6e24e47",
     "event_date": "2026-12-21",
     "event_date_confidence": "explicit-text",
@@ -1036,171 +1396,6 @@
     "significance": "MAJOR",
     "significance_reasons": [
       "strategic/severe event pattern"
-    ]
-  },
-  {
-    "id": "78ed267aec8618eea5f192d6c7d811c2c9fc4fb2",
-    "event_date": "2026-12-21",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "relative-weekday",
-    "published_at": "2026-12-24T16:08:44Z",
-    "published_date_source": "jsonld:datePublished",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-12-25T00:26:22.201569Z",
-    "actor": "State",
-    "perpetrator": null,
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [],
-    "parent_report_id": null,
-    "event_type": "civilian targeting",
-    "country": "Burkina Faso",
-    "city": "Fada N'Gourma",
-    "lat": 12.0616,
-    "lng": 0.3584,
-    "locations": [
-      {
-        "name": "Fada N'Gourma",
-        "country": "Burkina Faso",
-        "lat": 12.0616,
-        "lng": 0.3584,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "At least 30 civilians killed by armed men in eastern Burkina Faso, local sources say",
-    "summary": "At least 30 civilians, including women and children, were killed on Monday by unidentified “armed men” in a village in eastern Burkina Faso, local sources told AFP on Thursday. “Some survivors speak of more than 50 dead,” said a resident of Fada N’Gourma, a nearby town where locals have taken refuge. “Armed men on motorcycles, wearing (Burkinabe) army uniforms, burst into the village on Monday morning,” a resident said, citing the account of a survivor.",
-    "sources": [
-      "Africanews",
-      "News Central TV (Nigeria)"
-    ],
-    "languages": [
-      "en"
-    ],
-    "summary_language": "en",
-    "source_count": 2,
-    "report_urls": [
-      "https://www.africanews.com/2026/12/24/at-least-30-civilians-killed-by-armed-men-in-eastern-burkina-faso-local-sources-say/",
-      "https://newscentraltv.com/30-civilians-killed-in-burkina-faso-attack/"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://www.africanews.com/2026/12/24/at-least-30-civilians-killed-by-armed-men-in-eastern-burkina-faso-local-sources-say/",
-        "source": "Africanews",
-        "title": "At least 30 civilians killed by armed men in eastern Burkina Faso, local sources say",
-        "summary": "At least 30 civilians, including women and children, have been killed in eastern Burkina Faso, local sources reported on Thursday. The massacre was perpetrated by armed men wearing army uniforms, according to eyewitness accounts. \"Armed men on motorcycles, wearing (Burkinabe) army uniforms, burst into the village on Monday morning,\" a resident said, citing the account of a survivor.",
-        "summary_basis": "source-excerpt",
-        "summary_language": "en",
-        "fatalities_min": 30,
-        "fatalities_max": 30,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "civilian",
-          "armed_group"
-        ],
-        "civilian_targeting_flag": true,
-        "casualty_claims": [
-          {
-            "kind": "fatalities",
-            "count": 30,
-            "victim_text": "civilians",
-            "claimant": "Africanews",
-            "status": "reported",
-            "evidence": "At least 30 civilians killed by armed men in eastern Burkina Faso, local sources say At least 30 civilians, including women and"
-          }
-        ]
-      },
-      {
-        "url": "https://newscentraltv.com/30-civilians-killed-in-burkina-faso-attack/",
-        "source": "News Central TV (Nigeria)",
-        "title": "30 Civilians Killed in Burkina Faso Attack",
-        "summary": "At least 30 civilians, including women and children, were killed on Monday by unidentified “armed men” in a village in eastern Burkina Faso, local sources told AFP on Thursday. “Some survivors speak of more than 50 dead,” said a resident of Fada N’Gourma, a nearby town where locals have taken refuge. “Armed men on motorcycles, wearing (Burkinabe) army uniforms, burst into the village on Monday morning,” a resident said, citing the account of a survivor.",
-        "summary_basis": "source-excerpt",
-        "summary_language": "en",
-        "fatalities_min": 30,
-        "fatalities_max": 30,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "civilian",
-          "armed_group"
-        ],
-        "civilian_targeting_flag": true,
-        "casualty_claims": [
-          {
-            "kind": "fatalities",
-            "count": 30,
-            "victim_text": "Civilians",
-            "claimant": "News Central TV (Nigeria)",
-            "status": "reported",
-            "evidence": "30 Civilians Killed in Burkina Faso Attack At least 30 civilians, including women and children, were killed on Monday b"
-          }
-        ]
-      }
-    ],
-    "created_at": "2026-12-25T00:26:22.201569Z",
-    "updated_at": "2026-12-25T00:26:22.573546Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "civilian",
-      "armed_group"
-    ],
-    "civilian_targeting_flag": true,
-    "casualty_claims": [
-      {
-        "kind": "fatalities",
-        "count": 30,
-        "victim_text": "civilians",
-        "claimant": "Africanews",
-        "status": "reported",
-        "evidence": "At least 30 civilians killed by armed men in eastern Burkina Faso, local sources say At least 30 civilians, including women and",
-        "source": "Africanews"
-      },
-      {
-        "kind": "fatalities",
-        "count": 30,
-        "victim_text": "Civilians",
-        "claimant": "News Central TV (Nigeria)",
-        "status": "reported",
-        "evidence": "30 Civilians Killed in Burkina Faso Attack At least 30 civilians, including women and children, were killed on Monday b",
-        "source": "News Central TV (Nigeria)"
-      }
-    ],
-    "fatalities_min": 30,
-    "fatalities_max": 30,
-    "fatalities_best": 30,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": true,
-    "revision_history": [
-      {
-        "at": "2026-12-25T00:26:22.201569Z",
-        "type": "event_created",
-        "source": "Africanews"
-      },
-      {
-        "at": "2026-12-25T00:26:22.573546Z",
-        "type": "corroboration_or_geography_update",
-        "source": "News Central TV (Nigeria)"
-      }
-    ],
-    "corroboration": "limited corroboration",
-    "confidence": "moderate",
-    "independent_source_domains": [
-      "africanews.com",
-      "newscentraltv.com"
-    ],
-    "independent_source_count": 2,
-    "significance": "SIGNIFICANT",
-    "significance_reasons": [
-      "operational security event"
     ]
   },
   {
@@ -2328,6 +2523,117 @@
     "significance": "ROUTINE",
     "significance_reasons": [
       "limited currently observed significance"
+    ]
+  },
+  {
+    "id": "61d76038db2bbb98ca8f7a2c9bcbce1f0153e56b",
+    "event_date": "2026-12-20",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "relative-yesterday",
+    "published_at": "2026-12-21T08:15:58Z",
+    "published_date_source": "feed",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-25T11:44:31.923340Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "attack",
+    "country": "Mali",
+    "city": null,
+    "lat": null,
+    "lng": null,
+    "locations": [],
+    "title": "Mali: Over 115 civilians killed in tribal attack",
+    "summary": "Local officials from the Fulani tribe in Mali reported yesterday that more than 115 civilians were killed in an armed attack carried out by the Dogon tribe on a Fulani village in central Mali. Abdelaziz Diallo, head of the non-governmental organisation Tabital Pulaaku, which supports the Fulani tribes, said that the death toll from the armed tribal attack on a village inhabited by members of the tribe in central Mali \"has risen to 115 civilian deaths after receiving information about the killing of at least 40 civilians earlier today\", according to the Associated Press.",
+    "sources": [
+      "mithak.com"
+    ],
+    "languages": [
+      "ar"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://mithak.com/%D9%85%D8%A7%D9%84%D9%8A-%D9%85%D9%82%D8%AA%D9%84-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-115-%D9%85%D8%AF%D9%86%D9%8A%D8%A7-%D9%81%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%82%D8%A8%D9%84%D9%8A/"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://mithak.com/%D9%85%D8%A7%D9%84%D9%8A-%D9%85%D9%82%D8%AA%D9%84-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-115-%D9%85%D8%AF%D9%86%D9%8A%D8%A7-%D9%81%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%82%D8%A8%D9%84%D9%8A/",
+        "source": "mithak.com",
+        "title": "Mali: Over 115 civilians killed in tribal attack",
+        "summary": "Local officials from the Fulani tribe in Mali reported yesterday that more than 115 civilians were killed in an armed attack carried out by the Dogon tribe on a Fulani village in central Mali. Abdelaziz Diallo, head of the non-governmental organisation Tabital Pulaaku, which supports the Fulani tribes, said that the death toll from the armed tribal attack on a village inhabited by members of the tribe in central Mali \"has risen to 115 civilian deaths after receiving information about the killing of at least 40 civilians earlier today\", according to the Associated Press.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": 115,
+        "fatalities_max": 115,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 115,
+            "victim_text": "civilians",
+            "claimant": "mithak.com",
+            "status": "reported",
+            "evidence": "Mali: Over 115 civilians killed in tribal attack Local officials from the Fulani tribe in Mali reported yesterday that more than 11"
+          }
+        ]
+      }
+    ],
+    "created_at": "2026-12-25T11:44:31.923340Z",
+    "updated_at": "2026-12-25T11:44:31.923340Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": true,
+    "casualty_claims": [
+      {
+        "kind": "fatalities",
+        "count": 115,
+        "victim_text": "civilians",
+        "claimant": "mithak.com",
+        "status": "reported",
+        "evidence": "Mali: Over 115 civilians killed in tribal attack Local officials from the Fulani tribe in Mali reported yesterday that more than 11",
+        "source": "mithak.com"
+      }
+    ],
+    "fatalities_min": 115,
+    "fatalities_max": 115,
+    "fatalities_best": 115,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-25T11:44:31.923340Z",
+        "type": "event_created",
+        "source": "mithak.com"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "mithak.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "SIGNIFICANT",
+    "significance_reasons": [
+      "operational security event"
     ]
   },
   {
@@ -13249,6 +13555,112 @@
     "significance": "MAJOR",
     "significance_reasons": [
       "multi-location activity"
+    ]
+  },
+  {
+    "id": "8df4d053e692afc37c430ff9de19d4f3bba9f045",
+    "event_date": "2026-11-29",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-25T11:28:15Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-25T11:44:22.428993Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "kidnapping",
+    "country": "Burkina Faso",
+    "city": "Ouagadougou",
+    "lat": 12.3714,
+    "lng": -1.5197,
+    "locations": [
+      {
+        "name": "Ouagadougou",
+        "country": "Burkina Faso",
+        "lat": 12.3714,
+        "lng": -1.5197,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Burkina Faso: An influential pastor was reportedly kidnapped by \"armed men\" in Ouagadougou",
+    "summary": "Burkina Faso: An influential pastor was reportedly abducted by 'armed men' in Ouagadougou. Religious figures, lawyers, journalists, civil society activists, and military personnel: arrests or abductions of voices considered hostile to the junta have been frequent since the military took power. .",
+    "sources": [
+      "Le Figaro (Section Afrique)"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://www.lefigaro.fr/international/burkina-faso-un-influent-pasteur-aurait-ete-enleve-par-des-hommes-armes-a-ouagadougou-20261225"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.lefigaro.fr/international/burkina-faso-un-influent-pasteur-aurait-ete-enleve-par-des-hommes-armes-a-ouagadougou-20261225",
+        "source": "Le Figaro (Section Afrique)",
+        "title": "Burkina Faso: An influential pastor was reportedly kidnapped by \"armed men\" in Ouagadougou",
+        "summary": "Burkina Faso: An influential pastor was reportedly abducted by 'armed men' in Ouagadougou. Religious figures, lawyers, journalists, civil society activists, and military personnel: arrests or abductions of voices considered hostile to the junta have been frequent since the military took power. .",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "security_force",
+          "armed_group",
+          "journalist",
+          "religious_personnel"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-25T11:44:22.428993Z",
+    "updated_at": "2026-12-25T11:44:22.428993Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian",
+      "security_force",
+      "armed_group",
+      "journalist",
+      "religious_personnel"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-25T11:44:22.428993Z",
+        "type": "event_created",
+        "source": "Le Figaro (Section Afrique)"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "lefigaro.fr"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern"
     ]
   },
   {
