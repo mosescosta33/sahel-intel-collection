@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-25T00:29:29.829259Z",
+  "generated_at": "2026-12-25T07:08:16.090199Z",
   "window_days": 30,
   "cutoff": "2026-11-25",
-  "reports": 770,
+  "reports": 769,
   "incident_reports": 217,
-  "candidate_events": 138,
+  "candidate_events": 139,
   "corroborated_events": 38,
-  "mapped_events": 100,
-  "mapped_locations": 166,
-  "distinct_sources": 123,
+  "mapped_events": 101,
+  "mapped_locations": 167,
+  "distinct_sources": 125,
   "by_actor": {
     "State": 83,
     "Other": 27,
-    "JNIM": 20,
+    "JNIM": 21,
     "IS Sahel": 6,
     "Africa Corps/Wagner": 2
   },
   "by_country": {
-    "Mali": 120,
+    "Mali": 121,
     "Burkina Faso": 10,
     "Niger": 8
   },
@@ -27,19 +27,19 @@
     "kidnapping": 24,
     "civilian targeting": 7,
     "clash": 7,
+    "air/drone strike": 6,
     "territorial seizure/blockade": 6,
-    "air/drone strike": 5,
     "IED/explosion": 4,
     "raid": 4,
     "offensive/campaign": 3
   },
   "by_language": {
-    "fr": 602,
-    "en": 105,
-    "ar": 63
+    "fr": 598,
+    "en": 106,
+    "ar": 65
   },
   "by_confidence": {
-    "moderate": 64,
+    "moderate": 65,
     "low": 61,
     "moderate-high": 10,
     "high": 3
@@ -78,7 +78,7 @@
     {
       "source_code": "SRC-0001",
       "source": "RFI Afrique",
-      "count": 22
+      "count": 21
     },
     {
       "source_code": "SRC-0004",
@@ -96,14 +96,14 @@
       "count": 15
     },
     {
-      "source_code": "SRC-0015",
-      "source": "ActuNiger",
-      "count": 15
-    },
-    {
       "source_code": "SRC-0017",
       "source": "Le Sahel",
       "count": 15
+    },
+    {
+      "source_code": "SRC-0012",
+      "source": "Sidwaya",
+      "count": 14
     }
   ],
   "top_locations": [
@@ -137,7 +137,7 @@
     },
     {
       "location": "Ségou",
-      "count": 7
+      "count": 8
     },
     {
       "location": "Mopti",
@@ -280,7 +280,7 @@
     {
       "date": "2026-12-20",
       "reports": 19,
-      "events": 11
+      "events": 12
     },
     {
       "date": "2026-12-21",
@@ -289,7 +289,7 @@
     },
     {
       "date": "2026-12-22",
-      "reports": 40,
+      "reports": 41,
       "events": 5
     },
     {
@@ -299,12 +299,12 @@
     },
     {
       "date": "2026-12-24",
-      "reports": 35,
+      "reports": 36,
       "events": 1
     },
     {
       "date": "2026-12-25",
-      "reports": 1,
+      "reports": 3,
       "events": 0
     }
   ],
@@ -1544,9 +1544,10 @@
         }
       ],
       "title": "At least 30 civilians killed in armed attack in eastern Burkina Faso",
-      "summary": "At least 30 civilians, including women and children, were killed in an attack by unidentified gunmen on a village in eastern Burkina Faso last Monday, local sources told Agence France-Presse today, Thursday. The agency quoted a resident of Fada N'Gourma, the capital of the Est Region, as saying that the attack targeted the village of Madini, located about 23 kilometres southeast of the city, noting that a large number of survivors had taken refuge there.",
+      "summary": "At least 30 civilians, including women and children, were killed in an attack carried out by unidentified gunmen on Monday on a village in eastern Burkina Faso, local sources told Agence France-Presse on Thursday. Burkina Faso, which has been ruled by a military junta since the 2022 coup, has been suffering from violence perpetrated by jihadist groups linked to Al-Qaeda and the Islamic State (IS), which have caused thousands of deaths over more than a decade.",
       "sources": [
         "إرم نيوز",
+        "Shams TV",
         "الجزيرة نت",
         "Al Jazeera Arabic"
       ],
@@ -1554,9 +1555,10 @@
         "ar"
       ],
       "summary_language": "en",
-      "source_count": 3,
+      "source_count": 4,
       "report_urls": [
         "https://www.eremnews.com/news/world/4l6fn1n",
+        "https://shams.tv/news/politics/900462",
         "https://www.ajnet.me/news/2026/12/24/%D9%85%D9%82%D8%AA%D9%84-30-%D9%85%D8%AF%D9%86%D9%8A%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%82%D9%84-%D9%81%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%85%D8%B3%D9%84%D8%AD-%D8%B4%D8%B1%D9%82%D9%8A",
         "https://www.aljazeera.net/news/2026/12/24/%d9%85%d9%82%d8%aa%d9%84-30-%d9%85%d8%af%d9%86%d9%8a%d8%a7-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a3%d9%82%d9%84-%d9%81%d9%8a-%d9%87%d8%ac%d9%88%d9%85-%d9%85%d8%b3%d9%84%d8%ad-%d8%b4%d8%b1%d9%82%d9%8a?traffic_source=rss"
       ],
@@ -1595,6 +1597,35 @@
               "claimant": "إرم نيوز",
               "status": "reported",
               "evidence": "ths over more than a decade. A resident of the town of Fada N'Gourma told AFP that \"armed men\" had \"killed at least 30 people, including women and children, in Madini (in the east)\" on Monday, adding that \"a large number of s"
+            }
+          ]
+        },
+        {
+          "url": "https://shams.tv/news/politics/900462",
+          "source": "Shams TV",
+          "title": "30 civilians, including women and children, killed in an armed attack on a village in eastern Burkina Faso · Shams",
+          "summary": "At least 30 civilians, including women and children, were killed in an attack carried out by unidentified gunmen on Monday on a village in eastern Burkina Faso, local sources told Agence France-Presse on Thursday. Burkina Faso, which has been ruled by a military junta since the 2022 coup, has been suffering from violence perpetrated by jihadist groups linked to Al-Qaeda and the Islamic State (IS), which have caused thousands of deaths over more than a decade.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": 30,
+          "fatalities_max": 30,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": true,
+          "casualty_claims": [
+            {
+              "kind": "fatalities",
+              "count": 30,
+              "victim_text": "people",
+              "claimant": "Shams TV",
+              "status": "reported",
+              "evidence": "sands of deaths over more than a decade. A resident of Fada N'Gourma told AFP that \"armed men\" had \"killed at least 30 people, including women and children, in Madini (east)\" on Monday, noting that \"a large number of survivor"
             }
           ]
         },
@@ -1687,6 +1718,15 @@
         {
           "kind": "fatalities",
           "count": 30,
+          "victim_text": "people",
+          "claimant": "Shams TV",
+          "status": "reported",
+          "evidence": "sands of deaths over more than a decade. A resident of Fada N'Gourma told AFP that \"armed men\" had \"killed at least 30 people, including women and children, in Madini (east)\" on Monday, noting that \"a large number of survivor",
+          "source": "Shams TV"
+        },
+        {
+          "kind": "fatalities",
+          "count": 30,
           "victim_text": "civilians",
           "claimant": "الجزيرة نت",
           "status": "reported",
@@ -1718,6 +1758,11 @@
           "source": "إرم نيوز"
         },
         {
+          "at": "2026-12-25T07:05:26.523281Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Shams TV"
+        },
+        {
           "at": "2026-12-25T00:26:30.004039Z",
           "type": "corroboration_or_geography_update",
           "source": "الجزيرة نت"
@@ -1732,13 +1777,13 @@
       "confidence": "moderate-high",
       "independent_source_domains": [
         "eremnews.com",
+        "shams.tv",
         "ajnet.me",
         "aljazeera.net"
       ],
-      "independent_source_count": 3,
+      "independent_source_count": 4,
       "significance": "MAJOR",
       "significance_reasons": [
-        "strategic/severe event pattern",
         "multi-source corroboration"
       ]
     },
@@ -2593,6 +2638,106 @@
       "significance": "ROUTINE",
       "significance_reasons": [
         "limited currently observed significance"
+      ]
+    },
+    {
+      "id": "8e2aded1e0770fc7dc48a9c54e9f76a168646b0c",
+      "event_date": "2026-12-20",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-22T11:02:32.273000Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T07:05:26.623438Z",
+      "actor": "JNIM",
+      "perpetrator": null,
+      "target": "JNIM",
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "JNIM"
+      ],
+      "parent_report_id": null,
+      "event_type": "air/drone strike",
+      "country": "Mali",
+      "city": "Ségou",
+      "lat": 13.4317,
+      "lng": -6.2157,
+      "locations": [
+        {
+          "name": "Ségou",
+          "country": "Mali",
+          "lat": 13.4317,
+          "lng": -6.2157,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Mali airstrike: Army under junta leader Assimi GoïtaArmy strike militant hideout, kill JNIM members",
+      "summary": "Mali army strike militant hideout, kill JNIM members Mali army kill several Jamaat Nusrat al-Islam wal-Muslimin (JNIM) militants and dia leaders for airstrikes on two of dia bases for di south-central Segou Region, near di Mauritanian border yesterday. Di Malian army make am open say dem conduct security surveillance round di area bifor dem launch di airstrike.",
+      "sources": [
+        "BBC Africa"
+      ],
+      "languages": [
+        "en"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.bbc.com/pidgin/articles/cw777x8zn52jo"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.bbc.com/pidgin/articles/cw777x8zn52jo",
+          "source": "BBC Africa",
+          "title": "Mali airstrike: Army under junta leader Assimi GoïtaArmy strike militant hideout, kill JNIM members",
+          "summary": "Mali army strike militant hideout, kill JNIM members Mali army kill several Jamaat Nusrat al-Islam wal-Muslimin (JNIM) militants and dia leaders for airstrikes on two of dia bases for di south-central Segou Region, near di Mauritanian border yesterday. Di Malian army make am open say dem conduct security surveillance round di area bifor dem launch di airstrike.",
+          "summary_basis": "source-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-25T07:05:26.623438Z",
+      "updated_at": "2026-12-25T07:05:26.623438Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-25T07:05:26.623438Z",
+          "type": "event_created",
+          "source": "BBC Africa"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "bbc.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern"
       ]
     },
     {
@@ -3532,101 +3677,45 @@
       "significance_reasons": [
         "operational security event"
       ]
-    },
-    {
-      "id": "86055af3af41d403b022c895cf919563d2910fb4",
-      "event_date": "2026-12-20",
-      "event_date_confidence": "publication-proxy",
-      "event_date_source": "jsonld:datePublished",
-      "published_at": "2026-12-20T22:22:30Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-20T23:44:49.735607Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": "State",
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "air/drone strike",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "The Malian junta bans NGOs that criticise the authorities",
-      "summary": "To view this YouTube content, you must enable audience measurement and advertising cookies. An extension in your browser appears to be blocking the video player from loading. To view this content, you must disable or uninstall it.",
-      "sources": [
-        "France 24 Afrique (FR)"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261220-la-junte-malienne-interdit-les-ong-critiques-des-autorit%C3%A9s"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261220-la-junte-malienne-interdit-les-ong-critiques-des-autorit%C3%A9s",
-          "source": "France 24 Afrique (FR)",
-          "title": "The Malian junta bans NGOs that criticise the authorities",
-          "summary": "To view this YouTube content, you must enable audience measurement and advertising cookies. An extension in your browser appears to be blocking the video player from loading. To view this content, you must disable or uninstall it.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "civilian"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-20T23:44:49.735607Z",
-      "updated_at": "2026-12-20T23:44:49.735607Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "civilian"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-20T23:44:49.735607Z",
-          "type": "event_created",
-          "source": "France 24 Afrique (FR)"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "france24.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "ROUTINE",
-      "significance_reasons": [
-        "limited currently observed significance"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-25T04:00:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T07:05:26.523281Z",
+      "discovered_at": "2026-12-25T07:05:26.523281Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0215",
+      "source": "Shams TV",
+      "language": "ar",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": "Fada N'Gourma",
+      "event_type": "attack",
+      "candidate_event": true,
+      "title": "30 civilians, including women and children, killed in an armed attack on a village in eastern Burkina Faso · Shams",
+      "url": "https://shams.tv/news/politics/900462"
+    },
+    {
+      "published_at": "2026-12-25T01:31:08Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T07:05:23.139568Z",
+      "discovered_at": "2026-12-25T07:05:23.139568Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0007",
+      "source": "Journal du Mali",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Dakar Fair: Malian exhibitors await assessment of losses",
+      "url": "https://journaldumali.com/foire-de-dakar-les-exposants-maliens-attendent-levaluation-des-pertes/"
+    },
     {
       "published_at": "2026-12-25T01:26:00Z",
       "published_date_source": "html:time",
@@ -3824,6 +3913,24 @@
       "candidate_event": false,
       "title": "At least 30 people killed by unidentified \"armed men\" in eastern Burkina Faso 24/12/2026",
       "url": "https://www.liberation.fr/international/afrique/au-moins-30-personnes-tues-par-des-hommes-armes-non-identifies-dans-lest-du-burkina-faso-20261224_4437QCFNW5BP7JA5LR7ZPDNLII/"
+    },
+    {
+      "published_at": "2026-12-24T15:46:11Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-25T07:05:29.867474Z",
+      "discovered_at": "2026-12-25T07:05:29.867474Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0215",
+      "source": "سانا",
+      "language": "ar",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "30 civilians killed in armed attack in eastern Burkina Faso",
+      "url": "https://sana.sy/international/2674274/"
     },
     {
       "published_at": "2026-12-24T15:16:59Z",
@@ -4292,60 +4399,6 @@
       "candidate_event": false,
       "title": "Abdourahmane Tiani: 'Africa's tragedy is not just that it encountered France, but...'",
       "url": "https://www.seneweb.com/fr/news/Afrique/abdourahmane-tiani-le-drame-de-lafrique-nest-pas-uniquement-davoir-rencontre-la-france-mais_n_999007291.html"
-    },
-    {
-      "published_at": "2026-12-23T20:44:51Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T00:34:31.157065Z",
-      "discovered_at": "2026-12-24T00:34:31.157065Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0203",
-      "source": "Presidence du Mali (Portail Officiel)",
-      "language": "fr",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "END OF THE 3RD COLLEGE OF HEADS OF STATE OF THE AES: General of the Army Abdourahamane TIANI assumes the presidency of the Confederation",
-      "url": "https://koulouba.ml/fin-du-3%e1%b5%89-college-des-chefs-detat-de-laes-le-general-darmee-abdourahamane-tiani-prend-la-presidence-de-la-confederation/"
-    },
-    {
-      "published_at": "2026-12-23T20:32:02.073000Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-23T19:12:01.306581Z",
-      "discovered_at": "2026-12-23T19:12:01.306581Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0194",
-      "source": "Anadolu Afrique (FR)",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": null,
-      "event_type": "kidnapping",
-      "candidate_event": false,
-      "title": "Algeria hands over six Chinese hostages held in Mali to the Chinese Embassy in Algiers",
-      "url": "https://www.aa.com.tr/fr/monde/l-alg%C3%A9rie-remet-%C3%A0-l-ambassade-de-chine-%C3%A0-alger-six-otages-chinois-retenus-au-mali/4169036"
-    },
-    {
-      "published_at": "2026-12-23T20:19:12Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T00:34:25.579595Z",
-      "discovered_at": "2026-12-24T00:34:25.579595Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": null,
-      "event_type": "kidnapping",
-      "candidate_event": false,
-      "title": "Algeria hands over six Chinese hostages held in Mali to the Chinese Embassy in Algiers",
-      "url": "https://bamada.net/lalgerie-remet-a-lambassade-de-chine-a-alger-six-otages-chinois-retenus-au-mali"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."

@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
   "site_patch_version": "3.3.5",
-  "generated_at": "2026-12-25T00:29:35.008330Z",
+  "generated_at": "2026-12-25T07:08:23.421349Z",
   "active_limit": 33,
-  "total_briefings": 346,
+  "total_briefings": 347,
   "active_count": 33,
-  "archived_count": 313,
+  "archived_count": 314,
   "briefings": [
     {
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
-      "reporting_date": "2026-12-24",
-      "generated_at": "2026-12-25T00:29:34.626277Z",
+      "reporting_date": "2026-12-25",
+      "generated_at": "2026-12-25T07:08:19.442429Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -20,11 +20,219 @@
       "classification": "OPEN SOURCE",
       "collection_confidence": "LOW",
       "headline_metrics": {
+        "events_occurring_on_date": 0,
+        "records_held_for_review": 0,
+        "multi_source_events": 0,
+        "reports_collected_on_date": 4,
+        "reports_published_on_date": 0,
+        "newly_discovered_older_events": 1,
+        "events_awaiting_date_verification": 0,
+        "distinct_sources_collected": 4
+      },
+      "executive_assessment": "Reporting collected on 2026-12-25 does not yet support a clear account of a new incident in Mali, Burkina Faso, or Niger. The desk received 4 reports from 4 sources, but the automated incident record needs further review. This is not evidence of calm on the ground.",
+      "briefing_sections": [
+        {
+          "heading": "Assessment",
+          "text": "Reporting collected on 2026-12-25 does not yet support a clear account of a new incident in Mali, Burkina Faso, or Niger. The desk received 4 reports from 4 sources, but the automated incident record needs further review. This is not evidence of calm on the ground."
+        },
+        {
+          "heading": "Mali",
+          "text": "2 retained reports were collected for Mali. 0 fused candidate events currently carry this reporting date. Dakar Fair: Malian exhibitors await assessment of losses: RIGHT NOW A fire broke out on 17 December on the premises of the International Centre for Foreign Trade of Senegal, which hosts the Dakar International Fair. Stands run by exhibitors from several countries, including Mali,… Mali airstrike: Army under junta leader Assimi GoïtaArmy strike militant hideout, kill JNIM members: Mali army strike militant hideout, kill JNIM members Mali army kill several Jamaat Nusrat al-Islam wal-Muslimin (JNIM) militants and dia leaders for airstrikes on two of dia bases for di south-central Segou Region, near di…"
+        },
+        {
+          "heading": "Burkina Faso",
+          "text": "2 retained reports were collected for Burkina Faso. 0 fused candidate events currently carry this reporting date. 30 civilians, including women and children, killed in an armed attack on a village in eastern Burkina Faso…: At least 30 civilians, including women and children, were killed in an attack carried out by unidentified gunmen on Monday on a village in eastern Burkina Faso, local sources told Agence France-Presse on Thursday. Burkina… 30 civilians killed in armed attack in eastern Burkina Faso: Ouagadougou-Sana: At least 30 civilians, including women and children, were killed in an armed attack by unidentified assailants on the village of Madini in eastern Burkina Faso, according to local sources. On Thursday, Agence…"
+        },
+        {
+          "heading": "Niger",
+          "text": "No retained Niger report is recorded for this collection date. 0 fused candidate events currently carry this event date."
+        },
+        {
+          "heading": "What remains unclear",
+          "text": "1 newly recorded item concern earlier dates and are kept out of today's incident count. Collection or source checks are incomplete for this date, so relevant reporting may still be missing."
+        }
+      ],
+      "key_judgments": [
+        "No fused candidate event currently has 2026-12-25 as its event date; collection confidence for that date is low."
+      ],
+      "significant_events": [],
+      "what_changed_since_yesterday": [
+        "Collection volume: -35 retained report(s) versus 2026-12-24 (39 → 4).",
+        "Actor-level same-day fused event counts are unchanged from the previous date."
+      ],
+      "emerging_patterns": [
+        "JNIM 7-day activity is lower than the preceding 7-day window (3 → 1).",
+        "IS Sahel 7-day activity is lower than the preceding 7-day window (1 → 0).",
+        "State 7-day activity is lower than the preceding 7-day window (18 → 10)."
+      ],
+      "intelligence_gaps": [
+        "Collection confidence is low, so absence of reporting should not be interpreted as absence of activity."
+      ],
+      "actor_counts": {
+        "JNIM": 0,
+        "IS Sahel": 0,
+        "State": 0
+      },
+      "country_counts": {
+        "Mali": 0,
+        "Burkina Faso": 0,
+        "Niger": 0
+      },
+      "country_reporting_counts": {
+        "Mali": 2,
+        "Burkina Faso": 2,
+        "Niger": 0
+      },
+      "actor_profiles": {
+        "JNIM": {
+          "events": 0,
+          "delta_vs_previous_day": 0,
+          "current_7d": 1,
+          "previous_7d": 3,
+          "countries": [],
+          "event_types": []
+        },
+        "IS Sahel": {
+          "events": 0,
+          "delta_vs_previous_day": 0,
+          "current_7d": 0,
+          "previous_7d": 1,
+          "countries": [],
+          "event_types": []
+        },
+        "State": {
+          "events": 0,
+          "delta_vs_previous_day": 0,
+          "current_7d": 10,
+          "previous_7d": 18,
+          "countries": [],
+          "event_types": []
+        }
+      },
+      "country_profiles": {
+        "Mali": {
+          "events": 0,
+          "reports_collected": 2,
+          "actor_counts": {
+            "JNIM": 0,
+            "IS Sahel": 0,
+            "State": 0
+          },
+          "delta_events_vs_previous_day": 0,
+          "top_event_types": []
+        },
+        "Burkina Faso": {
+          "events": 0,
+          "reports_collected": 2,
+          "actor_counts": {
+            "JNIM": 0,
+            "IS Sahel": 0,
+            "State": 0
+          },
+          "delta_events_vs_previous_day": -1,
+          "top_event_types": []
+        },
+        "Niger": {
+          "events": 0,
+          "reports_collected": 0,
+          "actor_counts": {
+            "JNIM": 0,
+            "IS Sahel": 0,
+            "State": 0
+          },
+          "delta_events_vs_previous_day": 0,
+          "top_event_types": []
+        }
+      },
+      "country_article_summaries": {
+        "Mali": [
+          {
+            "id": "96571667c45ac04f57603a9aef95d0234a09a114",
+            "source": "Journal du Mali",
+            "title": "Dakar Fair: Malian exhibitors await assessment of losses",
+            "summary": "RIGHT NOW A fire broke out on 17 December on the premises of the International Centre for Foreign Trade of Senegal, which hosts the Dakar International Fair. Stands run by exhibitors from several countries, including Mali, were affected. CICES, the organiser of the fair, stated that the fire did not result in any fatalities.",
+            "url": "https://journaldumali.com/foire-de-dakar-les-exposants-maliens-attendent-levaluation-des-pertes/",
+            "candidate_event": false,
+            "event_date": "2026-12-17"
+          },
+          {
+            "id": "3b3b25ba832a72815d2f3f1c48daf9632744ea4f",
+            "source": "BBC Africa",
+            "title": "Mali airstrike: Army under junta leader Assimi GoïtaArmy strike militant hideout, kill JNIM members",
+            "summary": "Mali army strike militant hideout, kill JNIM members Mali army kill several Jamaat Nusrat al-Islam wal-Muslimin (JNIM) militants and dia leaders for airstrikes on two of dia bases for di south-central Segou Region, near di Mauritanian border yesterday. Di Malian army make am open say dem conduct security surveillance round di area bifor dem launch di airstrike.",
+            "url": "https://www.bbc.com/pidgin/articles/cw777x8zn52jo",
+            "candidate_event": true,
+            "event_date": "2026-12-20"
+          }
+        ],
+        "Burkina Faso": [
+          {
+            "id": "588ec12acc505ab06a1306db3182d8e7c2bd7825",
+            "source": "Shams TV",
+            "title": "30 civilians, including women and children, killed in an armed attack on a village in eastern Burkina Faso · Shams",
+            "summary": "At least 30 civilians, including women and children, were killed in an attack carried out by unidentified gunmen on Monday on a village in eastern Burkina Faso, local sources told Agence France-Presse on Thursday. Burkina Faso, which has been ruled by a military junta since the 2022 coup, has been suffering from violence perpetrated by jihadist groups linked to Al-Qaeda and the Islamic State (IS), which have caused thousands of deaths over more than a decade.",
+            "url": "https://shams.tv/news/politics/900462",
+            "candidate_event": true,
+            "event_date": "2026-12-21"
+          },
+          {
+            "id": "7977627096cd6fa6d2831a68a1d90e78a9eb00b3",
+            "source": "سانا",
+            "title": "30 civilians killed in armed attack in eastern Burkina Faso",
+            "summary": "Ouagadougou-Sana: At least 30 civilians, including women and children, were killed in an armed attack by unidentified assailants on the village of Madini in eastern Burkina Faso, according to local sources. On Thursday, Agence France-Presse quoted a resident of the town of Fada N'Gourma as saying that unidentified gunmen, riding motorcycles and wearing military uniforms, attacked the village, killing at least 30 people, while a number of survivors fled to the town.",
+            "url": "https://sana.sy/international/2674274/",
+            "candidate_event": false,
+            "event_date": "2026-12-24"
+          }
+        ],
+        "Niger": []
+      },
+      "collection_notes": {
+        "sources_total": 215,
+        "sources_success": 183,
+        "sources_failed": 32,
+        "sources_degraded": 10,
+        "documents_discovered": 14944,
+        "documents_retained": 4,
+        "report_target": 100,
+        "translations_attempted": 3,
+        "translations_success": 3,
+        "translation_failures": 0,
+        "collection_confidence": "LOW",
+        "collection_confidence_reasons": [
+          "183/215 source paths reached",
+          "32 failed source paths",
+          "10 degraded / 32 failed of 215 configured sources"
+        ],
+        "reports_collected": 4,
+        "reports_published": 0,
+        "distinct_sources_collected": 4,
+        "language_counts": {
+          "ar": 2,
+          "fr": 1,
+          "en": 1
+        }
+      },
+      "sultana_daily_text": "Good day. This is Sultana Al-Qahtani with the Sahel Desk.\n\nDaily bottom line for 2026-12-25: Reporting collected on 2026-12-25 does not yet support a clear account of a new incident in Mali, Burkina Faso, or Niger. The desk received 4 reports from 4 sources, but the automated incident record needs further review. This is not evidence of calm on the ground.\n\nMali: 2 retained reports. 1. Dakar Fair: Malian exhibitors await assessment of losses. RIGHT NOW A fire broke out on 17 December on the premises of the International Centre for Foreign Trade of Senegal, which hosts the Dakar International Fair. Stands run by exhibitors from several countries, including Mali, were affected. CICES, the organiser of the fair, stated that the fire did not result in any fatalities. 2. Mali airstrike: Army under junta leader Assimi GoïtaArmy strike militant hideout, kill JNIM members. Mali army strike militant hideout, kill JNIM members Mali army kill several Jamaat Nusrat al-Islam wal-Muslimin (JNIM) militants and dia leaders for airstrikes on two of dia bases for di south-central Segou Region, near di Mauritanian border yesterday. Di Malian army make am open say dem conduct security surveillance round di area bifor dem launch di airstrike.\n\nBurkina Faso: 2 retained reports. 1. 30 civilians, including women and children, killed in an armed attack on a village in eastern Burkina Faso · Shams. At least 30 civilians, including women and children, were killed in an attack carried out by unidentified gunmen on Monday on a village in eastern Burkina Faso, local sources told Agence France-Presse on Thursday. Burkina Faso, which has been ruled by a military junta since the 2022 coup, has been suffering from violence perpetrated by jihadist groups linked to Al-Qaeda and the Islamic State (IS), which have caused thousands of deaths over more than a decade. 2. 30 civilians killed in armed attack in eastern Burkina Faso. Ouagadougou-Sana: At least 30 civilians, including women and children, were killed in an armed attack by unidentified assailants on the village of Madini in eastern Burkina Faso, according to local sources. On Thursday, Agence France-Presse quoted a resident of the town of Fada N'Gourma as saying that unidentified gunmen, riding motorcycles and wearing military uniforms, attacked the village, killing at least 30 people, while a number of survivors fled to the town.\n\nNiger: 0 retained reports. No retained country-specific reports were collected for this desk date.\n\nActor picture: no same-day fused candidate events.\n\nWhat changed: Collection volume: -35 retained report(s) versus 2026-12-24 (39 → 4). Actor-level same-day fused event counts are unchanged from the previous date.\n\nIntelligence gaps: Collection confidence is low, so absence of reporting should not be interpreted as absence of activity.\n\nCollection confidence: LOW. 183/215 source paths reached 32 failed source paths 10 degraded / 32 failed of 215 configured sources\n\nAll retained source reports, including reports not promoted to the map, remain individually summarized in the intelligence feed and source records."
+    },
+    {
+      "schema_version": "1.0",
+      "site_patch_version": "3.3.5",
+      "reporting_date": "2026-12-24",
+      "generated_at": "2026-12-25T07:08:23.040179Z",
+      "coverage": [
+        "Mali",
+        "Burkina Faso",
+        "Niger"
+      ],
+      "classification": "OPEN SOURCE",
+      "collection_confidence": "MODERATE",
+      "headline_metrics": {
         "events_occurring_on_date": 1,
         "records_held_for_review": 0,
         "multi_source_events": 1,
         "reports_collected_on_date": 39,
-        "reports_published_on_date": 33,
+        "reports_published_on_date": 36,
         "newly_discovered_older_events": 3,
         "events_awaiting_date_verification": 2,
         "distinct_sources_collected": 33
@@ -105,13 +313,13 @@
         "Actor-level same-day fused event counts are unchanged from the previous date."
       ],
       "emerging_patterns": [
-        "JNIM 7-day activity is lower than the preceding 7-day window (3 → 0).",
+        "JNIM 7-day activity is lower than the preceding 7-day window (3 → 1).",
         "IS Sahel 7-day activity is lower than the preceding 7-day window (1 → 0).",
         "State 7-day activity is lower than the preceding 7-day window (20 → 12)."
       ],
       "intelligence_gaps": [
         "2 newly collected operational/candidate report(s) have unresolved or publication-proxy event dates.",
-        "Collection confidence is low, so absence of reporting should not be interpreted as absence of activity."
+        "Collection confidence is moderate, so absence of reporting should not be interpreted as absence of activity."
       ],
       "actor_counts": {
         "JNIM": 0,
@@ -132,7 +340,7 @@
         "JNIM": {
           "events": 0,
           "delta_vs_previous_day": 0,
-          "current_7d": 0,
+          "current_7d": 1,
           "previous_7d": 3,
           "countries": [],
           "event_types": []
@@ -548,21 +756,20 @@
         "sources_total": 215,
         "sources_success": 184,
         "sources_failed": 31,
-        "sources_degraded": 10,
+        "sources_degraded": null,
         "documents_discovered": 15024,
         "documents_retained": 8,
         "report_target": 100,
         "translations_attempted": 8,
         "translations_success": 8,
         "translation_failures": 0,
-        "collection_confidence": "LOW",
+        "collection_confidence": "MODERATE",
         "collection_confidence_reasons": [
           "184/215 source paths reached",
-          "31 failed source paths",
-          "10 degraded / 31 failed of 215 configured sources"
+          "31 failed source paths"
         ],
         "reports_collected": 39,
-        "reports_published": 33,
+        "reports_published": 36,
         "distinct_sources_collected": 33,
         "language_counts": {
           "fr": 27,
@@ -570,13 +777,13 @@
           "ar": 7
         }
       },
-      "sultana_daily_text": "Good day. This is Sultana Al-Qahtani with the Sahel Desk.\n\nDaily bottom line for 2026-12-24: Reporting dated 2026-12-24 gives the desk 1 incident account to examine in Burkina Faso. 1 has support from separate sources. The record is provisional; it does not establish the full extent of violence that day.\n\nMali: 11 retained reports. 1. The Malian army “bombs” vehicles equipped with anti-aircraft artillery near Timbuktu. On Thursday, the Malian army announced the destruction of three armed vehicles, including two equipped with anti-aircraft guns, during military operations targeting armed groups south of the city of Timbuktu, as part of Operation \"Dugukoloko\". In a statement, the army said that, with the support of their partners, the Malian forces spotted a convoy comprising several armed groups 45 kilometres south of Timbuktu during the night of 21 to 22 December, before targeting it. 2. Operation Dougoukoloko: The FAMa announce the neutralisation of several terrorists in Tinzaouatène and Konna. The Malian Armed Forces (FAMa), supported by their partners as part of Operation Dougoukoloko, carried out several air and ground strikes between 21 and 23 December 2026, targeting terrorist columns and groups. On the night of 21–22 December, a convoy of armed terrorist groups comprising several armed vehicles was targeted 45 kilometres south of Tinzaouatène. 3. Operation Dougoukoloko: FAMa strike terrorist groups in Tinzaouatène and Konna. The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On the night of 21 to 22 December 2026, a convoy of armed terrorist groups comprising several armed vehicles was struck forty-five (45) kilometres south of Tinzaouatène.\n\nBurkina Faso: 23 retained reports. 1. Final Communiqué of the Third Ordinary Session of the College of Heads of State of the Confederation of Sahel States (AES). - The third Ordinary Session of the College of Heads of State of the Confederation of Sahel States (AES) was held on 23 December 2026 in Ouagadougou, under the theme 'Consolidating the Confederation of Sahel States for affirmed sovereignty and development based on solidarity'. It was chaired by Comrade Captain Ibrahim TRAORÉ, President of Faso, Head of State and President of the Confederation of Sahel States (AES). 2. 30 Civilians Killed in Burkina Faso Attack. At least 30 civilians, including women and children, were killed on Monday by unidentified “armed men” in a village in eastern Burkina Faso, local sources told AFP on Thursday. “Some survivors speak of more than 50 dead,” said a resident of Fada N’Gourma, a nearby town where locals have taken refuge. “Armed men on motorcycles, wearing (Burkinabe) army uniforms, burst into the village on Monday morning,” a resident said, citing the account of a survivor. 3. At least 30 civilians killed in armed attack on village in eastern Burkina Faso. Ahwal – Follow-ups: At least 30 civilians, including women and children, were killed in an attack by unidentified gunmen on a village in eastern Burkina Faso, according to the Saudi Press Agency (SPA). Local sources reported today that a resident of Fada N'Gourma, the capital of the Eastern Region, stated that the attack targeted the village of Madini, located approximately 23 kilometres southeast of the city.\n\nNiger: 4 retained reports. 1. Niger: Three years after the departure of French soldiers, the authorities take stock. On 22 December 2026, Niger commemorated the third anniversary of the withdrawal of the last French soldier from its territory. For Abdourahamane Oumarou, the Minister for Refoundation and the Promotion of Social Values, this date is more than just a commemoration: \"No partnership, however long-standing or strategic, can be built on a lasting basis without respect for the sovereignty, will and dignity of the people concerned\". 2. Dosso: The OCRTIS dismantles a network of traffickers and seizes more than 55 million CFA francs worth of narcotics. Dosso, 24 Dec (ANP) – The Defence and Security Forces (DSF) of the Dosso region have just achieved a significant success in the fight against illicit drug trafficking. . A joint operation carried out by the customs services and the Dosso and Gaya branches of the Central Office for the Suppression of Illicit Drug Trafficking (OCRTIS) led to the arrest of three individuals and the seizure of significant quantities of prohibited substances, with an estimated market value of CFA 55,150,000. 3. Military Prytaneum of Niamey: Graduation of the 31st class. On Tuesday, 22 December 2026, the Chief of the General Staff of the Armed Forces, Brigadier General Mamane Sani Kiaou, presided over the induction ceremony for the 31st class of cadets at the Military School of Niamey. The intake comprises one hundred and fifty-six (156) cadets, including forty-five (45) girls. The ceremony was attended by several civilian and military dignitaries.\n\nActor picture: JNIM 0, IS Sahel 0, State 0.\n\nWhat changed: Collection volume: +16 retained report(s) versus 2026-12-23 (23 → 39). Actor-level same-day fused event counts are unchanged from the previous date.\n\nIntelligence gaps: 2 newly collected operational/candidate report(s) have unresolved or publication-proxy event dates. Collection confidence is low, so absence of reporting should not be interpreted as absence of activity.\n\nCollection confidence: LOW. 184/215 source paths reached 31 failed source paths 10 degraded / 31 failed of 215 configured sources\n\nAll retained source reports, including reports not promoted to the map, remain individually summarized in the intelligence feed and source records."
+      "sultana_daily_text": "Good day. This is Sultana Al-Qahtani with the Sahel Desk.\n\nDaily bottom line for 2026-12-24: Reporting dated 2026-12-24 gives the desk 1 incident account to examine in Burkina Faso. 1 has support from separate sources. The record is provisional; it does not establish the full extent of violence that day.\n\nMali: 11 retained reports. 1. The Malian army “bombs” vehicles equipped with anti-aircraft artillery near Timbuktu. On Thursday, the Malian army announced the destruction of three armed vehicles, including two equipped with anti-aircraft guns, during military operations targeting armed groups south of the city of Timbuktu, as part of Operation \"Dugukoloko\". In a statement, the army said that, with the support of their partners, the Malian forces spotted a convoy comprising several armed groups 45 kilometres south of Timbuktu during the night of 21 to 22 December, before targeting it. 2. Operation Dougoukoloko: The FAMa announce the neutralisation of several terrorists in Tinzaouatène and Konna. The Malian Armed Forces (FAMa), supported by their partners as part of Operation Dougoukoloko, carried out several air and ground strikes between 21 and 23 December 2026, targeting terrorist columns and groups. On the night of 21–22 December, a convoy of armed terrorist groups comprising several armed vehicles was targeted 45 kilometres south of Tinzaouatène. 3. Operation Dougoukoloko: FAMa strike terrorist groups in Tinzaouatène and Konna. The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On the night of 21 to 22 December 2026, a convoy of armed terrorist groups comprising several armed vehicles was struck forty-five (45) kilometres south of Tinzaouatène.\n\nBurkina Faso: 23 retained reports. 1. Final Communiqué of the Third Ordinary Session of the College of Heads of State of the Confederation of Sahel States (AES). - The third Ordinary Session of the College of Heads of State of the Confederation of Sahel States (AES) was held on 23 December 2026 in Ouagadougou, under the theme 'Consolidating the Confederation of Sahel States for affirmed sovereignty and development based on solidarity'. It was chaired by Comrade Captain Ibrahim TRAORÉ, President of Faso, Head of State and President of the Confederation of Sahel States (AES). 2. 30 Civilians Killed in Burkina Faso Attack. At least 30 civilians, including women and children, were killed on Monday by unidentified “armed men” in a village in eastern Burkina Faso, local sources told AFP on Thursday. “Some survivors speak of more than 50 dead,” said a resident of Fada N’Gourma, a nearby town where locals have taken refuge. “Armed men on motorcycles, wearing (Burkinabe) army uniforms, burst into the village on Monday morning,” a resident said, citing the account of a survivor. 3. At least 30 civilians killed in armed attack on village in eastern Burkina Faso. Ahwal – Follow-ups: At least 30 civilians, including women and children, were killed in an attack by unidentified gunmen on a village in eastern Burkina Faso, according to the Saudi Press Agency (SPA). Local sources reported today that a resident of Fada N'Gourma, the capital of the Eastern Region, stated that the attack targeted the village of Madini, located approximately 23 kilometres southeast of the city.\n\nNiger: 4 retained reports. 1. Niger: Three years after the departure of French soldiers, the authorities take stock. On 22 December 2026, Niger commemorated the third anniversary of the withdrawal of the last French soldier from its territory. For Abdourahamane Oumarou, the Minister for Refoundation and the Promotion of Social Values, this date is more than just a commemoration: \"No partnership, however long-standing or strategic, can be built on a lasting basis without respect for the sovereignty, will and dignity of the people concerned\". 2. Dosso: The OCRTIS dismantles a network of traffickers and seizes more than 55 million CFA francs worth of narcotics. Dosso, 24 Dec (ANP) – The Defence and Security Forces (DSF) of the Dosso region have just achieved a significant success in the fight against illicit drug trafficking. . A joint operation carried out by the customs services and the Dosso and Gaya branches of the Central Office for the Suppression of Illicit Drug Trafficking (OCRTIS) led to the arrest of three individuals and the seizure of significant quantities of prohibited substances, with an estimated market value of CFA 55,150,000. 3. Military Prytaneum of Niamey: Graduation of the 31st class. On Tuesday, 22 December 2026, the Chief of the General Staff of the Armed Forces, Brigadier General Mamane Sani Kiaou, presided over the induction ceremony for the 31st class of cadets at the Military School of Niamey. The intake comprises one hundred and fifty-six (156) cadets, including forty-five (45) girls. The ceremony was attended by several civilian and military dignitaries.\n\nActor picture: JNIM 0, IS Sahel 0, State 0.\n\nWhat changed: Collection volume: +16 retained report(s) versus 2026-12-23 (23 → 39). Actor-level same-day fused event counts are unchanged from the previous date.\n\nIntelligence gaps: 2 newly collected operational/candidate report(s) have unresolved or publication-proxy event dates. Collection confidence is moderate, so absence of reporting should not be interpreted as absence of activity.\n\nCollection confidence: MODERATE. 184/215 source paths reached 31 failed source paths\n\nAll retained source reports, including reports not promoted to the map, remain individually summarized in the intelligence feed and source records."
     },
     {
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-23",
-      "generated_at": "2026-12-25T00:29:33.533068Z",
+      "generated_at": "2026-12-25T07:08:20.715075Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -631,7 +838,7 @@
         "Collection volume: -21 retained report(s) versus 2026-12-22 (44 → 23)."
       ],
       "emerging_patterns": [
-        "JNIM 7-day activity is lower than the preceding 7-day window (3 → 0).",
+        "JNIM 7-day activity is lower than the preceding 7-day window (3 → 1).",
         "IS Sahel 7-day activity is lower than the preceding 7-day window (1 → 0).",
         "State 7-day activity is lower than the preceding 7-day window (17 → 16)."
       ],
@@ -658,7 +865,7 @@
         "JNIM": {
           "events": 0,
           "delta_vs_previous_day": 0,
-          "current_7d": 0,
+          "current_7d": 1,
           "previous_7d": 3,
           "countries": [],
           "event_types": []
@@ -952,7 +1159,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-22",
-      "generated_at": "2026-12-25T00:29:34.834359Z",
+      "generated_at": "2026-12-25T07:08:19.997011Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -965,7 +1172,7 @@
         "records_held_for_review": 2,
         "multi_source_events": 2,
         "reports_collected_on_date": 44,
-        "reports_published_on_date": 37,
+        "reports_published_on_date": 38,
         "newly_discovered_older_events": 5,
         "events_awaiting_date_verification": 6,
         "distinct_sources_collected": 35
@@ -1126,7 +1333,7 @@
         "Collection volume: -2 retained report(s) versus 2026-12-21 (46 → 44)."
       ],
       "emerging_patterns": [
-        "JNIM 7-day activity is higher than the preceding 7-day window (1 → 2).",
+        "JNIM 7-day activity is higher than the preceding 7-day window (1 → 3).",
         "IS Sahel 7-day activity is lower than the preceding 7-day window (1 → 0).",
         "State 7-day activity is lower than the preceding 7-day window (19 → 17)."
       ],
@@ -1155,7 +1362,7 @@
         "JNIM": {
           "events": 0,
           "delta_vs_previous_day": 0,
-          "current_7d": 2,
+          "current_7d": 3,
           "previous_7d": 1,
           "countries": [],
           "event_types": []
@@ -1616,7 +1823,7 @@
           "30 failed source paths"
         ],
         "reports_collected": 44,
-        "reports_published": 37,
+        "reports_published": 38,
         "distinct_sources_collected": 35,
         "language_counts": {
           "fr": 28,
@@ -1630,7 +1837,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-21",
-      "generated_at": "2026-12-25T00:29:34.473756Z",
+      "generated_at": "2026-12-25T07:08:20.608751Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -1726,7 +1933,7 @@
         {
           "id": "bf283fc157d99f7709d81e673d25f1a76a7dafb1",
           "title": "At least 30 civilians killed in armed attack in eastern Burkina Faso",
-          "summary": "At least 30 civilians, including women and children, were killed in an attack by unidentified gunmen on a village in eastern Burkina Faso last Monday, local sources told Agence France-Presse today, Thursday. The agency quoted a resident of Fada N'Gourma, the capital of the Est Region, as saying that the attack targeted the village of Madini, located about 23 kilometres southeast of the city, noting that a large number of survivors had taken refuge there.",
+          "summary": "At least 30 civilians, including women and children, were killed in an attack carried out by unidentified gunmen on Monday on a village in eastern Burkina Faso, local sources told Agence France-Presse on Thursday. Burkina Faso, which has been ruled by a military junta since the 2022 coup, has been suffering from violence perpetrated by jihadist groups linked to Al-Qaeda and the Islamic State (IS), which have caused thousands of deaths over more than a decade.",
           "actor": "State",
           "event_type": "attack",
           "country": "Burkina Faso",
@@ -1735,26 +1942,29 @@
           "event_date_confidence": "explicit-text",
           "publication_time": "2026-12-24T13:00:28.714929Z",
           "collection_time": "2026-12-24T18:58:05.520862Z",
-          "verification_date": "2026-12-24",
+          "verification_date": "2026-12-25",
           "verification_basis": "multi-source corroboration",
           "last_evidence_update": "2026-12-24T18:57:55.101963Z",
           "confidence": "moderate-high",
           "corroboration": "multi-source",
           "significance": "MAJOR",
-          "source_count": 3,
-          "independent_source_count": 3,
+          "source_count": 4,
+          "independent_source_count": 4,
           "sources": [
             "إرم نيوز",
+            "Shams TV",
             "الجزيرة نت",
             "Al Jazeera Arabic"
           ],
           "independent_source_domains": [
             "eremnews.com",
+            "shams.tv",
             "ajnet.me",
             "aljazeera.net"
           ],
           "report_urls": [
             "https://www.eremnews.com/news/world/4l6fn1n",
+            "https://shams.tv/news/politics/900462",
             "https://www.ajnet.me/news/2026/12/24/%D9%85%D9%82%D8%AA%D9%84-30-%D9%85%D8%AF%D9%86%D9%8A%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%82%D9%84-%D9%81%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%85%D8%B3%D9%84%D8%AD-%D8%B4%D8%B1%D9%82%D9%8A",
             "https://www.aljazeera.net/news/2026/12/24/%d9%85%d9%82%d8%aa%d9%84-30-%d9%85%d8%af%d9%86%d9%8a%d8%a7-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a3%d9%82%d9%84-%d9%81%d9%8a-%d9%87%d8%ac%d9%88%d9%85-%d9%85%d8%b3%d9%84%d8%ad-%d8%b4%d8%b1%d9%82%d9%8a?traffic_source=rss"
           ],
@@ -1840,11 +2050,12 @@
         }
       ],
       "what_changed_since_yesterday": [
+        "JNIM: -1 same-day fused event(s) versus 2026-12-20 (1 → 0).",
         "State: -1 same-day fused event(s) versus 2026-12-20 (4 → 3).",
         "Collection volume: +24 retained report(s) versus 2026-12-20 (22 → 46)."
       ],
       "emerging_patterns": [
-        "JNIM 7-day activity is higher than the preceding 7-day window (0 → 3).",
+        "JNIM 7-day activity is higher than the preceding 7-day window (0 → 4).",
         "IS Sahel 7-day activity is lower than the preceding 7-day window (1 → 0).",
         "State 7-day activity is lower than the preceding 7-day window (19 → 17)."
       ],
@@ -1871,8 +2082,8 @@
       "actor_profiles": {
         "JNIM": {
           "events": 0,
-          "delta_vs_previous_day": 0,
-          "current_7d": 3,
+          "delta_vs_previous_day": -1,
+          "current_7d": 4,
           "previous_7d": 0,
           "countries": [],
           "event_types": []
@@ -1925,7 +2136,7 @@
             "IS Sahel": 0,
             "State": 1
           },
-          "delta_events_vs_previous_day": -2,
+          "delta_events_vs_previous_day": -3,
           "top_event_types": [
             [
               "attack",
@@ -2407,13 +2618,13 @@
           "ar": 11
         }
       },
-      "sultana_daily_text": "Good day. This is Sultana Al-Qahtani with the Sahel Desk.\n\nDaily bottom line for 2026-12-21: Reporting dated 2026-12-21 gives the desk 4 incident accounts to examine in Mali and Burkina Faso. 4 have support from separate sources. The record is provisional; it does not establish the full extent of violence that day.\n\nMali: 32 retained reports. 1. Blood donation in Gao: CAMORC mobilises to save lives. In Gao, 256 units of blood were collected on Saturday, 19 December, during a blood donation day organised by the Coalition of Former Members of Civil Resistance Movements (CAMORC). The initiative aims to boost blood stocks in healthcare facilities and to demonstrate the coalition's solidarity with the Malian Armed Forces. . 2. Mali: After the release of 18 Chinese hostages by the FAMa, six others were recovered by Algeria. On Monday, 21 December 2026, Algeria announced the recovery of six Chinese nationals who had been held hostage in Mali for over a year by an armed group affiliated with the Islamic State organisation in the Sahel. According to the Algerian Ministry of National Defence (MDN), this operation was carried out on Sunday, 20 December, by the security services of the National People's Army (ANP), following intelligence work. 3. Six Chinese nationals kidnapped over a year ago in Mali handed over to the Algerian authorities. Published on: Six Chinese nationals, kidnapped over a year ago in Mali by an armed group affiliated with the Islamic State (IS) organisation in the Sahel, were handed over to the Algerian authorities on Sunday, the Algerian Ministry of Defence announced on Monday. . Following \"an intelligence operation\", the six nationals were taken into the care of the Algerian army, according to a statement from the Ministry, which does not specify the exact circumstances of their release or the identity of their captors.\n\nBurkina Faso: 6 retained reports. 1. Ouagadougou: Brothels closed down in Zongo. The Ministry of Security carried out an operation to dismantle brothels in the Zongo district of Ouagadougou. More than a hundred small houses used for organised prostitution were destroyed, putting an end to an activity that was causing great concern among local residents. . 2. DETECTION OF A CASE OF ANTHRAX IN BURKINA FASO: Addressing, above all, the challenge of illegal slaughter. DETECTION OF A CASE OF ANTHRAX IN BURKINA FASO: Above all, tackling the challenge of illegal slaughter In Burkina Faso, the festive season is generally synonymous with reunions, celebrations, kebabs and hearty stews. But this year, anthrax is spoiling the party and reminding meat lovers that not all barbecues are good to eat. . 3. AES Summit in Ouagadougou on 23 December 2026: Niger at the heart of the Year III guidelines. Presidents Abdourahamane Tiani, Ibrahim Traoré and Assimi Goïta are expected in Ouagadougou on Wednesday, 23 December 2026 for the third session of the College of Heads of State of the Confederation of Sahel States (AES). Following Niamey and Bamako, the Burkinabé capital is hosting a summit dedicated to consolidating the confederate area . Niger, which presented the preliminary draft roadmap for Year III, plays a central role in the preparation of this new phase.\n\nNiger: 7 retained reports. 1. Zinder in the grip of popular fervour and Kokowa fever: the people, impatient, already ready to thrill to the rhythm of the fights. On the eve of the official opening of the 47th edition of the Sabre National, Zinder 2026, the capital of Damagaram is gripped by the excitement and fervour of kokowa. The atmosphere is already palpable throughout the city. This morning, when the authorities visited for the technical handover of the renovated Langa Langa arena, fans of this popular sport turned out in large numbers. 2. Kokowa 2026: Zinder's Langa-Langa Arena is getting a facelift and preparing to host the 47th edition of the National Sabre Tournament. On Monday, 21 December 2020, the Minister of Youth, Sports and Culture, Mr Sidi Mohamed Al Mahamoud, officially accepted the traditional wrestling arena in Zinder, which has been completely renovated by the Military Engineering Corps in the run-up to the 47th edition of the National Sabre. . At the end of the tour of the facilities, he expressed his satisfaction with the quality of the work and compliance with deadlines, stressing that this edition, themed around renewal, marks a new stage in the promotion of traditional Nigerien wrestling. 3. Expelled Arabs: FG seals borders, deploys task force. The Federal Government has constituted a special inter-agency border security task force to address the movement of expelled Arabs from Niger Republic into Nigeria. This is as President Bola Tinubu approved the immediate closure of selected border crossings between the two countries. The Minister of Interior, Olubunmi Tunji-Ojo, disclosed this on Monday during a press briefing at the National Security Adviser’s office in Abuja.\n\nActor picture: JNIM 0, IS Sahel 0, State 3.\n\nWhat changed: State: -1 same-day fused event(s) versus 2026-12-20 (4 → 3). Collection volume: +24 retained report(s) versus 2026-12-20 (22 → 46).\n\nIntelligence gaps: 1 same-day event(s) lack precise city/coordinate resolution. 6 newly collected operational/candidate report(s) have unresolved or publication-proxy event dates. Collection confidence is moderate, so absence of reporting should not be interpreted as absence of activity.\n\nCollection confidence: MODERATE. 191/215 source paths reached 24 failed source paths\n\nAll retained source reports, including reports not promoted to the map, remain individually summarized in the intelligence feed and source records."
+      "sultana_daily_text": "Good day. This is Sultana Al-Qahtani with the Sahel Desk.\n\nDaily bottom line for 2026-12-21: Reporting dated 2026-12-21 gives the desk 4 incident accounts to examine in Mali and Burkina Faso. 4 have support from separate sources. The record is provisional; it does not establish the full extent of violence that day.\n\nMali: 32 retained reports. 1. Blood donation in Gao: CAMORC mobilises to save lives. In Gao, 256 units of blood were collected on Saturday, 19 December, during a blood donation day organised by the Coalition of Former Members of Civil Resistance Movements (CAMORC). The initiative aims to boost blood stocks in healthcare facilities and to demonstrate the coalition's solidarity with the Malian Armed Forces. . 2. Mali: After the release of 18 Chinese hostages by the FAMa, six others were recovered by Algeria. On Monday, 21 December 2026, Algeria announced the recovery of six Chinese nationals who had been held hostage in Mali for over a year by an armed group affiliated with the Islamic State organisation in the Sahel. According to the Algerian Ministry of National Defence (MDN), this operation was carried out on Sunday, 20 December, by the security services of the National People's Army (ANP), following intelligence work. 3. Six Chinese nationals kidnapped over a year ago in Mali handed over to the Algerian authorities. Published on: Six Chinese nationals, kidnapped over a year ago in Mali by an armed group affiliated with the Islamic State (IS) organisation in the Sahel, were handed over to the Algerian authorities on Sunday, the Algerian Ministry of Defence announced on Monday. . Following \"an intelligence operation\", the six nationals were taken into the care of the Algerian army, according to a statement from the Ministry, which does not specify the exact circumstances of their release or the identity of their captors.\n\nBurkina Faso: 6 retained reports. 1. Ouagadougou: Brothels closed down in Zongo. The Ministry of Security carried out an operation to dismantle brothels in the Zongo district of Ouagadougou. More than a hundred small houses used for organised prostitution were destroyed, putting an end to an activity that was causing great concern among local residents. . 2. DETECTION OF A CASE OF ANTHRAX IN BURKINA FASO: Addressing, above all, the challenge of illegal slaughter. DETECTION OF A CASE OF ANTHRAX IN BURKINA FASO: Above all, tackling the challenge of illegal slaughter In Burkina Faso, the festive season is generally synonymous with reunions, celebrations, kebabs and hearty stews. But this year, anthrax is spoiling the party and reminding meat lovers that not all barbecues are good to eat. . 3. AES Summit in Ouagadougou on 23 December 2026: Niger at the heart of the Year III guidelines. Presidents Abdourahamane Tiani, Ibrahim Traoré and Assimi Goïta are expected in Ouagadougou on Wednesday, 23 December 2026 for the third session of the College of Heads of State of the Confederation of Sahel States (AES). Following Niamey and Bamako, the Burkinabé capital is hosting a summit dedicated to consolidating the confederate area . Niger, which presented the preliminary draft roadmap for Year III, plays a central role in the preparation of this new phase.\n\nNiger: 7 retained reports. 1. Zinder in the grip of popular fervour and Kokowa fever: the people, impatient, already ready to thrill to the rhythm of the fights. On the eve of the official opening of the 47th edition of the Sabre National, Zinder 2026, the capital of Damagaram is gripped by the excitement and fervour of kokowa. The atmosphere is already palpable throughout the city. This morning, when the authorities visited for the technical handover of the renovated Langa Langa arena, fans of this popular sport turned out in large numbers. 2. Kokowa 2026: Zinder's Langa-Langa Arena is getting a facelift and preparing to host the 47th edition of the National Sabre Tournament. On Monday, 21 December 2020, the Minister of Youth, Sports and Culture, Mr Sidi Mohamed Al Mahamoud, officially accepted the traditional wrestling arena in Zinder, which has been completely renovated by the Military Engineering Corps in the run-up to the 47th edition of the National Sabre. . At the end of the tour of the facilities, he expressed his satisfaction with the quality of the work and compliance with deadlines, stressing that this edition, themed around renewal, marks a new stage in the promotion of traditional Nigerien wrestling. 3. Expelled Arabs: FG seals borders, deploys task force. The Federal Government has constituted a special inter-agency border security task force to address the movement of expelled Arabs from Niger Republic into Nigeria. This is as President Bola Tinubu approved the immediate closure of selected border crossings between the two countries. The Minister of Interior, Olubunmi Tunji-Ojo, disclosed this on Monday during a press briefing at the National Security Adviser’s office in Abuja.\n\nActor picture: JNIM 0, IS Sahel 0, State 3.\n\nWhat changed: JNIM: -1 same-day fused event(s) versus 2026-12-20 (1 → 0). State: -1 same-day fused event(s) versus 2026-12-20 (4 → 3). Collection volume: +24 retained report(s) versus 2026-12-20 (22 → 46).\n\nIntelligence gaps: 1 same-day event(s) lack precise city/coordinate resolution. 6 newly collected operational/candidate report(s) have unresolved or publication-proxy event dates. Collection confidence is moderate, so absence of reporting should not be interpreted as absence of activity.\n\nCollection confidence: MODERATE. 191/215 source paths reached 24 failed source paths\n\nAll retained source reports, including reports not promoted to the map, remain individually summarized in the intelligence feed and source records."
     },
     {
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-20",
-      "generated_at": "2026-12-25T00:29:34.661442Z",
+      "generated_at": "2026-12-25T07:08:20.964934Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -2422,7 +2633,7 @@
       "classification": "OPEN SOURCE",
       "collection_confidence": "MODERATE",
       "headline_metrics": {
-        "events_occurring_on_date": 4,
+        "events_occurring_on_date": 5,
         "records_held_for_review": 7,
         "multi_source_events": 0,
         "reports_collected_on_date": 22,
@@ -2431,15 +2642,15 @@
         "events_awaiting_date_verification": 3,
         "distinct_sources_collected": 19
       },
-      "executive_assessment": "Reporting dated 2026-12-20 gives the desk 4 incident accounts to examine in Mali. None has support from a second independent source. The record is provisional; it does not establish the full extent of violence that day.",
+      "executive_assessment": "Reporting dated 2026-12-20 gives the desk 5 incident accounts to examine in Mali. None has support from a second independent source. The record is provisional; it does not establish the full extent of violence that day.",
       "briefing_sections": [
         {
           "heading": "Assessment",
-          "text": "Reporting dated 2026-12-20 gives the desk 4 incident accounts to examine in Mali. None has support from a second independent source. The record is provisional; it does not establish the full extent of violence that day."
+          "text": "Reporting dated 2026-12-20 gives the desk 5 incident accounts to examine in Mali. None has support from a second independent source. The record is provisional; it does not establish the full extent of violence that day."
         },
         {
           "heading": "Mali",
-          "text": "17 retained reports were collected for Mali. 4 fused candidate events currently carry this reporting date. The Malian junta bans NGOs that criticise the authorities: To view this YouTube content, you must enable audience measurement and advertising cookies. An extension in your browser appears to be blocking the video player from loading. To view this content, you must disable or uninstall it. Mali: Ten civilians, including children, killed in a drone strike near the Mauritanian border: Ten people, including several children, were killed on Saturday, 19 December, in a drone strike attributed to the Malian army, in the Taoudénit region of northern Mali, near the border with Mauritania. According to eyewitness… Image Africa Mali: At least ten civilians, including children, killed by an army drone strike near Mauritania: Ten civilians, including several children, were killed on Saturday 19 December by a Malian army drone strike in the Taoudénit region, in the north of the country, near the Mauritanian border. According to a military source,… 14 additional Mali reports are summarized individually in the source records."
+          "text": "17 retained reports were collected for Mali. 5 fused candidate events currently carry this reporting date. The Malian junta bans NGOs that criticise the authorities: To view this YouTube content, you must enable audience measurement and advertising cookies. An extension in your browser appears to be blocking the video player from loading. To view this content, you must disable or uninstall it. Mali: Ten civilians, including children, killed in a drone strike near the Mauritanian border: Ten people, including several children, were killed on Saturday, 19 December, in a drone strike attributed to the Malian army, in the Taoudénit region of northern Mali, near the border with Mauritania. According to eyewitness… Image Africa Mali: At least ten civilians, including children, killed by an army drone strike near Mauritania: Ten civilians, including several children, were killed on Saturday 19 December by a Malian army drone strike in the Taoudénit region, in the north of the country, near the Mauritanian border. According to a military source,… 14 additional Mali reports are summarized individually in the source records."
         },
         {
           "heading": "Burkina Faso",
@@ -2451,7 +2662,7 @@
         },
         {
           "heading": "Reported incidents",
-          "text": "Seneweb reports ‘Mali: The MAF strike two terrorist bases in the Ségou region’ in Ségou, Mali. This account still needs independent confirmation. Maliweb reports ‘The Malian army and the Africa Corps strike...’ in Ségou, Mali. This account still needs independent confirmation. Bamada reports ‘Operation Dougoukoloko: FAMa carry out targeted strikes in Tessalit, San and Gourma-Rharous’ in Tessalit, Mali. This account still needs independent confirmation."
+          "text": "BBC Africa reports ‘Mali airstrike: Army under junta leader Assimi GoïtaArmy strike militant hideout, kill JNIM members’ in Ségou, Mali. This account still needs independent confirmation. Seneweb reports ‘Mali: The MAF strike two terrorist bases in the Ségou region’ in Ségou, Mali. This account still needs independent confirmation. Maliweb reports ‘The Malian army and the Africa Corps strike...’ in Ségou, Mali. This account still needs independent confirmation."
         },
         {
           "heading": "Reporting in context",
@@ -2464,11 +2675,45 @@
       ],
       "key_judgments": [
         "State accounts for the largest share of same-day fused event activity (4 event(s)).",
-        "Mali contains the largest same-day event count (4 event(s)).",
-        "4 same-day event(s) remain single-source and should be treated as provisional.",
+        "Mali contains the largest same-day event count (5 event(s)).",
+        "5 same-day event(s) remain single-source and should be treated as provisional.",
         "3 collected operational/candidate report(s) still use an unresolved or proxy event date and require temporal verification."
       ],
       "significant_events": [
+        {
+          "id": "8e2aded1e0770fc7dc48a9c54e9f76a168646b0c",
+          "title": "Mali airstrike: Army under junta leader Assimi GoïtaArmy strike militant hideout, kill JNIM members",
+          "summary": "Mali army strike militant hideout, kill JNIM members Mali army kill several Jamaat Nusrat al-Islam wal-Muslimin (JNIM) militants and dia leaders for airstrikes on two of dia bases for di south-central Segou Region, near di Mauritanian border yesterday. Di Malian army make am open say dem conduct security surveillance round di area bifor dem launch di airstrike.",
+          "actor": "JNIM",
+          "event_type": "air/drone strike",
+          "country": "Mali",
+          "city": "Ségou",
+          "event_date": "2026-12-20",
+          "event_date_confidence": "explicit-text",
+          "publication_time": "2026-12-22T11:02:32.273000Z",
+          "collection_time": "2026-12-25T07:05:26.623438Z",
+          "verification_date": null,
+          "verification_basis": "not independently corroborated",
+          "last_evidence_update": "2026-12-25T07:05:26.623438Z",
+          "confidence": "moderate",
+          "corroboration": "single-source",
+          "significance": "MAJOR",
+          "source_count": 1,
+          "independent_source_count": 1,
+          "sources": [
+            "BBC Africa"
+          ],
+          "independent_source_domains": [
+            "bbc.com"
+          ],
+          "report_urls": [
+            "https://www.bbc.com/pidgin/articles/cw777x8zn52jo"
+          ],
+          "perpetrator": null,
+          "target": "JNIM",
+          "claimant": null,
+          "supporting_force": null
+        },
         {
           "id": "b7b74e88669919ad571f9de54e9b6f4480588db7",
           "title": "Mali: The MAF strike two terrorist bases in the Ségou region",
@@ -2607,27 +2852,28 @@
         }
       ],
       "what_changed_since_yesterday": [
+        "JNIM: +1 same-day fused event(s) versus 2026-12-19 (0 → 1).",
         "State: +3 same-day fused event(s) versus 2026-12-19 (1 → 4).",
         "Collection volume: +8 retained report(s) versus 2026-12-19 (14 → 22)."
       ],
       "emerging_patterns": [
-        "JNIM 7-day activity is higher than the preceding 7-day window (0 → 3).",
+        "JNIM 7-day activity is higher than the preceding 7-day window (0 → 4).",
         "IS Sahel 7-day activity is lower than the preceding 7-day window (1 → 0).",
         "State 7-day activity is higher than the preceding 7-day window (15 → 19)."
       ],
       "intelligence_gaps": [
-        "4 same-day event(s) lack independent multi-source corroboration.",
+        "5 same-day event(s) lack independent multi-source corroboration.",
         "1 same-day event(s) lack precise city/coordinate resolution.",
         "3 newly collected operational/candidate report(s) have unresolved or publication-proxy event dates.",
         "Collection confidence is moderate, so absence of reporting should not be interpreted as absence of activity."
       ],
       "actor_counts": {
-        "JNIM": 0,
+        "JNIM": 1,
         "IS Sahel": 0,
         "State": 4
       },
       "country_counts": {
-        "Mali": 4,
+        "Mali": 5,
         "Burkina Faso": 0,
         "Niger": 0
       },
@@ -2638,12 +2884,22 @@
       },
       "actor_profiles": {
         "JNIM": {
-          "events": 0,
-          "delta_vs_previous_day": 0,
-          "current_7d": 3,
+          "events": 1,
+          "delta_vs_previous_day": 1,
+          "current_7d": 4,
           "previous_7d": 0,
-          "countries": [],
-          "event_types": []
+          "countries": [
+            [
+              "Mali",
+              1
+            ]
+          ],
+          "event_types": [
+            [
+              "air/drone strike",
+              1
+            ]
+          ]
         },
         "IS Sahel": {
           "events": 0,
@@ -2674,18 +2930,22 @@
       },
       "country_profiles": {
         "Mali": {
-          "events": 4,
+          "events": 5,
           "reports_collected": 17,
           "actor_counts": {
-            "JNIM": 0,
+            "JNIM": 1,
             "IS Sahel": 0,
             "State": 4
           },
-          "delta_events_vs_previous_day": 3,
+          "delta_events_vs_previous_day": 4,
           "top_event_types": [
             [
               "security operation",
               4
+            ],
+            [
+              "air/drone strike",
+              1
             ]
           ]
         },
@@ -2925,13 +3185,13 @@
           "en": 4
         }
       },
-      "sultana_daily_text": "Good day. This is Sultana Al-Qahtani with the Sahel Desk.\n\nDaily bottom line for 2026-12-20: Reporting dated 2026-12-20 gives the desk 4 incident accounts to examine in Mali. None has support from a second independent source. The record is provisional; it does not establish the full extent of violence that day.\n\nMali: 17 retained reports. 1. The Malian junta bans NGOs that criticise the authorities. To view this YouTube content, you must enable audience measurement and advertising cookies. An extension in your browser appears to be blocking the video player from loading. To view this content, you must disable or uninstall it. 2. Mali: Ten civilians, including children, killed in a drone strike near the Mauritanian border. Ten people, including several children, were killed on Saturday, 19 December, in a drone strike attributed to the Malian army, in the Taoudénit region of northern Mali, near the border with Mauritania. According to eyewitness accounts gathered by Agence France-Presse (AFP), the victims were inside a vehicle at the time of the attack. . 3. Image Africa Mali: At least ten civilians, including children, killed by an army drone strike near Mauritania. Ten civilians, including several children, were killed on Saturday 19 December by a Malian army drone strike in the Taoudénit region, in the north of the country, near the Mauritanian border. According to a military source, the army \"engaged targets\" in the area and an investigation is underway. .\n\nBurkina Faso: 2 retained reports. 1. Defence: The AES sees in its Unified Force the beginnings of a federal army. The Confederation of Sahel States (AES) now sees its Unified Force as the starting point for a future federal army. This prospect was discussed during a day of confederate dialogue held on 19 December 2026 in Ouagadougou, Burkina Faso, in the run-up to the third ordinary session of the College of Heads of State. . 2. Burkina Faso: 3.165 kg of cocaine seized, estimated to be worth over CFAF 120 million. Burkina Faso: 3.165 kg of cocaine seized, estimated to be worth more than 120 million CFA francs The Anti-Drug Unit, in collaboration with the Permanent Secretariat of the National Committee for the Fight Against Drugs, has dismantled an alleged network involved in the trafficking and distribution of cocaine in Ouagadougou. Investigations revealed an organisation structured around a supplier based in a neighbouring country, responsible for transporting the drugs to the capital.\n\nNiger: 1 retained report. 1. Niger: CEMEDAN inaugurated in Niamey – a step forward. Niger has just taken a decisive step in the modernisation of its aviation sector with the official inauguration of the Niger Centre of Expertise in Aviation Medicine (CEMEDAN) on Monday, 7 December 2026, at Air Base 101 in Niamey. This new facility promises to enhance flight safety, protect aircrews and provide the country with sustainable national capabilities in aviation medicine.\n\nActor picture: JNIM 0, IS Sahel 0, State 4.\n\nWhat changed: State: +3 same-day fused event(s) versus 2026-12-19 (1 → 4). Collection volume: +8 retained report(s) versus 2026-12-19 (14 → 22).\n\nIntelligence gaps: 4 same-day event(s) lack independent multi-source corroboration. 1 same-day event(s) lack precise city/coordinate resolution. 3 newly collected operational/candidate report(s) have unresolved or publication-proxy event dates. Collection confidence is moderate, so absence of reporting should not be interpreted as absence of activity.\n\nCollection confidence: MODERATE. 188/215 source paths reached 27 failed source paths\n\nAll retained source reports, including reports not promoted to the map, remain individually summarized in the intelligence feed and source records."
+      "sultana_daily_text": "Good day. This is Sultana Al-Qahtani with the Sahel Desk.\n\nDaily bottom line for 2026-12-20: Reporting dated 2026-12-20 gives the desk 5 incident accounts to examine in Mali. None has support from a second independent source. The record is provisional; it does not establish the full extent of violence that day.\n\nMali: 17 retained reports. 1. The Malian junta bans NGOs that criticise the authorities. To view this YouTube content, you must enable audience measurement and advertising cookies. An extension in your browser appears to be blocking the video player from loading. To view this content, you must disable or uninstall it. 2. Mali: Ten civilians, including children, killed in a drone strike near the Mauritanian border. Ten people, including several children, were killed on Saturday, 19 December, in a drone strike attributed to the Malian army, in the Taoudénit region of northern Mali, near the border with Mauritania. According to eyewitness accounts gathered by Agence France-Presse (AFP), the victims were inside a vehicle at the time of the attack. . 3. Image Africa Mali: At least ten civilians, including children, killed by an army drone strike near Mauritania. Ten civilians, including several children, were killed on Saturday 19 December by a Malian army drone strike in the Taoudénit region, in the north of the country, near the Mauritanian border. According to a military source, the army \"engaged targets\" in the area and an investigation is underway. .\n\nBurkina Faso: 2 retained reports. 1. Defence: The AES sees in its Unified Force the beginnings of a federal army. The Confederation of Sahel States (AES) now sees its Unified Force as the starting point for a future federal army. This prospect was discussed during a day of confederate dialogue held on 19 December 2026 in Ouagadougou, Burkina Faso, in the run-up to the third ordinary session of the College of Heads of State. . 2. Burkina Faso: 3.165 kg of cocaine seized, estimated to be worth over CFAF 120 million. Burkina Faso: 3.165 kg of cocaine seized, estimated to be worth more than 120 million CFA francs The Anti-Drug Unit, in collaboration with the Permanent Secretariat of the National Committee for the Fight Against Drugs, has dismantled an alleged network involved in the trafficking and distribution of cocaine in Ouagadougou. Investigations revealed an organisation structured around a supplier based in a neighbouring country, responsible for transporting the drugs to the capital.\n\nNiger: 1 retained report. 1. Niger: CEMEDAN inaugurated in Niamey – a step forward. Niger has just taken a decisive step in the modernisation of its aviation sector with the official inauguration of the Niger Centre of Expertise in Aviation Medicine (CEMEDAN) on Monday, 7 December 2026, at Air Base 101 in Niamey. This new facility promises to enhance flight safety, protect aircrews and provide the country with sustainable national capabilities in aviation medicine.\n\nActor picture: JNIM 1, IS Sahel 0, State 4.\n\nWhat changed: JNIM: +1 same-day fused event(s) versus 2026-12-19 (0 → 1). State: +3 same-day fused event(s) versus 2026-12-19 (1 → 4). Collection volume: +8 retained report(s) versus 2026-12-19 (14 → 22).\n\nIntelligence gaps: 5 same-day event(s) lack independent multi-source corroboration. 1 same-day event(s) lack precise city/coordinate resolution. 3 newly collected operational/candidate report(s) have unresolved or publication-proxy event dates. Collection confidence is moderate, so absence of reporting should not be interpreted as absence of activity.\n\nCollection confidence: MODERATE. 188/215 source paths reached 27 failed source paths\n\nAll retained source reports, including reports not promoted to the map, remain individually summarized in the intelligence feed and source records."
     },
     {
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-19",
-      "generated_at": "2026-12-25T00:29:32.452297Z",
+      "generated_at": "2026-12-25T07:08:21.290532Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -3287,7 +3547,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-18",
-      "generated_at": "2026-12-25T00:29:34.290062Z",
+      "generated_at": "2026-12-25T07:08:22.246140Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -3979,7 +4239,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-17",
-      "generated_at": "2026-12-25T00:29:34.578922Z",
+      "generated_at": "2026-12-25T07:08:20.625914Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -4668,7 +4928,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-16",
-      "generated_at": "2026-12-25T00:29:34.870192Z",
+      "generated_at": "2026-12-25T07:08:21.274177Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -5243,7 +5503,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-15",
-      "generated_at": "2026-12-25T00:29:32.602615Z",
+      "generated_at": "2026-12-25T07:08:22.696045Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -5804,7 +6064,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-14",
-      "generated_at": "2026-12-25T00:29:32.188461Z",
+      "generated_at": "2026-12-25T07:08:21.839518Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -6662,7 +6922,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-13",
-      "generated_at": "2026-12-25T00:29:32.889666Z",
+      "generated_at": "2026-12-25T07:08:20.319470Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -7315,7 +7575,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-12",
-      "generated_at": "2026-12-25T00:29:32.648478Z",
+      "generated_at": "2026-12-25T07:08:22.624410Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -7592,7 +7852,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-11",
-      "generated_at": "2026-12-25T00:29:33.973440Z",
+      "generated_at": "2026-12-25T07:08:22.317248Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -8203,7 +8463,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-10",
-      "generated_at": "2026-12-25T00:29:33.677585Z",
+      "generated_at": "2026-12-25T07:08:20.438449Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -8624,7 +8884,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-09",
-      "generated_at": "2026-12-25T00:29:33.781708Z",
+      "generated_at": "2026-12-25T07:08:21.517428Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -8990,7 +9250,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-08",
-      "generated_at": "2026-12-25T00:29:32.511062Z",
+      "generated_at": "2026-12-25T07:08:23.162546Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -9431,7 +9691,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-07",
-      "generated_at": "2026-12-25T00:29:34.066706Z",
+      "generated_at": "2026-12-25T07:08:22.590574Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -9939,7 +10199,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-06",
-      "generated_at": "2026-12-25T00:29:33.040471Z",
+      "generated_at": "2026-12-25T07:08:22.713064Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -10273,7 +10533,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-05",
-      "generated_at": "2026-12-25T00:29:32.774007Z",
+      "generated_at": "2026-12-25T07:08:21.897022Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -10567,7 +10827,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-04",
-      "generated_at": "2026-12-25T00:29:32.545573Z",
+      "generated_at": "2026-12-25T07:08:19.389389Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -11145,7 +11405,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-03",
-      "generated_at": "2026-12-25T00:29:32.268742Z",
+      "generated_at": "2026-12-25T07:08:22.096726Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -11414,7 +11674,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-02",
-      "generated_at": "2026-12-25T00:29:33.844511Z",
+      "generated_at": "2026-12-25T07:08:20.148144Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -11888,7 +12148,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-01",
-      "generated_at": "2026-12-25T00:29:34.232255Z",
+      "generated_at": "2026-12-25T07:08:20.523492Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -12329,7 +12589,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-11-30",
-      "generated_at": "2026-12-25T00:29:34.776852Z",
+      "generated_at": "2026-12-25T07:08:22.162249Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -12939,7 +13199,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-11-29",
-      "generated_at": "2026-12-25T00:29:32.280292Z",
+      "generated_at": "2026-12-25T07:08:19.673770Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -13377,7 +13637,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-11-28",
-      "generated_at": "2026-12-25T00:29:31.952495Z",
+      "generated_at": "2026-12-25T07:08:23.058047Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -13810,7 +14070,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-11-27",
-      "generated_at": "2026-12-25T00:29:32.969783Z",
+      "generated_at": "2026-12-25T07:08:21.551802Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -14484,7 +14744,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-11-26",
-      "generated_at": "2026-12-25T00:29:33.758550Z",
+      "generated_at": "2026-12-25T07:08:20.697152Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -15032,7 +15292,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-11-25",
-      "generated_at": "2026-12-25T00:29:32.394567Z",
+      "generated_at": "2026-12-25T07:08:19.708532Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -15607,7 +15867,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-11-24",
-      "generated_at": "2026-12-25T00:29:33.309148Z",
+      "generated_at": "2026-12-25T07:08:20.248178Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -16108,7 +16368,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-11-23",
-      "generated_at": "2026-12-25T00:29:33.556202Z",
+      "generated_at": "2026-12-25T07:08:22.146072Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -16546,365 +16806,6 @@
         }
       },
       "sultana_daily_text": "Good day. This is Sultana Al-Qahtani with the Sahel Desk.\n\nDaily bottom line for 2026-11-23: Reporting dated 2026-11-23 gives the desk 2 incident accounts to examine in Mali. 2 have support from separate sources. The record is provisional; it does not establish the full extent of violence that day.\n\nMali: 12 retained reports. 1. OPERATION DOUGOUKOLOKO: The FAMa [Malian Armed Forces] are stepping up security operations in Diabaly, Anefis, Tonka and Indelimane. Several terrorist groups neutralised, vehicles and motorcycles destroyed: The Malian Armed Forces continue their surveillance, reconnaissance and security operations on several fronts across the national territory. Illustrative image BAMADA.NET – The Malian Armed Forces (FAMa) are resolutely continuing their missions to defend and protect the national territory. 2. Mali – FAMa: 24 soldiers freed from the hands of the enemy following an airborne operation; General Oumar Diarra commends their resilience. MALI: GENERAL OUMAR DIARRA ENCOURAGES SOLDIERS RELEASED AFTER THEIR CAPTIVITY – THE FAMa REAFFIRM THEIR COMMITMENT TO SERVING THE NATION Lieutenant General Élisée Jean Dao, Chief of the General Staff of the Armed Forces, at the reception for the 24 released FAMa soldiers, 23 November 2023 . Bamada.net – Military solidarity, loyalty to the homeland and determination to defend Mali's territorial integrity were the focus of a particularly important meeting on Monday, 23 November 2026. 3. Purchasing power in Mali: The transitional authorities' successful offensive brings down the price of meat. In the face of the high cost of living, which was weighing heavily on household budgets, the government's strategy is finally bearing fruit. Gathered in Bamako on Monday, 16 November 2026, around the Minister of Industry and Trade, Moussa Alassane Diallo, stakeholders in the livestock-meat sector welcomed a significant drop in prices at market stalls, a direct result of the courageous decisions taken by the Transitional Authorities.\n\nBurkina Faso: 3 retained reports. 1. Burkina Faso: Vivo Energy simulates an accident between two tankers to test its safety system. An accident involving a tanker carrying fuel and a gas tanker, followed by the outbreak of a fire and the treatment of casualties. This was the full-scale scenario that the teams from Vivo Energy Burkina and their partners took part in on Thursday, 19 November 2026, at the company's gas depot in Bingo. . 2. Image Published on 23 November 2026 Africa Burkina Faso: RSF denounces a \"new wave of repression\" against the media The NGO Reporters Without Borders (RSF) denounced on Monday a \"new wave of repression\" in Burkina Faso, where the junta recently issued arrest warrants…. The NGO Reporters Without Borders (RSF) denounces a \"new wave of repression\" in Burkina Faso against the media. On Monday, the NGO Reporters Without Borders (RSF) denounced a \"new wave of repression\" in Burkina Faso, where the junta recently issued arrest warrants against journalists and banned the publication of an investigative media outlet. . 3. Burkina Faso/Agriculture: A fire destroys more than four hectares of rice in Bossora. A fire ravaged more than four hectares of rice in a field in Bossora, a village in the municipality of Satiri, in the Houet Province, on Friday, 20 November 2026, according to our colleagues at the AIB. The fire caused significant losses for the producers, although its exact circumstances are not yet known. .\n\nNiger: 3 retained reports. 1. Algerian soldiers in the Niger desert... from withdrawing ambassadors to crossing borders. On Friday, 30 October 2026, circulating images showed an Algerian convoy near the customs office in the town of Arlit in northwestern Niger, comprising dozens of fuel tankers and guarded by military vehicles. Reuters quoted ten sources as saying that the first Algerian military convoy had arrived in the town, located about 200 kilometres from the border, marking the first publicly announced deployment of Algerian forces outside the country since the October 1973 war. 2. Dosso/Presidential initiative for 1,000 boreholes in the municipalities of Koygolo and Kiota: The Minister of Agriculture and Livestock visits the irrigated sites of Dallol Bosso. On 19 November 2024, the Minister of Agriculture and Livestock, Colonel Bilaly Gambobo, accompanied by the Governor of the Dosso Region, the Director General of ONAHA, the Director General of Rural Engineering, key officials from the Ministry, regional directors, and officials from the Defence and Security Forces, visited several irrigated sites developed under the Presidential Initiative 1,000. 3. Diffa/Security: 17 weapons, 3 Hilux vehicles seized, and 6 traffickers apprehended on the Diffa-N'Guigmi road.. It was as part of Operation Nalewa Dolè and in fulfilment of its sovereign duties to protect people and their property that the Traffic Brigade achieved this feat. The ceremony to present this haul to the regional authorities took place on 17 November 2026 at the Command Legion of the National Gendarmerie. .\n\nActor picture: JNIM 0, IS Sahel 0, State 2.\n\nWhat changed: State: +1 same-day fused event(s) versus 2026-11-22 (1 → 2). Collection volume: +5 retained report(s) versus 2026-11-22 (14 → 19).\n\nIntelligence gaps: 2 same-day event(s) lack precise city/coordinate resolution. 1 newly collected operational/candidate report(s) have unresolved or publication-proxy event dates. Collection confidence is low, so absence of reporting should not be interpreted as absence of activity.\n\nCollection confidence: LOW. no completed collection run recorded for this date\n\nAll retained source reports, including reports not promoted to the map, remain individually summarized in the intelligence feed and source records."
-    },
-    {
-      "schema_version": "1.0",
-      "site_patch_version": "3.3.5",
-      "reporting_date": "2026-11-22",
-      "generated_at": "2026-12-25T00:29:33.607223Z",
-      "coverage": [
-        "Mali",
-        "Burkina Faso",
-        "Niger"
-      ],
-      "classification": "OPEN SOURCE",
-      "collection_confidence": "LOW",
-      "headline_metrics": {
-        "events_occurring_on_date": 1,
-        "records_held_for_review": 1,
-        "multi_source_events": 0,
-        "reports_collected_on_date": 14,
-        "reports_published_on_date": 11,
-        "newly_discovered_older_events": 2,
-        "events_awaiting_date_verification": 1,
-        "distinct_sources_collected": 11
-      },
-      "executive_assessment": "Reporting dated 2026-11-22 gives the desk 1 incident account to examine in Mali. None has support from a second independent source. The record is provisional; it does not establish the full extent of violence that day.",
-      "briefing_sections": [
-        {
-          "heading": "Assessment",
-          "text": "Reporting dated 2026-11-22 gives the desk 1 incident account to examine in Mali. None has support from a second independent source. The record is provisional; it does not establish the full extent of violence that day."
-        },
-        {
-          "heading": "Mali",
-          "text": "11 retained reports were collected for Mali. 1 fused candidate event currently carry this reporting date. Australia’s Sanctions on West Bank Settlers Increase Pressure: Australia announced on November 18 further targeted sanctions on three individuals and four entities involved in illegal settlement expansion and human rights abuses against Palestinians in the West Bank. Although these… Mali: JNIM Resistance at Niono Costs Government Troops Dearly Despite Air Support: Mali's armed forces have suffered another blow in the centre of the country. According to an RFI Hausa report, an attack by fighters of Jama'at Nusrat al-Islam wal Muslimin (JNIM) in the town of Niono left a number of Malian… Mali: Jama'at Nasr al-Islam wal-Muslimin attacks army and African Corps positions in the centre of the country: On Saturday, the Group for the Support of Islam and Muslims (JNIM) attacked at least two positions of the Malian army and the forces of the Russian Africa Corps in the Ségou region in central Mali, resulting in several… 8 additional Mali reports are summarized individually in the source records."
-        },
-        {
-          "heading": "Burkina Faso",
-          "text": "2 retained reports were collected for Burkina Faso. 0 fused candidate events currently carry this reporting date. Maxillofacial surgery: Burkina Faso is strengthening its expertise to treat injured patients locally who…: Thanks to the expertise of Burkinabé specialists, complex surgical procedures are now being carried out in Burkina Faso for the benefit of war-wounded and civilian patients. Some of these operations previously required medical… Fire at the ZACA project: The Minister of Security calls for compliance with the regulations for…: On Friday, 20 November 2026, the Minister of Security, Comrade Mahamadou SANA, visited the site of the fire that occurred at the ZACA project in Ouagadougou, in order to assess the damage and familiarise himself with the…"
-        },
-        {
-          "heading": "Niger",
-          "text": "1 retained report were collected for Niger. 0 fused candidate events currently carry this reporting date. Niger: Two individuals neutralised and a logistics base dismantled in Tillabéri: According to a statement from the institution, the operation was carried out jointly by the Torodi National Guard squadron and the Alpha Zero unit, as part of offensive operations to secure the national territory. The…"
-        },
-        {
-          "heading": "Reported incidents",
-          "text": "Maliweb reports ‘FAMA Operations: Surgical strikes...’ in Kidal, Mali. This account still needs independent confirmation."
-        },
-        {
-          "heading": "Reporting in context",
-          "text": "TV5MONDE Afrique published ‘Image Africa Mali: In Tonka, in the Timbuktu region, JNIM orders residents to leave before Friday’. It may provide useful context, but the extracted details do not establish a new incident on this date."
-        },
-        {
-          "heading": "What remains unclear",
-          "text": "2 newly recorded items concern earlier dates and are kept out of today's incident count. The date of 1 operational report still needs checking. Collection or source checks are incomplete for this date, so relevant reporting may still be missing."
-        }
-      ],
-      "key_judgments": [
-        "State accounts for the largest share of same-day fused event activity (1 event(s)).",
-        "Mali contains the largest same-day event count (1 event(s)).",
-        "1 same-day event(s) remain single-source and should be treated as provisional.",
-        "1 collected operational/candidate report(s) still use an unresolved or proxy event date and require temporal verification."
-      ],
-      "significant_events": [
-        {
-          "id": "e5fb70491b6747e45cbbefebc79b7774e3ac4214",
-          "title": "FAMA Operations: Surgical strikes...",
-          "summary": "FAMA Operations: Surgical strikes in Kidal and Niono Several positions of armed terrorist groups have been targeted in recent days by precision strikes in the vicinity of Kidal and around Niono. . These operations, which are part of Operation Dougoukoloko, are continuing in order to neutralise any remaining threats in these localities.",
-          "actor": "State",
-          "event_type": "security operation",
-          "country": "Mali",
-          "city": "Kidal",
-          "event_date": "2026-11-22",
-          "event_date_confidence": "explicit-text",
-          "publication_time": "2026-11-23T12:06:46Z",
-          "collection_time": "2026-11-23T14:50:38.536791Z",
-          "verification_date": null,
-          "verification_basis": "not independently corroborated",
-          "last_evidence_update": "2026-11-23T14:50:38.536791Z",
-          "confidence": "moderate",
-          "corroboration": "single-source",
-          "significance": "MAJOR",
-          "source_count": 1,
-          "independent_source_count": 1,
-          "sources": [
-            "Maliweb"
-          ],
-          "independent_source_domains": [
-            "maliweb.net"
-          ],
-          "report_urls": [
-            "https://www.maliweb.net/insecurite/operations-fama-des-frappes-chirurgicales-a-kidal-et-niono-3121818.html"
-          ],
-          "perpetrator": "State",
-          "target": null,
-          "claimant": null,
-          "supporting_force": null
-        }
-      ],
-      "what_changed_since_yesterday": [
-        "State: -2 same-day fused event(s) versus 2026-11-21 (3 → 1).",
-        "Collection volume: -1 retained report(s) versus 2026-11-21 (15 → 14)."
-      ],
-      "emerging_patterns": [
-        "JNIM 7-day activity is higher than the preceding 7-day window (0 → 1).",
-        "State 7-day activity is lower than the preceding 7-day window (13 → 9)."
-      ],
-      "intelligence_gaps": [
-        "1 same-day event(s) lack independent multi-source corroboration.",
-        "1 newly collected operational/candidate report(s) have unresolved or publication-proxy event dates.",
-        "Collection confidence is low, so absence of reporting should not be interpreted as absence of activity."
-      ],
-      "actor_counts": {
-        "JNIM": 0,
-        "IS Sahel": 0,
-        "State": 1
-      },
-      "country_counts": {
-        "Mali": 1,
-        "Burkina Faso": 0,
-        "Niger": 0
-      },
-      "country_reporting_counts": {
-        "Mali": 11,
-        "Burkina Faso": 2,
-        "Niger": 1
-      },
-      "actor_profiles": {
-        "JNIM": {
-          "events": 0,
-          "delta_vs_previous_day": 0,
-          "current_7d": 1,
-          "previous_7d": 0,
-          "countries": [],
-          "event_types": []
-        },
-        "IS Sahel": {
-          "events": 0,
-          "delta_vs_previous_day": 0,
-          "current_7d": 0,
-          "previous_7d": 0,
-          "countries": [],
-          "event_types": []
-        },
-        "State": {
-          "events": 1,
-          "delta_vs_previous_day": -2,
-          "current_7d": 9,
-          "previous_7d": 13,
-          "countries": [
-            [
-              "Mali",
-              1
-            ]
-          ],
-          "event_types": [
-            [
-              "security operation",
-              1
-            ]
-          ]
-        }
-      },
-      "country_profiles": {
-        "Mali": {
-          "events": 1,
-          "reports_collected": 11,
-          "actor_counts": {
-            "JNIM": 0,
-            "IS Sahel": 0,
-            "State": 1
-          },
-          "delta_events_vs_previous_day": -2,
-          "top_event_types": [
-            [
-              "security operation",
-              1
-            ]
-          ]
-        },
-        "Burkina Faso": {
-          "events": 0,
-          "reports_collected": 2,
-          "actor_counts": {
-            "JNIM": 0,
-            "IS Sahel": 0,
-            "State": 0
-          },
-          "delta_events_vs_previous_day": 0,
-          "top_event_types": []
-        },
-        "Niger": {
-          "events": 0,
-          "reports_collected": 1,
-          "actor_counts": {
-            "JNIM": 0,
-            "IS Sahel": 0,
-            "State": 0
-          },
-          "delta_events_vs_previous_day": 0,
-          "top_event_types": []
-        }
-      },
-      "country_article_summaries": {
-        "Mali": [
-          {
-            "id": "7191a3ad22dde44fc6a41b16abb653ae00c8966f",
-            "source": "Human Rights Watch Africa",
-            "title": "Australia’s Sanctions on West Bank Settlers Increase Pressure",
-            "summary": "Australia announced on November 18 further targeted sanctions on three individuals and four entities involved in illegal settlement expansion and human rights abuses against Palestinians in the West Bank. Although these sanctions are a welcome step, they are long overdue and don’t go far enough. The situation in the West Bank is dire.",
-            "url": "https://www.hrw.org/news/2026/11/23/australias-sanctions-on-west-bank-settlers-increase-pressure",
-            "candidate_event": false,
-            "event_date": null
-          },
-          {
-            "id": "399aabf5380708105033b71dac2f1e955f45feac",
-            "source": "Modern Ghana",
-            "title": "Mali: JNIM Resistance at Niono Costs Government Troops Dearly Despite Air Support",
-            "summary": "Mali's armed forces have suffered another blow in the centre of the country. According to an RFI Hausa report, an attack by fighters of Jama'at Nusrat al-Islam wal Muslimin (JNIM) in the town of Niono left a number of Malian soldiers dead. The report says the troops met strong resistance from the jihadists despite support from combat aircraft.",
-            "url": "https://www.modernghana.com/news/1546881/mali-jnim-resistance-at-niono-costs-government.html",
-            "candidate_event": false,
-            "event_date": "2026-11-22"
-          },
-          {
-            "id": "be9c1a2973362c71019fc431d0ded974ca2c6dd4",
-            "source": "Sahara Medias (صحراء ميديا)",
-            "title": "Mali: Jama'at Nasr al-Islam wal-Muslimin attacks army and African Corps positions in the centre of the country",
-            "summary": "On Saturday, the Group for the Support of Islam and Muslims (JNIM) attacked at least two positions of the Malian army and the forces of the Russian Africa Corps in the Ségou region in central Mali, resulting in several casualties among the army, according to Radio France Internationale. The radio station reported that the attackers arrived on motorcycles, in vehicles and on foot, and targeted key military positions in the Niono region, where fierce clashes took place, and burning vehicles were seen inside one of the camps.",
-            "url": "https://saharamedias.net/268945/",
-            "candidate_event": false,
-            "event_date": "2026-11-22"
-          },
-          {
-            "id": "88662aec3af20c202f5b2423fac13957c5fc6203",
-            "source": "Bamada",
-            "title": "NIONO: The FAMa intensify strikes against terrorist positions following the attack on the town, with several targets neutralised",
-            "summary": "Niono: The FAMa strike several terrorist positions as part of Operation Dougoukoloko. Operation Dougoukoloko: Three waves of airstrikes against armed terrorist groups. The Malian army continues security operations around Niono.",
-            "url": "https://bamada.net/fama-frappes-positions-terroristes-niono-dougoukoloko",
-            "candidate_event": true,
-            "event_date": "2026-11-21"
-          },
-          {
-            "id": "de2dcd245d5a0ddc898007fdc63bfc701f50b37b",
-            "source": "Al-Quds Al-Arabi",
-            "title": "As risks escalate in the Sahel region… the Algerian army seizes attack drones near the border with Mali",
-            "summary": "Algiers - Al-Quds Al-Arabi: The Algerian army announced the discovery of a hideout containing an arsenal of weapons and ammunition in the area of Bordj Badji Mokhtar, in the far south of the country, near the border with Mali. This operation attracted attention due to the nature of the seized equipment, which is not limited to conventional weapons but also includes attack drones, at a time when the Sahel region is witnessing an increase in the use of drones by armed groups and a rise in the activity of arms smuggling networks.",
-            "url": "https://www.alquds.co.uk/%d9%81%d9%8a-%d8%b8%d9%84-%d8%aa%d9%81%d8%a7%d9%82%d9%85-%d8%a7%d9%84%d9%85%d8%ae%d8%a7%d8%b7%d8%b1-%d8%a8%d9%85%d9%86%d8%b7%d9%82%d8%a9-%d8%a7%d9%84%d8%b3%d8%a7%d8%ad%d9%84-%d8%a7%d9%84%d8%ac/",
-            "candidate_event": false,
-            "event_date": "2026-11-22"
-          },
-          {
-            "id": "3c44f5943a32ec54f465d8b2862a75dfeb10892a",
-            "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-            "title": "FAMa: Several strikes against terrorist groups in the Kidal and Niono regions",
-            "summary": "Bamako, 22 November (AMAP) The National Defence Forces, with the support of their partners, as part of Operation Dougoukoloko, carried out several strikes against terrorist groups between 18 and 21 November 2023, in the Kidal and Niono regions, according to a statement from the Armed Forces General Staff. . The press release states that, on Wednesday, 18 November, thanks to intelligence, the army identified a meeting place for armed terrorist groups 119 km south-west of Kidal, and then struck it after confirming the target.",
-            "url": "https://amap.ml/2026/11/22/fama-plusieurs-frappes-contre-les-groupes-terroristes-dans-les-regions-de-kidal-et-de-niono/",
-            "candidate_event": true,
-            "event_date": "2026-11-21"
-          },
-          {
-            "id": "714028a1d119c5bd3715397703a7f7f3afddbf43",
-            "source": "APAnews (FR)",
-            "title": "Mali: The FAMa strike several terrorist positions around Niono",
-            "summary": "On Saturday, 21 November 2026, the Malian Armed Forces (FAMa) carried out several waves of airstrikes against positions held by armed terrorist groups in the vicinity of Niono, as part of Operation Dougoukoloko, the General Staff of the Armed Forces announced. According to the military statement, these operations specifically targeted fighters involved in the attack on the town of Niono.",
-            "url": "https://fr.apanews.net/security/mali-les-fama-frappent-plusieurs-positions-terroristes-autour-de-niono/",
-            "candidate_event": true,
-            "event_date": "2026-11-21"
-          },
-          {
-            "id": "0df12c5876e4a5ee7eaca6107e8404c316048a36",
-            "source": "Malijet",
-            "title": "Niono: The Malian army announces three waves of strikes against armed groups",
-            "summary": "The Malian army claims to have struck several positions of armed groups around Niono on Saturday, 21 November. According to the General Staff of the Armed Forces, these groups had taken part in the attack on the town. The strikes took place in three waves.",
-            "url": "https://malijet.com/actualte_dans_les_regions_du_mali/312922-niono-larmee-malienne-annonce-trois-vagues-de-frappes-con.html",
-            "candidate_event": true,
-            "event_date": "2026-11-21"
-          },
-          {
-            "id": "87739e48163242eaae12ae77d65502e90efb3e9a",
-            "source": "Bamada",
-            "title": "Douentza: Rural women in the spotlight",
-            "summary": "This Thursday, the Maison des Arts et de la Culture in Douentza hosted a meeting dedicated to recognising the contribution of women to rural activities. Coming from the various municipalities and localities of the region, they displayed cereals from their own production. .",
-            "url": "https://bamada.net/douentza-les-femmes-rurales-a-lhonneur",
-            "candidate_event": false,
-            "event_date": null
-          },
-          {
-            "id": "5278d38288609c42f056f8f97763561b1f69712d",
-            "source": "RFI Afrique",
-            "title": "Mali: JNIM jihadists attack the army and its auxiliaries in the Ségou region",
-            "summary": "At least two positions of the Malian army and its Russian partners from Africa Corps were attacked on Saturday, 21 November 2026, in the centre of the country. The Group for the Support of Islam and Muslims (JNIM) claimed responsibility for these attacks, which resulted in several casualties among the army's ranks. .",
-            "url": "https://www.rfi.fr/fr/afrique/20261122-mali-des-jihadistes-du-jnim-attaquent-l-arm%C3%A9e-et-ses-suppl%C3%A9tifs-dans-la-r%C3%A9gion-de-s%C3%A9gou",
-            "candidate_event": false,
-            "event_date": "2026-11-21"
-          },
-          {
-            "id": "6563448e3a8e640685e020dc5a20099e47eed23d",
-            "source": "L'Essor",
-            "title": "NEWS Souleymane SIDIBE Article reserved for our subscribers Niono, Sofara, Kidal and Niafunké: The army strikes down terrorist groups",
-            "summary": "The document states that, on Tuesday, 17 November 2026, a camp belonging to armed terrorist groups, housing several individuals as well as logistical equipment including motorcycles, was targeted by precision strikes fifteen kilometres southeast of Niono. On the same day, in the Sofara area, a terrorist pick-up truck concealed under a tree was neutralised, with a secondary explosion...",
-            "url": "https://www.lessor.ml/posts/niono-sofara-kidal-et-niafunke-larmee-foudroie-des-groupes-terroristes-6b001a508a7db",
-            "candidate_event": false,
-            "event_date": "2026-11-17"
-          }
-        ],
-        "Burkina Faso": [
-          {
-            "id": "86adf6520a18a989dcd2660cbeafc8d160fefd35",
-            "source": "Burkina24",
-            "title": "Maxillofacial surgery: Burkina Faso is strengthening its expertise to treat injured patients locally who were previously evacuated abroad",
-            "summary": "Thanks to the expertise of Burkinabé specialists, complex surgical procedures are now being carried out in Burkina Faso for the benefit of war-wounded and civilian patients. Some of these operations previously required medical evacuations abroad. This breakthrough was made possible through collaboration with an expert from abroad, during the first maxillofacial and plastic surgery campaign, held from 16 to 20 November 2026 at the Capitaine Halassane Coulibaly Military Hospital in Ouagadougou.",
-            "url": "https://burkina24.com/2026/11/21/chirurgie-maxillo-faciale-le-burkina-faso-renforce-son-expertise-pour-soigner-sur-place-les-blesses-autrefois-evacues-a-letranger/",
-            "candidate_event": false,
-            "event_date": "2026-11-20"
-          },
-          {
-            "id": "72dd0cdab286020a50673b9228d2b27a8908ed9a",
-            "source": "Burkina24",
-            "title": "Fire at the ZACA project: The Minister of Security calls for compliance with the regulations for transporting hazardous goods",
-            "summary": "On Friday, 20 November 2026, the Minister of Security, Comrade Mahamadou SANA, visited the site of the fire that occurred at the ZACA project in Ouagadougou, in order to assess the damage and familiarise himself with the situation alongside the security forces. According to initial findings, the fire, which broke out the previous day at around 7 p.m., was reportedly linked to poorly packaged insecticides and not to explosives.",
-            "url": "https://burkina24.com/2026/11/21/incendie-au-projet-zaca-le-ministre-de-la-securite-appelle-au-respect-des-normes-de-transport-des-marchandises-dangereuses/",
-            "candidate_event": false,
-            "event_date": "2026-11-20"
-          }
-        ],
-        "Niger": [
-          {
-            "id": "6ba276311a035f29c976e5da0f18bec36ed83196",
-            "source": "APAnews (FR)",
-            "title": "Niger: Two individuals neutralised and a logistics base dismantled in Tillabéri",
-            "summary": "According to a statement from the institution, the operation was carried out jointly by the Torodi National Guard squadron and the Alpha Zero unit, as part of offensive operations to secure the national territory. The provisional toll stands at two individuals neutralised and five AK-47-type assault rifles recovered. Three motorbikes were also seized, while two other motorbikes and a bicycle were destroyed.",
-            "url": "https://fr.apanews.net/news/niger-deux-individus-neutralises-et-une-base-logistique-demantelee-a-tillaberi/",
-            "candidate_event": true,
-            "event_date": "2026-11-12"
-          }
-        ]
-      },
-      "collection_notes": {
-        "sources_total": 0,
-        "sources_success": 0,
-        "sources_failed": 0,
-        "sources_degraded": null,
-        "documents_discovered": 0,
-        "documents_retained": 0,
-        "report_target": 100,
-        "translations_attempted": 0,
-        "translations_success": 0,
-        "translation_failures": 0,
-        "collection_confidence": "LOW",
-        "collection_confidence_reasons": [
-          "no completed collection run recorded for this date"
-        ],
-        "reports_collected": 14,
-        "reports_published": 11,
-        "distinct_sources_collected": 11,
-        "language_counts": {
-          "en": 2,
-          "ar": 2,
-          "fr": 10
-        }
-      },
-      "sultana_daily_text": "Good day. This is Sultana Al-Qahtani with the Sahel Desk.\n\nDaily bottom line for 2026-11-22: Reporting dated 2026-11-22 gives the desk 1 incident account to examine in Mali. None has support from a second independent source. The record is provisional; it does not establish the full extent of violence that day.\n\nMali: 11 retained reports. 1. Australia’s Sanctions on West Bank Settlers Increase Pressure. Australia announced on November 18 further targeted sanctions on three individuals and four entities involved in illegal settlement expansion and human rights abuses against Palestinians in the West Bank. Although these sanctions are a welcome step, they are long overdue and don’t go far enough. The situation in the West Bank is dire. 2. Mali: JNIM Resistance at Niono Costs Government Troops Dearly Despite Air Support. Mali's armed forces have suffered another blow in the centre of the country. According to an RFI Hausa report, an attack by fighters of Jama'at Nusrat al-Islam wal Muslimin (JNIM) in the town of Niono left a number of Malian soldiers dead. The report says the troops met strong resistance from the jihadists despite support from combat aircraft. 3. Mali: Jama'at Nasr al-Islam wal-Muslimin attacks army and African Corps positions in the centre of the country. On Saturday, the Group for the Support of Islam and Muslims (JNIM) attacked at least two positions of the Malian army and the forces of the Russian Africa Corps in the Ségou region in central Mali, resulting in several casualties among the army, according to Radio France Internationale. The radio station reported that the attackers arrived on motorcycles, in vehicles and on foot, and targeted key military positions in the Niono region, where fierce clashes took place, and burning vehicles were seen inside one of the camps.\n\nBurkina Faso: 2 retained reports. 1. Maxillofacial surgery: Burkina Faso is strengthening its expertise to treat injured patients locally who were previously evacuated abroad. Thanks to the expertise of Burkinabé specialists, complex surgical procedures are now being carried out in Burkina Faso for the benefit of war-wounded and civilian patients. Some of these operations previously required medical evacuations abroad. This breakthrough was made possible through collaboration with an expert from abroad, during the first maxillofacial and plastic surgery campaign, held from 16 to 20 November 2026 at the Capitaine Halassane Coulibaly Military Hospital in Ouagadougou. 2. Fire at the ZACA project: The Minister of Security calls for compliance with the regulations for transporting hazardous goods. On Friday, 20 November 2026, the Minister of Security, Comrade Mahamadou SANA, visited the site of the fire that occurred at the ZACA project in Ouagadougou, in order to assess the damage and familiarise himself with the situation alongside the security forces. According to initial findings, the fire, which broke out the previous day at around 7 p.m., was reportedly linked to poorly packaged insecticides and not to explosives.\n\nNiger: 1 retained report. 1. Niger: Two individuals neutralised and a logistics base dismantled in Tillabéri. According to a statement from the institution, the operation was carried out jointly by the Torodi National Guard squadron and the Alpha Zero unit, as part of offensive operations to secure the national territory. The provisional toll stands at two individuals neutralised and five AK-47-type assault rifles recovered. Three motorbikes were also seized, while two other motorbikes and a bicycle were destroyed.\n\nActor picture: JNIM 0, IS Sahel 0, State 1.\n\nWhat changed: State: -2 same-day fused event(s) versus 2026-11-21 (3 → 1). Collection volume: -1 retained report(s) versus 2026-11-21 (15 → 14).\n\nIntelligence gaps: 1 same-day event(s) lack independent multi-source corroboration. 1 newly collected operational/candidate report(s) have unresolved or publication-proxy event dates. Collection confidence is low, so absence of reporting should not be interpreted as absence of activity.\n\nCollection confidence: LOW. no completed collection run recorded for this date\n\nAll retained source reports, including reports not promoted to the map, remain individually summarized in the intelligence feed and source records."
     }
   ]
 }
