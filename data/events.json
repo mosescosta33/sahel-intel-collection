@@ -255,6 +255,117 @@
     ]
   },
   {
+    "id": "91dbe3567b22394e63aa30c10e4e1c570e5a9d32",
+    "event_date": "2026-12-24",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "relative-weekday",
+    "published_at": "2026-12-26T04:17:02Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-26T06:09:36.799842Z",
+    "actor": "State",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "attack",
+    "country": "Niger",
+    "city": null,
+    "lat": null,
+    "lng": null,
+    "locations": [],
+    "title": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border",
+    "summary": "Chad’s army has said 56 of its soldiers were killed and 145 wounded when Boko Haram fighters attacked a patrol in the Lake Chad region near the border with Niger. The army also claimed that more than 200 attackers were killed, including four senior leaders, according to the toll the local news site Tchadinfos reported. Three of the wounded soldiers were in serious condition, the army said.",
+    "sources": [
+      "The Defense Post Africa"
+    ],
+    "languages": [
+      "en"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/",
+        "source": "The Defense Post Africa",
+        "title": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border",
+        "summary": "Chad’s army has said 56 of its soldiers were killed and 145 wounded when Boko Haram fighters attacked a patrol in the Lake Chad region near the border with Niger. The army also claimed that more than 200 attackers were killed, including four senior leaders, according to the toll the local news site Tchadinfos reported. Three of the wounded soldiers were in serious condition, the army said.",
+        "summary_basis": "source-excerpt",
+        "summary_language": "en",
+        "fatalities_min": 56,
+        "fatalities_max": 56,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 56,
+            "victim_text": "Soldiers",
+            "claimant": "state/official source",
+            "status": "reported",
+            "evidence": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border Chad’s army has said 56 of its soldiers were killed and 145"
+          }
+        ]
+      }
+    ],
+    "created_at": "2026-12-26T06:09:36.799842Z",
+    "updated_at": "2026-12-26T06:09:36.799842Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "security_force",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [
+      {
+        "kind": "fatalities",
+        "count": 56,
+        "victim_text": "Soldiers",
+        "claimant": "state/official source",
+        "status": "reported",
+        "evidence": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border Chad’s army has said 56 of its soldiers were killed and 145",
+        "source": "The Defense Post Africa"
+      }
+    ],
+    "fatalities_min": 56,
+    "fatalities_max": 56,
+    "fatalities_best": 56,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-26T06:09:36.799842Z",
+        "type": "event_created",
+        "source": "The Defense Post Africa"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "thedefensepost.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "ROUTINE",
+    "significance_reasons": [
+      "limited currently observed significance"
+    ]
+  },
+  {
     "id": "3b4fc37a983adb99228c2bfe0ee1c3dd5ce4e080",
     "event_date": "2026-12-24",
     "event_date_confidence": "explicit-text",
@@ -1401,7 +1512,7 @@
     ]
   },
   {
-    "id": "5f615eb9881150ed32dd100da1c64c6d4da1835e",
+    "id": "30fd8adb443c32aa2241f6329fe4427a089bc7cb",
     "event_date": "2026-12-21",
     "event_date_confidence": "explicit-text",
     "event_date_source": "relative-weekday",
@@ -1420,19 +1531,27 @@
     "parent_report_id": null,
     "event_type": "security operation",
     "country": "Mali",
-    "city": null,
-    "lat": null,
-    "lng": null,
-    "locations": [],
-    "title": "القاعدة تعلن مسؤوليتها عن الهجوم المسلح الذي استهدف مدينة “نيورو”، الواقعة على الحدود بين مالي وموريتانيا",
-    "summary": "ميثاق /أخبارنا المغربية أعلنت جماعة “نصرة الإسلام والمسلمين”، التابعة لتنظيم “القاعدة”، ، في ليلة الإثنين-الثلاثاء. مسؤوليتها عن الهجوم المسلح الذي استهدف مدينة “نيورو”، الواقعة على الحدود بين مالي وموريتانيا وقالت الجماعة قي البلاغ الذي اطلعت عليه “أخبارنا” أن الهجوم لم يكن موجها بشكل مباشر إلى الشاحنات المغربية ال30 التي كانت محملة بالخضر والفواكه والمتجهة نحو دول إفريقية، بل استهدف المعبر الحدودي، على حد تعبير البلاغ.",
+    "city": "Nioro du Sahel",
+    "lat": 15.23,
+    "lng": -9.59,
+    "locations": [
+      {
+        "name": "Nioro du Sahel",
+        "country": "Mali",
+        "lat": 15.23,
+        "lng": -9.59,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Al-Qaeda claims responsibility for the armed attack on the town of Nioro, located on the border between Mali and Mauritania.",
+    "summary": "Al-Mithaq / Akhbarona Al-Maghribiya: On the night between Monday and Tuesday, the \"Group for the Support of Islam and Muslims\", affiliated with Al-Qaeda, announced responsibility for the armed attack on the town of Nioro, located on the border between Mali and Mauritania. In the statement seen by Akhbarona, the group said that the attack was not directly aimed at the 30 Moroccan lorries carrying vegetables and fruit and heading towards African countries, but rather targeted the border crossing, according to the statement.",
     "sources": [
       "mithak.com"
     ],
     "languages": [
       "ar"
     ],
-    "summary_language": "ar",
+    "summary_language": "en",
     "source_count": 1,
     "report_urls": [
       "https://mithak.com/%D8%A7%D9%84%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%AA%D9%87%D8%A7-%D8%B9%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D9%85%D8%B3/"
@@ -1441,10 +1560,10 @@
       {
         "url": "https://mithak.com/%D8%A7%D9%84%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%AA%D9%87%D8%A7-%D8%B9%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D9%85%D8%B3/",
         "source": "mithak.com",
-        "title": "القاعدة تعلن مسؤوليتها عن الهجوم المسلح الذي استهدف مدينة “نيورو”، الواقعة على الحدود بين مالي وموريتانيا",
-        "summary": "ميثاق /أخبارنا المغربية أعلنت جماعة “نصرة الإسلام والمسلمين”، التابعة لتنظيم “القاعدة”، ، في ليلة الإثنين-الثلاثاء. مسؤوليتها عن الهجوم المسلح الذي استهدف مدينة “نيورو”، الواقعة على الحدود بين مالي وموريتانيا وقالت الجماعة قي البلاغ الذي اطلعت عليه “أخبارنا” أن الهجوم لم يكن موجها بشكل مباشر إلى الشاحنات المغربية ال30 التي كانت محملة بالخضر والفواكه والمتجهة نحو دول إفريقية، بل استهدف المعبر الحدودي، على حد تعبير البلاغ.",
-        "summary_basis": "source-excerpt",
-        "summary_language": "ar",
+        "title": "Al-Qaeda claims responsibility for the armed attack on the town of Nioro, located on the border between Mali and Mauritania.",
+        "summary": "Al-Mithaq / Akhbarona Al-Maghribiya: On the night between Monday and Tuesday, the \"Group for the Support of Islam and Muslims\", affiliated with Al-Qaeda, announced responsibility for the armed attack on the town of Nioro, located on the border between Mali and Mauritania. In the statement seen by Akhbarona, the group said that the attack was not directly aimed at the 30 Moroccan lorries carrying vegetables and fruit and heading towards African countries, but rather targeted the border crossing, according to the statement.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
         "fatalities_min": null,
         "fatalities_max": null,
         "injured_min": null,
@@ -1452,7 +1571,7 @@
         "abducted_min": null,
         "abducted_max": null,
         "victim_categories": [
-          "civilian"
+          "armed_group"
         ],
         "civilian_targeting_flag": false,
         "casualty_claims": []
@@ -1462,7 +1581,7 @@
     "updated_at": "2026-12-25T18:53:19.750136Z",
     "extraction_confidence": "moderate",
     "victim_categories": [
-      "civilian"
+      "armed_group"
     ],
     "civilian_targeting_flag": false,
     "casualty_claims": [],
@@ -1473,7 +1592,7 @@
     "injured_max": null,
     "abducted_min": null,
     "abducted_max": null,
-    "casualty_disputed": false,
+    "casualty_disputed": true,
     "revision_history": [
       {
         "at": "2026-12-25T18:53:19.750136Z",
@@ -14056,19 +14175,21 @@
       }
     ],
     "title": "Burkina Faso: An influential pastor was reportedly kidnapped by \"armed men\" in Ouagadougou",
-    "summary": "Burkina Faso: An influential pastor was reportedly abducted by 'armed men' in Ouagadougou. Religious figures, lawyers, journalists, civil society activists, and military personnel: arrests or abductions of voices considered hostile to the junta have been frequent since the military took power. .",
+    "summary": "In Burkina Faso, an influential pastor, Dr Pousga Étienne Zongo, has been missing since 29 November 2026. The official announcement was made by the Church of the Assemblies of God, which he presides over, on Thursday, 24 December 2026. The clergyman was abducted by unidentified men in Ouagadougou, the religious organisation stated in a press release.",
     "sources": [
       "Le Figaro (Section Afrique)",
-      "Seneweb"
+      "Seneweb",
+      "RFI Afrique"
     ],
     "languages": [
       "fr"
     ],
     "summary_language": "en",
-    "source_count": 2,
+    "source_count": 3,
     "report_urls": [
       "https://www.lefigaro.fr/international/burkina-faso-un-influent-pasteur-aurait-ete-enleve-par-des-hommes-armes-a-ouagadougou-20261225",
-      "https://www.seneweb.com/fr/news/Afrique/burkina-un-influent-pasteur-enleve-par-des-hommes-armes-a-ouagadougou-selon-sa-communaute_n_999007412.html"
+      "https://www.seneweb.com/fr/news/Afrique/burkina-un-influent-pasteur-enleve-par-des-hommes-armes-a-ouagadougou-selon-sa-communaute_n_999007412.html",
+      "https://www.rfi.fr/fr/afrique/20261226-burkina-faso-un-influent-pasteur-enlev%C3%A9-par-des-hommes-arm%C3%A9s-non-identifi%C3%A9s-%C3%A0-ouagadougou"
     ],
     "report_summaries": [
       {
@@ -14113,10 +14234,29 @@
         ],
         "civilian_targeting_flag": false,
         "casualty_claims": []
+      },
+      {
+        "url": "https://www.rfi.fr/fr/afrique/20261226-burkina-faso-un-influent-pasteur-enlev%C3%A9-par-des-hommes-arm%C3%A9s-non-identifi%C3%A9s-%C3%A0-ouagadougou",
+        "source": "RFI Afrique",
+        "title": "Burkina Faso: An influential pastor kidnapped by \"unidentified armed men\" in Ouagadougou",
+        "summary": "In Burkina Faso, an influential pastor, Dr Pousga Étienne Zongo, has been missing since 29 November 2026. The official announcement was made by the Church of the Assemblies of God, which he presides over, on Thursday, 24 December 2026. The clergyman was abducted by unidentified men in Ouagadougou, the religious organisation stated in a press release.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "religious_personnel"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
       }
     ],
     "created_at": "2026-12-25T11:44:22.428993Z",
-    "updated_at": "2026-12-25T18:53:08.870485Z",
+    "updated_at": "2026-12-26T06:09:36.361038Z",
     "extraction_confidence": "low",
     "victim_categories": [
       "civilian",
@@ -14145,18 +14285,25 @@
         "at": "2026-12-25T18:53:08.870485Z",
         "type": "corroboration_or_geography_update",
         "source": "Seneweb"
+      },
+      {
+        "at": "2026-12-26T06:09:36.361038Z",
+        "type": "corroboration_or_geography_update",
+        "source": "RFI Afrique"
       }
     ],
-    "corroboration": "limited corroboration",
-    "confidence": "moderate",
+    "corroboration": "multi-source",
+    "confidence": "moderate-high",
     "independent_source_domains": [
       "lefigaro.fr",
-      "seneweb.com"
+      "seneweb.com",
+      "rfi.fr"
     ],
-    "independent_source_count": 2,
+    "independent_source_count": 3,
     "significance": "MAJOR",
     "significance_reasons": [
-      "strategic/severe event pattern"
+      "strategic/severe event pattern",
+      "multi-source corroboration"
     ]
   },
   {

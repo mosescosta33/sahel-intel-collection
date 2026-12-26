@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-26T00:18:32.531757Z",
+  "generated_at": "2026-12-26T06:13:44.357945Z",
   "window_days": 30,
   "cutoff": "2026-11-26",
-  "reports": 771,
-  "incident_reports": 219,
-  "candidate_events": 143,
+  "reports": 774,
+  "incident_reports": 220,
+  "candidate_events": 144,
   "corroborated_events": 43,
-  "mapped_events": 102,
-  "mapped_locations": 168,
+  "mapped_events": 103,
+  "mapped_locations": 169,
   "distinct_sources": 128,
   "by_actor": {
-    "State": 83,
+    "State": 84,
     "Other": 31,
     "JNIM": 21,
     "IS Sahel": 6,
@@ -19,12 +19,12 @@
   "by_country": {
     "Mali": 121,
     "Burkina Faso": 13,
-    "Niger": 9
+    "Niger": 10
   },
   "by_event_type": {
     "security operation": 54,
+    "attack": 26,
     "kidnapping": 26,
-    "attack": 25,
     "civilian targeting": 8,
     "clash": 7,
     "air/drone strike": 6,
@@ -34,14 +34,14 @@
     "offensive/campaign": 3
   },
   "by_language": {
-    "fr": 595,
-    "en": 108,
-    "ar": 68
+    "fr": 596,
+    "en": 109,
+    "ar": 69
   },
   "by_confidence": {
-    "moderate": 68,
-    "low": 60,
-    "moderate-high": 10,
+    "moderate": 67,
+    "low": 61,
+    "moderate-high": 11,
     "high": 5
   },
   "top_sources": [
@@ -78,7 +78,7 @@
     {
       "source_code": "SRC-0001",
       "source": "RFI Afrique",
-      "count": 21
+      "count": 23
     },
     {
       "source_code": "SRC-0004",
@@ -96,20 +96,20 @@
       "count": 15
     },
     {
-      "source_code": "SRC-0015",
-      "source": "ActuNiger",
-      "count": 15
-    },
-    {
       "source_code": "SRC-0017",
       "source": "Le Sahel",
       "count": 15
+    },
+    {
+      "source_code": "SRC-0010",
+      "source": "Burkina24",
+      "count": 14
     }
   ],
   "top_locations": [
     {
       "location": "Mali",
-      "count": 40
+      "count": 39
     },
     {
       "location": "Bamako",
@@ -295,7 +295,7 @@
     {
       "date": "2026-12-24",
       "reports": 38,
-      "events": 2
+      "events": 3
     },
     {
       "date": "2026-12-25",
@@ -304,7 +304,7 @@
     },
     {
       "date": "2026-12-26",
-      "reports": 2,
+      "reports": 6,
       "events": 0
     }
   ],
@@ -562,6 +562,117 @@
       "significance_reasons": [
         "strategic/severe event pattern",
         "multi-location activity"
+      ]
+    },
+    {
+      "id": "91dbe3567b22394e63aa30c10e4e1c570e5a9d32",
+      "event_date": "2026-12-24",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "relative-weekday",
+      "published_at": "2026-12-26T04:17:02Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-26T06:09:36.799842Z",
+      "actor": "State",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "attack",
+      "country": "Niger",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border",
+      "summary": "Chad’s army has said 56 of its soldiers were killed and 145 wounded when Boko Haram fighters attacked a patrol in the Lake Chad region near the border with Niger. The army also claimed that more than 200 attackers were killed, including four senior leaders, according to the toll the local news site Tchadinfos reported. Three of the wounded soldiers were in serious condition, the army said.",
+      "sources": [
+        "The Defense Post Africa"
+      ],
+      "languages": [
+        "en"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/",
+          "source": "The Defense Post Africa",
+          "title": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border",
+          "summary": "Chad’s army has said 56 of its soldiers were killed and 145 wounded when Boko Haram fighters attacked a patrol in the Lake Chad region near the border with Niger. The army also claimed that more than 200 attackers were killed, including four senior leaders, according to the toll the local news site Tchadinfos reported. Three of the wounded soldiers were in serious condition, the army said.",
+          "summary_basis": "source-excerpt",
+          "summary_language": "en",
+          "fatalities_min": 56,
+          "fatalities_max": 56,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "security_force",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": [
+            {
+              "kind": "fatalities",
+              "count": 56,
+              "victim_text": "Soldiers",
+              "claimant": "state/official source",
+              "status": "reported",
+              "evidence": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border Chad’s army has said 56 of its soldiers were killed and 145"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-26T06:09:36.799842Z",
+      "updated_at": "2026-12-26T06:09:36.799842Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "security_force",
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [
+        {
+          "kind": "fatalities",
+          "count": 56,
+          "victim_text": "Soldiers",
+          "claimant": "state/official source",
+          "status": "reported",
+          "evidence": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border Chad’s army has said 56 of its soldiers were killed and 145",
+          "source": "The Defense Post Africa"
+        }
+      ],
+      "fatalities_min": 56,
+      "fatalities_max": 56,
+      "fatalities_best": 56,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-26T06:09:36.799842Z",
+          "type": "event_created",
+          "source": "The Defense Post Africa"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "thedefensepost.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "ROUTINE",
+      "significance_reasons": [
+        "limited currently observed significance"
       ]
     },
     {
@@ -1711,7 +1822,7 @@
       ]
     },
     {
-      "id": "5f615eb9881150ed32dd100da1c64c6d4da1835e",
+      "id": "30fd8adb443c32aa2241f6329fe4427a089bc7cb",
       "event_date": "2026-12-21",
       "event_date_confidence": "explicit-text",
       "event_date_source": "relative-weekday",
@@ -1730,19 +1841,27 @@
       "parent_report_id": null,
       "event_type": "security operation",
       "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "القاعدة تعلن مسؤوليتها عن الهجوم المسلح الذي استهدف مدينة “نيورو”، الواقعة على الحدود بين مالي وموريتانيا",
-      "summary": "ميثاق /أخبارنا المغربية أعلنت جماعة “نصرة الإسلام والمسلمين”، التابعة لتنظيم “القاعدة”، ، في ليلة الإثنين-الثلاثاء. مسؤوليتها عن الهجوم المسلح الذي استهدف مدينة “نيورو”، الواقعة على الحدود بين مالي وموريتانيا وقالت الجماعة قي البلاغ الذي اطلعت عليه “أخبارنا” أن الهجوم لم يكن موجها بشكل مباشر إلى الشاحنات المغربية ال30 التي كانت محملة بالخضر والفواكه والمتجهة نحو دول إفريقية، بل استهدف المعبر الحدودي، على حد تعبير البلاغ.",
+      "city": "Nioro du Sahel",
+      "lat": 15.23,
+      "lng": -9.59,
+      "locations": [
+        {
+          "name": "Nioro du Sahel",
+          "country": "Mali",
+          "lat": 15.23,
+          "lng": -9.59,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Al-Qaeda claims responsibility for the armed attack on the town of Nioro, located on the border between Mali and Mauritania.",
+      "summary": "Al-Mithaq / Akhbarona Al-Maghribiya: On the night between Monday and Tuesday, the \"Group for the Support of Islam and Muslims\", affiliated with Al-Qaeda, announced responsibility for the armed attack on the town of Nioro, located on the border between Mali and Mauritania. In the statement seen by Akhbarona, the group said that the attack was not directly aimed at the 30 Moroccan lorries carrying vegetables and fruit and heading towards African countries, but rather targeted the border crossing, according to the statement.",
       "sources": [
         "mithak.com"
       ],
       "languages": [
         "ar"
       ],
-      "summary_language": "ar",
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://mithak.com/%D8%A7%D9%84%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%AA%D9%87%D8%A7-%D8%B9%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D9%85%D8%B3/"
@@ -1751,10 +1870,10 @@
         {
           "url": "https://mithak.com/%D8%A7%D9%84%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%AA%D9%87%D8%A7-%D8%B9%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D9%85%D8%B3/",
           "source": "mithak.com",
-          "title": "القاعدة تعلن مسؤوليتها عن الهجوم المسلح الذي استهدف مدينة “نيورو”، الواقعة على الحدود بين مالي وموريتانيا",
-          "summary": "ميثاق /أخبارنا المغربية أعلنت جماعة “نصرة الإسلام والمسلمين”، التابعة لتنظيم “القاعدة”، ، في ليلة الإثنين-الثلاثاء. مسؤوليتها عن الهجوم المسلح الذي استهدف مدينة “نيورو”، الواقعة على الحدود بين مالي وموريتانيا وقالت الجماعة قي البلاغ الذي اطلعت عليه “أخبارنا” أن الهجوم لم يكن موجها بشكل مباشر إلى الشاحنات المغربية ال30 التي كانت محملة بالخضر والفواكه والمتجهة نحو دول إفريقية، بل استهدف المعبر الحدودي، على حد تعبير البلاغ.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "ar",
+          "title": "Al-Qaeda claims responsibility for the armed attack on the town of Nioro, located on the border between Mali and Mauritania.",
+          "summary": "Al-Mithaq / Akhbarona Al-Maghribiya: On the night between Monday and Tuesday, the \"Group for the Support of Islam and Muslims\", affiliated with Al-Qaeda, announced responsibility for the armed attack on the town of Nioro, located on the border between Mali and Mauritania. In the statement seen by Akhbarona, the group said that the attack was not directly aimed at the 30 Moroccan lorries carrying vegetables and fruit and heading towards African countries, but rather targeted the border crossing, according to the statement.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
@@ -1762,7 +1881,7 @@
           "abducted_min": null,
           "abducted_max": null,
           "victim_categories": [
-            "civilian"
+            "armed_group"
           ],
           "civilian_targeting_flag": false,
           "casualty_claims": []
@@ -1772,7 +1891,7 @@
       "updated_at": "2026-12-25T18:53:19.750136Z",
       "extraction_confidence": "moderate",
       "victim_categories": [
-        "civilian"
+        "armed_group"
       ],
       "civilian_targeting_flag": false,
       "casualty_claims": [],
@@ -1783,7 +1902,7 @@
       "injured_max": null,
       "abducted_min": null,
       "abducted_max": null,
-      "casualty_disputed": false,
+      "casualty_disputed": true,
       "revision_history": [
         {
           "at": "2026-12-25T18:53:19.750136Z",
@@ -3877,110 +3996,81 @@
       "significance_reasons": [
         "operational security event"
       ]
-    },
-    {
-      "id": "4b3ef8f57b2cc9b22afce342dc9a3124b5a4c955",
-      "event_date": "2026-12-20",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": "2026-12-22T10:13:54Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-22T11:49:28.800497Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": "Africa Corps/Wagner",
-      "mentioned_actors": [
-        "State",
-        "Africa Corps/Wagner"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": "Ségou",
-      "lat": 13.4317,
-      "lng": -6.2157,
-      "locations": [
-        {
-          "name": "Ségou",
-          "country": "Mali",
-          "lat": 13.4317,
-          "lng": -6.2157,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "The Malian army and the Africa Corps strike...",
-      "summary": "The Malian army and the Africa Corps strike terrorist bases in the Ségou region The Malian Armed Forces (FAMa), supported by specialists from the Russian Ministry of Defence's Africa Corps, carried out strikes on the night of 19-20 December against two major bases of armed terrorist groups in the Ségou region, as part of Operation Dougoukoloko. This was announced by the General Staff of the Malian Armed Forces.",
-      "sources": [
-        "Maliweb"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.maliweb.net/insecurite/larmee-malienne-et-lafrica-corps-frappent-des-bases-terroristes-dans-3123024.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.maliweb.net/insecurite/larmee-malienne-et-lafrica-corps-frappent-des-bases-terroristes-dans-3123024.html",
-          "source": "Maliweb",
-          "title": "The Malian army and the Africa Corps strike...",
-          "summary": "The Malian army and the Africa Corps strike terrorist bases in the Ségou region The Malian Armed Forces (FAMa), supported by specialists from the Russian Ministry of Defence's Africa Corps, carried out strikes on the night of 19-20 December against two major bases of armed terrorist groups in the Ségou region, as part of Operation Dougoukoloko. This was announced by the General Staff of the Malian Armed Forces.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-22T11:49:28.800497Z",
-      "updated_at": "2026-12-22T11:49:28.800497Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-22T11:49:28.800497Z",
-          "type": "event_created",
-          "source": "Maliweb"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "maliweb.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-26T04:17:02Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-26T06:09:36.799842Z",
+      "discovered_at": "2026-12-26T06:09:36.799842Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0028",
+      "source": "The Defense Post Africa",
+      "language": "en",
+      "actor": "State",
+      "country": "Niger",
+      "city": null,
+      "event_type": "attack",
+      "candidate_event": true,
+      "title": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border",
+      "url": "https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/"
+    },
+    {
+      "published_at": "2026-12-26T01:32:25Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-26T06:09:36.628097Z",
+      "discovered_at": "2026-12-26T06:09:36.628097Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0001",
+      "source": "RFI Afrique",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Algeria: The Chief of Staff visits Niger to strengthen military cooperation with Niamey",
+      "url": "https://www.rfi.fr/fr/afrique/20261226-alg%C3%A9rie-le-chef-d-%C3%A9tat-major-en-visite-au-niger-pour-renforcer-la-coop%C3%A9ration-militaire-avec-niamey"
+    },
+    {
+      "published_at": "2026-12-26T01:10:16Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-26T06:09:36.361038Z",
+      "discovered_at": "2026-12-26T06:09:36.361038Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0001",
+      "source": "RFI Afrique",
+      "language": "fr",
+      "actor": "Other",
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "kidnapping",
+      "candidate_event": true,
+      "title": "Burkina Faso: An influential pastor kidnapped by \"unidentified armed men\" in Ouagadougou",
+      "url": "https://www.rfi.fr/fr/afrique/20261226-burkina-faso-un-influent-pasteur-enlev%C3%A9-par-des-hommes-arm%C3%A9s-non-identifi%C3%A9s-%C3%A0-ouagadougou"
+    },
+    {
+      "published_at": "2026-12-26T00:28:26Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-26T06:09:38.351922Z",
+      "discovered_at": "2026-12-26T06:09:38.351922Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0029",
+      "source": "Al Jazeera Arabic",
+      "language": "ar",
+      "actor": "State",
+      "country": "Niger",
+      "city": null,
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Algeria activates the military cooperation protocol with Niger, following Tebboune's decision to send troops there.",
+      "url": "https://www.aljazeera.net/news/2026/12/26/%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1-%d9%88%d8%a7%d9%84%d9%86%d9%8a%d8%ac%d8%b1-%d8%aa%d9%81%d8%b9%d9%84%d8%a7%d9%86-%d8%a8%d8%b1%d9%88%d8%aa%d9%88%d9%83%d9%88%d9%84?traffic_source=rss"
+    },
     {
       "published_at": "2026-12-26T00:07:28Z",
       "published_date_source": "jsonld:datePublished",
@@ -3996,7 +4086,7 @@
       "city": null,
       "event_type": null,
       "candidate_event": false,
-      "title": "الجزائر والنيجر تبحثان تفعيل اتفاق عسكري وتعزيز أمن الحدود",
+      "title": "Algeria and Niger discuss implementing a military agreement and strengthening border security",
       "url": "https://asharq.com/politics/207371/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D9%88%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1-%D8%AA%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%AA%D9%81%D8%B9%D9%8A%D9%84-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%88%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF/"
     },
     {
@@ -4032,7 +4122,7 @@
       "city": null,
       "event_type": "political/security policy",
       "candidate_event": false,
-      "title": "Mali-Maroc : la coopération militaire s’étend aux infrastructures",
+      "title": "Mali-Morocco: Military cooperation extends to infrastructure",
       "url": "https://fr.apanews.net/news/mali-maroc-la-cooperation-militaire-setend-aux-infrastructures/"
     },
     {
@@ -4104,7 +4194,7 @@
       "city": null,
       "event_type": "political/security policy",
       "candidate_event": false,
-      "title": "À la Présidence de la République : le Chef de l’Etat reçoit le ministre algérien de la Défense en visite de travail au Niger",
+      "title": "At the Presidency of the Republic: The Head of State receives the Algerian Minister of Defence on a working visit to Niger",
       "url": "https://www.lesahel.org/a-la-presidence-de-la-republique-le-chef-de-letat-recoit-le-ministre-algerien-de-la-defense-en-visite-de-travail-au-niger/"
     },
     {
@@ -4212,7 +4302,7 @@
       "city": "Kayes",
       "event_type": "law enforcement",
       "candidate_event": false,
-      "title": "Kayes : il tue son collègue pour une dette de 2 000 FCFA",
+      "title": "Kayes: He kills his colleague over a debt of 2,000 CFA francs",
       "url": "https://malijet.com/les_faits_divers_au_mali/313433-kayes-il-tue-son-collegue-pour-une-dette-de-2-000-fcfa.html"
     },
     {
@@ -4230,7 +4320,7 @@
       "city": "Niamey",
       "event_type": "political/security policy",
       "candidate_event": false,
-      "title": "Niger-Algérie : le général Saïd Chanegriha en visite officielle à Niamey",
+      "title": "Niger-Algeria: General Saïd Chanegriha on an official visit to Niamey",
       "url": "https://www.alwihdainfo.com/niger-algerie-le-general-said-chanegriha-en-visite-officielle-a-niamey/"
     },
     {
@@ -4266,7 +4356,7 @@
       "city": "Niamey",
       "event_type": "political/security policy",
       "candidate_event": false,
-      "title": "Niger : après l'accord militaire d'octobre, le chef de l'armée algérienne reçu par Tiani à Niamey",
+      "title": "Niger: Following the military agreement in October, the head of the Algerian army is received by Tiani in Niamey",
       "url": "https://lanouvelletribune.info/2026/12/niger-apres-laccord-militaire-doctobre-le-chef-de-larmee-algerienne-recu-par-tiani-a-niamey/"
     },
     {
@@ -4518,7 +4608,7 @@
       "city": null,
       "event_type": "security operation",
       "candidate_event": false,
-      "title": "Noël en toute sécurité routière : L’ONASER veille au grain",
+      "title": "A safe Christmas on the roads: ONASER is keeping a close eye on things",
       "url": "https://burkina24.com/2026/12/25/noel-en-toute-securite-routiere-lonaser-veille-au-grain/"
     },
     {
@@ -4628,78 +4718,6 @@
       "candidate_event": true,
       "title": "30 Civilians Killed in Burkina Faso Attack",
       "url": "https://newscentraltv.com/30-civilians-killed-in-burkina-faso-attack/"
-    },
-    {
-      "published_at": "2026-12-24T21:55:41Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-25T00:26:24.749875Z",
-      "discovered_at": "2026-12-25T00:26:24.749875Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0092",
-      "source": "La Nouvelle Tribune (Bénin)",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Niger: Three years after the departure of French soldiers, the authorities take stock",
-      "url": "https://lanouvelletribune.info/2026/12/niger-trois-ans-apres-le-depart-des-soldats-francais-les-autorites-dressent-le-bilan/"
-    },
-    {
-      "published_at": "2026-12-24T20:22:11Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-25T00:26:29.475683Z",
-      "discovered_at": "2026-12-25T00:26:29.475683Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0215",
-      "source": "صحيفة أحوال الإلكترونية",
-      "language": "ar",
-      "actor": "Other",
-      "country": "Burkina Faso",
-      "city": "Fada N'Gourma",
-      "event_type": "attack",
-      "candidate_event": true,
-      "title": "At least 30 civilians killed in armed attack on village in eastern Burkina Faso",
-      "url": "https://ahwal.sa/archives/297867"
-    },
-    {
-      "published_at": "2026-12-24T20:14:42Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-25T00:26:22.990073Z",
-      "discovered_at": "2026-12-25T00:26:22.990073Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0001",
-      "source": "RFI Afrique",
-      "language": "fr",
-      "actor": "JNIM",
-      "country": "Burkina Faso",
-      "city": "Fada N'Gourma",
-      "event_type": "civilian targeting",
-      "candidate_event": true,
-      "title": "Burkina Faso: Dozens of civilians killed in villages in the southeast of the country",
-      "url": "https://www.rfi.fr/fr/afrique/20261224-burkina-faso-des-dizaines-de-civils-tu%C3%A9s-dans-des-villages-du-sud-est-du-pays"
-    },
-    {
-      "published_at": "2026-12-24T17:08:38Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T18:57:55.761717Z",
-      "discovered_at": "2026-12-24T18:57:55.761717Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0160",
-      "source": "Sahara Medias (صحراء ميديا)",
-      "language": "ar",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Timbuktu",
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "The Malian army “bombs” vehicles equipped with anti-aircraft artillery near Timbuktu",
-      "url": "https://saharamedias.net/272019/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
