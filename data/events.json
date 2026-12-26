@@ -383,104 +383,6 @@
     ]
   },
   {
-    "id": "4bd551aa97bad10d561be59d0239d1acc678bc6d",
-    "event_date": "2026-12-24",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-year-corrected",
-    "published_at": "2026-12-26T09:53:50Z",
-    "published_date_source": "jsonld:datePublished",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-12-26T15:03:40.998338Z",
-    "actor": "Other",
-    "perpetrator": null,
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [],
-    "parent_report_id": null,
-    "event_type": "kidnapping",
-    "country": "Burkina Faso",
-    "city": "Ouagadougou",
-    "lat": 12.3714,
-    "lng": -1.5197,
-    "locations": [
-      {
-        "name": "Ouagadougou",
-        "country": "Burkina Faso",
-        "lat": 12.3714,
-        "lng": -1.5197,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Abduction of Pastor Étienne Zongo in Pousga, Burkina Faso",
-    "summary": "Abduction of Pastor Pousga Étienne Zongo in Burkina Faso In a statement released on 24 December 2023 and circulated on 26 December, the Church of the Assemblies of God of Burkina Faso confirmed the abduction of its president, Pastor Dr Pousga Étienne Zongo, from his home in Ouagadougou at the end of November. . Make a donation before 31 December to benefit from a tax deduction!",
-    "sources": [
-      "Journal Chrétien"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://chretiens.com/chretiens-persecutes/enlevement-du-pasteur-pousga-etienne-zongo-au-burkina-faso/2026/12/26/10/53/"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://chretiens.com/chretiens-persecutes/enlevement-du-pasteur-pousga-etienne-zongo-au-burkina-faso/2026/12/26/10/53/",
-        "source": "Journal Chrétien",
-        "title": "Abduction of Pastor Étienne Zongo in Pousga, Burkina Faso",
-        "summary": "Abduction of Pastor Pousga Étienne Zongo in Burkina Faso In a statement released on 24 December 2023 and circulated on 26 December, the Church of the Assemblies of God of Burkina Faso confirmed the abduction of its president, Pastor Dr Pousga Étienne Zongo, from his home in Ouagadougou at the end of November. . Make a donation before 31 December to benefit from a tax deduction!",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "religious_personnel"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-12-26T15:03:40.998338Z",
-    "updated_at": "2026-12-26T15:03:40.998338Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "religious_personnel"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-12-26T15:03:40.998338Z",
-        "type": "event_created",
-        "source": "Journal Chrétien"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "chretiens.com"
-    ],
-    "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "strategic/severe event pattern"
-    ]
-  },
-  {
     "id": "91dbe3567b22394e63aa30c10e4e1c570e5a9d32",
     "event_date": "2026-12-24",
     "event_date_confidence": "explicit-text",
@@ -508,19 +410,21 @@
       "The Defense Post Africa",
       "BBC Africa",
       "TRT Arabi",
-      "Kurdistan24"
+      "Kurdistan24",
+      "Anadolu Africa (EN)"
     ],
     "languages": [
       "en",
       "ar"
     ],
     "summary_language": "en",
-    "source_count": 4,
+    "source_count": 5,
     "report_urls": [
       "https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/",
       "https://www.bbc.com/news/articles/cm700e9dg8xwo",
       "https://www.trtarabi.com/article/bb64d037cc0c",
-      "https://www.kurdistan24.net/ar/story/962856/%D9%85%D9%82%D8%AA%D9%84-24-%D8%AC%D9%86%D8%AF%D9%8A%D8%A7-%D8%AA%D8%B4%D8%A7%D8%AF%D9%8A%D8%A7-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-114-%D9%81%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%84%D9%80%D8%A8%D9%88%D9%83%D9%88-%D8%AD%D8%B1%D8%A7%D9%85-%D9%82%D8%B1%D8%A8-%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1"
+      "https://www.kurdistan24.net/ar/story/962856/%D9%85%D9%82%D8%AA%D9%84-24-%D8%AC%D9%86%D8%AF%D9%8A%D8%A7-%D8%AA%D8%B4%D8%A7%D8%AF%D9%8A%D8%A7-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-114-%D9%81%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%84%D9%80%D8%A8%D9%88%D9%83%D9%88-%D8%AD%D8%B1%D8%A7%D9%85-%D9%82%D8%B1%D8%A8-%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1",
+      "https://www.aa.com.tr/en/africa/56-chadian-soldiers-killed-145-wounded-in-boko-haram-attack-near-niger-border/4172027"
     ],
     "report_summaries": [
       {
@@ -620,10 +524,30 @@
         ],
         "civilian_targeting_flag": false,
         "casualty_claims": []
+      },
+      {
+        "url": "https://www.aa.com.tr/en/africa/56-chadian-soldiers-killed-145-wounded-in-boko-haram-attack-near-niger-border/4172027",
+        "source": "Anadolu Africa (EN)",
+        "title": "56 Chadian soldiers killed, 145 wounded in Boko Haram attack near Niger border",
+        "summary": "Chad's army says more than 200 terrorists were killed as security forces pursued group beyond country's borders with support from airstrikes Gizem Nisa Demir 26 December 2026•Update: 26 December 2026 ISTANBUL At least 56 Chadian soldiers were killed and 145 others wounded in an attack by Boko Haram terrorists on a military patrol near the border with Niger in the Lake Chad Province on Thursday, local media reported on Saturday.",
+        "summary_basis": "source-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
       }
     ],
     "created_at": "2026-12-26T06:09:36.799842Z",
-    "updated_at": "2026-12-26T15:03:40.698953Z",
+    "updated_at": "2026-12-26T20:17:56.486733Z",
     "extraction_confidence": "low",
     "victim_categories": [
       "security_force",
@@ -678,6 +602,11 @@
         "at": "2026-12-26T15:03:40.698953Z",
         "type": "corroboration_or_geography_update",
         "source": "Kurdistan24"
+      },
+      {
+        "at": "2026-12-26T20:17:56.486733Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Anadolu Africa (EN)"
       }
     ],
     "corroboration": "multi-source, multilingual",
@@ -686,12 +615,111 @@
       "thedefensepost.com",
       "bbc.com",
       "trtarabi.com",
-      "kurdistan24.net"
+      "kurdistan24.net",
+      "aa.com.tr"
     ],
-    "independent_source_count": 4,
+    "independent_source_count": 5,
     "significance": "MAJOR",
     "significance_reasons": [
       "multi-source corroboration"
+    ]
+  },
+  {
+    "id": "4bd551aa97bad10d561be59d0239d1acc678bc6d",
+    "event_date": "2026-12-24",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-year-corrected",
+    "published_at": "2026-12-26T09:53:50Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-26T15:03:40.998338Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "kidnapping",
+    "country": "Burkina Faso",
+    "city": "Ouagadougou",
+    "lat": 12.3714,
+    "lng": -1.5197,
+    "locations": [
+      {
+        "name": "Ouagadougou",
+        "country": "Burkina Faso",
+        "lat": 12.3714,
+        "lng": -1.5197,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Abduction of Pastor Étienne Zongo in Pousga, Burkina Faso",
+    "summary": "Abduction of Pastor Pousga Étienne Zongo in Burkina Faso In a statement released on 24 December 2023 and circulated on 26 December, the Church of the Assemblies of God of Burkina Faso confirmed the abduction of its president, Pastor Dr Pousga Étienne Zongo, from his home in Ouagadougou at the end of November. . Make a donation before 31 December to benefit from a tax deduction!",
+    "sources": [
+      "Journal Chrétien"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://chretiens.com/chretiens-persecutes/enlevement-du-pasteur-pousga-etienne-zongo-au-burkina-faso/2026/12/26/10/53/"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://chretiens.com/chretiens-persecutes/enlevement-du-pasteur-pousga-etienne-zongo-au-burkina-faso/2026/12/26/10/53/",
+        "source": "Journal Chrétien",
+        "title": "Abduction of Pastor Étienne Zongo in Pousga, Burkina Faso",
+        "summary": "Abduction of Pastor Pousga Étienne Zongo in Burkina Faso In a statement released on 24 December 2023 and circulated on 26 December, the Church of the Assemblies of God of Burkina Faso confirmed the abduction of its president, Pastor Dr Pousga Étienne Zongo, from his home in Ouagadougou at the end of November. . Make a donation before 31 December to benefit from a tax deduction!",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "religious_personnel"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-26T15:03:40.998338Z",
+    "updated_at": "2026-12-26T15:03:40.998338Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "religious_personnel"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-26T15:03:40.998338Z",
+        "type": "event_created",
+        "source": "Journal Chrétien"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "chretiens.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern"
     ]
   },
   {
@@ -724,15 +752,15 @@
         "confidence": "explicit-place"
       }
     ],
-    "title": "Attaque de Ligui au Tchad : l’absence du Niger en question",
-    "summary": "L’attaque de Boko Haram qui a coûté la vie à 56 soldats tchadiens, jeudi 24 décembre à Ligui, s’est produite près de la frontière avec le Niger. Deux semaines plus tôt, l’Union africaine appelait Niamey à reprendre sa place dans la Force multinationale mixte du lac Tchad, quittée en mars 2025. Un droit de poursuite transfrontalier annoncé en novembre par le Nigeria devait déjà permettre aux armées de la région, Niger compris, de franchir leurs frontières communes.",
+    "title": "Attack on Ligui in Chad: Niger's absence called into question",
+    "summary": "The Boko Haram attack, which claimed the lives of 56 Chadian soldiers on Thursday, 24 December in Ligui, took place near the border with Niger. Two weeks earlier, the African Union called on Niamey to resume its place in the Multinational Joint Task Force of Lake Chad, which it left in March 2025. .",
     "sources": [
       "Afrik.com"
     ],
     "languages": [
       "fr"
     ],
-    "summary_language": "fr",
+    "summary_language": "en",
     "source_count": 1,
     "report_urls": [
       "https://www.afrik.com/attaque-de-ligui-au-tchad-l-absence-du-niger-en-question"
@@ -741,12 +769,12 @@
       {
         "url": "https://www.afrik.com/attaque-de-ligui-au-tchad-l-absence-du-niger-en-question",
         "source": "Afrik.com",
-        "title": "Attaque de Ligui au Tchad : l’absence du Niger en question",
-        "summary": "L’attaque de Boko Haram qui a coûté la vie à 56 soldats tchadiens, jeudi 24 décembre à Ligui, s’est produite près de la frontière avec le Niger. Deux semaines plus tôt, l’Union africaine appelait Niamey à reprendre sa place dans la Force multinationale mixte du lac Tchad, quittée en mars 2025. Un droit de poursuite transfrontalier annoncé en novembre par le Nigeria devait déjà permettre aux armées de la région, Niger compris, de franchir leurs frontières communes.",
-        "summary_basis": "source-excerpt",
-        "summary_language": "fr",
-        "fatalities_min": 200,
-        "fatalities_max": 200,
+        "title": "Attack on Ligui in Chad: Niger's absence called into question",
+        "summary": "The Boko Haram attack, which claimed the lives of 56 Chadian soldiers on Thursday, 24 December in Ligui, took place near the border with Niger. Two weeks earlier, the African Union called on Niamey to resume its place in the Multinational Joint Task Force of Lake Chad, which it left in March 2025. .",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
         "injured_min": null,
         "injured_max": null,
         "abducted_min": null,
@@ -756,16 +784,7 @@
           "armed_group"
         ],
         "civilian_targeting_flag": false,
-        "casualty_claims": [
-          {
-            "kind": "fatalities",
-            "count": 200,
-            "victim_text": "combattants",
-            "claimant": "state/official source",
-            "status": "reported",
-            "evidence": "rois graves, après cinq heures de combats à Ligui 3, dans la province du Lac. L’armée affirme avoir tué plus de 200 combattants de Boko Haram, un chiffre qui n’a pas été confirmé de source indépendante. Parmi les blessés figure"
-          }
-        ]
+        "casualty_claims": []
       }
     ],
     "created_at": "2026-12-26T15:03:28.558013Z",
@@ -776,20 +795,10 @@
       "armed_group"
     ],
     "civilian_targeting_flag": false,
-    "casualty_claims": [
-      {
-        "kind": "fatalities",
-        "count": 200,
-        "victim_text": "combattants",
-        "claimant": "state/official source",
-        "status": "reported",
-        "evidence": "rois graves, après cinq heures de combats à Ligui 3, dans la province du Lac. L’armée affirme avoir tué plus de 200 combattants de Boko Haram, un chiffre qui n’a pas été confirmé de source indépendante. Parmi les blessés figure",
-        "source": "Afrik.com"
-      }
-    ],
-    "fatalities_min": 200,
-    "fatalities_max": 200,
-    "fatalities_best": 200,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
     "injured_min": null,
     "injured_max": null,
     "abducted_min": null,
@@ -49841,202 +49850,6 @@
     "confidence": "moderate",
     "independent_source_domains": [
       "criticalthreats.org"
-    ],
-    "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "strategic/severe event pattern"
-    ]
-  },
-  {
-    "id": "6750bdfc5ab4736d70da4457dd9514d59b323405",
-    "event_date": "2026-01-31",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-calendar-date",
-    "published_at": "2026-01-31T00:00:00Z",
-    "published_date_source": "visible-publication-label",
-    "published_time_precision": "unresolved",
-    "collected_at": "2026-10-03T14:38:03.522545Z",
-    "actor": "IS Sahel",
-    "perpetrator": null,
-    "target": null,
-    "claimant": "IS Sahel",
-    "supporting_force": null,
-    "mentioned_actors": [
-      "IS Sahel"
-    ],
-    "parent_report_id": null,
-    "event_type": "attack",
-    "country": "Niger",
-    "city": "Niamey",
-    "lat": 13.5116,
-    "lng": 2.1254,
-    "locations": [
-      {
-        "name": "Niamey",
-        "country": "Niger",
-        "lat": 13.5116,
-        "lng": 2.1254,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Niger: what we know about the jihadist attack that targeted Niamey airport",
-    "summary": "Niger: what we know about the jihadist attack that targeted the Niamey airport Published on Saturday, January 31, 2026 | AFP In the night from Wednesday to Thursday, the Niamey airport in Niger suffered a brief attack claimed Friday by the Islamic State, in a country where jihadist violence usually occurs in the west and south-east The Nigerien military junta, helped by \"Russian partners\", accused the French, Beninese and Ivorian presidents of being the \"sponsors\" of the attackers, words condemned by Abidjan and Cotonou on Friday.",
-    "sources": [
-      "aNiamey.com"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "http://news.aniamey.com/h/123071.html"
-    ],
-    "report_summaries": [
-      {
-        "url": "http://news.aniamey.com/h/123071.html",
-        "source": "aNiamey.com",
-        "title": "Niger: what we know about the jihadist attack that targeted Niamey airport",
-        "summary": "Niger: what we know about the jihadist attack that targeted the Niamey airport Published on Saturday, January 31, 2026 | AFP In the night from Wednesday to Thursday, the Niamey airport in Niger suffered a brief attack claimed Friday by the Islamic State, in a country where jihadist violence usually occurs in the west and south-east The Nigerien military junta, helped by \"Russian partners\", accused the French, Beninese and Ivorian presidents of being the \"sponsors\" of the attackers, words condemned by Abidjan and Cotonou on Friday.",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "civilian",
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-10-03T14:38:03.522545Z",
-    "updated_at": "2026-10-03T14:38:03.522545Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "civilian",
-      "armed_group"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-10-03T14:38:03.522545Z",
-        "type": "event_created",
-        "source": "aNiamey.com"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "news.aniamey.com"
-    ],
-    "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "strategic/severe event pattern"
-    ]
-  },
-  {
-    "id": "9b5c0dea1d6faabad301aef236285e68a46786ec",
-    "event_date": "2026-01-30",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-calendar-date",
-    "published_at": "2026-01-30T00:00:00Z",
-    "published_date_source": "visible-publication-label",
-    "published_time_precision": "unresolved",
-    "collected_at": "2026-10-03T14:38:03.121046Z",
-    "actor": "JNIM",
-    "perpetrator": null,
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [],
-    "parent_report_id": null,
-    "event_type": "attack",
-    "country": "Niger",
-    "city": "Niamey",
-    "lat": 13.5116,
-    "lng": 2.1254,
-    "locations": [
-      {
-        "name": "Niamey",
-        "country": "Niger",
-        "lat": 13.5116,
-        "lng": 2.1254,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Niger: Islamic State claims responsibility for attack on Niamey airport",
-    "summary": "Published on Friday, January 30, 2026 | AFP The Islamic State claimed responsibility on Friday for the attack on Niamey airport in Niger, said the Site group, which specializes in counter-terrorism research . On the night of Wednesday to Thursday, Niamey airport, which is home to military sites and is about ten kilometers from the presidency, was the target of an attack leaving 20 dead on the attacking side, according to the Nigerien military junta .",
-    "sources": [
-      "aNiamey.com"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "http://news.aniamey.com/h/123067.html"
-    ],
-    "report_summaries": [
-      {
-        "url": "http://news.aniamey.com/h/123067.html",
-        "source": "aNiamey.com",
-        "title": "Niger: Islamic State claims responsibility for attack on Niamey airport",
-        "summary": "Published on Friday, January 30, 2026 | AFP The Islamic State claimed responsibility on Friday for the attack on Niamey airport in Niger, said the Site group, which specializes in counter-terrorism research . On the night of Wednesday to Thursday, Niamey airport, which is home to military sites and is about ten kilometers from the presidency, was the target of an attack leaving 20 dead on the attacking side, according to the Nigerien military junta .",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-10-03T14:38:03.121046Z",
-    "updated_at": "2026-10-03T14:38:03.121046Z",
-    "extraction_confidence": "low",
-    "victim_categories": [],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-10-03T14:38:03.121046Z",
-        "type": "event_created",
-        "source": "aNiamey.com"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "news.aniamey.com"
     ],
     "independent_source_count": 1,
     "significance": "MAJOR",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "site_patch_version": "3.3.5",
-  "generated_at": "2026-12-26T19:20:45.174210Z",
+  "generated_at": "2026-12-26T20:21:45.435609Z",
   "active_limit": 33,
   "total_briefings": 349,
   "active_count": 33,
@@ -11,7 +11,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-26",
-      "generated_at": "2026-12-26T19:20:43.471205Z",
+      "generated_at": "2026-12-26T20:21:43.785677Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -23,17 +23,17 @@
         "events_occurring_on_date": 0,
         "records_held_for_review": 1,
         "multi_source_events": 0,
-        "reports_collected_on_date": 38,
-        "reports_published_on_date": 30,
+        "reports_collected_on_date": 42,
+        "reports_published_on_date": 33,
         "newly_discovered_older_events": 1,
         "events_awaiting_date_verification": 1,
-        "distinct_sources_collected": 32
+        "distinct_sources_collected": 36
       },
-      "executive_assessment": "Reporting collected on 2026-12-26 does not yet support a clear account of a new incident in Mali, Burkina Faso, or Niger. The desk received 38 reports from 32 sources, but the automated incident record needs further review. This is not evidence of calm on the ground.",
+      "executive_assessment": "Reporting collected on 2026-12-26 does not yet support a clear account of a new incident in Mali, Burkina Faso, or Niger. The desk received 42 reports from 36 sources, but the automated incident record needs further review. This is not evidence of calm on the ground.",
       "briefing_sections": [
         {
           "heading": "Assessment",
-          "text": "Reporting collected on 2026-12-26 does not yet support a clear account of a new incident in Mali, Burkina Faso, or Niger. The desk received 38 reports from 32 sources, but the automated incident record needs further review. This is not evidence of calm on the ground."
+          "text": "Reporting collected on 2026-12-26 does not yet support a clear account of a new incident in Mali, Burkina Faso, or Niger. The desk received 42 reports from 36 sources, but the automated incident record needs further review. This is not evidence of calm on the ground."
         },
         {
           "heading": "Mali",
@@ -45,7 +45,7 @@
         },
         {
           "heading": "Niger",
-          "text": "30 retained reports were collected for Niger. 0 fused candidate events currently carry this reporting date. Algeria and Niger discuss strengthening...: Algeria and Niger discuss strengthening their military cooperation The President of Niger, Abdourahamane Tiani, welcomed the Chief of Staff of the Algerian Army, General Saïd Chanegriha, on a working visit to Niamey. During… Boko Haram kills 56 Chadian soldiers near the Niger border: Author, - Author, - Role, BBC Africa - Published - Reading time: 2 minutes The Chadian army has announced that Boko Haram has killed 56 Chadian soldiers and injured 145 others in the latest attack by the armed group in the… Chadian President: Boko Haram fighters came from Niger and fled to it: Chadian President Mahamat Idriss Déby said on Saturday that the Boko Haram fighters who attacked the army in the Lake Chad region \"came from Niger and fled to Niger\", pledging to pursue them after an attack that killed 56… 27 additional Niger reports are summarized individually in the source records."
+          "text": "34 retained reports were collected for Niger. 0 fused candidate events currently carry this reporting date. 56 Chadian soldiers killed, 145 wounded in Boko Haram attack near Niger border: Chad's army says more than 200 terrorists were killed as security forces pursued group beyond country's borders with support from airstrikes Gizem Nisa Demir 26 December 2026•Update: 26 December 2026 ISTANBUL At least 56… Defence: Niger wants to make Algeria its preferred partner, and Algiers makes a promise: Niger wants to place Algeria at the forefront of its military allies, and received an assurance in return on Friday, 25 December 2026, in Niamey. \"I would like to assure you that Algeria will continue to be a strong supporter… Deby: The attackers of the Chadian army came from Niger: Chadian President Mahamat Idriss Deby Itno said on Saturday that the Boko Haram militants who killed 56 soldiers in an attack in the Lake Chad region came from and fled to Nigerien territory, vowing to pursue them. In a… 31 additional Niger reports are summarized individually in the source records."
         },
         {
           "heading": "Reporting in context",
@@ -62,7 +62,7 @@
       ],
       "significant_events": [],
       "what_changed_since_yesterday": [
-        "Collection volume: -5 retained report(s) versus 2026-12-25 (43 → 38).",
+        "Collection volume: -1 retained report(s) versus 2026-12-25 (43 → 42).",
         "Actor-level same-day fused event counts are unchanged from the previous date."
       ],
       "emerging_patterns": [
@@ -86,7 +86,7 @@
       "country_reporting_counts": {
         "Mali": 5,
         "Burkina Faso": 3,
-        "Niger": 30
+        "Niger": 34
       },
       "actor_profiles": {
         "JNIM": {
@@ -139,7 +139,7 @@
         },
         "Niger": {
           "events": 0,
-          "reports_collected": 30,
+          "reports_collected": 34,
           "actor_counts": {
             "JNIM": 0,
             "IS Sahel": 0,
@@ -228,6 +228,33 @@
         ],
         "Niger": [
           {
+            "id": "52e67b3087fe891d88a7b0aadccc99a114c2c27c",
+            "source": "Anadolu Africa (EN)",
+            "title": "56 Chadian soldiers killed, 145 wounded in Boko Haram attack near Niger border",
+            "summary": "Chad's army says more than 200 terrorists were killed as security forces pursued group beyond country's borders with support from airstrikes Gizem Nisa Demir 26 December 2026•Update: 26 December 2026 ISTANBUL At least 56 Chadian soldiers were killed and 145 others wounded in an attack by Boko Haram terrorists on a military patrol near the border with Niger in the Lake Chad Province on Thursday, local media reported on Saturday.",
+            "url": "https://www.aa.com.tr/en/africa/56-chadian-soldiers-killed-145-wounded-in-boko-haram-attack-near-niger-border/4172027",
+            "candidate_event": true,
+            "event_date": "2026-12-26"
+          },
+          {
+            "id": "9aea32558cfdf97bfbce7bd231ceed97da522865",
+            "source": "La Nouvelle Tribune (Bénin)",
+            "title": "Defence: Niger wants to make Algeria its preferred partner, and Algiers makes a promise",
+            "summary": "Niger wants to place Algeria at the forefront of its military allies, and received an assurance in return on Friday, 25 December 2026, in Niamey. \"I would like to assure you that Algeria will continue to be a strong supporter of Niger,\" said General Saïd Chanegriha, Minister Delegate for Defence and Chief of Staff of the Algerian Army. .",
+            "url": "https://lanouvelletribune.info/2026/12/defense-le-niger-veut-faire-de-lalgerie-son-partenaire-privilegie-alger-fait-une-promesse/",
+            "candidate_event": false,
+            "event_date": "2026-12-25"
+          },
+          {
+            "id": "bac93fcdb2d5030873efcff11aafd92217a94bf4",
+            "source": "Sky News Arabia",
+            "title": "Deby: The attackers of the Chadian army came from Niger",
+            "summary": "Chadian President Mahamat Idriss Deby Itno said on Saturday that the Boko Haram militants who killed 56 soldiers in an attack in the Lake Chad region came from and fled to Nigerien territory, vowing to pursue them. In a statement, Déby added: \"We know that the attackers came from Niger and returned to its territory,\" stressing that operations to find them are ongoing.",
+            "url": "https://www.skynewsarabia.com/world/1913841-%D8%AF%D9%8A%D8%A8%D9%8A-%D9%85%D9%87%D8%A7%D8%AC%D9%85%D9%88-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%AA%D8%B4%D8%A7%D8%AF%D9%8A-%D8%AC%D8%A7%D8%A4%D9%88%D8%A7-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1",
+            "candidate_event": false,
+            "event_date": "2026-12-24"
+          },
+          {
             "id": "546532b26427857dec7637fb470e531a12f06055",
             "source": "Maliweb",
             "title": "Algeria and Niger discuss strengthening...",
@@ -293,8 +320,8 @@
           {
             "id": "f51af69e74639c40ddc1b18b2cb2c00dc72247cd",
             "source": "Xinhua - french",
-            "title": "(Multimédia) Le Niger et l'Algérie déterminés à renforcer leur coopération militaire et sécuritaire",
-            "summary": "Le Niger et l'Algérie ont affiché vendredi à Niamey leur volonté de renforcer leur coopération militaire et sécuritaire, à l'occasion de la visite d'une délégation algérienne conduite par le général d'armée Saïd Chanegriha, ministre délégué auprès du ministre de la Défense nationale et chef d'état-major de l'Armée nationale populaire (ANP) algérienne.",
+            "title": "(Multimedia) Niger and Algeria determined to strengthen their military and security cooperation",
+            "summary": "On Friday in Niamey, Niger and Algeria expressed their desire to strengthen their military and security cooperation, on the occasion of a visit by an Algerian delegation led by General Saïd Chanegriha, Minister Delegate to the Minister of National Defence and Chief of Staff of the Algerian National People's Army (ANP). .",
             "url": "https://french.news.cn/20261226/b512bd07cbb8458cb86b59cc3f96e5ff/c.html",
             "candidate_event": false,
             "event_date": "2026-12-26"
@@ -329,8 +356,8 @@
           {
             "id": "9867fa4b3f83cd035011bd2de1fc8bc1b1ba19de",
             "source": "الأيام نيوز",
-            "title": "من التعاون الدفاعي إلى أمن الساحل.. شنڨريحة يواصل زيارته إلى النيجر",
-            "summary": "يواصل الفريق أول السعيد شنڨريحة ، الوزير المنتدب لدى وزير الدفاع الوطني، رئيس أركان الجيش الوطني الشعبي، زيارته الرسمية إلى النيجر لليوم الثاني على التوالي على رأس وفد عسكري رفيع المستوى، وبمرافقة وزير المحروقات، محمد عرقاب، في إطار مساعي البلدين لتعزيز التعاون الثنائي لاسيما في المجالين الدفاعي والأمني. وتأتي الزيارة ، التي انطلقت أمس الجمعة، عقب استقبال رسمي حظي به الفريق أول شنڨريحة من قبل رئيس جمهورية النيجر، الفريق أول عبد الرحمن تياني، حيث بحث الطرفان آفاق تطوير العلاقات الثنائية، في سياق الحركية المتزايدة التي تشهدها العلاقات الجزائرية النيجرية.",
+            "title": "From defence cooperation to Sahel security, Chenegriha continues his visit to Niger",
+            "summary": "Lieutenant General Saïd Chanegriha, Minister Delegate to the Minister of National Defence and Chief of Staff of the National People's Army, continues his official visit to Niger for the second consecutive day, leading a high-level military delegation and accompanied by the Minister of Hydrocarbons, Mohamed Arkab. This visit is part of the efforts of both countries to strengthen bilateral cooperation, particularly in the fields of defence and security.",
             "url": "https://elayem.news/%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%D9%8A-%D8%A5%D9%84%D9%89-%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84-%D8%B4%D9%86%DA%A8%D8%B1/",
             "candidate_event": false,
             "event_date": "2026-10-21"
@@ -338,8 +365,8 @@
           {
             "id": "bd56dd581d90fbc7eba8a985c8e2d1aad01404e5",
             "source": "Afrik.com",
-            "title": "Attaque de Ligui au Tchad : l’absence du Niger en question",
-            "summary": "L’attaque de Boko Haram qui a coûté la vie à 56 soldats tchadiens, jeudi 24 décembre à Ligui, s’est produite près de la frontière avec le Niger. Deux semaines plus tôt, l’Union africaine appelait Niamey à reprendre sa place dans la Force multinationale mixte du lac Tchad, quittée en mars 2025. Un droit de poursuite transfrontalier annoncé en novembre par le Nigeria devait déjà permettre aux armées de la région, Niger compris, de franchir leurs frontières communes.",
+            "title": "Attack on Ligui in Chad: Niger's absence called into question",
+            "summary": "The Boko Haram attack, which claimed the lives of 56 Chadian soldiers on Thursday, 24 December in Ligui, took place near the border with Niger. Two weeks earlier, the African Union called on Niamey to resume its place in the Multinational Joint Task Force of Lake Chad, which it left in March 2025. .",
             "url": "https://www.afrik.com/attaque-de-ligui-au-tchad-l-absence-du-niger-en-question",
             "candidate_event": true,
             "event_date": "2026-12-24"
@@ -480,6 +507,15 @@
             "event_date": "2026-10-21"
           },
           {
+            "id": "ee04b93d92b2738adc89f671bdafbe768c6ad757",
+            "source": "LeFaso.net",
+            "title": "Chad: The army announces that over 200 Boko Haram fighters have been neutralised and mourns the deaths of 56 soldiers",
+            "summary": "Chad: The army announces that more than 200 Boko Haram fighters have been neutralised and mourns the deaths of 56 soldiers. The General Staff of the Chadian Armed Forces has announced a heavy human toll following military operations carried out against Boko Haram in the Lac Province. In a statement read and broadcast on the National Audiovisual Media Office (ONAMA) by General Chanane Issakha Acheikh, spokesperson for the defence and security forces, the army reported that more than 200 Boko Haram fighters had been neutralised.",
+            "url": "https://lefaso.net/Tchad-L-armee-annonce-plus-de-200-combattants-de-Boko-Haram-neutralises-et",
+            "candidate_event": false,
+            "event_date": "2026-12-25"
+          },
+          {
             "id": "e0646a1e3a76b605e44ad4995598c02d44b5cae7",
             "source": "Koaci",
             "title": "Niger: The head of the Algerian army in Niamey to launch military cooperation",
@@ -491,8 +527,8 @@
           {
             "id": "77203d58f98cb2fe17b34f446144056635d8fc8b",
             "source": "APS (وكالة الأنباء الجزائرية)",
-            "title": "الفريق أول السعيد شنقريحة في زيارة إلى جمهورية النيجر الشقيقة",
-            "summary": "الجزائر - شرع اليوم الجمعة السيد الفريق أول السعيد شنقريحة، الوزير المنتدب لدى وزير الدفاع الوطني، رئيس أركان الجيش الوطني الشعبي، على رأس وفد عسكري رفيع المستوى رفقة وزير الدولة وزير المحروقات السيد محمد عرقاب، في زيارة إلى جمهورية النيجر الشقيقة, حسب ما أفاد به بيان لوزارة الدفاع الوطني.",
+            "title": "General Said Chengriha visits the sisterly Republic of Niger",
+            "summary": "Algeria - Today, Friday, General Said Chengriha, Minister Delegate to the Minister of National Defence and Chief of Staff of the National People's Army, leading a high-level military delegation accompanied by Minister of State and Minister of Hydrocarbons, Mr. Mohamed Arkab, began a visit to the sisterly Republic of Niger, according to a statement from the Ministry of National Defence.",
             "url": "https://www.aps.dz/algerie/actualite-nationale/my3ak6sv-%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%94%D9%88%D9%84-%D8%A7%D9%84%D8%B3%D8%B9%D9%8A%D8%AF-%D8%B4%D9%86%D9%82%D8%B1%D9%8A%D8%AD%D8%A9-%D9%81%D9%8A-%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%A7%D9%95%D9%84%D9%89-%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1-%D8%A7%D9%84%D8%B4%D9%82%D9%8A%D9%82%D8%A9",
             "candidate_event": false,
             "event_date": "2026-12-25"
@@ -501,37 +537,37 @@
       },
       "collection_notes": {
         "sources_total": 215,
-        "sources_success": 181,
-        "sources_failed": 34,
-        "sources_degraded": 15,
-        "documents_discovered": 14162,
-        "documents_retained": 6,
+        "sources_success": 177,
+        "sources_failed": 38,
+        "sources_degraded": 13,
+        "documents_discovered": 14072,
+        "documents_retained": 4,
         "report_target": 100,
-        "translations_attempted": 20,
-        "translations_success": 13,
-        "translation_failures": 7,
+        "translations_attempted": 10,
+        "translations_success": 10,
+        "translation_failures": 0,
         "collection_confidence": "LOW",
         "collection_confidence_reasons": [
-          "181/215 source paths reached",
-          "34 failed source paths",
-          "15 degraded / 34 failed of 215 configured sources"
+          "177/215 source paths reached",
+          "38 failed source paths",
+          "13 degraded / 38 failed of 215 configured sources"
         ],
-        "reports_collected": 38,
-        "reports_published": 30,
-        "distinct_sources_collected": 32,
+        "reports_collected": 42,
+        "reports_published": 33,
+        "distinct_sources_collected": 36,
         "language_counts": {
-          "fr": 20,
-          "ar": 13,
-          "en": 5
+          "en": 6,
+          "fr": 22,
+          "ar": 14
         }
       },
-      "sultana_daily_text": "Good day. This is Sultana Al-Qahtani with the Sahel Desk.\n\nDaily bottom line for 2026-12-26: Reporting collected on 2026-12-26 does not yet support a clear account of a new incident in Mali, Burkina Faso, or Niger. The desk received 38 reports from 32 sources, but the automated incident record needs further review. This is not evidence of calm on the ground.\n\nMali: 5 retained reports. 1. Children's City: 4th edition of Bamako Children's Leisure Week held from 28 to 30 December. Bamako, 26 December (AMAP) The Ministry for the Advancement of Women, Children and the Family, through the Cité des Enfants, is organising the 4th edition of Bamako's Children's Leisure Week, SELEBA, from 28 to 30 December 2026, under the chairmanship of Ms Diarra Djénéba Sanogo, Minister for the Advancement of Women, Children and the Family. . 2. Tenenkou: Inter-school athletics competition – school pupils in the spotlight this afternoon. Tenenkou, 26 December (AMAP) The Afourou Gourdo Djigandé Stadium in Tenenkou vibrated on Friday, 25 December 2020 to the rhythm of the footsteps of young students during the inter-school athletics competition organised by the local Youth and Sports Department, AMAP observed. This initiative, which brought together pupils from the various schools in the urban municipality, aims to promote school sport, identify young talent and strengthen social cohesion. 3. Military cooperation: A Malian delegation on a working visit to Morocco. A Malian delegation paid a working visit to Morocco from 20 to 24 December, as part of the military cooperation between the two countries. A meeting was held in Rabat, at the headquarters of the Royal Armed Forces Command. .\n\nBurkina Faso: 3 retained reports. 1. Christmas 2026: ONASER at the forefront to prevent the festivities from turning into tragedy. While people were celebrating Christmas, the teams of the National Road Safety Office (ONASER) were out on the roads of Burkina Faso. As part of Operation KOGOLOGO 3, night-time checks were carried out, particularly in Ziniaré, to prevent accidents, penalise risky behaviour and raise awareness among road users. . 2. Abduction of Pastor Étienne Zongo in Pousga, Burkina Faso. Abduction of Pastor Pousga Étienne Zongo in Burkina Faso In a statement released on 24 December 2023 and circulated on 26 December, the Church of the Assemblies of God of Burkina Faso confirmed the abduction of its president, Pastor Dr Pousga Étienne Zongo, from his home in Ouagadougou at the end of November. . Make a donation before 31 December to benefit from a tax deduction! 3. Burkina Faso: An influential pastor kidnapped by \"unidentified armed men\" in Ouagadougou. In Burkina Faso, an influential pastor, Dr Pousga Étienne Zongo, has been missing since 29 November 2026. The official announcement was made by the Church of the Assemblies of God, which he presides over, on Thursday, 24 December 2026. The clergyman was abducted by unidentified men in Ouagadougou, the religious organisation stated in a press release.\n\nNiger: 30 retained reports. 1. Algeria and Niger discuss strengthening.... Algeria and Niger discuss strengthening their military cooperation The President of Niger, Abdourahamane Tiani, welcomed the Chief of Staff of the Algerian Army, General Saïd Chanegriha, on a working visit to Niamey. During the meeting on 25 December, the parties discussed the development of military cooperation between the two countries, stated Niger's National Council for the Safeguarding of the Homeland (CNSP). 2. Boko Haram kills 56 Chadian soldiers near the Niger border. Author, - Author, - Role, BBC Africa - Published - Reading time: 2 minutes The Chadian army has announced that Boko Haram has killed 56 Chadian soldiers and injured 145 others in the latest attack by the armed group in the Lake Chad region near the border with Niger. In contrast, Chadian army spokesman Shanan Ishaq Al-Sheikh stated that more than 200 Boko Haram members - including four senior commanders - were killed, and 79 others were injured. 3. Chadian President: Boko Haram fighters came from Niger and fled to it. Chadian President Mahamat Idriss Déby said on Saturday that the Boko Haram fighters who attacked the army in the Lake Chad region \"came from Niger and fled to Niger\", pledging to pursue them after an attack that killed 56 soldiers and injured 145 others. After visiting the wounded soldiers at the military hospital in N'Djamena, Déby added: \"We are pursuing them.\n\nActor picture: no same-day fused candidate events.\n\nWhat changed: Collection volume: -5 retained report(s) versus 2026-12-25 (43 → 38). Actor-level same-day fused event counts are unchanged from the previous date.\n\nIntelligence gaps: 1 newly collected operational/candidate report(s) have unresolved or publication-proxy event dates. Collection confidence is low, so absence of reporting should not be interpreted as absence of activity.\n\nCollection confidence: LOW. 181/215 source paths reached 34 failed source paths 15 degraded / 34 failed of 215 configured sources\n\nAll retained source reports, including reports not promoted to the map, remain individually summarized in the intelligence feed and source records."
+      "sultana_daily_text": "Good day. This is Sultana Al-Qahtani with the Sahel Desk.\n\nDaily bottom line for 2026-12-26: Reporting collected on 2026-12-26 does not yet support a clear account of a new incident in Mali, Burkina Faso, or Niger. The desk received 42 reports from 36 sources, but the automated incident record needs further review. This is not evidence of calm on the ground.\n\nMali: 5 retained reports. 1. Children's City: 4th edition of Bamako Children's Leisure Week held from 28 to 30 December. Bamako, 26 December (AMAP) The Ministry for the Advancement of Women, Children and the Family, through the Cité des Enfants, is organising the 4th edition of Bamako's Children's Leisure Week, SELEBA, from 28 to 30 December 2026, under the chairmanship of Ms Diarra Djénéba Sanogo, Minister for the Advancement of Women, Children and the Family. . 2. Tenenkou: Inter-school athletics competition – school pupils in the spotlight this afternoon. Tenenkou, 26 December (AMAP) The Afourou Gourdo Djigandé Stadium in Tenenkou vibrated on Friday, 25 December 2020 to the rhythm of the footsteps of young students during the inter-school athletics competition organised by the local Youth and Sports Department, AMAP observed. This initiative, which brought together pupils from the various schools in the urban municipality, aims to promote school sport, identify young talent and strengthen social cohesion. 3. Military cooperation: A Malian delegation on a working visit to Morocco. A Malian delegation paid a working visit to Morocco from 20 to 24 December, as part of the military cooperation between the two countries. A meeting was held in Rabat, at the headquarters of the Royal Armed Forces Command. .\n\nBurkina Faso: 3 retained reports. 1. Christmas 2026: ONASER at the forefront to prevent the festivities from turning into tragedy. While people were celebrating Christmas, the teams of the National Road Safety Office (ONASER) were out on the roads of Burkina Faso. As part of Operation KOGOLOGO 3, night-time checks were carried out, particularly in Ziniaré, to prevent accidents, penalise risky behaviour and raise awareness among road users. . 2. Abduction of Pastor Étienne Zongo in Pousga, Burkina Faso. Abduction of Pastor Pousga Étienne Zongo in Burkina Faso In a statement released on 24 December 2023 and circulated on 26 December, the Church of the Assemblies of God of Burkina Faso confirmed the abduction of its president, Pastor Dr Pousga Étienne Zongo, from his home in Ouagadougou at the end of November. . Make a donation before 31 December to benefit from a tax deduction! 3. Burkina Faso: An influential pastor kidnapped by \"unidentified armed men\" in Ouagadougou. In Burkina Faso, an influential pastor, Dr Pousga Étienne Zongo, has been missing since 29 November 2026. The official announcement was made by the Church of the Assemblies of God, which he presides over, on Thursday, 24 December 2026. The clergyman was abducted by unidentified men in Ouagadougou, the religious organisation stated in a press release.\n\nNiger: 34 retained reports. 1. 56 Chadian soldiers killed, 145 wounded in Boko Haram attack near Niger border. Chad's army says more than 200 terrorists were killed as security forces pursued group beyond country's borders with support from airstrikes Gizem Nisa Demir 26 December 2026•Update: 26 December 2026 ISTANBUL At least 56 Chadian soldiers were killed and 145 others wounded in an attack by Boko Haram terrorists on a military patrol near the border with Niger in the Lake Chad Province on Thursday, local media reported on Saturday. 2. Defence: Niger wants to make Algeria its preferred partner, and Algiers makes a promise. Niger wants to place Algeria at the forefront of its military allies, and received an assurance in return on Friday, 25 December 2026, in Niamey. \"I would like to assure you that Algeria will continue to be a strong supporter of Niger,\" said General Saïd Chanegriha, Minister Delegate for Defence and Chief of Staff of the Algerian Army. . 3. Deby: The attackers of the Chadian army came from Niger. Chadian President Mahamat Idriss Deby Itno said on Saturday that the Boko Haram militants who killed 56 soldiers in an attack in the Lake Chad region came from and fled to Nigerien territory, vowing to pursue them. In a statement, Déby added: \"We know that the attackers came from Niger and returned to its territory,\" stressing that operations to find them are ongoing.\n\nActor picture: no same-day fused candidate events.\n\nWhat changed: Collection volume: -1 retained report(s) versus 2026-12-25 (43 → 42). Actor-level same-day fused event counts are unchanged from the previous date.\n\nIntelligence gaps: 1 newly collected operational/candidate report(s) have unresolved or publication-proxy event dates. Collection confidence is low, so absence of reporting should not be interpreted as absence of activity.\n\nCollection confidence: LOW. 177/215 source paths reached 38 failed source paths 13 degraded / 38 failed of 215 configured sources\n\nAll retained source reports, including reports not promoted to the map, remain individually summarized in the intelligence feed and source records."
     },
     {
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-25",
-      "generated_at": "2026-12-26T19:20:44.184156Z",
+      "generated_at": "2026-12-26T20:21:43.414673Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -544,7 +580,7 @@
         "records_held_for_review": 1,
         "multi_source_events": 1,
         "reports_collected_on_date": 43,
-        "reports_published_on_date": 37,
+        "reports_published_on_date": 38,
         "newly_discovered_older_events": 4,
         "events_awaiting_date_verification": 4,
         "distinct_sources_collected": 33
@@ -557,7 +593,7 @@
         },
         {
           "heading": "Mali",
-          "text": "9 retained reports were collected for Mali. 0 fused candidate events currently carry this reporting date. Mali-Morocco: Military cooperation extends to infrastructure: Une délégation militaire malienne a effectué, du 20 au 24 décembre 2026, une visite de travail au Maroc consacrée notamment à la réalisation et à l’équipement des infrastructures militaires, ont annoncé vendredi 25 décembre… Au Mali, Goïta soigne le départ à la retraite de ses soldats: Les militaires du Mali doivent à leur tour toucher une indemnité au moment de raccrocher l’uniforme. En effet, le jeudi 24 décembre 2026, au palais de Koulouba, à Bamako, le Conseil des ministres présidé par Assimi Goïta a… Kayes: He kills his colleague over a debt of 2,000 CFA francs: A dispute over wages turns tragic in Kayes. On 24 December 2026, a 25-year-old man was arrested for the murder of his work colleague, who was killed in a well being dug in the Kayes N'Di neighbourhood. It all allegedly started… 6 additional Mali reports are summarized individually in the source records."
+          "text": "9 retained reports were collected for Mali. 0 fused candidate events currently carry this reporting date. Mali-Morocco: Military cooperation extends to infrastructure: A Malian military delegation paid a working visit to Morocco from 20 to 24 December 2026, focusing in particular on the construction and equipping of military infrastructure, the Royal Armed Forces (FAR) announced on Friday 25… In Mali, Goïta is taking care of the retirement of his soldiers: Malian soldiers, in turn, should receive an allowance when they retire from service. Indeed, on Thursday, 24 December 2026, at the Koulouba Palace in Bamako, the Council of Ministers, chaired by Assimi Goïta, adopted the text… Kayes: He kills his colleague over a debt of 2,000 CFA francs: A dispute over wages turns tragic in Kayes. On 24 December 2026, a 25-year-old man was arrested for the murder of his work colleague, who was killed in a well being dug in the Kayes N'Di neighbourhood. It all allegedly started… 6 additional Mali reports are summarized individually in the source records."
         },
         {
           "heading": "Burkina Faso",
@@ -723,7 +759,7 @@
             "id": "b2a84f24f907d18b42e6fd24ebfe2c3131f0d6fb",
             "source": "APAnews (FR)",
             "title": "Mali-Morocco: Military cooperation extends to infrastructure",
-            "summary": "Une délégation militaire malienne a effectué, du 20 au 24 décembre 2026, une visite de travail au Maroc consacrée notamment à la réalisation et à l’équipement des infrastructures militaires, ont annoncé vendredi 25 décembre les Forces armées royales (FAR). Les échanges entre les deux parties se sont déroulés au siège de l’état-major général des FAR à Rabat. La délégation malienne s’est également rendue à l’Agence de logements et d’équipements militaires (ALEM) pour s’informer de son organisation et de ses missions.",
+            "summary": "A Malian military delegation paid a working visit to Morocco from 20 to 24 December 2026, focusing in particular on the construction and equipping of military infrastructure, the Royal Armed Forces (FAR) announced on Friday 25 December. Discussions between the two parties took place at the headquarters of the General Staff of the FAR in Rabat. The Malian delegation also visited the Agency for Military Housing and Equipment (ALEM) to learn about its organisation and remit.",
             "url": "https://fr.apanews.net/news/mali-maroc-la-cooperation-militaire-setend-aux-infrastructures/",
             "candidate_event": false,
             "event_date": "2026-12-24"
@@ -731,8 +767,8 @@
           {
             "id": "b06dd03b87197fe7cdacff92fe7bc85d301510d8",
             "source": "La Nouvelle Tribune (Bénin)",
-            "title": "Au Mali, Goïta soigne le départ à la retraite de ses soldats",
-            "summary": "Les militaires du Mali doivent à leur tour toucher une indemnité au moment de raccrocher l’uniforme. En effet, le jeudi 24 décembre 2026, au palais de Koulouba, à Bamako, le Conseil des ministres présidé par Assimi Goïta a adopté le texte qui en arrête les taux pour les Forces armées et de sécurité.",
+            "title": "In Mali, Goïta is taking care of the retirement of his soldiers",
+            "summary": "Malian soldiers, in turn, should receive an allowance when they retire from service. Indeed, on Thursday, 24 December 2026, at the Koulouba Palace in Bamako, the Council of Ministers, chaired by Assimi Goïta, adopted the text setting the rates for the Armed and Security Forces. .",
             "url": "https://lanouvelletribune.info/2026/12/au-mali-goita-soigne-le-depart-a-la-retraite-de-ses-soldats/",
             "candidate_event": false,
             "event_date": "2026-12-24"
@@ -750,7 +786,7 @@
             "id": "0f902fd71880e61895a2fa175da9e40a9bda6d44",
             "source": "Studio Tamani",
             "title": "Ségou: Launch of joint patrols to ensure security during the festive season",
-            "summary": "Les forces de défense et de sécurité ont lancé, le 23 décembre 2026, des patrouilles mixtes de grande envergure dans la région de Ségou. Cette opération vise à renforcer la sécurité des populations et de leurs biens pendant les fêtes de fin d’année. Composées d’éléments de la Police nationale, de la Gendarmerie, de la Garde nationale et de la Protection civile, ces patrouilles ont été lancées en présence des responsables des différentes forces.",
+            "summary": "On 23 December 2026, the defence and security forces launched large-scale joint patrols in the Ségou region. This operation aims to enhance the security of the population and their property during the festive season. Comprising members of the National Police, the Gendarmerie, the National Guard and the Civil Protection Service, these patrols were launched in the presence of officials from the various forces.",
             "url": "https://www.studiotamani.org/211995-segou-lancement-de-patrouilles-mixtes-pour-securiser-les-fetes-de-fin-dannee",
             "candidate_event": false,
             "event_date": "2026-12-23"
@@ -996,8 +1032,8 @@
           {
             "id": "6172f4790fb1174daa0ad4ef94ddce3de40f78fb",
             "source": "Seneweb",
-            "title": "Niger : le chef d’état-major de l’Armée nationale algérienne reçue par le président Tiani",
-            "summary": "Le président nigérien, le général d’armée Abdourahamane Tiani, a reçu en audience, vendredi 25 décembre 2026, une importante délégation algérienne conduite par le général d’armée Saïd Chanegriha, chef d’état-major de l’Armée nationale populaire, accompagné du ministre d’État chargé des Hydrocarbures, Mohamed Arkab. À l’issue de la rencontre, le responsable militaire algérien a exprimé sa volonté de renforcer les relations d’amitié et de coopération entre les deux pays, notamment dans le domaine militaire et énergétique.",
+            "title": "Niger: The Chief of Staff of the Algerian National Army received by President Tiani",
+            "summary": "On Friday, 25 December 2020, the President of Niger, General Abdourahamane Tiani, received an important Algerian delegation led by General Saïd Chanegriha, Chief of Staff of the National People's Army, accompanied by the Minister of State for Hydrocarbons, Mohamed Arkab. . At the end of the meeting, the Algerian military official expressed his desire to strengthen the relations of friendship and cooperation between the two countries, particularly in the military and energy sectors.",
             "url": "https://www.seneweb.com/fr/news/Afrique/niger-le-chef-detat-major-de-larmee-nationale-algerienne-recue-par-le-president-tiani_n_999007426.html",
             "candidate_event": false,
             "event_date": "2026-12-25"
@@ -1032,8 +1068,8 @@
           {
             "id": "d2d502d31896f2bae6d5f5ffda2417d4d22ec79f",
             "source": "Asharq Al-Awsat",
-            "title": "رئيس أركان الجيش الجزائري يزور النيجر لتعزيز التعاون العسكري",
-            "summary": "يشرع الفريق أول السعيد شنقريحة، الوزير المنتدب لدى وزير الدفاع الوطني، رئيس أركان الجيش الجزائري، بزيارة رسمية إلى النيجر، ابتداء من اليوم الجمعة. وجاء في بيان مقتضب لوزارة الدفاع الجزائرية أن شنقريحة سيلتقي، خلال هذه الزيارة، المسؤولين العسكريين النيجريين لدراسة السبل الكفيلة بتعزيز أواصر التعاون العسكري الثنائي. وتُعد هذه الزيارة الأولى من نوعها لأرفع مسؤول عسكري إلى النيجر منذ قرار الجزائر إرسال قوات عسكرية إلى هذا البلد في أكتوبر (تشرين الأول) الماضي، بطلب من حكومة نيامي، سبقها تقديم مساعدات عسكرية؛ منها عتاد ومروحيات حربية.",
+            "title": "Algerian Army Chief of Staff visits Niger to strengthen military cooperation",
+            "summary": "Lieutenant General Saïd Chengriha, Minister Delegate to the Minister of National Defence and Chief of Staff of the Algerian Army, is embarking on an official visit to Niger, starting today, Friday. A brief statement from the Algerian Ministry of Defence said that during this visit, General Saïd Chengriha will meet with Nigerien military officials to explore ways to strengthen bilateral military cooperation.",
             "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5356856-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A3%D8%B1%D9%83%D8%A7%D9%86-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A-%D9%8A%D8%B2%D9%88%D8%B1-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A",
             "candidate_event": false,
             "event_date": "2026-10-21"
@@ -1111,7 +1147,7 @@
           "31 failed source paths"
         ],
         "reports_collected": 43,
-        "reports_published": 37,
+        "reports_published": 38,
         "distinct_sources_collected": 33,
         "language_counts": {
           "ar": 9,
@@ -1119,13 +1155,13 @@
           "en": 5
         }
       },
-      "sultana_daily_text": "Good day. This is Sultana Al-Qahtani with the Sahel Desk.\n\nDaily bottom line for 2026-12-25: Reporting dated 2026-12-25 gives the desk 1 incident account to examine in Burkina Faso. 1 has support from separate sources. The record is provisional; it does not establish the full extent of violence that day.\n\nMali: 9 retained reports. 1. Mali-Morocco: Military cooperation extends to infrastructure. Une délégation militaire malienne a effectué, du 20 au 24 décembre 2026, une visite de travail au Maroc consacrée notamment à la réalisation et à l’équipement des infrastructures militaires, ont annoncé vendredi 25 décembre les Forces armées royales (FAR). Les échanges entre les deux parties se sont déroulés au siège de l’état-major général des FAR à Rabat. La délégation malienne s’est également rendue à l’Agence de logements et d’équipements militaires (ALEM) pour s’informer de son organisation et de ses missions. 2. Au Mali, Goïta soigne le départ à la retraite de ses soldats. Les militaires du Mali doivent à leur tour toucher une indemnité au moment de raccrocher l’uniforme. En effet, le jeudi 24 décembre 2026, au palais de Koulouba, à Bamako, le Conseil des ministres présidé par Assimi Goïta a adopté le texte qui en arrête les taux pour les Forces armées et de sécurité. 3. Kayes: He kills his colleague over a debt of 2,000 CFA francs. A dispute over wages turns tragic in Kayes. On 24 December 2026, a 25-year-old man was arrested for the murder of his work colleague, who was killed in a well being dug in the Kayes N'Di neighbourhood. It all allegedly started over a paltry sum: 2,000 CFA francs, i.e.\n\nBurkina Faso: 14 retained reports. 1. Burkina Faso: Dozens of civilians killed in villages in the southeast of the country. In the south-east of Burkina Faso, massacres of civilians were carried out on Monday, 21 December 2020. These atrocities took place in two villages near Fada N'Gourma, in a region of the country dominated by jihadist groups from the JNIM. According to local sources, around fifty people were shot dead, the majority of them women and children. 2. Burkina Faso: An influential pastor kidnapped by \"armed men\" in Ouagadougou, according to his community. . An influential pastor and president of the Assemblies of God in Burkina Faso was kidnapped in late November in Ouagadougou by \"unidentified armed men\", his community announced in a statement on Thursday evening. . 3. Image Published on 25 December 2026 Africa Burkina Faso: An influential pastor kidnapped by \"armed men\" in Ouagadougou, according to his community An influential pastor and president of the Assemblies of God in Burkina Faso was kidnapped in late November in Ouagadougou by \"unidentified armed men\".... The head of Burkina Faso's military junta, Captain Ibrahim Traoré (centre), on 4 March 2023 in Ouagadougou. An influential pastor and president of the Assemblies of God in Burkina Faso was abducted in late November in Ouagadougou by \"unidentified armed men\", his community announced in a statement on Thursday evening. .\n\nNiger: 18 retained reports. 1. Statement by General Said Chengriha from Niger. Lieutenant General Saïd Chanegriha, Minister Delegate to the Minister of National Defence and Chief of Staff of the National People's Army, confirmed that the working visit he began today, Friday, to Niger aims to implement the protocol agreement signed by the two countries in Algiers on 13 October 2023. 2. Algeria and Niger discuss implementing a military agreement and strengthening border security. On Friday, the Chief of Staff of the Algerian Army, Lieutenant General Saïd Chengriha, discussed with the Minister of Defence of Niger, Salifou Modi, the implementation of the protocol of the military cooperation agreement signed by the two countries last October, and the strengthening of coordination between their armies to address security challenges on both sides of the border. 3. 24 Chadian soldiers killed in a Boko Haram attack near Niger. 24 Chadian soldiers killed in Boko Haram attack near Niger. At least 24 Chadian soldiers were killed and 114 others were wounded in an attack by fighters from the jihadist group Boko Haram on Thursday in the Lake Chad region near the border with Niger, a military official told AFP yesterday, Friday. Other sources consulted by the agency reported \"a large number\" or \"dozens\" of fatalities without specifying an exact toll, while the Chadian army confirmed casualties and injuries among its ranks without announcing a toll.\n\nActor picture: JNIM 0, IS Sahel 0, State 0.\n\nWhat changed: State: -2 same-day fused event(s) versus 2026-12-24 (2 → 0). Collection volume: +4 retained report(s) versus 2026-12-24 (39 → 43).\n\nIntelligence gaps: 4 newly collected operational/candidate report(s) have unresolved or publication-proxy event dates. Collection confidence is moderate, so absence of reporting should not be interpreted as absence of activity.\n\nCollection confidence: MODERATE. 184/215 source paths reached 31 failed source paths\n\nAll retained source reports, including reports not promoted to the map, remain individually summarized in the intelligence feed and source records."
+      "sultana_daily_text": "Good day. This is Sultana Al-Qahtani with the Sahel Desk.\n\nDaily bottom line for 2026-12-25: Reporting dated 2026-12-25 gives the desk 1 incident account to examine in Burkina Faso. 1 has support from separate sources. The record is provisional; it does not establish the full extent of violence that day.\n\nMali: 9 retained reports. 1. Mali-Morocco: Military cooperation extends to infrastructure. A Malian military delegation paid a working visit to Morocco from 20 to 24 December 2026, focusing in particular on the construction and equipping of military infrastructure, the Royal Armed Forces (FAR) announced on Friday 25 December. Discussions between the two parties took place at the headquarters of the General Staff of the FAR in Rabat. The Malian delegation also visited the Agency for Military Housing and Equipment (ALEM) to learn about its organisation and remit. 2. In Mali, Goïta is taking care of the retirement of his soldiers. Malian soldiers, in turn, should receive an allowance when they retire from service. Indeed, on Thursday, 24 December 2026, at the Koulouba Palace in Bamako, the Council of Ministers, chaired by Assimi Goïta, adopted the text setting the rates for the Armed and Security Forces. . 3. Kayes: He kills his colleague over a debt of 2,000 CFA francs. A dispute over wages turns tragic in Kayes. On 24 December 2026, a 25-year-old man was arrested for the murder of his work colleague, who was killed in a well being dug in the Kayes N'Di neighbourhood. It all allegedly started over a paltry sum: 2,000 CFA francs, i.e.\n\nBurkina Faso: 14 retained reports. 1. Burkina Faso: Dozens of civilians killed in villages in the southeast of the country. In the south-east of Burkina Faso, massacres of civilians were carried out on Monday, 21 December 2020. These atrocities took place in two villages near Fada N'Gourma, in a region of the country dominated by jihadist groups from the JNIM. According to local sources, around fifty people were shot dead, the majority of them women and children. 2. Burkina Faso: An influential pastor kidnapped by \"armed men\" in Ouagadougou, according to his community. . An influential pastor and president of the Assemblies of God in Burkina Faso was kidnapped in late November in Ouagadougou by \"unidentified armed men\", his community announced in a statement on Thursday evening. . 3. Image Published on 25 December 2026 Africa Burkina Faso: An influential pastor kidnapped by \"armed men\" in Ouagadougou, according to his community An influential pastor and president of the Assemblies of God in Burkina Faso was kidnapped in late November in Ouagadougou by \"unidentified armed men\".... The head of Burkina Faso's military junta, Captain Ibrahim Traoré (centre), on 4 March 2023 in Ouagadougou. An influential pastor and president of the Assemblies of God in Burkina Faso was abducted in late November in Ouagadougou by \"unidentified armed men\", his community announced in a statement on Thursday evening. .\n\nNiger: 18 retained reports. 1. Statement by General Said Chengriha from Niger. Lieutenant General Saïd Chanegriha, Minister Delegate to the Minister of National Defence and Chief of Staff of the National People's Army, confirmed that the working visit he began today, Friday, to Niger aims to implement the protocol agreement signed by the two countries in Algiers on 13 October 2023. 2. Algeria and Niger discuss implementing a military agreement and strengthening border security. On Friday, the Chief of Staff of the Algerian Army, Lieutenant General Saïd Chengriha, discussed with the Minister of Defence of Niger, Salifou Modi, the implementation of the protocol of the military cooperation agreement signed by the two countries last October, and the strengthening of coordination between their armies to address security challenges on both sides of the border. 3. 24 Chadian soldiers killed in a Boko Haram attack near Niger. 24 Chadian soldiers killed in Boko Haram attack near Niger. At least 24 Chadian soldiers were killed and 114 others were wounded in an attack by fighters from the jihadist group Boko Haram on Thursday in the Lake Chad region near the border with Niger, a military official told AFP yesterday, Friday. Other sources consulted by the agency reported \"a large number\" or \"dozens\" of fatalities without specifying an exact toll, while the Chadian army confirmed casualties and injuries among its ranks without announcing a toll.\n\nActor picture: JNIM 0, IS Sahel 0, State 0.\n\nWhat changed: State: -2 same-day fused event(s) versus 2026-12-24 (2 → 0). Collection volume: +4 retained report(s) versus 2026-12-24 (39 → 43).\n\nIntelligence gaps: 4 newly collected operational/candidate report(s) have unresolved or publication-proxy event dates. Collection confidence is moderate, so absence of reporting should not be interpreted as absence of activity.\n\nCollection confidence: MODERATE. 184/215 source paths reached 31 failed source paths\n\nAll retained source reports, including reports not promoted to the map, remain individually summarized in the intelligence feed and source records."
     },
     {
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-24",
-      "generated_at": "2026-12-26T19:20:44.511054Z",
+      "generated_at": "2026-12-26T20:21:45.051229Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -1167,7 +1203,7 @@
         },
         {
           "heading": "Reporting in context",
-          "text": "Journal Chrétien published ‘Abduction of Pastor Étienne Zongo in Pousga, Burkina Faso’. It may provide useful context, but the extracted details do not establish a new incident on this date. Afrik.com published ‘Attaque de Ligui au Tchad : l’absence du Niger en question’. It may provide useful context, but the extracted details do not establish a new incident on this date."
+          "text": "Journal Chrétien published ‘Abduction of Pastor Étienne Zongo in Pousga, Burkina Faso’. It may provide useful context, but the extracted details do not establish a new incident on this date. Afrik.com published ‘Attack on Ligui in Chad: Niger's absence called into question’. It may provide useful context, but the extracted details do not establish a new incident on this date."
         },
         {
           "heading": "What remains unclear",
@@ -1195,29 +1231,32 @@
           "collection_time": "2026-12-26T06:09:36.799842Z",
           "verification_date": "2026-12-26",
           "verification_basis": "multi-source corroboration",
-          "last_evidence_update": "2026-12-26T15:03:40.698953Z",
+          "last_evidence_update": "2026-12-26T20:17:56.486733Z",
           "confidence": "high",
           "corroboration": "multi-source, multilingual",
           "significance": "MAJOR",
-          "source_count": 4,
-          "independent_source_count": 4,
+          "source_count": 5,
+          "independent_source_count": 5,
           "sources": [
             "The Defense Post Africa",
             "BBC Africa",
             "TRT Arabi",
-            "Kurdistan24"
+            "Kurdistan24",
+            "Anadolu Africa (EN)"
           ],
           "independent_source_domains": [
             "thedefensepost.com",
             "bbc.com",
             "trtarabi.com",
-            "kurdistan24.net"
+            "kurdistan24.net",
+            "aa.com.tr"
           ],
           "report_urls": [
             "https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/",
             "https://www.bbc.com/news/articles/cm700e9dg8xwo",
             "https://www.trtarabi.com/article/bb64d037cc0c",
-            "https://www.kurdistan24.net/ar/story/962856/%D9%85%D9%82%D8%AA%D9%84-24-%D8%AC%D9%86%D8%AF%D9%8A%D8%A7-%D8%AA%D8%B4%D8%A7%D8%AF%D9%8A%D8%A7-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-114-%D9%81%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%84%D9%80%D8%A8%D9%88%D9%83%D9%88-%D8%AD%D8%B1%D8%A7%D9%85-%D9%82%D8%B1%D8%A8-%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1"
+            "https://www.kurdistan24.net/ar/story/962856/%D9%85%D9%82%D8%AA%D9%84-24-%D8%AC%D9%86%D8%AF%D9%8A%D8%A7-%D8%AA%D8%B4%D8%A7%D8%AF%D9%8A%D8%A7-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-114-%D9%81%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%84%D9%80%D8%A8%D9%88%D9%83%D9%88-%D8%AD%D8%B1%D8%A7%D9%85-%D9%82%D8%B1%D8%A8-%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1",
+            "https://www.aa.com.tr/en/africa/56-chadian-soldiers-killed-145-wounded-in-boko-haram-attack-near-niger-border/4172027"
           ],
           "perpetrator": null,
           "target": null,
@@ -1792,7 +1831,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-23",
-      "generated_at": "2026-12-26T19:20:43.203107Z",
+      "generated_at": "2026-12-26T20:21:44.279820Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -2167,7 +2206,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-22",
-      "generated_at": "2026-12-26T19:20:44.171728Z",
+      "generated_at": "2026-12-26T20:21:44.045091Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -2846,7 +2885,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-21",
-      "generated_at": "2026-12-26T19:20:43.681429Z",
+      "generated_at": "2026-12-26T20:21:45.288096Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -3768,7 +3807,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-20",
-      "generated_at": "2026-12-26T19:20:43.004387Z",
+      "generated_at": "2026-12-26T20:21:44.527446Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -4335,7 +4374,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-19",
-      "generated_at": "2026-12-26T19:20:43.607215Z",
+      "generated_at": "2026-12-26T20:21:43.823280Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -4691,7 +4730,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-18",
-      "generated_at": "2026-12-26T19:20:42.877587Z",
+      "generated_at": "2026-12-26T20:21:44.019904Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -5382,7 +5421,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-17",
-      "generated_at": "2026-12-26T19:20:44.110800Z",
+      "generated_at": "2026-12-26T20:21:45.313393Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -6071,7 +6110,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-16",
-      "generated_at": "2026-12-26T19:20:43.290138Z",
+      "generated_at": "2026-12-26T20:21:45.363229Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -6646,7 +6685,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-15",
-      "generated_at": "2026-12-26T19:20:43.620699Z",
+      "generated_at": "2026-12-26T20:21:44.130081Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -7207,7 +7246,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-14",
-      "generated_at": "2026-12-26T19:20:44.026930Z",
+      "generated_at": "2026-12-26T20:21:43.798308Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -8065,7 +8104,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-13",
-      "generated_at": "2026-12-26T19:20:44.282239Z",
+      "generated_at": "2026-12-26T20:21:43.126064Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -8718,7 +8757,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-12",
-      "generated_at": "2026-12-26T19:20:43.632728Z",
+      "generated_at": "2026-12-26T20:21:44.504254Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -8995,7 +9034,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-11",
-      "generated_at": "2026-12-26T19:20:43.265888Z",
+      "generated_at": "2026-12-26T20:21:43.932842Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -9606,7 +9645,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-10",
-      "generated_at": "2026-12-26T19:20:44.232353Z",
+      "generated_at": "2026-12-26T20:21:43.218717Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -10027,7 +10066,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-09",
-      "generated_at": "2026-12-26T19:20:44.245883Z",
+      "generated_at": "2026-12-26T20:21:44.928081Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -10393,7 +10432,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-08",
-      "generated_at": "2026-12-26T19:20:44.669091Z",
+      "generated_at": "2026-12-26T20:21:44.952587Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -10834,7 +10873,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-07",
-      "generated_at": "2026-12-26T19:20:43.166144Z",
+      "generated_at": "2026-12-26T20:21:44.692440Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -11342,7 +11381,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-06",
-      "generated_at": "2026-12-26T19:20:44.584405Z",
+      "generated_at": "2026-12-26T20:21:45.137390Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -11676,7 +11715,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-05",
-      "generated_at": "2026-12-26T19:20:44.159051Z",
+      "generated_at": "2026-12-26T20:21:43.288701Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -11970,7 +12009,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-04",
-      "generated_at": "2026-12-26T19:20:43.582864Z",
+      "generated_at": "2026-12-26T20:21:44.399153Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -12548,7 +12587,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-03",
-      "generated_at": "2026-12-26T19:20:43.508664Z",
+      "generated_at": "2026-12-26T20:21:44.989855Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -12817,7 +12856,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-02",
-      "generated_at": "2026-12-26T19:20:43.141006Z",
+      "generated_at": "2026-12-26T20:21:43.513395Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -13291,7 +13330,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-12-01",
-      "generated_at": "2026-12-26T19:20:45.101762Z",
+      "generated_at": "2026-12-26T20:21:44.318373Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -13732,7 +13771,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-11-30",
-      "generated_at": "2026-12-26T19:20:43.068452Z",
+      "generated_at": "2026-12-26T20:21:43.945586Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -14342,7 +14381,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-11-29",
-      "generated_at": "2026-12-26T19:20:45.137897Z",
+      "generated_at": "2026-12-26T20:21:45.236748Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -14825,7 +14864,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-11-28",
-      "generated_at": "2026-12-26T19:20:44.765187Z",
+      "generated_at": "2026-12-26T20:21:43.970648Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -15258,7 +15297,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-11-27",
-      "generated_at": "2026-12-26T19:20:43.253681Z",
+      "generated_at": "2026-12-26T20:21:44.842600Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -15932,7 +15971,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-11-26",
-      "generated_at": "2026-12-26T19:20:43.446679Z",
+      "generated_at": "2026-12-26T20:21:44.717297Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -16480,7 +16519,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-11-25",
-      "generated_at": "2026-12-26T19:20:43.056217Z",
+      "generated_at": "2026-12-26T20:21:44.483890Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
@@ -17055,7 +17094,7 @@
       "schema_version": "1.0",
       "site_patch_version": "3.3.5",
       "reporting_date": "2026-11-24",
-      "generated_at": "2026-12-26T19:20:44.861093Z",
+      "generated_at": "2026-12-26T20:21:44.411655Z",
       "coverage": [
         "Mali",
         "Burkina Faso",
