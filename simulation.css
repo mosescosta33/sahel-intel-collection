@@ -1,0 +1,120 @@
+/* Simulation tab (simulation.js). Uses the site's theme tokens from redesign.css. */
+#view-simulation>#simulationRoot{display:flex;flex-direction:column;gap:20px}
+#view-simulation .panel{font-family:var(--ui-font)}
+#view-simulation h2{font-size:22px;margin:6px 0 8px}
+#view-simulation .sim-h3{font:600 15px/1.4 var(--ui-font);color:var(--ink);margin:16px 0 8px}
+#view-simulation p,#view-simulation li,#view-simulation td{color:var(--ink);font-size:14px;line-height:1.55}
+#view-simulation .sim-muted,#view-simulation .sim-muted *{color:var(--secondary);font-size:13px;line-height:1.5}
+#view-simulation .sim-loading{padding:28px;color:var(--secondary);font-size:15px}
+#view-simulation .sim-banner{border-left:4px solid #c0392b}
+#view-simulation .sim-banner-flag{display:inline-block;font:700 12px/1 var(--ui-font);letter-spacing:.08em;color:#fff;background:#c0392b;padding:6px 10px;border-radius:4px;margin-bottom:8px}
+#view-simulation .sim-lead{font-size:15px;margin:4px 0 8px}
+#view-simulation .sim-controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px;position:sticky;top:0;z-index:6}
+#view-simulation .sim-controls button,#view-simulation .sim-controls select,#view-simulation .sim-switch select,#view-simulation .sim-switch-buttons button{font:600 13px/1.2 var(--ui-font);padding:8px 12px;border-radius:8px;letter-spacing:0}
+#view-simulation .sim-controls .primary,#view-simulation .sim-switch-buttons .primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+#view-simulation #simSlider{flex:1 1 220px;min-width:160px;accent-color:var(--accent)}
+#view-simulation .sim-month{font:700 16px var(--ui-font);color:var(--ink);min-width:110px}
+#view-simulation .sim-seed,#view-simulation .sim-speed{font:13px var(--ui-font);color:var(--secondary)}
+#view-simulation .sim-seed code{font:600 13px ui-monospace,monospace;color:var(--ink)}
+#view-simulation .sim-grid{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(300px,1fr);gap:20px}
+#view-simulation .sim-side{display:flex;flex-direction:column;gap:20px;min-width:0}
+#view-simulation .sim-map{border:1px solid var(--edge);border-radius:10px;background:var(--surface-soft);overflow:hidden}
+#view-simulation .sim-map svg{width:100%;height:auto;display:block}
+#view-simulation .sim-context{fill:var(--surface);stroke:var(--edge);stroke-width:.6}
+#view-simulation .sim-d{stroke:rgba(255,255,255,.55);stroke-width:.5;cursor:pointer;transition:fill .5s}
+html[data-theme="dark"] #view-simulation .sim-d{stroke:rgba(0,0,0,.45)}
+#view-simulation .sim-d:hover{stroke:var(--ink);stroke-width:1.4}
+#view-simulation .sim-country{fill:none;stroke:var(--ink);stroke-width:1.6;pointer-events:none;opacity:.75}
+#view-simulation .sim-river{fill:none;stroke:#3b82c4;stroke-width:1.1;opacity:.55;pointer-events:none}
+#view-simulation .sim-roadline{fill:none;stroke:var(--ink);stroke-width:.6;opacity:.35;pointer-events:none}
+#view-simulation .sim-roadline.major{stroke-width:1;opacity:.45}
+#view-simulation .sim-block{fill:none;stroke:#c0392b;stroke-width:2.2;stroke-dasharray:3 3;pointer-events:none}
+#view-simulation .sim-town circle{fill:var(--ink);opacity:.8}
+#view-simulation .sim-town text{font:600 10px var(--ui-font);fill:var(--ink);paint-order:stroke;stroke:var(--surface-soft);stroke-width:3px;pointer-events:none}
+#view-simulation .sim-town.cap text{font-weight:800;font-size:12px}
+#view-simulation .sim-town.cap circle{fill:none;stroke:var(--ink);stroke-width:2}
+#view-simulation .sim-band{transition-property:transform;transition-timing-function:ease-in-out;pointer-events:none}
+#view-simulation .sim-band circle{stroke:#fff;stroke-width:1.1;opacity:.95}
+#view-simulation .sim-band.jnim circle{fill:#d63a3a}
+#view-simulation .sim-band.is circle{fill:#8e4fe0}
+#view-simulation .sim-band.state circle{fill:#d9921f}
+#view-simulation .sim-band.russia circle{fill:#1fae7e}
+#view-simulation .sim-flash{fill:none;stroke-width:2;pointer-events:none;animation:simFlash 1.1s ease-out forwards}
+#view-simulation .sim-flash.attack,#view-simulation .sim-flash.clash{stroke:#d63a3a}
+#view-simulation .sim-flash.massacre{stroke:#111;stroke-width:3}
+html[data-theme="dark"] #view-simulation .sim-flash.massacre{stroke:#fff}
+#view-simulation .sim-flash.sweep,#view-simulation .sim-flash.strike{stroke:#d9921f}
+#view-simulation .sim-flash.block{stroke:#c0392b;stroke-dasharray:2 2}
+@keyframes simFlash{0%{r:4;opacity:1}100%{r:22;opacity:0}}
+#view-simulation .sim-hl{fill:none;stroke:var(--accent);stroke-width:3;pointer-events:none}
+#view-simulation .sim-legend{display:flex;flex-wrap:wrap;gap:14px;margin:10px 0 6px;color:var(--secondary);font:13px var(--ui-font)}
+#view-simulation .sim-legend span{display:inline-flex;align-items:center;gap:6px}
+#view-simulation .sim-sw{display:inline-block;width:16px;height:12px;border-radius:2px}
+#view-simulation .sim-dot{display:inline-block;width:10px;height:10px;border-radius:50%;border:1px solid #fff}
+#view-simulation .sim-dot.jnim{background:#d63a3a}#view-simulation .sim-dot.is{background:#8e4fe0}#view-simulation .sim-dot.state{background:#d9921f}#view-simulation .sim-dot.russia{background:#1fae7e}
+#view-simulation .sim-road{display:inline-block;width:14px;height:14px;border-radius:50%;border:2px dashed #c0392b}
+#view-simulation .sim-district{margin-top:8px;padding:10px 12px;border-radius:8px;background:var(--surface-soft);font-size:14px;line-height:1.55;color:var(--ink)}
+#view-simulation .sim-district div{margin-top:3px}
+#view-simulation .sim-nation{padding:10px 0;border-bottom:1px solid var(--edge)}
+#view-simulation .sim-nation:last-of-type{border-bottom:0}
+#view-simulation .sim-nation-top{display:flex;justify-content:space-between;gap:8px;font-size:15px;color:var(--ink)}
+#view-simulation .sim-nation-top span{color:var(--secondary);font-size:13px}
+#view-simulation .sim-nation-meta{font-size:13px;color:var(--secondary);margin-top:4px;line-height:1.45}
+#view-simulation .sim-bar{position:relative;height:8px;border-radius:4px;background:var(--surface-soft);margin-top:6px;overflow:hidden}
+#view-simulation .sim-bar i{position:absolute;left:0;top:0;bottom:0;background:#d9921f;border-radius:4px;transition:width .5s}
+#view-simulation .sim-bar b{position:absolute;top:0;bottom:0;width:1px;background:var(--ink);opacity:.5}
+#view-simulation .sim-fate{display:inline-block;padding:1px 7px;border-radius:10px;background:var(--fc);color:#fff;font-weight:600;font-size:12px}
+#view-simulation .sim-likely{margin:8px 0 10px;padding-left:0;list-style:none}
+#view-simulation .sim-likely li{display:grid;grid-template-columns:64px 1fr 42px;gap:8px;align-items:center;margin-bottom:6px;font-size:13px}
+#view-simulation .sim-likely li .sim-muted{grid-column:1/-1;font-size:12px;margin-top:-3px}
+#view-simulation .sim-likely-n{font-weight:700;color:var(--ink)}
+#view-simulation .sim-likely-bar{height:8px;background:var(--surface-soft);border-radius:4px;overflow:hidden}
+#view-simulation .sim-likely-bar i{display:block;height:100%;background:var(--accent)}
+#view-simulation .sim-fates{margin-top:8px}
+#view-simulation .sim-fate-row{display:grid;grid-template-columns:110px 1fr;gap:4px 10px;align-items:center;margin-bottom:8px;font-size:13px;color:var(--ink)}
+#view-simulation .sim-fate-row .sim-stack.book{grid-column:2;height:7px;opacity:.75}
+#view-simulation .sim-stack{display:flex;height:14px;border-radius:4px;overflow:hidden;background:var(--surface-soft)}
+#view-simulation .sim-stack i{display:block;height:100%}
+#view-simulation .sim-fate-key{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px;font-size:12px;color:var(--secondary)}
+#view-simulation .sim-fate-key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+#view-simulation .sim-ending{display:flex;gap:18px;align-items:flex-start}
+#view-simulation .sim-ending-no{flex:0 0 auto;font:800 34px/1 var(--ui-font);color:var(--secondary);padding:10px 14px;border:2px solid var(--edge);border-radius:10px}
+#view-simulation .sim-ending.final .sim-ending-no{color:var(--surface);background:var(--accent);border-color:var(--accent)}
+#view-simulation .sim-ending h3{margin:0 0 6px;font-size:17px;color:var(--ink)}
+#view-simulation .sim-ending-fates{font-weight:600}
+#view-simulation .sim-log ul{list-style:none;padding:0;margin:0;max-height:520px;overflow:auto}
+#view-simulation .sim-log-item{padding:9px 10px;border-bottom:1px solid var(--edge);cursor:pointer;font-size:14px;color:var(--ink)}
+#view-simulation .sim-log-item:hover{background:var(--surface-soft)}
+#view-simulation .sim-log-item.big{border-left:3px solid #c0392b}
+#view-simulation .sim-log-item.flash{background:var(--accent-soft)}
+#view-simulation .sim-log-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:2px}
+#view-simulation .sim-log-month{font-weight:700;font-size:13px;color:var(--secondary)}
+#view-simulation .sim-log-kind{font:600 11px var(--ui-font);text-transform:uppercase;letter-spacing:.04em;padding:2px 6px;border-radius:4px;background:var(--surface-soft);color:var(--secondary)}
+#view-simulation .sim-why{margin-top:6px;padding:8px 10px;border-radius:6px;background:var(--surface-soft);font-size:13px}
+#view-simulation .sim-why ul{margin:4px 0 6px;padding-left:18px}
+#view-simulation .sim-why a{color:var(--accent)}
+#view-simulation .sim-theory{font-size:13px;margin:6px 0 0}
+#view-simulation .sim-filter{font-size:13px;color:var(--secondary);display:flex;gap:6px;align-items:center}
+#view-simulation .sim-switches{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:6px 0 10px}
+#view-simulation .sim-switch{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--secondary)}
+#view-simulation .sim-switch-buttons{display:flex;gap:10px;flex-wrap:wrap}
+#view-simulation .sim-oddcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin:8px 0}
+#view-simulation .sim-oddcard{padding:12px;border:1px solid var(--edge);border-radius:10px;background:var(--surface-soft)}
+#view-simulation .sim-oddcard span{display:block;font-size:13px;color:var(--secondary)}
+#view-simulation .sim-oddcard strong{display:block;font:700 26px var(--ui-font);color:var(--ink);margin:2px 0}
+#view-simulation .sim-oddcard em{font-style:normal;font-size:12px;color:var(--secondary)}
+#view-simulation .sim-delta{display:block;font-size:12px;color:var(--accent);margin-top:2px}
+#view-simulation .sim-warn{padding:8px 12px;border-radius:8px;background:var(--surface-soft);border-left:3px solid #b7791f;font-size:13px}
+#view-simulation .sim-topends{padding-left:20px;margin:0}
+#view-simulation .sim-topends li{margin-bottom:6px}
+#view-simulation .sim-changes{padding-left:18px;margin:0}
+#view-simulation .sim-changes li{margin-bottom:5px;font-size:13px}
+#view-simulation .sim-changes a{color:var(--accent)}
+#view-simulation .sim-table{min-width:0;width:100%;border-collapse:collapse;font-size:13px;margin:6px 0}
+#view-simulation .sim-table th,#view-simulation .sim-table td{padding:7px 9px;border-bottom:1px solid var(--edge);text-align:left;font:13px var(--ui-font);color:var(--ink)}
+#view-simulation .sim-table th{background:var(--surface-soft);color:var(--secondary);font-weight:600;position:static}
+#view-simulation .sim-past{margin-bottom:10px}
+#view-simulation .sim-method summary{cursor:pointer;font:600 15px var(--ui-font);color:var(--ink)}
+#view-simulation .sim-method ul{padding-left:20px}
+@media(max-width:1050px){#view-simulation .sim-grid{grid-template-columns:1fr}#view-simulation .sim-controls{position:static}}
+@media(max-width:600px){#view-simulation .sim-town text{display:none}#view-simulation .sim-town.cap text{display:inline}#view-simulation .sim-ending{flex-direction:column}}
