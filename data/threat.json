@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:13:44.691761Z",
+  "generated_at": "2026-12-26T15:07:16.132650Z",
   "model_version": "0.1-experimental",
   "label": "Experimental Conflict Threat Level",
   "regional": {
@@ -13,14 +13,14 @@
       "trend": "STABLE",
       "confidence": "HIGH",
       "assessment_status": "ASSESSED",
-      "events_7d": 27,
-      "events_30d": 117,
+      "events_7d": 28,
+      "events_30d": 118,
       "baseline_7d_equivalent": 27.4,
-      "tempo_ratio": 0.99,
+      "tempo_ratio": 1.02,
       "drivers": [
-        "27 fused candidate event(s) in 7 days",
-        "7 JNIM/IS Sahel-linked event(s)",
-        "23 significant/major event(s)",
+        "28 fused candidate event(s) in 7 days",
+        "8 JNIM/IS Sahel-linked event(s)",
+        "24 significant/major event(s)",
         "2 civilian-threat indicator(s)",
         "activity across 8 named locations"
       ],
@@ -32,35 +32,35 @@
       "trend": "DETERIORATING",
       "confidence": "HIGH",
       "assessment_status": "ASSESSED",
-      "events_7d": 8,
-      "events_30d": 13,
+      "events_7d": 9,
+      "events_30d": 14,
       "baseline_7d_equivalent": 1.5,
-      "tempo_ratio": 3.57,
+      "tempo_ratio": 3.97,
       "drivers": [
-        "8 fused candidate event(s) in 7 days",
+        "9 fused candidate event(s) in 7 days",
         "1 JNIM/IS Sahel-linked event(s)",
-        "8 significant/major event(s)",
+        "9 significant/major event(s)",
         "6 civilian-threat indicator(s)",
         "activity across 3 named locations"
       ],
-      "independent_domains_7d": 18
+      "independent_domains_7d": 19
     },
     "Niger": {
-      "score": 24,
-      "level": "LOW",
+      "score": 53,
+      "level": "MEDIUM",
       "trend": "DETERIORATING",
-      "confidence": "MODERATE",
+      "confidence": "HIGH",
       "assessment_status": "ASSESSED",
-      "events_7d": 2,
-      "events_30d": 6,
+      "events_7d": 4,
+      "events_30d": 8,
       "baseline_7d_equivalent": 1.2,
-      "tempo_ratio": 1.35,
+      "tempo_ratio": 2.25,
       "drivers": [
-        "2 fused candidate event(s) in 7 days",
-        "1 significant/major event(s)",
+        "4 fused candidate event(s) in 7 days",
+        "3 significant/major event(s)",
         "7-day tempo above recent country baseline"
       ],
-      "independent_domains_7d": 3
+      "independent_domains_7d": 7
     }
   },
   "method_note": "Experimental research indicator derived from fused candidate events, recent country-relative tempo, significance, militant activity, civilian-threat signals, geographic spread and corroboration. It is not a travel advisory, verified incident count, or forecast. Collection gaps reduce confidence rather than automatically reducing threat."

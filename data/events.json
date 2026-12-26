@@ -1,5 +1,133 @@
 [
   {
+    "id": "44e3920a444b4f55c62fabdd628e87bb4812166a",
+    "event_date": "2026-12-26",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "relative-today",
+    "published_at": "2026-12-26T08:16:31Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-26T15:03:32.798000Z",
+    "actor": "State",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "clash",
+    "country": "Niger",
+    "city": null,
+    "lat": null,
+    "lng": null,
+    "locations": [],
+    "title": "Chadian Army: 56 soldiers killed in clashes with armed men near the border with Niger",
+    "summary": "N'Djamena-Sana: The Chadian Armed Forces announced the death of 56 soldiers and the injury of 145 others in clashes with Boko Haram fighters in the Lake Chad region near the border with Niger, noting that more than 200 Boko Haram fighters were killed. In a statement posted on X today, Saturday, the General Staff of the Chadian Armed Forces said that the clashes resulted in the deaths of 56 soldiers and injuries to 145 others, three of whom are in critical condition, while more than 200 militants were killed and others were injured, according to the casualty figures it announced.",
+    "sources": [
+      "سانا"
+    ],
+    "languages": [
+      "ar"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://sana.sy/international/2675449/"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://sana.sy/international/2675449/",
+        "source": "سانا",
+        "title": "Chadian Army: 56 soldiers killed in clashes with armed men near the border with Niger",
+        "summary": "N'Djamena-Sana: The Chadian Armed Forces announced the death of 56 soldiers and the injury of 145 others in clashes with Boko Haram fighters in the Lake Chad region near the border with Niger, noting that more than 200 Boko Haram fighters were killed. In a statement posted on X today, Saturday, the General Staff of the Chadian Armed Forces said that the clashes resulted in the deaths of 56 soldiers and injuries to 145 others, three of whom are in critical condition, while more than 200 militants were killed and others were injured, according to the casualty figures it announced.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": 56,
+        "fatalities_max": 200,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 56,
+            "victim_text": "soldiers",
+            "claimant": "state/official source",
+            "status": "reported",
+            "evidence": "Chadian Army: 56 soldiers killed in clashes with armed men near the border with Niger N'Djamena-Sana: The Chadian Armed Forces annou"
+          },
+          {
+            "kind": "fatalities",
+            "count": 200,
+            "victim_text": "militants",
+            "claimant": "سانا",
+            "status": "reported",
+            "evidence": "of 56 soldiers and injuries to 145 others, three of whom are in critical condition, while more than 200 militants were killed and others were injured, according to the casualty figures it announced. Earlier today, a Chadian m"
+          }
+        ]
+      }
+    ],
+    "created_at": "2026-12-26T15:03:32.798000Z",
+    "updated_at": "2026-12-26T15:03:32.798000Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "security_force",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [
+      {
+        "kind": "fatalities",
+        "count": 56,
+        "victim_text": "soldiers",
+        "claimant": "state/official source",
+        "status": "reported",
+        "evidence": "Chadian Army: 56 soldiers killed in clashes with armed men near the border with Niger N'Djamena-Sana: The Chadian Armed Forces annou",
+        "source": "سانا"
+      },
+      {
+        "kind": "fatalities",
+        "count": 200,
+        "victim_text": "militants",
+        "claimant": "سانا",
+        "status": "reported",
+        "evidence": "of 56 soldiers and injuries to 145 others, three of whom are in critical condition, while more than 200 militants were killed and others were injured, according to the casualty figures it announced. Earlier today, a Chadian m",
+        "source": "سانا"
+      }
+    ],
+    "fatalities_min": 56,
+    "fatalities_max": 200,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": true,
+    "revision_history": [
+      {
+        "at": "2026-12-26T15:03:32.798000Z",
+        "type": "event_created",
+        "source": "سانا"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "sana.sy"
+    ],
+    "independent_source_count": 1,
+    "significance": "ROUTINE",
+    "significance_reasons": [
+      "limited currently observed significance"
+    ]
+  },
+  {
     "id": "01193fd568d99ad1ca7c758527a36107daa4dbae",
     "event_date": "2026-12-25",
     "event_date_confidence": "explicit-text",
@@ -255,6 +383,104 @@
     ]
   },
   {
+    "id": "4bd551aa97bad10d561be59d0239d1acc678bc6d",
+    "event_date": "2026-12-24",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2026-12-26T09:53:50Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-26T15:03:40.998338Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "kidnapping",
+    "country": "Burkina Faso",
+    "city": "Ouagadougou",
+    "lat": 12.3714,
+    "lng": -1.5197,
+    "locations": [
+      {
+        "name": "Ouagadougou",
+        "country": "Burkina Faso",
+        "lat": 12.3714,
+        "lng": -1.5197,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Enlèvement du pasteur Pousga Étienne Zongo au Burkina Faso",
+    "summary": "Dans un communiqué rendu public le 24 décembre 2026 et relayé le 26 décembre, l’Église des Assemblées de Dieu du Burkina Faso confirme l’enlèvement de son président, le pasteur Dr Pousga Étienne Zongo, à son domicile de Ouagadougou fin novembre. Faites un don avant le 31 décembre pour profiter d’une déduction fiscale ! Le dirigeant religieux a été emmené hors de chez lui dans la matinée du dimanche 29 novembre 2026 par des « hommes armés non identifiés », indique le texte signé par le pasteur Jean Marie Badiel, administrateur de l’Église, cité par RFI et TV5MONDE.",
+    "sources": [
+      "Journal Chrétien"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "fr",
+    "source_count": 1,
+    "report_urls": [
+      "https://chretiens.com/chretiens-persecutes/enlevement-du-pasteur-pousga-etienne-zongo-au-burkina-faso/2026/12/26/10/53/"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://chretiens.com/chretiens-persecutes/enlevement-du-pasteur-pousga-etienne-zongo-au-burkina-faso/2026/12/26/10/53/",
+        "source": "Journal Chrétien",
+        "title": "Enlèvement du pasteur Pousga Étienne Zongo au Burkina Faso",
+        "summary": "Dans un communiqué rendu public le 24 décembre 2026 et relayé le 26 décembre, l’Église des Assemblées de Dieu du Burkina Faso confirme l’enlèvement de son président, le pasteur Dr Pousga Étienne Zongo, à son domicile de Ouagadougou fin novembre. Faites un don avant le 31 décembre pour profiter d’une déduction fiscale ! Le dirigeant religieux a été emmené hors de chez lui dans la matinée du dimanche 29 novembre 2026 par des « hommes armés non identifiés », indique le texte signé par le pasteur Jean Marie Badiel, administrateur de l’Église, cité par RFI et TV5MONDE.",
+        "summary_basis": "source-excerpt",
+        "summary_language": "fr",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "religious_personnel"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-26T15:03:40.998338Z",
+    "updated_at": "2026-12-26T15:03:40.998338Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "religious_personnel"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-26T15:03:40.998338Z",
+        "type": "event_created",
+        "source": "Journal Chrétien"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "chretiens.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern"
+    ]
+  },
+  {
     "id": "91dbe3567b22394e63aa30c10e4e1c570e5a9d32",
     "event_date": "2026-12-24",
     "event_date_confidence": "explicit-text",
@@ -277,17 +503,24 @@
     "lng": null,
     "locations": [],
     "title": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border",
-    "summary": "Chad’s army has said 56 of its soldiers were killed and 145 wounded when Boko Haram fighters attacked a patrol in the Lake Chad region near the border with Niger. The army also claimed that more than 200 attackers were killed, including four senior leaders, according to the toll the local news site Tchadinfos reported. Three of the wounded soldiers were in serious condition, the army said.",
+    "summary": "In a statement issued late on Friday, the army said that the attack also resulted in the deaths of 200 militants and the injury of 79 others during the clashes. An earlier statement by the army reported that the clashes lasted for 5 hours and resulted in casualties among the Chadian forces, including the commander of the forces in the region, General Bahruddin Suleiman Ahmed, without specifying the number of casualties at that time.",
     "sources": [
-      "The Defense Post Africa"
+      "The Defense Post Africa",
+      "BBC Africa",
+      "TRT Arabi",
+      "Kurdistan24"
     ],
     "languages": [
-      "en"
+      "en",
+      "ar"
     ],
     "summary_language": "en",
-    "source_count": 1,
+    "source_count": 4,
     "report_urls": [
-      "https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/"
+      "https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/",
+      "https://www.bbc.com/news/articles/cm700e9dg8xwo",
+      "https://www.trtarabi.com/article/bb64d037cc0c",
+      "https://www.kurdistan24.net/ar/story/962856/%D9%85%D9%82%D8%AA%D9%84-24-%D8%AC%D9%86%D8%AF%D9%8A%D8%A7-%D8%AA%D8%B4%D8%A7%D8%AF%D9%8A%D8%A7-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-114-%D9%81%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%84%D9%80%D8%A8%D9%88%D9%83%D9%88-%D8%AD%D8%B1%D8%A7%D9%85-%D9%82%D8%B1%D8%A8-%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1"
     ],
     "report_summaries": [
       {
@@ -318,10 +551,79 @@
             "evidence": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border Chad’s army has said 56 of its soldiers were killed and 145"
           }
         ]
+      },
+      {
+        "url": "https://www.bbc.com/news/articles/cm700e9dg8xwo",
+        "source": "BBC Africa",
+        "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations. 6 hrs ago Africa",
+        "summary": "Boko Haram kills 56 Chad soldiers near Niger border, army says Boko Haram has killed 56 Chadian soldiers and injured more than 100 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army. More than 200 Boko Haram members were killed including four senior leaders, Chad's military spokesman Gen Chanane Issakha Acheikha said, adding that a further 79 had been injured.",
+        "summary_basis": "source-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      },
+      {
+        "url": "https://www.trtarabi.com/article/bb64d037cc0c",
+        "source": "TRT Arabi",
+        "title": "Chad: 56 soldiers killed and 145 injured in Boko Haram attack. On Saturday, the Chadian army announced that 56 soldiers were killed and 145 others were injured in an attack carried out by Boko Haram militants on Thursday in the Lake Chad region near the border with Niger.",
+        "summary": "In a statement issued late on Friday, the army said that the attack also resulted in the deaths of 200 militants and the injury of 79 others during the clashes. An earlier statement by the army reported that the clashes lasted for 5 hours and resulted in casualties among the Chadian forces, including the commander of the forces in the region, General Bahruddin Suleiman Ahmed, without specifying the number of casualties at that time.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": 56,
+        "fatalities_max": 56,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 56,
+            "victim_text": "soldiers",
+            "claimant": "state/official source",
+            "status": "reported",
+            "evidence": "Chad: 56 soldiers killed and 145 injured in Boko Haram attack. On Saturday, the Chadian army announced that 56 soldiers were"
+          }
+        ]
+      },
+      {
+        "url": "https://www.kurdistan24.net/ar/story/962856/%D9%85%D9%82%D8%AA%D9%84-24-%D8%AC%D9%86%D8%AF%D9%8A%D8%A7-%D8%AA%D8%B4%D8%A7%D8%AF%D9%8A%D8%A7-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-114-%D9%81%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%84%D9%80%D8%A8%D9%88%D9%83%D9%88-%D8%AD%D8%B1%D8%A7%D9%85-%D9%82%D8%B1%D8%A8-%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1",
+        "source": "Kurdistan24",
+        "title": "56 Chadian soldiers killed and 145 injured in a Boko Haram attack near the Niger border",
+        "summary": ". Erbil (Kurdistan 24) - At least 56 Chadian soldiers were killed and 145 others injured in an attack by Boko Haram fighters in the Lake Chad region near the border with Niger, according to a military official. While the Chadian army confirmed casualties among its ranks without announcing an official toll, Agence France-Presse quoted other sources as saying that the attack resulted in \"a large number\" or \"dozens\" of deaths.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
       }
     ],
     "created_at": "2026-12-26T06:09:36.799842Z",
-    "updated_at": "2026-12-26T06:09:36.799842Z",
+    "updated_at": "2026-12-26T15:03:40.698953Z",
     "extraction_confidence": "low",
     "victim_categories": [
       "security_force",
@@ -337,6 +639,15 @@
         "status": "reported",
         "evidence": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border Chad’s army has said 56 of its soldiers were killed and 145",
         "source": "The Defense Post Africa"
+      },
+      {
+        "kind": "fatalities",
+        "count": 56,
+        "victim_text": "soldiers",
+        "claimant": "state/official source",
+        "status": "reported",
+        "evidence": "Chad: 56 soldiers killed and 145 injured in Boko Haram attack. On Saturday, the Chadian army announced that 56 soldiers were",
+        "source": "TRT Arabi"
       }
     ],
     "fatalities_min": 56,
@@ -352,17 +663,154 @@
         "at": "2026-12-26T06:09:36.799842Z",
         "type": "event_created",
         "source": "The Defense Post Africa"
+      },
+      {
+        "at": "2026-12-26T15:03:24.809592Z",
+        "type": "corroboration_or_geography_update",
+        "source": "BBC Africa"
+      },
+      {
+        "at": "2026-12-26T15:03:25.454757Z",
+        "type": "corroboration_or_geography_update",
+        "source": "TRT Arabi"
+      },
+      {
+        "at": "2026-12-26T15:03:40.698953Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Kurdistan24"
+      }
+    ],
+    "corroboration": "multi-source, multilingual",
+    "confidence": "high",
+    "independent_source_domains": [
+      "thedefensepost.com",
+      "bbc.com",
+      "trtarabi.com",
+      "kurdistan24.net"
+    ],
+    "independent_source_count": 4,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "multi-source corroboration"
+    ]
+  },
+  {
+    "id": "33b952618ae0f0feebef1f65c197f2d470e6b5c0",
+    "event_date": "2026-12-24",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-26T10:13:10Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-26T15:03:28.558013Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "attack",
+    "country": "Niger",
+    "city": "Niamey",
+    "lat": 13.5116,
+    "lng": 2.1254,
+    "locations": [
+      {
+        "name": "Niamey",
+        "country": "Niger",
+        "lat": 13.5116,
+        "lng": 2.1254,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Attaque de Ligui au Tchad : l’absence du Niger en question",
+    "summary": "L’attaque de Boko Haram qui a coûté la vie à 56 soldats tchadiens, jeudi 24 décembre à Ligui, s’est produite près de la frontière avec le Niger. Deux semaines plus tôt, l’Union africaine appelait Niamey à reprendre sa place dans la Force multinationale mixte du lac Tchad, quittée en mars 2025. Un droit de poursuite transfrontalier annoncé en novembre par le Nigeria devait déjà permettre aux armées de la région, Niger compris, de franchir leurs frontières communes.",
+    "sources": [
+      "Afrik.com"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "fr",
+    "source_count": 1,
+    "report_urls": [
+      "https://www.afrik.com/attaque-de-ligui-au-tchad-l-absence-du-niger-en-question"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.afrik.com/attaque-de-ligui-au-tchad-l-absence-du-niger-en-question",
+        "source": "Afrik.com",
+        "title": "Attaque de Ligui au Tchad : l’absence du Niger en question",
+        "summary": "L’attaque de Boko Haram qui a coûté la vie à 56 soldats tchadiens, jeudi 24 décembre à Ligui, s’est produite près de la frontière avec le Niger. Deux semaines plus tôt, l’Union africaine appelait Niamey à reprendre sa place dans la Force multinationale mixte du lac Tchad, quittée en mars 2025. Un droit de poursuite transfrontalier annoncé en novembre par le Nigeria devait déjà permettre aux armées de la région, Niger compris, de franchir leurs frontières communes.",
+        "summary_basis": "source-excerpt",
+        "summary_language": "fr",
+        "fatalities_min": 200,
+        "fatalities_max": 200,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 200,
+            "victim_text": "combattants",
+            "claimant": "state/official source",
+            "status": "reported",
+            "evidence": "rois graves, après cinq heures de combats à Ligui 3, dans la province du Lac. L’armée affirme avoir tué plus de 200 combattants de Boko Haram, un chiffre qui n’a pas été confirmé de source indépendante. Parmi les blessés figure"
+          }
+        ]
+      }
+    ],
+    "created_at": "2026-12-26T15:03:28.558013Z",
+    "updated_at": "2026-12-26T15:03:28.558013Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "security_force",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [
+      {
+        "kind": "fatalities",
+        "count": 200,
+        "victim_text": "combattants",
+        "claimant": "state/official source",
+        "status": "reported",
+        "evidence": "rois graves, après cinq heures de combats à Ligui 3, dans la province du Lac. L’armée affirme avoir tué plus de 200 combattants de Boko Haram, un chiffre qui n’a pas été confirmé de source indépendante. Parmi les blessés figure",
+        "source": "Afrik.com"
+      }
+    ],
+    "fatalities_min": 200,
+    "fatalities_max": 200,
+    "fatalities_best": 200,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-26T15:03:28.558013Z",
+        "type": "event_created",
+        "source": "Afrik.com"
       }
     ],
     "corroboration": "single-source",
     "confidence": "low",
     "independent_source_domains": [
-      "thedefensepost.com"
+      "afrik.com"
     ],
     "independent_source_count": 1,
-    "significance": "ROUTINE",
+    "significance": "MAJOR",
     "significance_reasons": [
-      "limited currently observed significance"
+      "strategic/severe event pattern"
     ]
   },
   {
@@ -695,6 +1143,106 @@
     "significance": "MAJOR",
     "significance_reasons": [
       "multi-source corroboration"
+    ]
+  },
+  {
+    "id": "ac500621680ec87fde4888df62b05b9b47cced59",
+    "event_date": "2026-12-23",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "relative-today",
+    "published_at": "2026-12-23T05:08:35Z",
+    "published_date_source": "feed",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-26T15:03:48.627481Z",
+    "actor": "JNIM",
+    "perpetrator": "JNIM",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "JNIM"
+    ],
+    "parent_report_id": null,
+    "event_type": "territorial seizure/blockade",
+    "country": "Mali",
+    "city": "Bamako",
+    "lat": 12.6392,
+    "lng": -8.0029,
+    "locations": [
+      {
+        "name": "Bamako",
+        "country": "Mali",
+        "lat": 12.6392,
+        "lng": -8.0029,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Terrorist attack in Mali: “several” gendarmerie fatalities",
+    "summary": "The General Staff of the Malian Armed Forces stated that the terrorist attack that took place on Tuesday in the capital, Bamako, resulted in the deaths of \"several\" members of the gendarmerie. In a statement, the General Staff said, \"This cowardly and treacherous attack resulted in several fatalities among our allies, particularly among gendarmerie cadets.\" It added that, in addition to the gendarmerie school, facilities and equipment in the airport area were also targeted.",
+    "sources": [
+      "mithak.com"
+    ],
+    "languages": [
+      "ar"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://mithak.com/%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A-%D9%81%D9%8A-%D9%85%D8%A7%D9%84%D9%8A-%D8%B3%D9%82%D9%88%D8%B7-%D8%A8%D8%B6%D8%B9%D8%A9-%D9%82/"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://mithak.com/%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A-%D9%81%D9%8A-%D9%85%D8%A7%D9%84%D9%8A-%D8%B3%D9%82%D9%88%D8%B7-%D8%A8%D8%B6%D8%B9%D8%A9-%D9%82/",
+        "source": "mithak.com",
+        "title": "Terrorist attack in Mali: “several” gendarmerie fatalities",
+        "summary": "The General Staff of the Malian Armed Forces stated that the terrorist attack that took place on Tuesday in the capital, Bamako, resulted in the deaths of \"several\" members of the gendarmerie. In a statement, the General Staff said, \"This cowardly and treacherous attack resulted in several fatalities among our allies, particularly among gendarmerie cadets.\" It added that, in addition to the gendarmerie school, facilities and equipment in the airport area were also targeted.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-26T15:03:48.627481Z",
+    "updated_at": "2026-12-26T15:03:48.627481Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-26T15:03:48.627481Z",
+        "type": "event_created",
+        "source": "mithak.com"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "mithak.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern"
     ]
   },
   {
@@ -49494,217 +50042,6 @@
     "significance": "MAJOR",
     "significance_reasons": [
       "strategic/severe event pattern"
-    ]
-  },
-  {
-    "id": "c807c7cfab01fb3c9075eda8d4fad618d6e88ccf",
-    "event_date": "2025-10-09",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "analytical-child-claim",
-    "published_at": "2025-10-09T00:00:00Z",
-    "published_date_source": "title",
-    "published_time_precision": "date-only",
-    "collected_at": "2026-09-30T23:09:12.956549Z",
-    "actor": "JNIM",
-    "perpetrator": "JNIM",
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [
-      "JNIM"
-    ],
-    "parent_report_id": "7941e76db5fc6cc47f68afff6a3cead79d4266f2",
-    "event_type": "territorial seizure/blockade",
-    "country": "Mali",
-    "city": null,
-    "lat": null,
-    "lng": null,
-    "locations": [],
-    "title": "{{currentView.title}} October 09, 2025 Mali Negotiates Amid JNIM Blockade",
-    "summary": "October 09, 2025 Mali Negotiates Amid JNIM Blockade; M23 Numbers Swell: Africa File, October 9, 2025 Key Takeaways: - Mali. The Malian junta has supported select local negotiations with al Qaeda’s Sahelian affiliate Jama’at Nusrat al Islam wa al Muslimeen (JNIM) to ease the ongoing fuel blockade, which has had widespread impacts on the Malian economy. The negotiations fit a growing pattern of junta-backed negotiations with JNIM, which give the group de facto control of affected areas, across the country throughout 2025.",
-    "sources": [
-      "Critical Threats Project - Africa File"
-    ],
-    "languages": [
-      "en"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://www.criticalthreats.org/analysis/mali-negotiates-jnim-blockade-drc-m23-numbers-swell-al-shabaab-mogadishu-somali-election-disputes-boko-haram-cameroon-nigeria-border-africa-file-october-9-2025"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://www.criticalthreats.org/analysis/mali-negotiates-jnim-blockade-drc-m23-numbers-swell-al-shabaab-mogadishu-somali-election-disputes-boko-haram-cameroon-nigeria-border-africa-file-october-9-2025",
-        "source": "Critical Threats Project - Africa File",
-        "title": "{{currentView.title}} October 09, 2025 Mali Negotiates Amid JNIM Blockade",
-        "summary": "October 09, 2025 Mali Negotiates Amid JNIM Blockade; M23 Numbers Swell: Africa File, October 9, 2025 Key Takeaways: - Mali. The Malian junta has supported select local negotiations with al Qaeda’s Sahelian affiliate Jama’at Nusrat al Islam wa al Muslimeen (JNIM) to ease the ongoing fuel blockade, which has had widespread impacts on the Malian economy. The negotiations fit a growing pattern of junta-backed negotiations with JNIM, which give the group de facto control of affected areas, across the country throughout 2025.",
-        "summary_basis": "source-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-09-30T23:09:12.956549Z",
-    "updated_at": "2026-09-30T23:09:12.956549Z",
-    "extraction_confidence": "moderate",
-    "victim_categories": [
-      "armed_group"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-09-30T23:09:12.956549Z",
-        "type": "event_created",
-        "source": "Critical Threats Project - Africa File"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "moderate",
-    "independent_source_domains": [
-      "criticalthreats.org"
-    ],
-    "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "strategic/severe event pattern"
-    ]
-  },
-  {
-    "id": "3bace2f1a892d03f1f50a226e3805fa4a6c93403",
-    "event_date": "2025-09-05",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-calendar-date",
-    "published_at": "2025-09-05T00:00:00Z",
-    "published_date_source": "visible-publication-label",
-    "published_time_precision": "unresolved",
-    "collected_at": "2026-10-03T14:38:03.562206Z",
-    "actor": "Other",
-    "perpetrator": null,
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [],
-    "parent_report_id": null,
-    "event_type": "attack",
-    "country": "Niger",
-    "city": "Agadez",
-    "lat": 16.9733,
-    "lng": 7.9911,
-    "locations": [
-      {
-        "name": "Agadez",
-        "country": "Niger",
-        "lat": 16.9733,
-        "lng": 7.9911,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Agadez: the SDF repulse an attack in Abalama  two bandits neutralized, equipment seized, one soldier killed and four wounded",
-    "summary": "Agadez: SDF repels attack in Abalama – two bandits neutralized, equipment seized, one soldier killed and four wounded Published on Friday, September 5, 2025 | actuniger.com On Tuesday, September 2, 2025, the Defense and Security Forces (SDF) successfully repulsed two simultaneous attacks targeting the positions of the National Guard detachment in Abalama, Aderbissanat Department .",
-    "sources": [
-      "aNiamey.com"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "http://news.aniamey.com/h/122857.html"
-    ],
-    "report_summaries": [
-      {
-        "url": "http://news.aniamey.com/h/122857.html",
-        "source": "aNiamey.com",
-        "title": "Agadez: the SDF repulse an attack in Abalama  two bandits neutralized, equipment seized, one soldier killed and four wounded",
-        "summary": "Agadez: SDF repels attack in Abalama – two bandits neutralized, equipment seized, one soldier killed and four wounded Published on Friday, September 5, 2025 | actuniger.com On Tuesday, September 2, 2025, the Defense and Security Forces (SDF) successfully repulsed two simultaneous attacks targeting the positions of the National Guard detachment in Abalama, Aderbissanat Department .",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": 1,
-        "fatalities_max": 1,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "civilian",
-          "security_force"
-        ],
-        "civilian_targeting_flag": true,
-        "casualty_claims": [
-          {
-            "kind": "fatalities",
-            "count": 1,
-            "victim_text": "soldier",
-            "claimant": "aNiamey.com",
-            "status": "reported",
-            "evidence": "Agadez: the SDF repulse an attack in Abalama two bandits neutralized, equipment seized, one soldier killed and four wounded Agadez: SDF repels attack in Abalama – two bandits neutralized, equipment seized,"
-          }
-        ]
-      }
-    ],
-    "created_at": "2026-10-03T14:38:03.562206Z",
-    "updated_at": "2026-10-03T14:38:03.562206Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "civilian",
-      "security_force"
-    ],
-    "civilian_targeting_flag": true,
-    "casualty_claims": [
-      {
-        "kind": "fatalities",
-        "count": 1,
-        "victim_text": "soldier",
-        "claimant": "aNiamey.com",
-        "status": "reported",
-        "evidence": "Agadez: the SDF repulse an attack in Abalama two bandits neutralized, equipment seized, one soldier killed and four wounded Agadez: SDF repels attack in Abalama – two bandits neutralized, equipment seized,",
-        "source": "aNiamey.com"
-      }
-    ],
-    "fatalities_min": 1,
-    "fatalities_max": 1,
-    "fatalities_best": 1,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-10-03T14:38:03.562206Z",
-        "type": "event_created",
-        "source": "aNiamey.com"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "news.aniamey.com"
-    ],
-    "independent_source_count": 1,
-    "significance": "ROUTINE",
-    "significance_reasons": [
-      "limited currently observed significance"
     ]
   },
   {
