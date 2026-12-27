@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-26T23:52:10.306559Z",
+  "generated_at": "2026-12-27T06:01:55.694232Z",
   "window_days": 30,
-  "cutoff": "2026-11-26",
-  "reports": 801,
-  "incident_reports": 227,
-  "candidate_events": 148,
-  "corroborated_events": 44,
-  "mapped_events": 106,
-  "mapped_locations": 172,
-  "distinct_sources": 137,
+  "cutoff": "2026-11-27",
+  "reports": 797,
+  "incident_reports": 225,
+  "candidate_events": 140,
+  "corroborated_events": 42,
+  "mapped_events": 99,
+  "mapped_locations": 163,
+  "distinct_sources": 139,
   "by_actor": {
-    "State": 85,
-    "Other": 33,
+    "State": 80,
+    "Other": 31,
     "JNIM": 22,
-    "IS Sahel": 6,
+    "IS Sahel": 5,
     "Africa Corps/Wagner": 2
   },
   "by_country": {
-    "Mali": 122,
+    "Mali": 118,
     "Burkina Faso": 14,
-    "Niger": 12
+    "Niger": 8
   },
   "by_event_type": {
-    "security operation": 54,
-    "attack": 27,
+    "security operation": 51,
     "kidnapping": 27,
+    "attack": 23,
     "civilian targeting": 8,
     "clash": 8,
     "territorial seizure/blockade": 7,
     "air/drone strike": 6,
     "IED/explosion": 4,
     "raid": 4,
-    "offensive/campaign": 3
+    "offensive/campaign": 2
   },
   "by_language": {
-    "fr": 604,
+    "fr": 599,
     "en": 114,
-    "ar": 83
+    "ar": 84
   },
   "by_confidence": {
-    "moderate": 67,
-    "low": 64,
-    "moderate-high": 11,
-    "high": 6
+    "moderate": 64,
+    "low": 61,
+    "moderate-high": 10,
+    "high": 5
   },
   "top_sources": [
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 91
+      "count": 89
     },
     {
       "source_code": "SRC-0006",
@@ -68,7 +68,7 @@
     {
       "source_code": "SRC-0075",
       "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "count": 28
+      "count": 27
     },
     {
       "source_code": "SRC-0014",
@@ -93,23 +93,23 @@
     {
       "source_code": "SRC-0011",
       "source": "LeFaso.net",
-      "count": 16
-    },
-    {
-      "source_code": "SRC-0015",
-      "source": "ActuNiger",
       "count": 15
     },
     {
       "source_code": "SRC-0017",
       "source": "Le Sahel",
       "count": 15
+    },
+    {
+      "source_code": "SRC-0010",
+      "source": "Burkina24",
+      "count": 14
     }
   ],
   "top_locations": [
     {
       "location": "Mali",
-      "count": 39
+      "count": 38
     },
     {
       "location": "Bamako",
@@ -121,11 +121,7 @@
     },
     {
       "location": "Kidal",
-      "count": 15
-    },
-    {
-      "location": "Kayes",
-      "count": 10
+      "count": 14
     },
     {
       "location": "Ouagadougou",
@@ -136,8 +132,8 @@
       "count": 8
     },
     {
-      "location": "Niono",
-      "count": 7
+      "location": "Kayes",
+      "count": 8
     },
     {
       "location": "Ségou",
@@ -152,16 +148,15 @@
       "count": 6
     },
     {
-      "location": "Tillabéri",
+      "location": "Niono",
       "count": 6
+    },
+    {
+      "location": "Douentza",
+      "count": 5
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-27",
-      "reports": 35,
-      "events": 7
-    },
     {
       "date": "2026-11-28",
       "reports": 14,
@@ -279,7 +274,7 @@
     },
     {
       "date": "2026-12-21",
-      "reports": 50,
+      "reports": 51,
       "events": 13
     },
     {
@@ -299,13 +294,18 @@
     },
     {
       "date": "2026-12-25",
-      "reports": 34,
+      "reports": 35,
       "events": 2
     },
     {
       "date": "2026-12-26",
       "reports": 45,
       "events": 1
+    },
+    {
+      "date": "2026-12-27",
+      "reports": 1,
+      "events": 0
     }
   ],
   "latest_events": [
@@ -4193,6 +4193,24 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2026-12-27T00:05:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T05:59:49.130650Z",
+      "discovered_at": "2026-12-27T05:59:49.130650Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0209",
+      "source": "JoyOnline (Ghana)",
+      "language": "en",
+      "actor": "State",
+      "country": "Niger",
+      "city": null,
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
+      "url": "https://www.myjoyonline.com/chad-president-deby-says-boko-haram-militants-who-killed-56-fled-to-niger/"
+    },
+    {
       "published_at": "2026-12-26T21:39:30.047000Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4893,24 +4911,6 @@
       "candidate_event": false,
       "title": "Algeria: The Chief of Staff visits Niger to strengthen military cooperation with Niamey",
       "url": "https://www.rfi.fr/fr/afrique/20261226-alg%C3%A9rie-le-chef-d-%C3%A9tat-major-en-visite-au-niger-pour-renforcer-la-coop%C3%A9ration-militaire-avec-niamey"
-    },
-    {
-      "published_at": "2026-12-26T01:10:16Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T06:09:36.361038Z",
-      "discovered_at": "2026-12-26T06:09:36.361038Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0001",
-      "source": "RFI Afrique",
-      "language": "fr",
-      "actor": "Other",
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": "kidnapping",
-      "candidate_event": true,
-      "title": "Burkina Faso: An influential pastor kidnapped by \"unidentified armed men\" in Ouagadougou",
-      "url": "https://www.rfi.fr/fr/afrique/20261226-burkina-faso-un-influent-pasteur-enlev%C3%A9-par-des-hommes-arm%C3%A9s-non-identifi%C3%A9s-%C3%A0-ouagadougou"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
