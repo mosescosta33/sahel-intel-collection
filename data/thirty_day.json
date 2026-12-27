@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-27T14:08:34.185659Z",
+  "generated_at": "2026-12-27T15:33:31.300421Z",
   "window_days": 30,
   "cutoff": "2026-11-27",
-  "reports": 789,
+  "reports": 790,
   "incident_reports": 219,
   "candidate_events": 141,
   "corroborated_events": 42,
   "mapped_events": 100,
   "mapped_locations": 166,
-  "distinct_sources": 138,
+  "distinct_sources": 139,
   "by_actor": {
     "State": 81,
     "Other": 31,
@@ -34,9 +34,9 @@
     "offensive/campaign": 2
   },
   "by_language": {
-    "fr": 596,
-    "en": 108,
-    "ar": 85
+    "fr": 597,
+    "en": 107,
+    "ar": 86
   },
   "by_confidence": {
     "moderate": 65,
@@ -279,7 +279,7 @@
     },
     {
       "date": "2026-12-22",
-      "reports": 45,
+      "reports": 46,
       "events": 5
     },
     {
@@ -294,12 +294,12 @@
     },
     {
       "date": "2026-12-25",
-      "reports": 35,
+      "reports": 36,
       "events": 3
     },
     {
       "date": "2026-12-26",
-      "reports": 46,
+      "reports": 48,
       "events": 1
     },
     {
@@ -4478,6 +4478,24 @@
       "url": "https://www.skynewsarabia.com/world/1913841-%D8%AF%D9%8A%D8%A8%D9%8A-%D9%85%D9%87%D8%A7%D8%AC%D9%85%D9%88-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%AA%D8%B4%D8%A7%D8%AF%D9%8A-%D8%AC%D8%A7%D8%A4%D9%88%D8%A7-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1"
     },
     {
+      "published_at": "2026-12-26T18:16:40Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T15:31:38.964842Z",
+      "discovered_at": "2026-12-27T15:31:38.964842Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": null,
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Algeria and Niger discuss strengthening their military cooperation",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ1luVTA2V3hOVEo0RU9RcDR5MXhUMmJUMzNReDRGQ1pTcGR5azNLLXlQaEMtc1loTERvRFpFdndtWmVWQ1dfbi1pR1hCZm9tZnNSWnJSRWh0NkdDQkJ1dVZHSTR0amE5QTVGOWxydmxXY29zbHBGRDR5bEJ1d0JoRWVLUnJWeTFUbzJmRjdFRW9KR0xXUTlDbTkyTGdQanpRNjFwdGR2RGNiSHltTGxxTERZbHdzWWt6?oc=5"
+    },
+    {
       "published_at": "2026-12-26T18:12:14Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4908,24 +4926,6 @@
       "candidate_event": false,
       "title": "Cooperation: Niger and Algeria strengthen their military and energy relations",
       "url": "https://libreinfo.net/cooperation-le-niger-et-lalgerie-renforcent-leurs-relations-militaire-et-energetique/"
-    },
-    {
-      "published_at": "2026-12-26T08:34:20.530000Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:24.809592Z",
-      "discovered_at": "2026-12-26T15:03:24.809592Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0021",
-      "source": "BBC Africa",
-      "language": "en",
-      "actor": "State",
-      "country": "Niger",
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": true,
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations. 6 hrs ago Africa",
-      "url": "https://www.bbc.com/news/articles/cm700e9dg8xwo"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
