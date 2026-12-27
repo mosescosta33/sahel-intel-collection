@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-27T06:01:55.694232Z",
+  "generated_at": "2026-12-27T14:08:34.185659Z",
   "window_days": 30,
   "cutoff": "2026-11-27",
-  "reports": 797,
-  "incident_reports": 225,
-  "candidate_events": 140,
+  "reports": 789,
+  "incident_reports": 219,
+  "candidate_events": 141,
   "corroborated_events": 42,
-  "mapped_events": 99,
-  "mapped_locations": 163,
-  "distinct_sources": 139,
+  "mapped_events": 100,
+  "mapped_locations": 166,
+  "distinct_sources": 138,
   "by_actor": {
-    "State": 80,
+    "State": 81,
     "Other": 31,
     "JNIM": 22,
     "IS Sahel": 5,
     "Africa Corps/Wagner": 2
   },
   "by_country": {
-    "Mali": 118,
+    "Mali": 119,
     "Burkina Faso": 14,
     "Niger": 8
   },
   "by_event_type": {
-    "security operation": 51,
+    "security operation": 52,
     "kidnapping": 27,
     "attack": 23,
     "civilian targeting": 8,
@@ -34,12 +34,12 @@
     "offensive/campaign": 2
   },
   "by_language": {
-    "fr": 599,
-    "en": 114,
-    "ar": 84
+    "fr": 596,
+    "en": 108,
+    "ar": 85
   },
   "by_confidence": {
-    "moderate": 64,
+    "moderate": 65,
     "low": 61,
     "moderate-high": 10,
     "high": 5
@@ -48,22 +48,22 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 89
+      "count": 88
     },
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 62
+      "count": 61
     },
     {
       "source_code": "SRC-0005",
       "source": "Maliweb",
-      "count": 50
+      "count": 52
     },
     {
       "source_code": "SRC-0092",
       "source": "La Nouvelle Tribune (Bénin)",
-      "count": 30
+      "count": 31
     },
     {
       "source_code": "SRC-0075",
@@ -73,12 +73,12 @@
     {
       "source_code": "SRC-0014",
       "source": "Agence Nigérienne de Presse",
-      "count": 24
+      "count": 23
     },
     {
       "source_code": "SRC-0001",
       "source": "RFI Afrique",
-      "count": 23
+      "count": 21
     },
     {
       "source_code": "SRC-0004",
@@ -121,7 +121,7 @@
     },
     {
       "location": "Kidal",
-      "count": 14
+      "count": 15
     },
     {
       "location": "Ouagadougou",
@@ -279,7 +279,7 @@
     },
     {
       "date": "2026-12-22",
-      "reports": 44,
+      "reports": 45,
       "events": 5
     },
     {
@@ -295,16 +295,16 @@
     {
       "date": "2026-12-25",
       "reports": 35,
-      "events": 2
+      "events": 3
     },
     {
       "date": "2026-12-26",
-      "reports": 45,
+      "reports": 46,
       "events": 1
     },
     {
       "date": "2026-12-27",
-      "reports": 1,
+      "reports": 9,
       "events": 0
     }
   ],
@@ -435,6 +435,121 @@
       "significance": "ROUTINE",
       "significance_reasons": [
         "limited currently observed significance"
+      ]
+    },
+    {
+      "id": "3ff69b2f702bfb73130d30242a5bbc372f0b9711",
+      "event_date": "2026-12-25",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2026-12-27T11:37:48Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T14:05:02.768288Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": "Sikasso",
+      "lat": 11.31755,
+      "lng": -5.66654,
+      "locations": [
+        {
+          "name": "Sikasso",
+          "country": "Mali",
+          "lat": 11.31755,
+          "lng": -5.66654,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Nioro du Sahel",
+          "country": "Mali",
+          "lat": 15.23,
+          "lng": -9.59,
+          "confidence": "explicit-place"
+        },
+        {
+          "name": "Kidal",
+          "country": "Mali",
+          "lat": 18.4411,
+          "lng": 1.4078,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Operation Dougoukoloko: FAMa carry out precision strikes in Sikasso, Nioro du Sahel and Kidal",
+      "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On Friday, 25 December 2026, sixty-five (65) kilometres north-east of Sikasso, the use of precise intelligence made it possible to locate a base of armed terrorist groups housing several individuals and logistical resources.",
+      "sources": [
+        "Bamada"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://bamada.net/operation-dougoukoloko-les-fama-menent-des-frappes-de-precision-a-sikasso-nioro-du-sahel-et-kidal"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://bamada.net/operation-dougoukoloko-les-fama-menent-des-frappes-de-precision-a-sikasso-nioro-du-sahel-et-kidal",
+          "source": "Bamada",
+          "title": "Operation Dougoukoloko: FAMa carry out precision strikes in Sikasso, Nioro du Sahel and Kidal",
+          "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On Friday, 25 December 2026, sixty-five (65) kilometres north-east of Sikasso, the use of precise intelligence made it possible to locate a base of armed terrorist groups housing several individuals and logistical resources.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-27T14:05:02.768288Z",
+      "updated_at": "2026-12-27T14:05:02.768288Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-27T14:05:02.768288Z",
+          "type": "event_created",
+          "source": "Bamada"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "bamada.net"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern",
+        "multi-location activity"
       ]
     },
     {
@@ -4089,109 +4204,153 @@
       "significance_reasons": [
         "operational security event"
       ]
-    },
-    {
-      "id": "8e2aded1e0770fc7dc48a9c54e9f76a168646b0c",
-      "event_date": "2026-12-20",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-12-22T11:02:32.273000Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-25T07:05:26.623438Z",
-      "actor": "JNIM",
-      "perpetrator": null,
-      "target": "JNIM",
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "JNIM"
-      ],
-      "parent_report_id": null,
-      "event_type": "air/drone strike",
-      "country": "Mali",
-      "city": "Ségou",
-      "lat": 13.4317,
-      "lng": -6.2157,
-      "locations": [
-        {
-          "name": "Ségou",
-          "country": "Mali",
-          "lat": 13.4317,
-          "lng": -6.2157,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Mali airstrike: Army under junta leader Assimi GoïtaArmy strike militant hideout, kill JNIM members",
-      "summary": "Mali army strike militant hideout, kill JNIM members Mali army kill several Jamaat Nusrat al-Islam wal-Muslimin (JNIM) militants and dia leaders for airstrikes on two of dia bases for di south-central Segou Region, near di Mauritanian border yesterday. Di Malian army make am open say dem conduct security surveillance round di area bifor dem launch di airstrike.",
-      "sources": [
-        "BBC Africa"
-      ],
-      "languages": [
-        "en"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.bbc.com/pidgin/articles/cw777x8zn52jo"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.bbc.com/pidgin/articles/cw777x8zn52jo",
-          "source": "BBC Africa",
-          "title": "Mali airstrike: Army under junta leader Assimi GoïtaArmy strike militant hideout, kill JNIM members",
-          "summary": "Mali army strike militant hideout, kill JNIM members Mali army kill several Jamaat Nusrat al-Islam wal-Muslimin (JNIM) militants and dia leaders for airstrikes on two of dia bases for di south-central Segou Region, near di Mauritanian border yesterday. Di Malian army make am open say dem conduct security surveillance round di area bifor dem launch di airstrike.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-25T07:05:26.623438Z",
-      "updated_at": "2026-12-25T07:05:26.623438Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-25T07:05:26.623438Z",
-          "type": "event_created",
-          "source": "BBC Africa"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "bbc.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-27T11:49:29Z",
+      "published_date_source": "opengraph",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T14:05:06.444329Z",
+      "discovered_at": "2026-12-27T14:05:06.444329Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0018",
+      "source": "Aïr Info",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "air/drone strike",
+      "candidate_event": false,
+      "title": "Niger – Chad: Algeria is stepping up diplomatic initiatives to ease tensions between Niamey and N'Djamena",
+      "url": "https://airinfoagadez.com/2026/12/27/niger-tchad-lalgerie-multiplie-les-initiatives-diplomatiques-pour-apaiser-les-tensions-entre-niamey-et-ndjamena/"
+    },
+    {
+      "published_at": "2026-12-27T11:37:48Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T14:05:02.768288Z",
+      "discovered_at": "2026-12-27T14:05:02.768288Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Sikasso",
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Operation Dougoukoloko: FAMa carry out precision strikes in Sikasso, Nioro du Sahel and Kidal",
+      "url": "https://bamada.net/operation-dougoukoloko-les-fama-menent-des-frappes-de-precision-a-sikasso-nioro-du-sahel-et-kidal"
+    },
+    {
+      "published_at": "2026-12-27T11:33:40Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T14:05:03.308888Z",
+      "discovered_at": "2026-12-27T14:05:03.308888Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0160",
+      "source": "Sahara Medias (صحراء ميديا)",
+      "language": "ar",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Sikasso",
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Mali: The army announces the destruction of bases belonging to armed groups within the framework of \"Dogokoloko\"",
+      "url": "https://saharamedias.net/272263/"
+    },
+    {
+      "published_at": "2026-12-27T10:01:35Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T14:05:05.420703Z",
+      "discovered_at": "2026-12-27T14:05:05.420703Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0039",
+      "source": "Afrik.com",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": null,
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Following Ligui, Algiers wants to bring Niger and Chad closer together",
+      "url": "https://www.afrik.com/apres-ligui-alger-veut-rapprocher-niger-et-tchad"
+    },
+    {
+      "published_at": "2026-12-27T09:22:28Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T14:05:03.098164Z",
+      "discovered_at": "2026-12-27T14:05:03.098164Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Mali and Morocco are discussing a partnership in the construction of military infrastructure",
+      "url": "https://www.maliweb.net/armee/le-mali-et-le-maroc-discutent-dun-partenariat-dans-la-construction-3123221.html"
+    },
+    {
+      "published_at": "2026-12-27T08:26:28Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T14:05:02.388359Z",
+      "discovered_at": "2026-12-27T14:05:02.388359Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0198",
+      "source": "TSA (Tout sur l'Algérie - Afrique)",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": null,
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "VIDEO. Niger: Messages from Saïd Chanegriha to Algerian soldiers deployed in Kafra",
+      "url": "https://www.tsa-algerie.com/video-niger-les-messages-de-said-chanegriha-aux-soldats-algeriens-deployes-a-kafra/"
+    },
+    {
+      "published_at": "2026-12-27T08:15:58Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T14:05:04.817884Z",
+      "discovered_at": "2026-12-27T14:05:04.817884Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0092",
+      "source": "La Nouvelle Tribune (Bénin)",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Following the deaths of 56 Chadian soldiers, Algiers welcomes the ministers of Chad and Niger",
+      "url": "https://lanouvelletribune.info/2026/12/apres-la-mort-de-56-soldats-tchadiens-alger-recoit-les-ministres-du-tchad-et-du-niger/"
+    },
+    {
+      "published_at": "2026-12-27T07:56:08Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T14:05:05.863840Z",
+      "discovered_at": "2026-12-27T14:05:05.863840Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": null,
+      "country": null,
+      "city": null,
+      "event_type": "raid",
+      "candidate_event": false,
+      "title": "Cuba will not surrender in the event of a US attack, its President warns",
+      "url": "https://www.maliweb.net/international/cuba-ne-se-rendra-pas-en-cas-dassaut-americain-avertit-son-president-3123215.html"
+    },
     {
       "published_at": "2026-12-27T00:05:00Z",
       "published_date_source": "jsonld:datePublished",
@@ -4499,6 +4658,24 @@
       "url": "https://ultraalgeria.ultrasawt.com/%D9%88%D8%B2%D9%8A%D8%B1-%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1-%D9%84%D8%A7-%D9%85%D8%AD%D8%B8%D9%88%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%85%D8%B9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1/%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1"
     },
     {
+      "published_at": "2026-12-26T12:41:22Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T14:05:09.243753Z",
+      "discovered_at": "2026-12-27T14:05:09.243753Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": null,
+      "event_type": "clash",
+      "candidate_event": false,
+      "title": "Chad: Déby vows to continue the hunt for Boko Haram after the deaths of 56 soldiers",
+      "url": "https://www.maliweb.net/international/tchad-deby-promet-de-poursuivre-la-traque-de-boko-haram-apres-la-mort-3123200.html"
+    },
+    {
       "published_at": "2026-12-26T12:08:00Z",
       "published_date_source": "feed",
       "published_time_precision": "datetime",
@@ -4749,168 +4926,6 @@
       "candidate_event": true,
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations. 6 hrs ago Africa",
       "url": "https://www.bbc.com/news/articles/cm700e9dg8xwo"
-    },
-    {
-      "published_at": "2026-12-26T08:34:20.530000Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:24.642967Z",
-      "discovered_at": "2026-12-26T15:03:24.642967Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0021",
-      "source": "BBC Africa",
-      "language": "en",
-      "actor": "State",
-      "country": "Niger",
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "published_at": "2026-12-26T08:27:56.641000Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:25.454757Z",
-      "discovered_at": "2026-12-26T15:03:25.454757Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0063",
-      "source": "TRT Arabi",
-      "language": "ar",
-      "actor": "State",
-      "country": "Niger",
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": true,
-      "title": "Chad: 56 soldiers killed and 145 injured in Boko Haram attack. On Saturday, the Chadian army announced that 56 soldiers were killed and 145 others were injured in an attack carried out by Boko Haram militants on Thursday in the Lake Chad region near the border with Niger.",
-      "url": "https://www.trtarabi.com/article/bb64d037cc0c"
-    },
-    {
-      "published_at": "2026-12-26T08:17:29Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:25.705783Z",
-      "discovered_at": "2026-12-26T15:03:25.705783Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Macron condemns a Boko Haram attack in Chad",
-      "url": "https://bamada.net/macron-condamne-une-attaque-de-boko-haram-au-tchad"
-    },
-    {
-      "published_at": "2026-12-26T08:16:31Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:32.798000Z",
-      "discovered_at": "2026-12-26T15:03:32.798000Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0215",
-      "source": "سانا",
-      "language": "ar",
-      "actor": "State",
-      "country": "Niger",
-      "city": null,
-      "event_type": "clash",
-      "candidate_event": true,
-      "title": "Chadian Army: 56 soldiers killed in clashes with armed men near the border with Niger",
-      "url": "https://sana.sy/international/2675449/"
-    },
-    {
-      "published_at": "2026-12-26T06:24:04Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:28.522672Z",
-      "discovered_at": "2026-12-26T15:03:28.522672Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0034",
-      "source": "TV5MONDE Afrique",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Image Africa Attackers \"from Niger\": Chadian President pays tribute to the 56 soldiers killed by Boko Haram",
-      "url": "https://information.tv5monde.com/afrique/des-assaillants-venus-du-niger-le-president-tchadien-rend-hommage-aux-56-militaires-tues-par-boko-haram-2850400"
-    },
-    {
-      "published_at": "2026-12-26T06:04:14Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:27.582439Z",
-      "discovered_at": "2026-12-26T15:03:27.582439Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0119",
-      "source": "Daily Trust (Nigeria)",
-      "language": "en",
-      "actor": null,
-      "country": "Niger",
-      "city": "Diffa",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "The Mahamid dilemma",
-      "url": "https://dailytrust.com/the-mahamid-dilemma/"
-    },
-    {
-      "published_at": "2026-12-26T05:10:32Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T23:49:49.044404Z",
-      "discovered_at": "2026-12-26T23:49:49.044404Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0022",
-      "source": "Africanews",
-      "language": "en",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali, Morocco look to deepen cooperation on military infrastructure",
-      "url": "https://www.africanews.com/2026/12/26/mali-morocco-look-to-deepen-cooperation-on-military-infrastructure/"
-    },
-    {
-      "published_at": "2026-12-26T04:17:02Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T06:09:36.799842Z",
-      "discovered_at": "2026-12-26T06:09:36.799842Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0028",
-      "source": "The Defense Post Africa",
-      "language": "en",
-      "actor": "State",
-      "country": "Niger",
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": true,
-      "title": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border",
-      "url": "https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/"
-    },
-    {
-      "published_at": "2026-12-26T01:32:25Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T06:09:36.628097Z",
-      "discovered_at": "2026-12-26T06:09:36.628097Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0001",
-      "source": "RFI Afrique",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Algeria: The Chief of Staff visits Niger to strengthen military cooperation with Niamey",
-      "url": "https://www.rfi.fr/fr/afrique/20261226-alg%C3%A9rie-le-chef-d-%C3%A9tat-major-en-visite-au-niger-pour-renforcer-la-coop%C3%A9ration-militaire-avec-niamey"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
