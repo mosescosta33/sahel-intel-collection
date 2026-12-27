@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-27T15:33:31.300421Z",
+  "generated_at": "2026-12-27T20:54:39.375121Z",
   "window_days": 30,
   "cutoff": "2026-11-27",
-  "reports": 790,
-  "incident_reports": 219,
-  "candidate_events": 141,
+  "reports": 798,
+  "incident_reports": 217,
+  "candidate_events": 142,
   "corroborated_events": 42,
   "mapped_events": 100,
   "mapped_locations": 166,
   "distinct_sources": 139,
   "by_actor": {
-    "State": 81,
+    "State": 82,
     "Other": 31,
     "JNIM": 22,
     "IS Sahel": 5,
     "Africa Corps/Wagner": 2
   },
   "by_country": {
-    "Mali": 119,
+    "Mali": 120,
     "Burkina Faso": 14,
     "Niger": 8
   },
   "by_event_type": {
-    "security operation": 52,
+    "security operation": 53,
     "kidnapping": 27,
     "attack": 23,
     "civilian targeting": 8,
@@ -34,13 +34,13 @@
     "offensive/campaign": 2
   },
   "by_language": {
-    "fr": 597,
-    "en": 107,
-    "ar": 86
+    "fr": 605,
+    "en": 105,
+    "ar": 88
   },
   "by_confidence": {
     "moderate": 65,
-    "low": 61,
+    "low": 62,
     "moderate-high": 10,
     "high": 5
   },
@@ -53,12 +53,12 @@
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 61
+      "count": 62
     },
     {
       "source_code": "SRC-0005",
       "source": "Maliweb",
-      "count": 52
+      "count": 53
     },
     {
       "source_code": "SRC-0092",
@@ -93,23 +93,23 @@
     {
       "source_code": "SRC-0011",
       "source": "LeFaso.net",
+      "count": 16
+    },
+    {
+      "source_code": "SRC-0010",
+      "source": "Burkina24",
       "count": 15
     },
     {
       "source_code": "SRC-0017",
       "source": "Le Sahel",
       "count": 15
-    },
-    {
-      "source_code": "SRC-0010",
-      "source": "Burkina24",
-      "count": 14
     }
   ],
   "top_locations": [
     {
       "location": "Mali",
-      "count": 38
+      "count": 39
     },
     {
       "location": "Bamako",
@@ -274,7 +274,7 @@
     },
     {
       "date": "2026-12-21",
-      "reports": 51,
+      "reports": 52,
       "events": 13
     },
     {
@@ -284,7 +284,7 @@
     },
     {
       "date": "2026-12-23",
-      "reports": 18,
+      "reports": 19,
       "events": 2
     },
     {
@@ -299,16 +299,106 @@
     },
     {
       "date": "2026-12-26",
-      "reports": 48,
+      "reports": 49,
       "events": 1
     },
     {
       "date": "2026-12-27",
-      "reports": 9,
-      "events": 0
+      "reports": 19,
+      "events": 1
     }
   ],
   "latest_events": [
+    {
+      "id": "c23fc098923bf69309f2bb300e6881c702f4b81e",
+      "event_date": "2026-12-27",
+      "event_date_confidence": "publication-proxy",
+      "event_date_source": "jsonld:datePublished",
+      "published_at": "2026-12-27T17:29:27Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T20:51:02.250673Z",
+      "actor": "State",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Saraya: 56 dredgers from Mali neutralised by the gendarmerie",
+      "summary": "New offensive against illegal gold mining in the department of Saraya. The Saraya Territorial Gendarmerie Brigade (BT), supported by units from GARSI 2 in Saïensoutou and Moussala, neutralised 56 dredgers used in illegal gold mining near the village of Moussala Kéniékho. .",
+      "sources": [
+        "Seneweb"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.seneweb.com/fr/news/Societe/saraya-56-dragues-en-provenance-du-mali-neutralisees-par-la-gendarmerie_n_999007545.html"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.seneweb.com/fr/news/Societe/saraya-56-dragues-en-provenance-du-mali-neutralisees-par-la-gendarmerie_n_999007545.html",
+          "source": "Seneweb",
+          "title": "Saraya: 56 dredgers from Mali neutralised by the gendarmerie",
+          "summary": "New offensive against illegal gold mining in the department of Saraya. The Saraya Territorial Gendarmerie Brigade (BT), supported by units from GARSI 2 in Saïensoutou and Moussala, neutralised 56 dredgers used in illegal gold mining near the village of Moussala Kéniékho. .",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "security_force"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-27T20:51:02.250673Z",
+      "updated_at": "2026-12-27T20:51:02.250673Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "security_force"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-27T20:51:02.250673Z",
+          "type": "event_created",
+          "source": "Seneweb"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "seneweb.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern"
+      ]
+    },
     {
       "id": "44e3920a444b4f55c62fabdd628e87bb4812166a",
       "event_date": "2026-12-26",
@@ -4093,120 +4183,171 @@
       "significance_reasons": [
         "limited currently observed significance"
       ]
-    },
-    {
-      "id": "61d76038db2bbb98ca8f7a2c9bcbce1f0153e56b",
-      "event_date": "2026-12-20",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "relative-yesterday",
-      "published_at": "2026-12-21T08:15:58Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-25T11:44:31.923340Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "attack",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Mali: Over 115 civilians killed in tribal attack",
-      "summary": "Local officials from the Fulani tribe in Mali reported yesterday that more than 115 civilians were killed in an armed attack carried out by the Dogon tribe on a Fulani village in central Mali. Abdelaziz Diallo, head of the non-governmental organisation Tabital Pulaaku, which supports the Fulani tribes, said that the death toll from the armed tribal attack on a village inhabited by members of the tribe in central Mali \"has risen to 115 civilian deaths after receiving information about the killing of at least 40 civilians earlier today\", according to the Associated Press.",
-      "sources": [
-        "mithak.com"
-      ],
-      "languages": [
-        "ar"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://mithak.com/%D9%85%D8%A7%D9%84%D9%8A-%D9%85%D9%82%D8%AA%D9%84-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-115-%D9%85%D8%AF%D9%86%D9%8A%D8%A7-%D9%81%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%82%D8%A8%D9%84%D9%8A/"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://mithak.com/%D9%85%D8%A7%D9%84%D9%8A-%D9%85%D9%82%D8%AA%D9%84-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-115-%D9%85%D8%AF%D9%86%D9%8A%D8%A7-%D9%81%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%82%D8%A8%D9%84%D9%8A/",
-          "source": "mithak.com",
-          "title": "Mali: Over 115 civilians killed in tribal attack",
-          "summary": "Local officials from the Fulani tribe in Mali reported yesterday that more than 115 civilians were killed in an armed attack carried out by the Dogon tribe on a Fulani village in central Mali. Abdelaziz Diallo, head of the non-governmental organisation Tabital Pulaaku, which supports the Fulani tribes, said that the death toll from the armed tribal attack on a village inhabited by members of the tribe in central Mali \"has risen to 115 civilian deaths after receiving information about the killing of at least 40 civilians earlier today\", according to the Associated Press.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": 115,
-          "fatalities_max": 115,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "civilian",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": true,
-          "casualty_claims": [
-            {
-              "kind": "fatalities",
-              "count": 115,
-              "victim_text": "civilians",
-              "claimant": "mithak.com",
-              "status": "reported",
-              "evidence": "Mali: Over 115 civilians killed in tribal attack Local officials from the Fulani tribe in Mali reported yesterday that more than 11"
-            }
-          ]
-        }
-      ],
-      "created_at": "2026-12-25T11:44:31.923340Z",
-      "updated_at": "2026-12-25T11:44:31.923340Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "civilian",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": true,
-      "casualty_claims": [
-        {
-          "kind": "fatalities",
-          "count": 115,
-          "victim_text": "civilians",
-          "claimant": "mithak.com",
-          "status": "reported",
-          "evidence": "Mali: Over 115 civilians killed in tribal attack Local officials from the Fulani tribe in Mali reported yesterday that more than 11",
-          "source": "mithak.com"
-        }
-      ],
-      "fatalities_min": 115,
-      "fatalities_max": 115,
-      "fatalities_best": 115,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-25T11:44:31.923340Z",
-          "type": "event_created",
-          "source": "mithak.com"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "mithak.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
-      "significance_reasons": [
-        "operational security event"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-27T19:47:39Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T20:51:03.052531Z",
+      "discovered_at": "2026-12-27T20:51:03.052531Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": null,
+      "country": null,
+      "city": null,
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Cameroon: Eight soldiers reportedly killed in attack in Darak",
+      "url": "https://malijet.com/actualite-sur-afrique/313453-cameroun-huit-soldats-auraient-ete-tues-dans-une-attaque-a.html"
+    },
+    {
+      "published_at": "2026-12-27T19:07:10Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T20:51:00.418330Z",
+      "discovered_at": "2026-12-27T20:51:00.418330Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0010",
+      "source": "Burkina24",
+      "language": "fr",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": "Djibo",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Djibo: \"The symbol of Burkina Faso's pride\", says the Prime Minister",
+      "url": "https://burkina24.com/2026/12/27/djibo-le-symbole-de-la-fierte-du-faso-affirme-le-premier-ministre/"
+    },
+    {
+      "published_at": "2026-12-27T18:57:18Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T20:51:00.582736Z",
+      "discovered_at": "2026-12-27T20:51:00.582736Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0177",
+      "source": "L'Observateur Paalga",
+      "language": "fr",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": "Djibo",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Djibo: \"The symbol of Burkina Faso's pride\", says the Prime Minister",
+      "url": "https://www.lobspaalga.com/2026/12/27/88450/"
+    },
+    {
+      "published_at": "2026-12-27T18:32:19Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T20:51:01.690792Z",
+      "discovered_at": "2026-12-27T20:51:01.690792Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0192",
+      "source": "Alwihda Info (Tchad)",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "air/drone strike",
+      "candidate_event": false,
+      "title": "Towards a tripartite summit between Algiers, N'Djamena and Niamey to defuse the Sahel crisis",
+      "url": "https://www.alwihdainfo.com/vers-un-sommet-tripartite-alger-ndjamena-niamey-pour-desamorcer-la-crise-sahelienne/"
+    },
+    {
+      "published_at": "2026-12-27T17:29:27Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T20:51:02.250673Z",
+      "discovered_at": "2026-12-27T20:51:02.250673Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0085",
+      "source": "Seneweb",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Saraya: 56 dredgers from Mali neutralised by the gendarmerie",
+      "url": "https://www.seneweb.com/fr/news/Societe/saraya-56-dragues-en-provenance-du-mali-neutralisees-par-la-gendarmerie_n_999007545.html"
+    },
+    {
+      "published_at": "2026-12-27T17:21:56Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T20:51:02.091332Z",
+      "discovered_at": "2026-12-27T20:51:02.091332Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0056",
+      "source": "Asharq Al-Awsat",
+      "language": "ar",
+      "actor": "State",
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Algeria leads mediation to defuse tensions between Niger and Chad",
+      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5357459-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA%D9%82%D9%88%D8%AF-%D9%88%D8%B3%D8%A7%D8%B7%D8%A9-%D9%84%D9%86%D8%B2%D8%B9-%D9%81%D8%AA%D9%8A%D9%84-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1-%D9%88%D8%AA%D8%B4%D8%A7%D8%AF"
+    },
+    {
+      "published_at": "2026-12-27T16:35:38Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T20:51:00.061460Z",
+      "discovered_at": "2026-12-27T20:51:00.061460Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0013",
+      "source": "Wakat Sera",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Tenkodogo",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Burkina Faso: A uniformed man found dead at his home in Tenkodogo (AIB)",
+      "url": "https://www.wakatsera.com/burkina-un-homme-de-tenue-retrouve-mort-a-son-domicile-a-tenkodogo-aib/"
+    },
+    {
+      "published_at": "2026-12-27T16:10:21Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T20:50:59.671576Z",
+      "discovered_at": "2026-12-27T20:50:59.671576Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0198",
+      "source": "TSA (Tout sur l'Algérie - Afrique)",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": null,
+      "event_type": "ambush",
+      "candidate_event": false,
+      "title": "Algeria: Two heavily armed drug traffickers shot dead on the border with Mali",
+      "url": "https://www.tsa-algerie.com/algerie-deux-narcotrafiquants-lourdement-armes-abattus-a-la-frontiere-avec-le-mali/"
+    },
+    {
+      "published_at": "2026-12-27T16:08:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T20:51:02.887769Z",
+      "discovered_at": "2026-12-27T20:51:02.887769Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0056",
+      "source": "Asharq Al-Awsat",
+      "language": "ar",
+      "actor": "State",
+      "country": "Niger",
+      "city": null,
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Chengriha inspects the Algerian force tasked with securing an oil site in Niger",
+      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5357442-%D8%B4%D9%86%D9%82%D8%B1%D9%8A%D8%AD%D8%A9-%D9%8A%D8%AA%D9%81%D9%82%D8%AF-%D8%A7%D9%84%D9%82%D9%88%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%83%D9%84%D9%81%D8%A9-%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D9%85%D9%88%D9%82%D8%B9-%D9%86%D9%81%D8%B7%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1"
+    },
     {
       "published_at": "2026-12-27T11:49:29Z",
       "published_date_source": "opengraph",
@@ -4368,6 +4509,24 @@
       "candidate_event": false,
       "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
       "url": "https://www.myjoyonline.com/chad-president-deby-says-boko-haram-militants-who-killed-56-fled-to-niger/"
+    },
+    {
+      "published_at": "2026-12-27T00:00:00Z",
+      "published_date_source": "visible-publication-label",
+      "published_time_precision": "date-only",
+      "collected_at": "2026-12-27T20:51:00.683416Z",
+      "discovered_at": "2026-12-27T20:51:00.683416Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0011",
+      "source": "LeFaso.net",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Job: A firm is recruiting five executives for a group of companies in Ouagadougou",
+      "url": "https://lefaso.net/Emploi-Un-cabinet-recrute-cinq-cadres-pour-un-groupe-de-societes-a-Ouagadougou"
     },
     {
       "published_at": "2026-12-26T21:39:30.047000Z",
@@ -4712,6 +4871,24 @@
       "url": "https://french.news.cn/20261226/b512bd07cbb8458cb86b59cc3f96e5ff/c.html"
     },
     {
+      "published_at": "2026-12-26T12:00:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-27T20:51:01.875479Z",
+      "discovered_at": "2026-12-27T20:51:01.875479Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Said Chanegriha in Niamey: \"Algeria...",
+      "url": "https://www.maliweb.net/international/said-chanegriha-a-niamey-lalgerie-continuera-de-constituer-un-appui-3123241.html"
+    },
+    {
       "published_at": "2026-12-26T11:34:26Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4728,204 +4905,6 @@
       "candidate_event": false,
       "title": "Chad: The army announces the deaths of 56 soldiers near the border with Niger",
       "url": "https://sana.sy/fr/international/2350854/"
-    },
-    {
-      "published_at": "2026-12-26T11:22:10Z",
-      "published_date_source": "jsonld:dateCreated",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:32.631057Z",
-      "discovered_at": "2026-12-26T15:03:32.631057Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0015",
-      "source": "ActuNiger",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": null,
-      "event_type": "clash",
-      "candidate_event": false,
-      "title": "Chad: 56 soldiers killed and more than 200 terrorists neutralised following a violent clash with Boko Haram in the Lac Province (Army)",
-      "url": "https://www.actuniger.com/international/tchad-56-soldats-tues-et-plus-de-200-terroristes-neutralises-a-la-suite-du-violent-accrochage-contre-boko-haram-dans-la-province-du-lac-armee.html"
-    },
-    {
-      "published_at": "2026-12-26T11:22:04Z",
-      "published_date_source": "html:time",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:28.268775Z",
-      "discovered_at": "2026-12-26T15:03:28.268775Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0191",
-      "source": "Niger Diaspora",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Niger-Algeria: Abdourahamane Tiani receives the Chief of Staff of the Algerian Army in Niamey",
-      "url": "https://nigerdiaspora.net/diplomatie/niger-algerie-abdourahamane-tiani-recoit-le-chef-detat-major-de-larmee-algerienne-a-niamey"
-    },
-    {
-      "published_at": "2026-12-26T11:16:56Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:45.707005Z",
-      "discovered_at": "2026-12-26T15:03:45.707005Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0215",
-      "source": "الأيام نيوز",
-      "language": "ar",
-      "actor": "State",
-      "country": "Niger",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "From defence cooperation to Sahel security, Chenegriha continues his visit to Niger",
-      "url": "https://elayem.news/%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%D9%8A-%D8%A5%D9%84%D9%89-%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84-%D8%B4%D9%86%DA%A8%D8%B1/"
-    },
-    {
-      "published_at": "2026-12-26T10:34:00Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:24.868382Z",
-      "discovered_at": "2026-12-26T15:03:24.868382Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": null,
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Military cooperation: A Malian delegation on a working visit to Morocco",
-      "url": "https://malijet.com/flash-info/313439-cooperation-militaire-une-delegation-malienne-en-visite-de.html"
-    },
-    {
-      "published_at": "2026-12-26T10:13:10Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:28.558013Z",
-      "discovered_at": "2026-12-26T15:03:28.558013Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0039",
-      "source": "Afrik.com",
-      "language": "fr",
-      "actor": "Other",
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "attack",
-      "candidate_event": true,
-      "title": "Attack on Ligui in Chad: Niger's absence called into question",
-      "url": "https://www.afrik.com/attaque-de-ligui-au-tchad-l-absence-du-niger-en-question"
-    },
-    {
-      "published_at": "2026-12-26T10:02:43Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:24.959914Z",
-      "discovered_at": "2026-12-26T15:03:24.959914Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0198",
-      "source": "TSA (Tout sur l'Algérie - Afrique)",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Saïd Chanegriha in Niamey: \"Algeria will continue to provide strong support for Niger\"",
-      "url": "https://www.tsa-algerie.com/said-chanegriha-a-niamey-lalgerie-continuera-de-constituer-un-appui-solide-pour-le-niger/"
-    },
-    {
-      "published_at": "2026-12-26T09:55:36Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:41.916783Z",
-      "discovered_at": "2026-12-26T15:03:41.916783Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0215",
-      "source": "عين ليبيا",
-      "language": "ar",
-      "actor": "State",
-      "country": "Niger",
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "The Chadian army announces a new death toll from the Boko Haram attack near the Niger border",
-      "url": "https://www.eanlibya.com/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%AA%D8%B4%D8%A7%D8%AF%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D9%87%D8%AC%D9%88%D9%85/"
-    },
-    {
-      "published_at": "2026-12-26T09:53:50Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:40.998338Z",
-      "discovered_at": "2026-12-26T15:03:40.998338Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0216",
-      "source": "Journal Chrétien",
-      "language": "fr",
-      "actor": "Other",
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": "kidnapping",
-      "candidate_event": true,
-      "title": "Abduction of Pastor Étienne Zongo in Pousga, Burkina Faso",
-      "url": "https://chretiens.com/chretiens-persecutes/enlevement-du-pasteur-pousga-etienne-zongo-au-burkina-faso/2026/12/26/10/53/"
-    },
-    {
-      "published_at": "2026-12-26T09:02:53.793000Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:25.042256Z",
-      "discovered_at": "2026-12-26T15:03:25.042256Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0193",
-      "source": "BBC Afrique",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": null,
-      "event_type": "clash",
-      "candidate_event": false,
-      "title": "Boko Haram killed 56 Chadian soldiers near the Niger border, according to the army",
-      "url": "https://www.bbc.com/afrique/articles/cqy77km6djr7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "published_at": "2026-12-26T08:56:00Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:26.161065Z",
-      "discovered_at": "2026-12-26T15:03:26.161065Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0209",
-      "source": "JoyOnline (Ghana)",
-      "language": "en",
-      "actor": "State",
-      "country": "Niger",
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "url": "https://www.myjoyonline.com/boko-haram-kills-56-chad-soldiers-near-niger-border-army-says/"
-    },
-    {
-      "published_at": "2026-12-26T08:38:57Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:25.107110Z",
-      "discovered_at": "2026-12-26T15:03:25.107110Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0188",
-      "source": "Libreinfo.net",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Cooperation: Niger and Algeria strengthen their military and energy relations",
-      "url": "https://libreinfo.net/cooperation-le-niger-et-lalgerie-renforcent-leurs-relations-militaire-et-energetique/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
