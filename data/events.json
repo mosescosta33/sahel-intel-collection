@@ -102,6 +102,106 @@
     ]
   },
   {
+    "id": "b6ead58f2a65c897d54b155bede96f75f27d72c0",
+    "event_date": "2026-12-28",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-year-corrected",
+    "published_at": "2026-12-29T10:47:53Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-29T12:46:40.569636Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Kayes",
+    "lat": 14.4469,
+    "lng": -11.4445,
+    "locations": [
+      {
+        "name": "Kayes",
+        "country": "Mali",
+        "lat": 14.4469,
+        "lng": -11.4445,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Mali: The army announces strikes near Boulkessi, Kayes and Talhandak",
+    "summary": "The Malian Armed Forces (FAMa) claim to have struck three positions of armed terrorist groups on 27 and 28 December 2023. The General Staff of the Armed Forces announced this on Tuesday in a press release. On Sunday, the army first targeted a base spread across several locations, within a 10 km radius south-west of Boulkessi.",
+    "sources": [
+      "Malijet"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://malijet.com/actualte_dans_les_regions_du_mali/313482-mali-larmee-annonce-des-frappes-pres-de-boulkessi-de-kay.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313482-mali-larmee-annonce-des-frappes-pres-de-boulkessi-de-kay.html",
+        "source": "Malijet",
+        "title": "Mali: The army announces strikes near Boulkessi, Kayes and Talhandak",
+        "summary": "The Malian Armed Forces (FAMa) claim to have struck three positions of armed terrorist groups on 27 and 28 December 2023. The General Staff of the Armed Forces announced this on Tuesday in a press release. On Sunday, the army first targeted a base spread across several locations, within a 10 km radius south-west of Boulkessi.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-29T12:46:40.569636Z",
+    "updated_at": "2026-12-29T12:46:40.569636Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-29T12:46:40.569636Z",
+        "type": "event_created",
+        "source": "Malijet"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "malijet.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern"
+    ]
+  },
+  {
     "id": "c189b454099fa6d2ac8a8b64b5c750ff301169b8",
     "event_date": "2026-12-28",
     "event_date_confidence": "explicit-text",
@@ -437,15 +537,17 @@
     "title": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
     "summary": "Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid Tebboune, du chef de la diplomatie tchadienne Ahmat Kogri, et nigérienne, Bakary Yaou Sangaré.",
     "sources": [
-      "RFI Afrique"
+      "RFI Afrique",
+      "AllAfrica (Édition Française)"
     ],
     "languages": [
       "fr"
     ],
     "summary_language": "fr",
-    "source_count": 1,
+    "source_count": 2,
     "report_urls": [
-      "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad"
+      "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad",
+      "https://fr.allafrica.com/stories/202612290248.html"
     ],
     "report_summaries": [
       {
@@ -464,10 +566,27 @@
         "victim_categories": [],
         "civilian_targeting_flag": false,
         "casualty_claims": []
+      },
+      {
+        "url": "https://fr.allafrica.com/stories/202612290248.html",
+        "source": "AllAfrica (Édition Française)",
+        "title": "Afrique: Attaque meurtrière contre l'armée tchadienne - L'Algerie se pose en médiatrice entre le Niger et le Tchad",
+        "summary": "Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid Tebboune, du chef de la diplomatie tchadienne Ahmat Kogri, et nigérienne, Bakary Yaou Sangaré.",
+        "summary_basis": "source-excerpt",
+        "summary_language": "fr",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
       }
     ],
     "created_at": "2026-12-29T03:09:19.437665Z",
-    "updated_at": "2026-12-29T03:09:19.437665Z",
+    "updated_at": "2026-12-29T12:46:45.021654Z",
     "extraction_confidence": "low",
     "victim_categories": [],
     "civilian_targeting_flag": false,
@@ -485,17 +604,131 @@
         "at": "2026-12-29T03:09:19.437665Z",
         "type": "event_created",
         "source": "RFI Afrique"
+      },
+      {
+        "at": "2026-12-29T12:46:45.021654Z",
+        "type": "corroboration_or_geography_update",
+        "source": "AllAfrica (Édition Française)"
+      }
+    ],
+    "corroboration": "limited corroboration",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "rfi.fr",
+      "fr.allafrica.com"
+    ],
+    "independent_source_count": 2,
+    "significance": "SIGNIFICANT",
+    "significance_reasons": [
+      "operational security event"
+    ]
+  },
+  {
+    "id": "6bfdc739d713985ed707a4fdbae75c0725675870",
+    "event_date": "2026-12-27",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-29T11:19:56Z",
+    "published_date_source": "opengraph",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-29T12:46:40.684951Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Sikasso",
+    "lat": 11.31755,
+    "lng": -5.66654,
+    "locations": [
+      {
+        "name": "Sikasso",
+        "country": "Mali",
+        "lat": 11.31755,
+        "lng": -5.66654,
+        "confidence": "explicit-place"
+      },
+      {
+        "name": "Nioro du Sahel",
+        "country": "Mali",
+        "lat": 15.23,
+        "lng": -9.59,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Mali: Two new terrorist bases destroyed by the FAMA in Sikasso and Nioro du Sahel on Christmas Day",
+    "summary": "In Mali, the army is continuing its offensive against armed terrorist groups. In a statement issued on Sunday 27 December, the General Staff of the Malian Armed Forces (FAMA) informed the public that two terrorist bases had been destroyed by the army's air assets in Sikasso and Nioro du Sahel on Christmas Day. .",
+    "sources": [
+      "Seneweb"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://www.seneweb.com/fr/news/Afrique/mali-deux-nouvelles-bases-terroristes-detruites-par-les-fama-a-sikasso-et-a-nioro-du-sahel-le-jour-de-noel_n_999007705.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.seneweb.com/fr/news/Afrique/mali-deux-nouvelles-bases-terroristes-detruites-par-les-fama-a-sikasso-et-a-nioro-du-sahel-le-jour-de-noel_n_999007705.html",
+        "source": "Seneweb",
+        "title": "Mali: Two new terrorist bases destroyed by the FAMA in Sikasso and Nioro du Sahel on Christmas Day",
+        "summary": "In Mali, the army is continuing its offensive against armed terrorist groups. In a statement issued on Sunday 27 December, the General Staff of the Malian Armed Forces (FAMA) informed the public that two terrorist bases had been destroyed by the army's air assets in Sikasso and Nioro du Sahel on Christmas Day. .",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-29T12:46:40.684951Z",
+    "updated_at": "2026-12-29T12:46:40.684951Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-29T12:46:40.684951Z",
+        "type": "event_created",
+        "source": "Seneweb"
       }
     ],
     "corroboration": "single-source",
-    "confidence": "low",
+    "confidence": "moderate",
     "independent_source_domains": [
-      "rfi.fr"
+      "seneweb.com"
     ],
     "independent_source_count": 1,
-    "significance": "ROUTINE",
+    "significance": "MAJOR",
     "significance_reasons": [
-      "limited currently observed significance"
+      "strategic/severe event pattern",
+      "multi-location activity"
     ]
   },
   {
@@ -567,10 +800,10 @@
       {
         "url": "https://fr.allafrica.com/stories/202612280154.html",
         "source": "AllAfrica (Édition Française)",
-        "title": "Algérie: Fin des échanges entre le Niger et le Tchad après la mort de soldats tchadiens dans des affrontements avec Boko Haram",
-        "summary": "Deux jours après la visite du chef d'état-major de l'armée algérienne à Niamey, les chefs de la diplomatie du Niger et du Tchad ont achevé, dimanche 27 décembre à Alger, des consultations consacrées à la sécurité et à la stabilité du Sahel. Une rencontre qui intervient au moment où le Tchad a haussé le ton face à son voisin nigérien après les derniers affrontements avec des combattants de Boko Haram non loin de la frontière nigérienne, qui ont fait 56 morts.",
-        "summary_basis": "source-excerpt",
-        "summary_language": "fr",
+        "title": "Algeria: End of trade between Niger and Chad following the deaths of Chadian soldiers in clashes with Boko Haram",
+        "summary": "Two days after the visit of the Chief of Staff of the Algerian Army to Niamey, the Foreign Ministers of Niger and Chad concluded consultations on the security and stability of the Sahel in Algiers on Sunday, 27 December. . A meeting that comes at a time when Chad has raised its voice against its neighbour Niger following the latest clashes with Boko Haram fighters not far from the Niger border, which left 56 people dead.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
         "fatalities_min": null,
         "fatalities_max": null,
         "injured_min": null,
@@ -48501,213 +48734,6 @@
     "significance_reasons": [
       "strategic/severe event pattern",
       "multi-location activity"
-    ]
-  },
-  {
-    "id": "dc854ef4a52412c4b3c6a93015bd1142e4c3a1f9",
-    "event_date": "2026-09-17",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-calendar-date",
-    "published_at": "2026-09-17T21:24:45Z",
-    "published_date_source": "stored",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-09-19T20:56:45.703291Z",
-    "actor": "State",
-    "perpetrator": "State",
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [
-      "State"
-    ],
-    "parent_report_id": null,
-    "event_type": "security operation",
-    "country": "Mali",
-    "city": "Dioura",
-    "lat": 14.82528,
-    "lng": -5.25139,
-    "locations": [
-      {
-        "name": "Dioura",
-        "country": "Mali",
-        "lat": 14.82528,
-        "lng": -5.25139,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Kidal",
-        "country": "Mali",
-        "lat": 18.4411,
-        "lng": 1.4078,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Mopti",
-        "country": "Mali",
-        "lat": 14.4843,
-        "lng": -4.1829,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Operation Dougoukoloko: The FAMa neutralize terrorist groups and destroy their equipment in Dioura and Kidal",
-    "summary": "As part of Operation Dougoukoloko, the Malian Armed Forces (FAMa), supported by their partners, carried out decisive offensive actions on 16 and 17 September 2026 against terrorist armed groups in the Mopti and Kidal regions On Wednesday, September 16, northeast of Gueledié (Mopti region), terrorist elements hidden under a canopy were spotted",
-    "sources": [
-      "Malijet"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://malijet.com/actualte_dans_les_regions_du_mali/311895-operation-dougoukoloko-les-fama-neutralisent-des-groupes-t-1.html"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://malijet.com/actualte_dans_les_regions_du_mali/311895-operation-dougoukoloko-les-fama-neutralisent-des-groupes-t-1.html",
-        "source": "Malijet",
-        "title": "Operation Dougoukoloko: The FAMa neutralize terrorist groups and destroy their equipment in Dioura and Kidal",
-        "summary": "As part of Operation Dougoukoloko, the Malian Armed Forces (FAMa), supported by their partners, carried out decisive offensive actions on 16 and 17 September 2026 against terrorist armed groups in the Mopti and Kidal regions On Wednesday, September 16, northeast of Gueledié (Mopti region), terrorist elements hidden under a canopy were spotted",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-09-19T20:56:45.703291Z",
-    "updated_at": "2026-09-19T20:56:45.703291Z",
-    "extraction_confidence": "moderate",
-    "victim_categories": [
-      "armed_group"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-09-19T20:56:45.703291Z",
-        "type": "event_created",
-        "source": "Malijet"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "moderate",
-    "independent_source_domains": [
-      "malijet.com"
-    ],
-    "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "strategic/severe event pattern",
-      "multi-location activity"
-    ]
-  },
-  {
-    "id": "38c4521eeb4bc2760c514e087d6c7ff8a41f8b23",
-    "event_date": "2026-09-17",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-calendar-date",
-    "published_at": "2026-09-19T11:26:16Z",
-    "published_date_source": "stored",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-09-19T18:15:03.129399Z",
-    "actor": "State",
-    "perpetrator": "State",
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [
-      "State"
-    ],
-    "parent_report_id": null,
-    "event_type": "offensive/campaign",
-    "country": "Mali",
-    "city": null,
-    "lat": null,
-    "lng": null,
-    "locations": [],
-    "title": "Terrorist hunt: The FAMa's victorious offensive is accelerating on several fronts",
-    "summary": "The General Staff of the Armed Forces informs the national opinion that the Malian Armed Forces (FAMa), supported by their partners, are continuing their permanent operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. On Thursday, September 17, 2026, the exploitation of precise information made it possible to locate several group concentration points",
-    "sources": [
-      "Bamada"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://bamada.net/traque-terroriste-loffensive-victorieuse-des-fama-saccelere-sur-plusieurs-fronts"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://bamada.net/traque-terroriste-loffensive-victorieuse-des-fama-saccelere-sur-plusieurs-fronts",
-        "source": "Bamada",
-        "title": "Terrorist hunt: The FAMa's victorious offensive is accelerating on several fronts",
-        "summary": "The General Staff of the Armed Forces informs the national opinion that the Malian Armed Forces (FAMa), supported by their partners, are continuing their permanent operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. On Thursday, September 17, 2026, the exploitation of precise information made it possible to locate several group concentration points",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-09-19T18:15:03.129399Z",
-    "updated_at": "2026-09-19T18:15:03.129399Z",
-    "extraction_confidence": "moderate",
-    "victim_categories": [
-      "armed_group"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-09-19T18:15:03.129399Z",
-        "type": "event_created",
-        "source": "Bamada"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "moderate",
-    "independent_source_domains": [
-      "bamada.net"
-    ],
-    "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "strategic/severe event pattern"
     ]
   },
   {
