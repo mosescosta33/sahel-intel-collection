@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:50:19.080866Z",
+  "generated_at": "2026-12-29T21:41:34.621517Z",
   "model_version": "0.1-experimental",
   "label": "Experimental Conflict Threat Level",
   "regional": {
@@ -8,22 +8,22 @@
   },
   "countries": {
     "Mali": {
-      "score": 71,
+      "score": 74,
       "level": "HIGH",
       "trend": "IMPROVING",
       "confidence": "HIGH",
       "assessment_status": "ASSESSED",
       "events_7d": 9,
-      "events_30d": 113,
-      "baseline_7d_equivalent": 31.7,
-      "tempo_ratio": 0.31,
+      "events_30d": 114,
+      "baseline_7d_equivalent": 32.0,
+      "tempo_ratio": 0.3,
       "drivers": [
         "9 fused candidate event(s) in 7 days",
         "2 JNIM/IS Sahel-linked event(s)",
         "8 significant/major event(s)",
         "activity across 5 named locations"
       ],
-      "independent_domains_7d": 8
+      "independent_domains_7d": 9
     },
     "Burkina Faso": {
       "score": 63,
@@ -49,16 +49,16 @@
       "trend": "DETERIORATING",
       "confidence": "HIGH",
       "assessment_status": "ASSESSED",
-      "events_7d": 9,
-      "events_30d": 12,
+      "events_7d": 11,
+      "events_30d": 14,
       "baseline_7d_equivalent": 0.9,
-      "tempo_ratio": 5.23,
+      "tempo_ratio": 6.27,
       "drivers": [
-        "9 fused candidate event(s) in 7 days",
-        "7 significant/major event(s)",
+        "11 fused candidate event(s) in 7 days",
+        "9 significant/major event(s)",
         "7-day tempo above recent country baseline"
       ],
-      "independent_domains_7d": 12
+      "independent_domains_7d": 13
     }
   },
   "method_note": "Experimental research indicator derived from fused candidate events, recent country-relative tempo, significance, militant activity, civilian-threat signals, geographic spread and corroboration. It is not a travel advisory, verified incident count, or forecast. Collection gaps reduce confidence rather than automatically reducing threat."

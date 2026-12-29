@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-29T12:50:18.911217Z",
+  "generated_at": "2026-12-29T21:41:34.463676Z",
   "window_days": 30,
   "cutoff": "2026-11-29",
-  "reports": 867,
-  "incident_reports": 225,
-  "candidate_events": 143,
-  "corroborated_events": 43,
-  "mapped_events": 98,
-  "mapped_locations": 161,
-  "distinct_sources": 142,
+  "reports": 882,
+  "incident_reports": 230,
+  "candidate_events": 146,
+  "corroborated_events": 44,
+  "mapped_events": 100,
+  "mapped_locations": 163,
+  "distinct_sources": 143,
   "by_actor": {
-    "State": 83,
-    "Other": 34,
+    "State": 84,
+    "Other": 35,
     "JNIM": 19,
     "IS Sahel": 5,
-    "Africa Corps/Wagner": 2
+    "Africa Corps/Wagner": 3
   },
   "by_country": {
-    "Mali": 117,
+    "Mali": 118,
     "Burkina Faso": 14,
-    "Niger": 12
+    "Niger": 14
   },
   "by_event_type": {
-    "security operation": 54,
-    "kidnapping": 26,
+    "security operation": 55,
+    "kidnapping": 28,
     "attack": 24,
     "clash": 10,
     "civilian targeting": 7,
@@ -34,21 +34,21 @@
     "offensive/campaign": 3
   },
   "by_language": {
-    "fr": 668,
-    "en": 111,
-    "ar": 88
+    "fr": 680,
+    "en": 113,
+    "ar": 89
   },
   "by_confidence": {
-    "moderate": 65,
-    "low": 64,
-    "moderate-high": 10,
+    "low": 67,
+    "moderate": 64,
+    "moderate-high": 11,
     "high": 4
   },
   "top_sources": [
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 93
+      "count": 96
     },
     {
       "source_code": "SRC-0006",
@@ -58,12 +58,12 @@
     {
       "source_code": "SRC-0005",
       "source": "Maliweb",
-      "count": 63
+      "count": 64
     },
     {
       "source_code": "SRC-0092",
       "source": "La Nouvelle Tribune (Bénin)",
-      "count": 30
+      "count": 32
     },
     {
       "source_code": "SRC-0075",
@@ -76,28 +76,28 @@
       "count": 23
     },
     {
+      "source_code": "SRC-0004",
+      "source": "Studio Tamani",
+      "count": 19
+    },
+    {
       "source_code": "SRC-0017",
       "source": "Le Sahel",
       "count": 19
     },
     {
-      "source_code": "SRC-0004",
-      "source": "Studio Tamani",
+      "source_code": "SRC-0011",
+      "source": "LeFaso.net",
       "count": 18
     },
     {
       "source_code": "SRC-0014",
       "source": "Agence Nigérienne de Presse",
-      "count": 18
+      "count": 17
     },
     {
       "source_code": "SRC-0085",
       "source": "Seneweb",
-      "count": 18
-    },
-    {
-      "source_code": "SRC-0011",
-      "source": "LeFaso.net",
       "count": 17
     },
     {
@@ -124,12 +124,12 @@
       "count": 13
     },
     {
-      "location": "Ouagadougou",
+      "location": "Gao",
       "count": 9
     },
     {
-      "location": "Gao",
-      "count": 8
+      "location": "Ouagadougou",
+      "count": 9
     },
     {
       "location": "Kayes",
@@ -152,7 +152,7 @@
       "count": 6
     },
     {
-      "location": "Niono",
+      "location": "Niamey",
       "count": 6
     }
   ],
@@ -245,7 +245,7 @@
     {
       "date": "2026-12-17",
       "reports": 45,
-      "events": 7
+      "events": 8
     },
     {
       "date": "2026-12-18",
@@ -299,16 +299,110 @@
     },
     {
       "date": "2026-12-28",
-      "reports": 53,
-      "events": 4
+      "reports": 54,
+      "events": 5
     },
     {
       "date": "2026-12-29",
-      "reports": 30,
-      "events": 1
+      "reports": 48,
+      "events": 2
     }
   ],
   "latest_events": [
+    {
+      "id": "5d00b105c4668dd6adaf78f9c0007fb1879c4386",
+      "event_date": "2026-12-29",
+      "event_date_confidence": "publication-proxy",
+      "event_date_source": "jsonld:datePublished",
+      "published_at": "2026-12-29T21:30:49Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-29T21:38:20.945570Z",
+      "actor": "State",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "kidnapping",
+      "country": "Niger",
+      "city": "Niamey",
+      "lat": 13.5116,
+      "lng": 2.1254,
+      "locations": [
+        {
+          "name": "Niamey",
+          "country": "Niger",
+          "lat": 13.5116,
+          "lng": 2.1254,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "تبون يكشف \"مخططاً إرهابياً\" لاستهداف الجزائر في النيجر.. اختطاف مسؤولين وضرب منشأة نفطية",
+      "summary": "تأتي تصريحات تبون بعد أيام من زيارة رئيس أركان الجيش الجزائري الفريق أول السعيد شنقريحة إلى النيجر. كشف الرئيس الجزائري عبد المجيد تبون إحباط مخطط وصفه بالإرهابي لاستهداف مصالح بلاده في النيجر، شمل التخطيط لاختطاف مسؤولين وعاملين في مجمع \"سوناطراك\" النفطي واستهداف معدات تابعة له في حقل كفرا شمالي البلاد، في وقت تعزز فيه الجزائر تعاونها العسكري والأمني مع نيامي لحماية الاستثمارات والمنشآت الاقتصادية المشتركة.",
+      "sources": [
+        "Euronews.com"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "summary_language": "ar",
+      "source_count": 1,
+      "report_urls": [
+        "https://arabic.euronews.com/2026/12/29/bonn-reveals-a-terrorist-plot-to-target-algeria-from-within-niger"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://arabic.euronews.com/2026/12/29/bonn-reveals-a-terrorist-plot-to-target-algeria-from-within-niger",
+          "source": "Euronews.com",
+          "title": "تبون يكشف \"مخططاً إرهابياً\" لاستهداف الجزائر في النيجر.. اختطاف مسؤولين وضرب منشأة نفطية",
+          "summary": "تأتي تصريحات تبون بعد أيام من زيارة رئيس أركان الجيش الجزائري الفريق أول السعيد شنقريحة إلى النيجر. كشف الرئيس الجزائري عبد المجيد تبون إحباط مخطط وصفه بالإرهابي لاستهداف مصالح بلاده في النيجر، شمل التخطيط لاختطاف مسؤولين وعاملين في مجمع \"سوناطراك\" النفطي واستهداف معدات تابعة له في حقل كفرا شمالي البلاد، في وقت تعزز فيه الجزائر تعاونها العسكري والأمني مع نيامي لحماية الاستثمارات والمنشآت الاقتصادية المشتركة.",
+          "summary_basis": "source-excerpt",
+          "summary_language": "ar",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-29T21:38:20.945570Z",
+      "updated_at": "2026-12-29T21:38:20.945570Z",
+      "extraction_confidence": "low",
+      "victim_categories": [],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-29T21:38:20.945570Z",
+          "type": "event_created",
+          "source": "Euronews.com"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "arabic.euronews.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "MAJOR",
+      "significance_reasons": [
+        "strategic/severe event pattern"
+      ]
+    },
     {
       "id": "1f5c711d42e6f953a70349bd33c41e2a76e654d0",
       "event_date": "2026-12-29",
@@ -412,14 +506,104 @@
       ]
     },
     {
-      "id": "b6ead58f2a65c897d54b155bede96f75f27d72c0",
+      "id": "236497123a200c8ba59cae947f0843240af98af6",
       "event_date": "2026-12-28",
       "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-year-corrected",
-      "published_at": "2026-12-29T10:47:53Z",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2026-12-29T16:30:58Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T12:46:40.569636Z",
+      "collected_at": "2026-12-29T21:38:16.989746Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "kidnapping",
+      "country": "Niger",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Niger : projet d’enlèvement déjoué à Kafra, ce que l’Algérie a changé depuis Tiguentourine",
+      "summary": "Abdelmadjid Tebboune a révélé, lundi 28 décembre, qu’un projet d’enlèvement de cadres de Sonatrach avait été déjoué à Kafra, dans le nord du Niger. Deux jours plus tôt, le chef d’état-major algérien y inspectait un détachement équipé contre les drones. Le site pétrolier, encore en phase d’exploration, se trouve à 85 kilomètres de la frontière algérienne.",
+      "sources": [
+        "Afrik.com"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "fr",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.afrik.com/niger-projet-d-enlevement-dejoue-a-kafra-ce-que-l-algerie-a-change-depuis-tiguentourine"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.afrik.com/niger-projet-d-enlevement-dejoue-a-kafra-ce-que-l-algerie-a-change-depuis-tiguentourine",
+          "source": "Afrik.com",
+          "title": "Niger : projet d’enlèvement déjoué à Kafra, ce que l’Algérie a changé depuis Tiguentourine",
+          "summary": "Abdelmadjid Tebboune a révélé, lundi 28 décembre, qu’un projet d’enlèvement de cadres de Sonatrach avait été déjoué à Kafra, dans le nord du Niger. Deux jours plus tôt, le chef d’état-major algérien y inspectait un détachement équipé contre les drones. Le site pétrolier, encore en phase d’exploration, se trouve à 85 kilomètres de la frontière algérienne.",
+          "summary_basis": "source-excerpt",
+          "summary_language": "fr",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "security_force"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-29T21:38:16.989746Z",
+      "updated_at": "2026-12-29T21:38:16.989746Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "security_force"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-29T21:38:16.989746Z",
+          "type": "event_created",
+          "source": "Afrik.com"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "afrik.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
+      ]
+    },
+    {
+      "id": "f67c59f77b0bb0fbe1b0abba6c45ca62b793ee63",
+      "event_date": "2026-12-28",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2026-12-29T00:00:00Z",
+      "published_date_source": "visible-publication-label",
+      "published_time_precision": "date-only",
+      "collected_at": "2026-12-29T21:38:13.653687Z",
       "actor": "State",
       "perpetrator": "State",
       "target": null,
@@ -443,20 +627,43 @@
           "confidence": "explicit-place"
         }
       ],
-      "title": "Mali: The army announces strikes near Boulkessi, Kayes and Talhandak",
-      "summary": "The Malian Armed Forces (FAMa) claim to have struck three positions of armed terrorist groups on 27 and 28 December 2023. The General Staff of the Armed Forces announced this on Tuesday in a press release. On Sunday, the army first targeted a base spread across several locations, within a 10 km radius south-west of Boulkessi.",
+      "title": "Mali: The MAF carry out targeted strikes against terrorist positions in Boulkessi, Kayes and Talhandak",
+      "summary": "Mali: The Malian Armed Forces (FAMA) carry out targeted strikes against terrorist positions in Boulkessi, Kayes, and Talhandak. According to the Malian online media outlet Bamada.net, a base housing armed terrorist groups, spread across several locations, has been identified within a ten-kilometre radius southwest of Boulkessi. .",
       "sources": [
-        "Malijet"
+        "LeFaso.net",
+        "Malijet",
+        "Bamada"
       ],
       "languages": [
         "fr"
       ],
       "summary_language": "en",
-      "source_count": 1,
+      "source_count": 3,
       "report_urls": [
-        "https://malijet.com/actualte_dans_les_regions_du_mali/313482-mali-larmee-annonce-des-frappes-pres-de-boulkessi-de-kay.html"
+        "https://lefaso.net/Mali-Les-FAMA-operent-des-frappes-ciblees-contre-des-positions-terroristes-a",
+        "https://malijet.com/actualte_dans_les_regions_du_mali/313482-mali-larmee-annonce-des-frappes-pres-de-boulkessi-de-kay.html",
+        "https://bamada.net/fama-offensive-trois-fronts-boulkessi-kayes-talhandak"
       ],
       "report_summaries": [
+        {
+          "url": "https://lefaso.net/Mali-Les-FAMA-operent-des-frappes-ciblees-contre-des-positions-terroristes-a",
+          "source": "LeFaso.net",
+          "title": "Mali: The MAF carry out targeted strikes against terrorist positions in Boulkessi, Kayes and Talhandak",
+          "summary": "Mali: The Malian Armed Forces (FAMA) carry out targeted strikes against terrorist positions in Boulkessi, Kayes, and Talhandak. According to the Malian online media outlet Bamada.net, a base housing armed terrorist groups, spread across several locations, has been identified within a ten-kilometre radius southwest of Boulkessi. .",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
         {
           "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313482-mali-larmee-annonce-des-frappes-pres-de-boulkessi-de-kay.html",
           "source": "Malijet",
@@ -475,10 +682,29 @@
           ],
           "civilian_targeting_flag": false,
           "casualty_claims": []
+        },
+        {
+          "url": "https://bamada.net/fama-offensive-trois-fronts-boulkessi-kayes-talhandak",
+          "source": "Bamada",
+          "title": "Boulkessi, Kayes, Talhandak: The FAMa strike on three fronts and give the terrorists no respite",
+          "summary": "As the year draws to a close, the Malian Armed Forces (FAMa) are not letting their guard down. Over a forty-eight-hour period, on 27 and 28 December, they targeted terrorist positions in three separate areas. A demonstration of vigilance, method and determination in the service of a people who aspire to live in peace.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
         }
       ],
-      "created_at": "2026-12-29T12:46:40.569636Z",
-      "updated_at": "2026-12-29T12:46:40.569636Z",
+      "created_at": "2026-12-29T21:38:13.653687Z",
+      "updated_at": "2026-12-29T21:38:13.200437Z",
       "extraction_confidence": "moderate",
       "victim_categories": [
         "armed_group"
@@ -495,20 +721,33 @@
       "casualty_disputed": false,
       "revision_history": [
         {
-          "at": "2026-12-29T12:46:40.569636Z",
+          "at": "2026-12-29T21:38:13.653687Z",
           "type": "event_created",
+          "source": "LeFaso.net"
+        },
+        {
+          "at": "2026-12-29T12:46:40.569636Z",
+          "type": "corroboration_or_geography_update",
           "source": "Malijet"
+        },
+        {
+          "at": "2026-12-29T21:38:13.200437Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Bamada"
         }
       ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
+      "corroboration": "multi-source",
+      "confidence": "moderate-high",
       "independent_source_domains": [
-        "malijet.com"
+        "lefaso.net",
+        "malijet.com",
+        "bamada.net"
       ],
-      "independent_source_count": 1,
+      "independent_source_count": 3,
       "significance": "MAJOR",
       "significance_reasons": [
-        "strategic/severe event pattern"
+        "strategic/severe event pattern",
+        "multi-source corroboration"
       ]
     },
     {
@@ -3671,242 +3910,207 @@
       "significance_reasons": [
         "multi-location activity"
       ]
-    },
-    {
-      "id": "5730c5b90803ebc171e4471adbc28f1b1a385f64",
-      "event_date": "2026-12-21",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": "2026-12-24T20:14:42Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-25T00:26:22.990073Z",
-      "actor": "JNIM",
-      "perpetrator": null,
-      "target": "JNIM",
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "JNIM"
-      ],
-      "parent_report_id": null,
-      "event_type": "civilian targeting",
-      "country": "Burkina Faso",
-      "city": "Fada N'Gourma",
-      "lat": 12.0616,
-      "lng": 0.3584,
-      "locations": [
-        {
-          "name": "Fada N'Gourma",
-          "country": "Burkina Faso",
-          "lat": 12.0616,
-          "lng": 0.3584,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Burkina Faso: Dozens of civilians killed in villages in the southeast of the country",
-      "summary": "Burkina Faso: dozens of civilians killed in villages in the south-east of the country In the south-east of Burkina Faso, massacres of civilians were carried out on Monday, 21 December 2026. These atrocities took place in two villages near Fada N'Gourma, in a region of the country dominated by JNIM jihadist groups. According to local sources, around fifty people were shot dead, the majority of them women and children.",
-      "sources": [
-        "RFI Afrique",
-        "Le Matin d'Algérie"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 2,
-      "report_urls": [
-        "https://www.rfi.fr/fr/afrique/20261224-burkina-faso-des-dizaines-de-civils-tu%C3%A9s-dans-des-villages-du-sud-est-du-pays",
-        "https://lematindalgerie.com/burkina-faso-des-dizaines-de-civils-tues-dans-des-villages-du-sud-est-du-pays/"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.rfi.fr/fr/afrique/20261224-burkina-faso-des-dizaines-de-civils-tu%C3%A9s-dans-des-villages-du-sud-est-du-pays",
-          "source": "RFI Afrique",
-          "title": "Burkina Faso: Dozens of civilians killed in villages in the southeast of the country",
-          "summary": "Burkina Faso: dozens of civilians killed in villages in the south-east of the country In the south-east of Burkina Faso, massacres of civilians were carried out on Monday, 21 December 2026. These atrocities took place in two villages near Fada N'Gourma, in a region of the country dominated by JNIM jihadist groups. According to local sources, around fifty people were shot dead, the majority of them women and children.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "civilian",
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": true,
-          "casualty_claims": []
-        },
-        {
-          "url": "https://lematindalgerie.com/burkina-faso-des-dizaines-de-civils-tues-dans-des-villages-du-sud-est-du-pays/",
-          "source": "Le Matin d'Algérie",
-          "title": "Burkina Faso: Dozens of civilians killed in villages in the southeast of the country",
-          "summary": "In the south-east of Burkina Faso, massacres of civilians were carried out on Monday, 21 December 2020. These atrocities took place in two villages near Fada N'Gourma, in a region of the country dominated by jihadist groups from the JNIM. According to local sources, around fifty people were shot dead, the majority of them women and children.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "civilian",
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": true,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-25T00:26:22.990073Z",
-      "updated_at": "2026-12-26T00:14:30.932118Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "civilian",
-        "security_force",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": true,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-25T00:26:22.990073Z",
-          "type": "event_created",
-          "source": "RFI Afrique"
-        },
-        {
-          "at": "2026-12-26T00:14:30.932118Z",
-          "type": "corroboration_or_geography_update",
-          "source": "Le Matin d'Algérie"
-        }
-      ],
-      "corroboration": "limited corroboration",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "rfi.fr",
-        "lematindalgerie.com"
-      ],
-      "independent_source_count": 2,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern"
-      ]
-    },
-    {
-      "id": "30fd8adb443c32aa2241f6329fe4427a089bc7cb",
-      "event_date": "2026-12-21",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "relative-weekday",
-      "published_at": "2026-12-22T22:58:12Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-25T18:53:19.750136Z",
-      "actor": "JNIM",
-      "perpetrator": "JNIM",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "JNIM"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": "Nioro du Sahel",
-      "lat": 15.23,
-      "lng": -9.59,
-      "locations": [
-        {
-          "name": "Nioro du Sahel",
-          "country": "Mali",
-          "lat": 15.23,
-          "lng": -9.59,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Al-Qaeda claims responsibility for the armed attack on the town of Nioro, located on the border between Mali and Mauritania.",
-      "summary": "Al-Mithaq / Akhbarona Al-Maghribiya: On the night between Monday and Tuesday, the \"Group for the Support of Islam and Muslims\", affiliated with Al-Qaeda, announced responsibility for the armed attack on the town of Nioro, located on the border between Mali and Mauritania. In the statement seen by Akhbarona, the group said that the attack was not directly aimed at the 30 Moroccan lorries carrying vegetables and fruit and heading towards African countries, but rather targeted the border crossing, according to the statement.",
-      "sources": [
-        "mithak.com"
-      ],
-      "languages": [
-        "ar"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://mithak.com/%D8%A7%D9%84%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%AA%D9%87%D8%A7-%D8%B9%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D9%85%D8%B3/"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://mithak.com/%D8%A7%D9%84%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%AA%D9%87%D8%A7-%D8%B9%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D9%85%D8%B3/",
-          "source": "mithak.com",
-          "title": "Al-Qaeda claims responsibility for the armed attack on the town of Nioro, located on the border between Mali and Mauritania.",
-          "summary": "Al-Mithaq / Akhbarona Al-Maghribiya: On the night between Monday and Tuesday, the \"Group for the Support of Islam and Muslims\", affiliated with Al-Qaeda, announced responsibility for the armed attack on the town of Nioro, located on the border between Mali and Mauritania. In the statement seen by Akhbarona, the group said that the attack was not directly aimed at the 30 Moroccan lorries carrying vegetables and fruit and heading towards African countries, but rather targeted the border crossing, according to the statement.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-25T18:53:19.750136Z",
-      "updated_at": "2026-12-25T18:53:19.750136Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": true,
-      "revision_history": [
-        {
-          "at": "2026-12-25T18:53:19.750136Z",
-          "type": "event_created",
-          "source": "mithak.com"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "mithak.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "ROUTINE",
-      "significance_reasons": [
-        "limited currently observed significance"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-29T21:30:49Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-29T21:38:20.945570Z",
+      "discovered_at": "2026-12-29T21:38:20.945570Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0215",
+      "source": "Euronews.com",
+      "language": "ar",
+      "actor": "State",
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "kidnapping",
+      "candidate_event": true,
+      "title": "تبون يكشف \"مخططاً إرهابياً\" لاستهداف الجزائر في النيجر.. اختطاف مسؤولين وضرب منشأة نفطية",
+      "url": "https://arabic.euronews.com/2026/12/29/bonn-reveals-a-terrorist-plot-to-target-algeria-from-within-niger"
+    },
+    {
+      "published_at": "2026-12-29T21:12:16Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-29T21:38:18.581712Z",
+      "discovered_at": "2026-12-29T21:38:18.581712Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0038",
+      "source": "APAnews (FR)",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Dosso",
+      "event_type": "law enforcement",
+      "candidate_event": false,
+      "title": "Niger: 5.8 kg of cocaine and over 132,000 tablets seized in four days",
+      "url": "https://fr.apanews.net/news/niger-58-kg-de-cocaine-et-plus-de-132-000-comprimes-saisis-en-quatre-jours/"
+    },
+    {
+      "published_at": "2026-12-29T20:00:10Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-29T21:38:15.072136Z",
+      "discovered_at": "2026-12-29T21:38:15.072136Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Kati",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Mali: a look back at the key events of 2026",
+      "url": "https://bamada.net/mali-retour-sur-des-evenements-marquants-de-2026"
+    },
+    {
+      "published_at": "2026-12-29T18:28:37Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-29T21:38:13.088112Z",
+      "discovered_at": "2026-12-29T21:38:13.088112Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0064",
+      "source": "Africa Defense Forum (ADF Magazine)",
+      "language": "en",
+      "actor": "Africa Corps/Wagner",
+      "country": "Mali",
+      "city": "Gao",
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Militant Groups’ Drone Attacks Surge in Mali",
+      "url": "https://adf-magazine.com/2026/12/militant-groups-drone-attacks-surge-in-mali/"
+    },
+    {
+      "published_at": "2026-12-29T18:22:50Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-29T21:38:12.747239Z",
+      "discovered_at": "2026-12-29T21:38:12.747239Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0064",
+      "source": "Africa Defense Forum (ADF Magazine)",
+      "language": "en",
+      "actor": "JNIM",
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "territorial seizure/blockade",
+      "candidate_event": false,
+      "title": "Think Tank Urges Sahel States to Pursue Talks With JNIM",
+      "url": "https://adf-magazine.com/2026/12/think-tank-urges-sahel-states-to-pursue-talks-with-jnim/"
+    },
+    {
+      "published_at": "2026-12-29T17:38:25Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-29T21:38:18.953798Z",
+      "discovered_at": "2026-12-29T21:38:18.953798Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": null,
+      "country": null,
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Poutine s’entretient avec Díaz-Canel et réaffirme la solidarité de Moscou avec Cuba après les frappes américaines",
+      "url": "https://bamada.net/poutine-sentretient-avec-diaz-canel-et-reaffirme-la-solidarite-de-moscou-avec-cuba-apres-les-frappes-americaines"
+    },
+    {
+      "published_at": "2026-12-29T16:30:58Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-29T21:38:16.989746Z",
+      "discovered_at": "2026-12-29T21:38:16.989746Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0039",
+      "source": "Afrik.com",
+      "language": "fr",
+      "actor": "Other",
+      "country": "Niger",
+      "city": null,
+      "event_type": "kidnapping",
+      "candidate_event": true,
+      "title": "Niger : projet d’enlèvement déjoué à Kafra, ce que l’Algérie a changé depuis Tiguentourine",
+      "url": "https://www.afrik.com/niger-projet-d-enlevement-dejoue-a-kafra-ce-que-l-algerie-a-change-depuis-tiguentourine"
+    },
+    {
+      "published_at": "2026-12-29T15:28:03Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-29T21:38:14.365358Z",
+      "discovered_at": "2026-12-29T21:38:14.365358Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0004",
+      "source": "Studio Tamani",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Kati",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Mali: a look back at the key events of 2026",
+      "url": "https://www.studiotamani.org/212125-mali-retour-sur-des-evenements-marquants-de-2026"
+    },
+    {
+      "published_at": "2026-12-29T15:20:31Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-29T21:38:18.787671Z",
+      "discovered_at": "2026-12-29T21:38:18.787671Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0188",
+      "source": "Libreinfo.net",
+      "language": "fr",
+      "actor": null,
+      "country": null,
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Cuba : l’Union africaine condamne l’escalade américaine et appelle au dialogue",
+      "url": "https://libreinfo.net/cuba-lunion-africaine-condamne-lescalade-americaine-et-appelle-au-dialogue/"
+    },
+    {
+      "published_at": "2026-12-29T15:17:27Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-29T21:38:17.682820Z",
+      "discovered_at": "2026-12-29T21:38:17.682820Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0092",
+      "source": "La Nouvelle Tribune (Bénin)",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Niger : l’Algérie prête à étendre son dispositif militaire si Tiani le souhaite",
+      "url": "https://lanouvelletribune.info/2026/12/niger-lalgerie-prete-a-etendre-son-dispositif-militaire-si-tiani-le-souhaite/"
+    },
+    {
+      "published_at": "2026-12-29T13:56:42Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-29T21:38:16.079676Z",
+      "discovered_at": "2026-12-29T21:38:16.079676Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Nigeria: 41 dead and 71 injured in a lorry overturning in Niger State",
+      "url": "https://bamada.net/nigeria-41-morts-et-71-blesses-dans-le-renversement-dun-camion-dans-letat-de-niger"
+    },
     {
       "published_at": "2026-12-29T13:46:00Z",
       "published_date_source": "html:time",
@@ -3924,6 +4128,60 @@
       "candidate_event": false,
       "title": "Visit of the Minister of State, Minister of National Defence, to Kafra: Niger and Algeria committed to protecting common interests and investments",
       "url": "https://www.lesahel.org/visite-du-ministre-detat-ministre-de-la-defense-nationale-a-kafra-le-niger-et-lalgerie-engages-a-proteger-les-interets-et-investissements-communs/"
+    },
+    {
+      "published_at": "2026-12-29T13:43:54Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-29T21:38:13.200437Z",
+      "discovered_at": "2026-12-29T21:38:13.200437Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Kayes",
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Boulkessi, Kayes, Talhandak: The FAMa strike on three fronts and give the terrorists no respite",
+      "url": "https://bamada.net/fama-offensive-trois-fronts-boulkessi-kayes-talhandak"
+    },
+    {
+      "published_at": "2026-12-29T13:35:25.340000Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-29T21:38:15.555947Z",
+      "discovered_at": "2026-12-29T21:38:15.555947Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0094",
+      "source": "TRT Français",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Sahel: Paris cherche de nouveaux points d’appui aux marges de l’AES Chassée du Mali, du Burkina Faso et du Niger, la France réinvente sa présence au Sahel. De Nouakchott à N'Djamena, en passant par le golfe de Guinée, Paris tisse un réseau discret de coopération militaire et diplomatique à la périphérie de l'AES.",
+      "url": "https://www.trtfrancais.com/article/ba70e39ba6c0"
+    },
+    {
+      "published_at": "2026-12-29T12:50:20Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-29T21:38:16.616644Z",
+      "discovered_at": "2026-12-29T21:38:16.616644Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0092",
+      "source": "La Nouvelle Tribune (Bénin)",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "law enforcement",
+      "candidate_event": false,
+      "title": "Mali : un employé d'une ONG française interpellé à Lomé et détenu à Bamako",
+      "url": "https://lanouvelletribune.info/2026/12/mali-un-employe-dune-ong-francaise-interpelle-a-lome-et-detenu-a-bamako/"
     },
     {
       "published_at": "2026-12-29T12:30:36Z",
@@ -4214,6 +4472,42 @@
       "url": "https://www.dakaractu.com/Mali-nouvelle-vague-d-arrestations-par-la-securite-d-Etat_a279824.html"
     },
     {
+      "published_at": "2026-12-29T08:12:15Z",
+      "published_date_source": "html:time",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-29T21:38:18.680258Z",
+      "discovered_at": "2026-12-29T21:38:18.680258Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0191",
+      "source": "Niger Diaspora",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": null,
+      "event_type": "clash",
+      "candidate_event": false,
+      "title": "Niger-Chad: The Director General of RTN disputes Mahamat Idriss Déby's account of Boko Haram",
+      "url": "https://nigerdiaspora.net/politique/niger-tchad-le-dg-de-la-rtn-conteste-la-version-de-mahamat-idriss-deby-sur-boko-haram"
+    },
+    {
+      "published_at": "2026-12-29T08:05:58Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-29T21:38:16.762494Z",
+      "discovered_at": "2026-12-29T21:38:16.762494Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": "IS Sahel",
+      "country": "Niger",
+      "city": "Maradi",
+      "event_type": "law enforcement",
+      "candidate_event": false,
+      "title": "Niger: Seizures of weapons are increasing amid the threat of jihadism",
+      "url": "https://www.maliweb.net/international/niger-les-saisies-darmes-se-multiplient-sur-fond-de-menace-jihadiste-3123302-3123302.html"
+    },
+    {
       "published_at": "2026-12-29T07:56:21Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4264,7 +4558,7 @@
       "city": null,
       "event_type": "security operation",
       "candidate_event": false,
-      "title": "Cuba : des manifestants se rassemblent devant la Maison-Blanche contre les frappes américaines",
+      "title": "Cuba: Protesters gather outside the White House to protest against US strikes",
       "url": "https://www.maliweb.net/international/cuba-des-manifestants-se-rassemblent-devant-la-maison-blanche-contre-3123296.html"
     },
     {
@@ -4300,7 +4594,7 @@
       "city": null,
       "event_type": null,
       "candidate_event": false,
-      "title": "Mali: nouvelle vague d'«arrestations» par la sécurité d'État",
+      "title": "Mali: New wave of \"arrests\" by State Security",
       "url": "https://www.rfi.fr/fr/afrique/20261229-mali-nouvelle-vague-d-arrestations-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat"
     },
     {
@@ -4338,294 +4632,6 @@
       "candidate_event": false,
       "title": "Tebboune révèle un projet d’attentat déjoué contre Sonatrach au Niger",
       "url": "https://mondafrique.com/politique/algerie-tebboune-revele-lechec-dun-plan-terroriste-contre-sonatrach-au-niger/"
-    },
-    {
-      "published_at": "2026-12-29T04:09:00Z",
-      "published_date_source": "html:time",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T03:09:23.395171Z",
-      "discovered_at": "2026-12-29T03:09:23.395171Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0017",
-      "source": "Le Sahel",
-      "language": "fr",
-      "actor": "State",
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "clash",
-      "candidate_event": true,
-      "title": "Defence and security: Cooperation between Niger and Algeria enters a new phase",
-      "url": "https://www.lesahel.org/defense-et-securite-la-cooperation-entre-le-niger-et-lalgerie-franchit-une-autre-dimension/"
-    },
-    {
-      "published_at": "2026-12-29T02:12:36Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T03:09:20.678975Z",
-      "discovered_at": "2026-12-29T03:09:20.678975Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0012",
-      "source": "Sidwaya",
-      "language": "fr",
-      "actor": "State",
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Patriotic Support Fund: Three associations raise 101 million CFA francs",
-      "url": "https://www.sidwaya.info/2026/12/29/fonds-de-soutien-patriotique-trois-associations-mobilisent-101-millions-f-cfa/"
-    },
-    {
-      "published_at": "2026-12-29T02:12:09Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T03:09:26.272137Z",
-      "discovered_at": "2026-12-29T03:09:26.272137Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": null,
-      "country": null,
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "Cuba : António Guterres condamne les frappes américaines, dénonçant une « violation du droit international »",
-      "url": "https://bamada.net/cuba-antonio-guterres-condamne-les-frappes-americaines-denoncant-une-violation-du-droit-international"
-    },
-    {
-      "published_at": "2026-12-29T01:35:09Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T03:09:22.713570Z",
-      "discovered_at": "2026-12-29T03:09:22.713570Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": "IS Sahel",
-      "country": "Niger",
-      "city": "Maradi",
-      "event_type": "law enforcement",
-      "candidate_event": false,
-      "title": "Niger: Seizures of weapons are increasing amid the threat of jihadism",
-      "url": "https://bamada.net/niger-les-saisies-darmes-se-multiplient-sur-fond-de-menace-jihadiste"
-    },
-    {
-      "published_at": "2026-12-29T00:00:00Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T12:46:44.011628Z",
-      "discovered_at": "2026-12-29T12:46:44.011628Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0025",
-      "source": "ReliefWeb",
-      "language": "en",
-      "actor": null,
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "WFP Mali Country Brief December 2026",
-      "url": "https://reliefweb.int/report/mali/wfp-mali-country-brief-december-2026"
-    },
-    {
-      "published_at": "2026-12-29T00:00:00Z",
-      "published_date_source": "visible-publication-label",
-      "published_time_precision": "date-only",
-      "collected_at": "2026-12-29T12:46:47.442009Z",
-      "discovered_at": "2026-12-29T12:46:47.442009Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0095",
-      "source": "Courrier International",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Les Mahamid expulsés fuient le Niger alors que les frontières se ferment et que l'échéance approche Yusufari (Nigeria) (AFP)",
-      "url": "https://www.courrierinternational.com/depeche/les-mahamid-expulses-fuient-le-niger-alors-que-les-frontieres-se-ferment-et-que-l-echeance-approche.afp.com.20261228.doc.e3j33ke.xml"
-    },
-    {
-      "published_at": "2026-12-28T23:20:18Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T03:09:23.274955Z",
-      "discovered_at": "2026-12-29T03:09:23.274955Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0056",
-      "source": "Asharq Al-Awsat",
-      "language": "ar",
-      "actor": null,
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "تبون يعلن إحباط مخطط لاختطاف عمال جزائريين من حقل نفطي في النيجر",
-      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5357937-%D8%AA%D8%A8%D9%88%D9%86-%D9%8A%D8%B9%D9%84%D9%86-%D8%A5%D8%AD%D8%A8%D8%A7%D8%B7-%D9%85%D8%AE%D8%B7%D8%B7-%D9%84%D8%A7%D8%AE%D8%AA%D8%B7%D8%A7%D9%81-%D8%B9%D9%85%D8%A7%D9%84-%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%D9%8A%D9%86-%D9%85%D9%86-%D8%AD%D9%82%D9%84-%D9%86%D9%81%D8%B7%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1"
-    },
-    {
-      "published_at": "2026-12-28T23:16:37Z",
-      "published_date_source": "html:time",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T12:46:49.323095Z",
-      "discovered_at": "2026-12-29T12:46:49.323095Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0015",
-      "source": "ActuNiger",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Dosso",
-      "event_type": "law enforcement",
-      "candidate_event": false,
-      "title": "Fight against drug trafficking: 5.8 kilos of cocaine with a market value of nearly CFAF 300 million seized in Gaya",
-      "url": "https://www.actuniger.com/societe/lutte-contre-le-trafic-de-drogue-5-8-kilos-de-cocaine-dune-valeur-marchande-de-pres-de-300-millions-fcfa-saisis-a-gaya.html"
-    },
-    {
-      "published_at": "2026-12-28T23:01:12Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T12:46:46.862120Z",
-      "discovered_at": "2026-12-29T12:46:46.862120Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0034",
-      "source": "TV5MONDE Afrique",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Image Publié le 28 décembre 2026 Afrique Les Mahamid expulsés fuient le Niger alors que les frontières se ferment et que l'échéance approche Des dizaines de milliers de Mahamid, minorité arabe du Niger, ont fui le pays avant une échéance d'expulsion fixée au 31 décembre par la junte, qui…",
-      "url": "https://information.tv5monde.com/afrique/les-mahamid-expulses-fuient-le-niger-alors-que-les-frontieres-se-ferment-et-que-lecheance-approche-2850678"
-    },
-    {
-      "published_at": "2026-12-28T22:06:25Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T03:09:22.210611Z",
-      "discovered_at": "2026-12-29T03:09:22.210611Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0029",
-      "source": "Al Jazeera Arabic",
-      "language": "ar",
-      "actor": "State",
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "kidnapping",
-      "candidate_event": false,
-      "title": "جاهزون لمد الانتشار.. تبون يكشف إحباط اختطاف عمال جزائريين بالنيجر",
-      "url": "https://www.aljazeera.net/news/2026/12/29/%d8%ac%d8%a7%d9%87%d8%b2%d9%88%d9%86-%d9%84%d9%85%d8%af-%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d8%b4%d8%a7%d8%b1-%d8%aa%d8%a8%d9%88%d9%86-%d9%8a%d9%83%d8%b4%d9%81-%d8%a5%d8%ad%d8%a8%d8%a7%d8%b7?traffic_source=rss"
-    },
-    {
-      "published_at": "2026-12-28T21:33:01Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T03:09:19.437665Z",
-      "discovered_at": "2026-12-29T03:09:19.437665Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0001",
-      "source": "RFI Afrique",
-      "language": "fr",
-      "actor": "Other",
-      "country": "Niger",
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": true,
-      "title": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
-      "url": "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad"
-    },
-    {
-      "published_at": "2026-12-28T21:03:12Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T03:09:38.257651Z",
-      "discovered_at": "2026-12-29T03:09:38.257651Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0034",
-      "source": "TV5MONDE Afrique",
-      "language": "fr",
-      "actor": null,
-      "country": null,
-      "city": null,
-      "event_type": "kidnapping",
-      "candidate_event": false,
-      "title": "Image Publié le 28 décembre 2026 Afrique Algérie: ce qu'il faut retenir du discours du président Abdelmadjid Tebboune, du Sahel aux hausses de salaires Le président algérien Abdelmadjid Tebboune a prononcé, lundi 28 décembre, son discours annuel à la Nation devant les deux chambres du Parlement. Il a…",
-      "url": "https://information.tv5monde.com/afrique/algerie-ce-quil-faut-retenir-du-discours-du-president-abdelmadjid-tebboune-du-sahel-aux-hausses-de-salaires-2850636"
-    },
-    {
-      "published_at": "2026-12-28T20:50:04Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T03:09:20.524750Z",
-      "discovered_at": "2026-12-29T03:09:20.524750Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0198",
-      "source": "TSA (Tout sur l'Algérie - Afrique)",
-      "language": "fr",
-      "actor": "Other",
-      "country": "Niger",
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": true,
-      "title": "Tebboune reveals a plan to attack Niger: “Tiguentourine will not be repeated”",
-      "url": "https://www.tsa-algerie.com/tebboune-revele-un-projet-dattaque-au-niger-tiguentourine-ne-se-repetera-pas/"
-    },
-    {
-      "published_at": "2026-12-28T20:31:37Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T03:09:26.902798Z",
-      "discovered_at": "2026-12-29T03:09:26.902798Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0081",
-      "source": "Le Pays (Burkina Faso)",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Diré",
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "US STRIKES IN CUBA: Is might always right?",
-      "url": "https://lepays.bf/frappes-americaines-a-cuba-la-raison-du-plus-fort-est-elle-toujours-la-meilleure/"
-    },
-    {
-      "published_at": "2026-12-28T20:23:50Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T03:09:20.076119Z",
-      "discovered_at": "2026-12-29T03:09:20.076119Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0013",
-      "source": "Wakat Sera",
-      "language": "fr",
-      "actor": "State",
-      "country": "Burkina Faso",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Burkina Faso: The sale of military items by individuals is prohibited",
-      "url": "https://www.wakatsera.com/burkina-la-vente-darticles-militaires-par-des-individus-interdit/"
-    },
-    {
-      "published_at": "2026-12-28T20:21:18Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T03:09:28.280458Z",
-      "discovered_at": "2026-12-29T03:09:28.280458Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0081",
-      "source": "Le Pays (Burkina Faso)",
-      "language": "fr",
-      "actor": null,
-      "country": null,
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "ATTAQUES DE SYSTEMES FINANCIERS : Prendre toute la mesure du péril",
-      "url": "https://lepays.bf/attaques-de-systemes-financiers-prendre-toute-la-mesure-du-peril/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
