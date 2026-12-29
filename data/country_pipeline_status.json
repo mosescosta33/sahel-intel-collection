@@ -1,25 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T21:41:41.412131Z",
-  "run_id": "c5cb441960df397e564cb69b8f01bb5add5ca9c8",
+  "generated_at": "2026-12-29T22:28:06.611585Z",
+  "run_id": "bfedbdf42ffbc6b4f07f2cc920b2394d465a05c7",
   "pipelines": {
     "Mali": {
       "sources": 14,
-      "discovered": 739,
-      "included": 10,
-      "excluded": 42,
-      "errors": 0,
-      "duplicates": 0,
-      "pending": 0,
-      "status": "DEGRADED",
-      "reached_sources": 12,
-      "failed_sources": 2,
-      "note": "Mali lane; 10 priority query terms configured"
-    },
-    "Burkina Faso": {
-      "sources": 14,
-      "discovered": 731,
-      "included": 2,
+      "discovered": 727,
+      "included": 0,
       "excluded": 27,
       "errors": 1,
       "duplicates": 0,
@@ -27,13 +14,26 @@
       "status": "DEGRADED",
       "reached_sources": 11,
       "failed_sources": 3,
+      "note": "Mali lane; 10 priority query terms configured"
+    },
+    "Burkina Faso": {
+      "sources": 14,
+      "discovered": 732,
+      "included": 4,
+      "excluded": 16,
+      "errors": 2,
+      "duplicates": 0,
+      "pending": 0,
+      "status": "DEGRADED",
+      "reached_sources": 12,
+      "failed_sources": 2,
       "note": "Burkina Faso lane; 8 priority query terms configured"
     },
     "Niger": {
       "sources": 11,
-      "discovered": 546,
-      "included": 9,
-      "excluded": 44,
+      "discovered": 545,
+      "included": 2,
+      "excluded": 29,
       "errors": 0,
       "duplicates": 0,
       "pending": 0,
@@ -44,15 +44,15 @@
     },
     "Regional": {
       "sources": 177,
-      "discovered": 12487,
-      "included": 2,
-      "excluded": 16,
+      "discovered": 13161,
+      "included": 1,
+      "excluded": 12,
       "errors": 0,
       "duplicates": 0,
       "pending": 0,
       "status": "DEGRADED",
-      "reached_sources": 148,
-      "failed_sources": 29,
+      "reached_sources": 152,
+      "failed_sources": 25,
       "note": "Regional/cross-border lane; 7 priority query terms configured"
     }
   }

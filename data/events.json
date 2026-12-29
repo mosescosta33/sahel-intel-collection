@@ -196,7 +196,7 @@
     ]
   },
   {
-    "id": "236497123a200c8ba59cae947f0843240af98af6",
+    "id": "b8a9bcc4c5ca7455260a72d8098d81cba851ebc8",
     "event_date": "2026-12-28",
     "event_date_confidence": "explicit-text",
     "event_date_source": "explicit-date-no-year",
@@ -213,19 +213,27 @@
     "parent_report_id": null,
     "event_type": "kidnapping",
     "country": "Niger",
-    "city": null,
-    "lat": null,
-    "lng": null,
-    "locations": [],
-    "title": "Niger : projet d’enlèvement déjoué à Kafra, ce que l’Algérie a changé depuis Tiguentourine",
-    "summary": "Abdelmadjid Tebboune a révélé, lundi 28 décembre, qu’un projet d’enlèvement de cadres de Sonatrach avait été déjoué à Kafra, dans le nord du Niger. Deux jours plus tôt, le chef d’état-major algérien y inspectait un détachement équipé contre les drones. Le site pétrolier, encore en phase d’exploration, se trouve à 85 kilomètres de la frontière algérienne.",
+    "city": "Niamey",
+    "lat": 13.5116,
+    "lng": 2.1254,
+    "locations": [
+      {
+        "name": "Niamey",
+        "country": "Niger",
+        "lat": 13.5116,
+        "lng": 2.1254,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Niger: Kidnapping plot foiled in Kafra – what has changed in Algeria since Tiguentourine",
+    "summary": "On Monday, 28 December, Abdelmadjid Tebboune revealed that a plan to kidnap Sonatrach executives had been thwarted in Kafra, in northern Niger. Two days earlier, the Algerian Chief of Staff had inspected a unit there equipped to counter drones. The oil site, still in the exploration phase, is located 85 kilometres from the Algerian border.",
     "sources": [
       "Afrik.com"
     ],
     "languages": [
       "fr"
     ],
-    "summary_language": "fr",
+    "summary_language": "en",
     "source_count": 1,
     "report_urls": [
       "https://www.afrik.com/niger-projet-d-enlevement-dejoue-a-kafra-ce-que-l-algerie-a-change-depuis-tiguentourine"
@@ -234,19 +242,17 @@
       {
         "url": "https://www.afrik.com/niger-projet-d-enlevement-dejoue-a-kafra-ce-que-l-algerie-a-change-depuis-tiguentourine",
         "source": "Afrik.com",
-        "title": "Niger : projet d’enlèvement déjoué à Kafra, ce que l’Algérie a changé depuis Tiguentourine",
-        "summary": "Abdelmadjid Tebboune a révélé, lundi 28 décembre, qu’un projet d’enlèvement de cadres de Sonatrach avait été déjoué à Kafra, dans le nord du Niger. Deux jours plus tôt, le chef d’état-major algérien y inspectait un détachement équipé contre les drones. Le site pétrolier, encore en phase d’exploration, se trouve à 85 kilomètres de la frontière algérienne.",
-        "summary_basis": "source-excerpt",
-        "summary_language": "fr",
+        "title": "Niger: Kidnapping plot foiled in Kafra – what has changed in Algeria since Tiguentourine",
+        "summary": "On Monday, 28 December, Abdelmadjid Tebboune revealed that a plan to kidnap Sonatrach executives had been thwarted in Kafra, in northern Niger. Two days earlier, the Algerian Chief of Staff had inspected a unit there equipped to counter drones. The oil site, still in the exploration phase, is located 85 kilometres from the Algerian border.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
         "fatalities_min": null,
         "fatalities_max": null,
         "injured_min": null,
         "injured_max": null,
         "abducted_min": null,
         "abducted_max": null,
-        "victim_categories": [
-          "security_force"
-        ],
+        "victim_categories": [],
         "civilian_targeting_flag": false,
         "casualty_claims": []
       }
@@ -254,9 +260,7 @@
     "created_at": "2026-12-29T21:38:16.989746Z",
     "updated_at": "2026-12-29T21:38:16.989746Z",
     "extraction_confidence": "low",
-    "victim_categories": [
-      "security_force"
-    ],
+    "victim_categories": [],
     "civilian_targeting_flag": false,
     "casualty_claims": [],
     "fatalities_min": null,
@@ -280,9 +284,9 @@
       "afrik.com"
     ],
     "independent_source_count": 1,
-    "significance": "SIGNIFICANT",
+    "significance": "MAJOR",
     "significance_reasons": [
-      "operational security event"
+      "strategic/severe event pattern"
     ]
   },
   {

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T21:41:34.463676Z",
+  "generated_at": "2026-12-29T22:28:00.894424Z",
   "window_days": 30,
   "cutoff": "2026-11-29",
-  "reports": 882,
+  "reports": 884,
   "incident_reports": 230,
   "candidate_events": 146,
   "corroborated_events": 44,
-  "mapped_events": 100,
-  "mapped_locations": 163,
+  "mapped_events": 101,
+  "mapped_locations": 164,
   "distinct_sources": 143,
   "by_actor": {
     "State": 84,
@@ -34,7 +34,7 @@
     "offensive/campaign": 3
   },
   "by_language": {
-    "fr": 680,
+    "fr": 682,
     "en": 113,
     "ar": 89
   },
@@ -140,6 +140,10 @@
       "count": 8
     },
     {
+      "location": "Niamey",
+      "count": 7
+    },
+    {
       "location": "Ségou",
       "count": 7
     },
@@ -149,10 +153,6 @@
     },
     {
       "location": "Mopti",
-      "count": 6
-    },
-    {
-      "location": "Niamey",
       "count": 6
     }
   ],
@@ -304,7 +304,7 @@
     },
     {
       "date": "2026-12-29",
-      "reports": 48,
+      "reports": 50,
       "events": 2
     }
   ],
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "236497123a200c8ba59cae947f0843240af98af6",
+      "id": "b8a9bcc4c5ca7455260a72d8098d81cba851ebc8",
       "event_date": "2026-12-28",
       "event_date_confidence": "explicit-text",
       "event_date_source": "explicit-date-no-year",
@@ -523,19 +523,27 @@
       "parent_report_id": null,
       "event_type": "kidnapping",
       "country": "Niger",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Niger : projet d’enlèvement déjoué à Kafra, ce que l’Algérie a changé depuis Tiguentourine",
-      "summary": "Abdelmadjid Tebboune a révélé, lundi 28 décembre, qu’un projet d’enlèvement de cadres de Sonatrach avait été déjoué à Kafra, dans le nord du Niger. Deux jours plus tôt, le chef d’état-major algérien y inspectait un détachement équipé contre les drones. Le site pétrolier, encore en phase d’exploration, se trouve à 85 kilomètres de la frontière algérienne.",
+      "city": "Niamey",
+      "lat": 13.5116,
+      "lng": 2.1254,
+      "locations": [
+        {
+          "name": "Niamey",
+          "country": "Niger",
+          "lat": 13.5116,
+          "lng": 2.1254,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Niger: Kidnapping plot foiled in Kafra – what has changed in Algeria since Tiguentourine",
+      "summary": "On Monday, 28 December, Abdelmadjid Tebboune revealed that a plan to kidnap Sonatrach executives had been thwarted in Kafra, in northern Niger. Two days earlier, the Algerian Chief of Staff had inspected a unit there equipped to counter drones. The oil site, still in the exploration phase, is located 85 kilometres from the Algerian border.",
       "sources": [
         "Afrik.com"
       ],
       "languages": [
         "fr"
       ],
-      "summary_language": "fr",
+      "summary_language": "en",
       "source_count": 1,
       "report_urls": [
         "https://www.afrik.com/niger-projet-d-enlevement-dejoue-a-kafra-ce-que-l-algerie-a-change-depuis-tiguentourine"
@@ -544,19 +552,17 @@
         {
           "url": "https://www.afrik.com/niger-projet-d-enlevement-dejoue-a-kafra-ce-que-l-algerie-a-change-depuis-tiguentourine",
           "source": "Afrik.com",
-          "title": "Niger : projet d’enlèvement déjoué à Kafra, ce que l’Algérie a changé depuis Tiguentourine",
-          "summary": "Abdelmadjid Tebboune a révélé, lundi 28 décembre, qu’un projet d’enlèvement de cadres de Sonatrach avait été déjoué à Kafra, dans le nord du Niger. Deux jours plus tôt, le chef d’état-major algérien y inspectait un détachement équipé contre les drones. Le site pétrolier, encore en phase d’exploration, se trouve à 85 kilomètres de la frontière algérienne.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "fr",
+          "title": "Niger: Kidnapping plot foiled in Kafra – what has changed in Algeria since Tiguentourine",
+          "summary": "On Monday, 28 December, Abdelmadjid Tebboune revealed that a plan to kidnap Sonatrach executives had been thwarted in Kafra, in northern Niger. Two days earlier, the Algerian Chief of Staff had inspected a unit there equipped to counter drones. The oil site, still in the exploration phase, is located 85 kilometres from the Algerian border.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
           "injured_max": null,
           "abducted_min": null,
           "abducted_max": null,
-          "victim_categories": [
-            "security_force"
-          ],
+          "victim_categories": [],
           "civilian_targeting_flag": false,
           "casualty_claims": []
         }
@@ -564,9 +570,7 @@
       "created_at": "2026-12-29T21:38:16.989746Z",
       "updated_at": "2026-12-29T21:38:16.989746Z",
       "extraction_confidence": "low",
-      "victim_categories": [
-        "security_force"
-      ],
+      "victim_categories": [],
       "civilian_targeting_flag": false,
       "casualty_claims": [],
       "fatalities_min": null,
@@ -590,9 +594,9 @@
         "afrik.com"
       ],
       "independent_source_count": 1,
-      "significance": "SIGNIFICANT",
+      "significance": "MAJOR",
       "significance_reasons": [
-        "operational security event"
+        "strategic/severe event pattern"
       ]
     },
     {
@@ -3914,6 +3918,24 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2026-12-29T21:39:07Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-29T22:23:49.085067Z",
+      "discovered_at": "2026-12-29T22:23:49.085067Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0013",
+      "source": "Wakat Sera",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Protection of refugees: reconciling national security imperatives with Burkina Faso's international obligations",
+      "url": "https://www.wakatsera.com/protection-des-refugies-concilier-les-imperatifs-de-securite-nationale-avec-les-obligations-internationales-du-burkina/"
+    },
+    {
       "published_at": "2026-12-29T21:30:49Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4033,10 +4055,10 @@
       "language": "fr",
       "actor": "Other",
       "country": "Niger",
-      "city": null,
+      "city": "Niamey",
       "event_type": "kidnapping",
       "candidate_event": true,
-      "title": "Niger : projet d’enlèvement déjoué à Kafra, ce que l’Algérie a changé depuis Tiguentourine",
+      "title": "Niger: Kidnapping plot foiled in Kafra – what has changed in Algeria since Tiguentourine",
       "url": "https://www.afrik.com/niger-projet-d-enlevement-dejoue-a-kafra-ce-que-l-algerie-a-change-depuis-tiguentourine"
     },
     {
@@ -4180,7 +4202,7 @@
       "city": "Bamako",
       "event_type": "law enforcement",
       "candidate_event": false,
-      "title": "Mali : un employé d'une ONG française interpellé à Lomé et détenu à Bamako",
+      "title": "Mali: An employee of a French NGO arrested in Lomé and detained in Bamako",
       "url": "https://lanouvelletribune.info/2026/12/mali-un-employe-dune-ong-francaise-interpelle-a-lome-et-detenu-a-bamako/"
     },
     {
@@ -4614,24 +4636,6 @@
       "candidate_event": false,
       "title": "Gold, infrastructure, military alliances: How UAE is expanding its African empire",
       "url": "https://www.theafricareport.com/440742/gold-infrastructure-military-alliances-how-uae-is-expanding-its-african-empire/"
-    },
-    {
-      "published_at": "2026-12-29T05:48:00Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T12:46:42.244282Z",
-      "discovered_at": "2026-12-29T12:46:42.244282Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0040",
-      "source": "Mondafrique",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Tebboune révèle un projet d’attentat déjoué contre Sonatrach au Niger",
-      "url": "https://mondafrique.com/politique/algerie-tebboune-revele-lechec-dun-plan-terroriste-contre-sonatrach-au-niger/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
