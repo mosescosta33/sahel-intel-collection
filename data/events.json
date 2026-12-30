@@ -1,5 +1,107 @@
 [
   {
+    "id": "248d61fba140f7ad52e27f79baa4adc9481e4d11",
+    "event_date": "2026-12-30",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2026-12-30T21:34:06Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-30T22:20:47.415989Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Kidal",
+    "lat": 18.4411,
+    "lng": 1.4078,
+    "locations": [
+      {
+        "name": "Kidal",
+        "country": "Mali",
+        "lat": 18.4411,
+        "lng": 1.4078,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Operation Dougoukoloko: FAMa strike in Nampala and Kidal and maintain pressure on terrorist groups",
+    "summary": "Over two days, on 29 and 30 December 2026, the Malian army announced that it had targeted a hideout, a convoy transporting officials and a concealed vehicle. Bamada.net salutes the commitment of our soldiers. The year is drawing to a close, but our forces remain ever vigilant .",
+    "sources": [
+      "Bamada"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://bamada.net/operation-dougoukoloko-fama-frappes-nampala-kidal"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://bamada.net/operation-dougoukoloko-fama-frappes-nampala-kidal",
+        "source": "Bamada",
+        "title": "Operation Dougoukoloko: FAMa strike in Nampala and Kidal and maintain pressure on terrorist groups",
+        "summary": "Over two days, on 29 and 30 December 2026, the Malian army announced that it had targeted a hideout, a convoy transporting officials and a concealed vehicle. Bamada.net salutes the commitment of our soldiers. The year is drawing to a close, but our forces remain ever vigilant .",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-30T22:20:47.415989Z",
+    "updated_at": "2026-12-30T22:20:47.415989Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "security_force",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-30T22:20:47.415989Z",
+        "type": "event_created",
+        "source": "Bamada"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "bamada.net"
+    ],
+    "independent_source_count": 1,
+    "significance": "SIGNIFICANT",
+    "significance_reasons": [
+      "operational security event"
+    ]
+  },
+  {
     "id": "2c83879303c8da86463fcbd32184b338634a5bd8",
     "event_date": "2026-12-30",
     "event_date_confidence": "publication-proxy",
@@ -89,6 +191,100 @@
     "significance": "ROUTINE",
     "significance_reasons": [
       "limited currently observed significance"
+    ]
+  },
+  {
+    "id": "a70425900a90db75035afbef95370f313bfbf9c6",
+    "event_date": "2026-12-29",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-year-corrected",
+    "published_at": "2026-12-30T16:44:17Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-30T22:20:53.801723Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "clash",
+    "country": "Mali",
+    "city": "Bamako",
+    "lat": 12.6392,
+    "lng": -8.0029,
+    "locations": [
+      {
+        "name": "Bamako",
+        "country": "Mali",
+        "lat": 12.6392,
+        "lng": -8.0029,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Côte d'Ivoire - Mali: An Ivorian general warns of the risk of a clash at the border",
+    "summary": "\"An escalation that could lead to military intervention\": this is what General Ouattara Zoumana fears if incidents recur at the border with Mali. The Commander of the Northern Operational Zone thus sounded the alarm on Tuesday, 29 December 2020 in Boundiali, in northern Côte d'Ivoire, according to the Ivorian press. Indeed, the dispute over land in the Folon region has already moved beyond the realm of mere disagreements, with arrests on both sides and fields and crops set on fire.",
+    "sources": [
+      "La Nouvelle Tribune (Bénin)"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://lanouvelletribune.info/2026/12/cote-divoire-mali-un-general-ivoirien-alerte-sur-un-risque-daffrontement-a-la-frontiere/"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://lanouvelletribune.info/2026/12/cote-divoire-mali-un-general-ivoirien-alerte-sur-un-risque-daffrontement-a-la-frontiere/",
+        "source": "La Nouvelle Tribune (Bénin)",
+        "title": "Côte d'Ivoire - Mali: An Ivorian general warns of the risk of a clash at the border",
+        "summary": "\"An escalation that could lead to military intervention\": this is what General Ouattara Zoumana fears if incidents recur at the border with Mali. The Commander of the Northern Operational Zone thus sounded the alarm on Tuesday, 29 December 2020 in Boundiali, in northern Côte d'Ivoire, according to the Ivorian press. Indeed, the dispute over land in the Folon region has already moved beyond the realm of mere disagreements, with arrests on both sides and fields and crops set on fire.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-30T22:20:53.801723Z",
+    "updated_at": "2026-12-30T22:20:53.801723Z",
+    "extraction_confidence": "low",
+    "victim_categories": [],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-30T22:20:53.801723Z",
+        "type": "event_created",
+        "source": "La Nouvelle Tribune (Bénin)"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "lanouvelletribune.info"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern"
     ]
   },
   {
@@ -47777,106 +47973,6 @@
     ]
   },
   {
-    "id": "18741c5c7b9e4c2ae1addba88456df852789e9bc",
-    "event_date": "2026-09-23",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-calendar-date",
-    "published_at": "2026-09-23T23:04:12Z",
-    "published_date_source": "itemprop",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-10-03T14:38:03.951056Z",
-    "actor": "Other",
-    "perpetrator": null,
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [],
-    "parent_report_id": null,
-    "event_type": "attack",
-    "country": "Niger",
-    "city": "Tillabéri",
-    "lat": 14.2071,
-    "lng": 1.4542,
-    "locations": [
-      {
-        "name": "Tillabéri",
-        "country": "Niger",
-        "lat": 14.2071,
-        "lng": 1.4542,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Niger: several soldiers fallen at the front and dozens of \"mercenaries\" neutralized in a new terrorist attack towards Abala",
-    "summary": "Several Nigerien soldiers fell on the battlefield and others were wounded in a new terrorist attack on Wednesday, September 23, 2026, in the Fartal area, located 22 km east of Abala, in the Tillabéri region, announced the Minister of National Defence in a statement issued in the evening According to the same source, violent clashes took place between Nigerien soldiers, in an operation to intercept a convoy of cattle stolen the day before in the area, and a large column of \"motorcycle mercenaries\" and \"heavily armed\" .",
-    "sources": [
-      "ActuNiger"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://www.actuniger.com/societe/22378-niger-plusieurs-soldats-tombes-au-front-et-des-dizaines-de-mercenaires-neutralises-dans-une-nouvelle-attaque-terroriste-vers-abala"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://www.actuniger.com/societe/22378-niger-plusieurs-soldats-tombes-au-front-et-des-dizaines-de-mercenaires-neutralises-dans-une-nouvelle-attaque-terroriste-vers-abala",
-        "source": "ActuNiger",
-        "title": "Niger: several soldiers fallen at the front and dozens of \"mercenaries\" neutralized in a new terrorist attack towards Abala",
-        "summary": "Several Nigerien soldiers fell on the battlefield and others were wounded in a new terrorist attack on Wednesday, September 23, 2026, in the Fartal area, located 22 km east of Abala, in the Tillabéri region, announced the Minister of National Defence in a statement issued in the evening According to the same source, violent clashes took place between Nigerien soldiers, in an operation to intercept a convoy of cattle stolen the day before in the area, and a large column of \"motorcycle mercenaries\" and \"heavily armed\" .",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "security_force",
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-10-03T14:38:03.951056Z",
-    "updated_at": "2026-10-03T14:38:03.951056Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "security_force",
-      "armed_group"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-10-03T14:38:03.951056Z",
-        "type": "event_created",
-        "source": "ActuNiger"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "actuniger.com"
-    ],
-    "independent_source_count": 1,
-    "significance": "SIGNIFICANT",
-    "significance_reasons": [
-      "operational security event"
-    ]
-  },
-  {
     "id": "ef4429417893e117702cfe92a67b5e5dedd6e263",
     "event_date": "2026-09-23",
     "event_date_confidence": "explicit-text",
@@ -48060,106 +48156,6 @@
     "confidence": "low",
     "independent_source_domains": [
       "fr.allafrica.com"
-    ],
-    "independent_source_count": 1,
-    "significance": "ROUTINE",
-    "significance_reasons": [
-      "limited currently observed significance"
-    ]
-  },
-  {
-    "id": "6126bf9826acabc9a1d3e13f80db81f12a317602",
-    "event_date": "2026-09-23",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "relative-weekday",
-    "published_at": "2026-09-24T12:53:05Z",
-    "published_date_source": "feed",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-09-24T13:31:15.159442Z",
-    "actor": "Other",
-    "perpetrator": null,
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [],
-    "parent_report_id": null,
-    "event_type": "clash",
-    "country": "Niger",
-    "city": "Tillabéri",
-    "lat": 14.2071,
-    "lng": 1.4542,
-    "locations": [
-      {
-        "name": "Tillabéri",
-        "country": "Niger",
-        "lat": 14.2071,
-        "lng": 1.4542,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Niger Soldiers Killed in Fighting Near Mali Border",
-    "summary": "Several Nigerien soldiers have been killed in a clash with heavily armed fighters near the border with Mali, an area affected by persistent terrorist violence. The Defence Ministry did not provide an exact death toll but said the fighters involved were “mercenaries”, a term authorities in the junta-led country use to refer to terrorists. The ministry said the fighting occurred around 6:30 am on Wednesday near Fartel in the western Tillaberi region, when soldiers attempting to intercept stolen livestock encountered a large group of heavily armed fighters travelling on motorcycles.",
-    "sources": [
-      "News Central TV (Nigeria)"
-    ],
-    "languages": [
-      "en"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://newscentraltv.com/niger-soldiers-killed-in-fighting-near-mali-border/"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://newscentraltv.com/niger-soldiers-killed-in-fighting-near-mali-border/",
-        "source": "News Central TV (Nigeria)",
-        "title": "Niger Soldiers Killed in Fighting Near Mali Border",
-        "summary": "Several Nigerien soldiers have been killed in a clash with heavily armed fighters near the border with Mali, an area affected by persistent terrorist violence. The Defence Ministry did not provide an exact death toll but said the fighters involved were “mercenaries”, a term authorities in the junta-led country use to refer to terrorists. The ministry said the fighting occurred around 6:30 am on Wednesday near Fartel in the western Tillaberi region, when soldiers attempting to intercept stolen livestock encountered a large group of heavily armed fighters travelling on motorcycles.",
-        "summary_basis": "source-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "security_force",
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-09-24T13:31:15.159442Z",
-    "updated_at": "2026-09-24T13:31:15.159442Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "security_force",
-      "armed_group"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-09-24T13:31:15.159442Z",
-        "type": "event_created",
-        "source": "News Central TV (Nigeria)"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "newscentraltv.com"
     ],
     "independent_source_count": 1,
     "significance": "ROUTINE",
@@ -48982,118 +48978,6 @@
     "significance": "MAJOR",
     "significance_reasons": [
       "strategic/severe event pattern",
-      "multi-location activity"
-    ]
-  },
-  {
-    "id": "7f992ed158ab569af14f7e6588bf7b7a9a42957c",
-    "event_date": "2026-09-10",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
-    "published_at": "2026-09-24T11:54:22Z",
-    "published_date_source": "feed",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-09-24T10:32:12.535303Z",
-    "actor": "JNIM",
-    "perpetrator": "JNIM",
-    "target": "State",
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [
-      "State",
-      "JNIM"
-    ],
-    "parent_report_id": null,
-    "event_type": "attack",
-    "country": "Mali",
-    "city": "Dioura",
-    "lat": 14.82528,
-    "lng": -5.25139,
-    "locations": [
-      {
-        "name": "Dioura",
-        "country": "Mali",
-        "lat": 14.82528,
-        "lng": -5.25139,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Mopti",
-        "country": "Mali",
-        "lat": 14.4843,
-        "lng": -4.1829,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "In Mali, the deadly attack in Dioura reveals the shortcomings of the security system",
-    "summary": "In Mali, the deadly Dioura attack reveals the shortcomings of the security system The attack on the Dioura camp on September 10, the fifth in seven years, claimed the lives of more than a hundred soldiers of the Malian Armed Forces. The proliferation of jihadist attacks is forcing the General Staff to look for new solutions. Published today at 11:54, modified at 12:17 Reading: 3 minutes .",
-    "sources": [
-      "Jeune Afrique"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://www.jeuneafrique.com/1845788/politique/au-mali-lattaque-meurtriere-de-dioura-revele-les-failles-du-dispositif-securitaire/"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://www.jeuneafrique.com/1845788/politique/au-mali-lattaque-meurtriere-de-dioura-revele-les-failles-du-dispositif-securitaire/",
-        "source": "Jeune Afrique",
-        "title": "In Mali, the deadly attack in Dioura reveals the shortcomings of the security system",
-        "summary": "In Mali, the deadly Dioura attack reveals the shortcomings of the security system The attack on the Dioura camp on September 10, the fifth in seven years, claimed the lives of more than a hundred soldiers of the Malian Armed Forces. The proliferation of jihadist attacks is forcing the General Staff to look for new solutions. Published today at 11:54, modified at 12:17 Reading: 3 minutes .",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "security_force",
-          "armed_group",
-          "journalist"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-09-24T10:32:12.535303Z",
-    "updated_at": "2026-09-24T10:32:12.535303Z",
-    "extraction_confidence": "moderate",
-    "victim_categories": [
-      "security_force",
-      "armed_group",
-      "journalist"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-09-24T10:32:12.535303Z",
-        "type": "event_created",
-        "source": "Jeune Afrique"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "moderate",
-    "independent_source_domains": [
-      "jeuneafrique.com"
-    ],
-    "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
       "multi-location activity"
     ]
   },
