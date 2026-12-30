@@ -29,15 +29,15 @@
         "confidence": "explicit-place"
       }
     ],
-    "title": "تبون يكشف \"مخططاً إرهابياً\" لاستهداف الجزائر في النيجر.. اختطاف مسؤولين وضرب منشأة نفطية",
-    "summary": "تأتي تصريحات تبون بعد أيام من زيارة رئيس أركان الجيش الجزائري الفريق أول السعيد شنقريحة إلى النيجر. كشف الرئيس الجزائري عبد المجيد تبون إحباط مخطط وصفه بالإرهابي لاستهداف مصالح بلاده في النيجر، شمل التخطيط لاختطاف مسؤولين وعاملين في مجمع \"سوناطراك\" النفطي واستهداف معدات تابعة له في حقل كفرا شمالي البلاد، في وقت تعزز فيه الجزائر تعاونها العسكري والأمني مع نيامي لحماية الاستثمارات والمنشآت الاقتصادية المشتركة.",
+    "title": "Tebboune reveals a \"terrorist plot\" to target Algeria in Niger... kidnapping officials and attacking an oil facility",
+    "summary": "Tebboune's statements come days after the visit of the Chief of Staff of the Algerian Army, General Said Chengriha, to Niger. Algerian President Abdelmadjid Tebboune revealed the thwarting of a plot he described as terrorist, aimed at targeting his country's interests in Niger. The plot included plans to kidnap officials and employees of the Sonatrach oil complex and to target its equipment in the Kafra field in the north of the country.",
     "sources": [
       "Euronews.com"
     ],
     "languages": [
       "ar"
     ],
-    "summary_language": "ar",
+    "summary_language": "en",
     "source_count": 1,
     "report_urls": [
       "https://arabic.euronews.com/2026/12/29/bonn-reveals-a-terrorist-plot-to-target-algeria-from-within-niger"
@@ -46,17 +46,19 @@
       {
         "url": "https://arabic.euronews.com/2026/12/29/bonn-reveals-a-terrorist-plot-to-target-algeria-from-within-niger",
         "source": "Euronews.com",
-        "title": "تبون يكشف \"مخططاً إرهابياً\" لاستهداف الجزائر في النيجر.. اختطاف مسؤولين وضرب منشأة نفطية",
-        "summary": "تأتي تصريحات تبون بعد أيام من زيارة رئيس أركان الجيش الجزائري الفريق أول السعيد شنقريحة إلى النيجر. كشف الرئيس الجزائري عبد المجيد تبون إحباط مخطط وصفه بالإرهابي لاستهداف مصالح بلاده في النيجر، شمل التخطيط لاختطاف مسؤولين وعاملين في مجمع \"سوناطراك\" النفطي واستهداف معدات تابعة له في حقل كفرا شمالي البلاد، في وقت تعزز فيه الجزائر تعاونها العسكري والأمني مع نيامي لحماية الاستثمارات والمنشآت الاقتصادية المشتركة.",
-        "summary_basis": "source-excerpt",
-        "summary_language": "ar",
+        "title": "Tebboune reveals a \"terrorist plot\" to target Algeria in Niger... kidnapping officials and attacking an oil facility",
+        "summary": "Tebboune's statements come days after the visit of the Chief of Staff of the Algerian Army, General Said Chengriha, to Niger. Algerian President Abdelmadjid Tebboune revealed the thwarting of a plot he described as terrorist, aimed at targeting his country's interests in Niger. The plot included plans to kidnap officials and employees of the Sonatrach oil complex and to target its equipment in the Kafra field in the north of the country.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
         "fatalities_min": null,
         "fatalities_max": null,
         "injured_min": null,
         "injured_max": null,
         "abducted_min": null,
         "abducted_max": null,
-        "victim_categories": [],
+        "victim_categories": [
+          "armed_group"
+        ],
         "civilian_targeting_flag": false,
         "casualty_claims": []
       }
@@ -64,7 +66,9 @@
     "created_at": "2026-12-29T21:38:20.945570Z",
     "updated_at": "2026-12-29T21:38:20.945570Z",
     "extraction_confidence": "low",
-    "victim_categories": [],
+    "victim_categories": [
+      "armed_group"
+    ],
     "civilian_targeting_flag": false,
     "casualty_claims": [],
     "fatalities_min": null,
@@ -193,6 +197,110 @@
     "significance": "MAJOR",
     "significance_reasons": [
       "strategic/severe event pattern"
+    ]
+  },
+  {
+    "id": "7d6a2cc199002bd43f92d501336554a0843b7736",
+    "event_date": "2026-12-28",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-30T05:33:42Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-30T06:45:58.813062Z",
+    "actor": "State",
+    "perpetrator": "State",
+    "target": null,
+    "claimant": null,
+    "supporting_force": "Africa Corps/Wagner",
+    "mentioned_actors": [
+      "State",
+      "Africa Corps/Wagner",
+      "JNIM"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Kidal",
+    "lat": 18.4411,
+    "lng": 1.4078,
+    "locations": [
+      {
+        "name": "Kidal",
+        "country": "Mali",
+        "lat": 18.4411,
+        "lng": 1.4078,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Mali: The air war continues in the Kidal region",
+    "summary": ". Since last week, the Malian army and its Russian partners from the Africa Corps have carried out several series of air strikes in the Kidal region against \"armed terrorist groups\", namely the jihadists of the Group for the Support of Islam and Muslims (JNIM, linked to al-Qaeda), and the separatists of the National Movement for the Liberation of Azawad (MNLA).",
+    "sources": [
+      "RFI Afrique"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://www.rfi.fr/fr/afrique/20261230-mali-la-guerre-des-airs-se-poursuit-dans-la-r%C3%A9gion-de-kidal"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.rfi.fr/fr/afrique/20261230-mali-la-guerre-des-airs-se-poursuit-dans-la-r%C3%A9gion-de-kidal",
+        "source": "RFI Afrique",
+        "title": "Mali: The air war continues in the Kidal region",
+        "summary": ". Since last week, the Malian army and its Russian partners from the Africa Corps have carried out several series of air strikes in the Kidal region against \"armed terrorist groups\", namely the jihadists of the Group for the Support of Islam and Muslims (JNIM, linked to al-Qaeda), and the separatists of the National Movement for the Liberation of Azawad (MNLA).",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-30T06:45:58.813062Z",
+    "updated_at": "2026-12-30T06:45:58.813062Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-30T06:45:58.813062Z",
+        "type": "event_created",
+        "source": "RFI Afrique"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "rfi.fr"
+    ],
+    "independent_source_count": 1,
+    "significance": "SIGNIFICANT",
+    "significance_reasons": [
+      "operational security event"
     ]
   },
   {
@@ -756,14 +864,14 @@
     ]
   },
   {
-    "id": "895b7b568e6da81b3aa38d509a9a56fb1dcb61fd",
+    "id": "f4773e71c7fe2ed1c292c59222b3746d9ab87fc9",
     "event_date": "2026-12-27",
     "event_date_confidence": "explicit-text",
     "event_date_source": "explicit-date-no-year",
-    "published_at": "2026-12-28T21:33:01Z",
-    "published_date_source": "jsonld:datePublished",
+    "published_at": "2026-12-29T11:17:52Z",
+    "published_date_source": "opengraph",
     "published_time_precision": "datetime",
-    "collected_at": "2026-12-29T03:09:19.437665Z",
+    "collected_at": "2026-12-29T12:46:45.021654Z",
     "actor": "Other",
     "perpetrator": null,
     "target": null,
@@ -777,43 +885,24 @@
     "lat": null,
     "lng": null,
     "locations": [],
-    "title": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
+    "title": "Africa: Deadly attack on the Chadian army – Algeria acts as mediator between Niger and Chad",
     "summary": "Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid Tebboune, du chef de la diplomatie tchadienne Ahmat Kogri, et nigérienne, Bakary Yaou Sangaré.",
     "sources": [
-      "RFI Afrique",
       "AllAfrica (Édition Française)"
     ],
     "languages": [
       "fr"
     ],
     "summary_language": "fr",
-    "source_count": 2,
+    "source_count": 1,
     "report_urls": [
-      "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad",
       "https://fr.allafrica.com/stories/202612290248.html"
     ],
     "report_summaries": [
       {
-        "url": "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad",
-        "source": "RFI Afrique",
-        "title": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
-        "summary": "Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid Tebboune, du chef de la diplomatie tchadienne Ahmat Kogri, et nigérienne, Bakary Yaou Sangaré.",
-        "summary_basis": "source-excerpt",
-        "summary_language": "fr",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      },
-      {
         "url": "https://fr.allafrica.com/stories/202612290248.html",
         "source": "AllAfrica (Édition Française)",
-        "title": "Afrique: Attaque meurtrière contre l'armée tchadienne - L'Algerie se pose en médiatrice entre le Niger et le Tchad",
+        "title": "Africa: Deadly attack on the Chadian army – Algeria acts as mediator between Niger and Chad",
         "summary": "Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid Tebboune, du chef de la diplomatie tchadienne Ahmat Kogri, et nigérienne, Bakary Yaou Sangaré.",
         "summary_basis": "source-excerpt",
         "summary_language": "fr",
@@ -828,7 +917,7 @@
         "casualty_claims": []
       }
     ],
-    "created_at": "2026-12-29T03:09:19.437665Z",
+    "created_at": "2026-12-29T12:46:45.021654Z",
     "updated_at": "2026-12-29T12:46:45.021654Z",
     "extraction_confidence": "low",
     "victim_categories": [],
@@ -844,26 +933,20 @@
     "casualty_disputed": false,
     "revision_history": [
       {
-        "at": "2026-12-29T03:09:19.437665Z",
-        "type": "event_created",
-        "source": "RFI Afrique"
-      },
-      {
         "at": "2026-12-29T12:46:45.021654Z",
-        "type": "corroboration_or_geography_update",
+        "type": "event_created",
         "source": "AllAfrica (Édition Française)"
       }
     ],
-    "corroboration": "limited corroboration",
-    "confidence": "moderate",
+    "corroboration": "single-source",
+    "confidence": "low",
     "independent_source_domains": [
-      "rfi.fr",
       "fr.allafrica.com"
     ],
-    "independent_source_count": 2,
-    "significance": "SIGNIFICANT",
+    "independent_source_count": 1,
+    "significance": "ROUTINE",
     "significance_reasons": [
-      "operational security event"
+      "limited currently observed significance"
     ]
   },
   {
@@ -972,6 +1055,92 @@
     "significance_reasons": [
       "strategic/severe event pattern",
       "multi-location activity"
+    ]
+  },
+  {
+    "id": "895b7b568e6da81b3aa38d509a9a56fb1dcb61fd",
+    "event_date": "2026-12-27",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-28T21:33:01Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-29T03:09:19.437665Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "attack",
+    "country": "Niger",
+    "city": null,
+    "lat": null,
+    "lng": null,
+    "locations": [],
+    "title": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
+    "summary": "Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid Tebboune, du chef de la diplomatie tchadienne Ahmat Kogri, et nigérienne, Bakary Yaou Sangaré.",
+    "sources": [
+      "RFI Afrique"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "fr",
+    "source_count": 1,
+    "report_urls": [
+      "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad",
+        "source": "RFI Afrique",
+        "title": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
+        "summary": "Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid Tebboune, du chef de la diplomatie tchadienne Ahmat Kogri, et nigérienne, Bakary Yaou Sangaré.",
+        "summary_basis": "source-excerpt",
+        "summary_language": "fr",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-29T03:09:19.437665Z",
+    "updated_at": "2026-12-29T03:09:19.437665Z",
+    "extraction_confidence": "low",
+    "victim_categories": [],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-29T03:09:19.437665Z",
+        "type": "event_created",
+        "source": "RFI Afrique"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "rfi.fr"
+    ],
+    "independent_source_count": 1,
+    "significance": "ROUTINE",
+    "significance_reasons": [
+      "limited currently observed significance"
     ]
   },
   {
@@ -48439,109 +48608,6 @@
     ]
   },
   {
-    "id": "1a0ba63571bcbeb260576cfc6c409cb672ff4607",
-    "event_date": "2026-09-19",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-calendar-date",
-    "published_at": "2026-09-21T11:30:07Z",
-    "published_date_source": "feed",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-09-21T12:30:39.468220Z",
-    "actor": "State",
-    "perpetrator": "State",
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [
-      "State"
-    ],
-    "parent_report_id": null,
-    "event_type": "security operation",
-    "country": "Mali",
-    "city": "Dioura",
-    "lat": 14.82528,
-    "lng": -5.25139,
-    "locations": [
-      {
-        "name": "Dioura",
-        "country": "Mali",
-        "lat": 14.82528,
-        "lng": -5.25139,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Mopti",
-        "country": "Mali",
-        "lat": 14.4843,
-        "lng": -4.1829,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Security: A Ukrainian drone shot down by Malian special forces north of Dioura",
-    "summary": "As part of their sovereign missions to monitor and secure the national territory, the Malian Armed Forces (FAMa) shot down a Ukrainian-made drone on Saturday, September 19, 2026 at 5:30 p.m. . The craft was intercepted and neutralized by special forces about 5 kilometers north of the locality of Dioura, in the Mopti region.",
-    "sources": [
-      "Malijet"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://malijet.com/flash-info/311945-securite-un-drone-ukrainien-abattu-par-les-forces-speciale.html"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://malijet.com/flash-info/311945-securite-un-drone-ukrainien-abattu-par-les-forces-speciale.html",
-        "source": "Malijet",
-        "title": "Security: A Ukrainian drone shot down by Malian special forces north of Dioura",
-        "summary": "As part of their sovereign missions to monitor and secure the national territory, the Malian Armed Forces (FAMa) shot down a Ukrainian-made drone on Saturday, September 19, 2026 at 5:30 p.m. . The craft was intercepted and neutralized by special forces about 5 kilometers north of the locality of Dioura, in the Mopti region.",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-09-21T12:30:39.468220Z",
-    "updated_at": "2026-09-21T12:30:39.468220Z",
-    "extraction_confidence": "low",
-    "victim_categories": [],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-09-21T12:30:39.468220Z",
-        "type": "event_created",
-        "source": "Malijet"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "malijet.com"
-    ],
-    "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "multi-location activity"
-    ]
-  },
-  {
     "id": "e2558be960e268d3aa59856d518468e4274bd25b",
     "event_date": "2026-09-16",
     "event_date_confidence": "explicit-text",
@@ -49908,102 +49974,6 @@
     "confidence": "low",
     "independent_source_domains": [
       "journaldumali.com"
-    ],
-    "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "strategic/severe event pattern"
-    ]
-  },
-  {
-    "id": "d6734bd97ecef8d22737cd7b496ac90365cb3a7b",
-    "event_date": "2026-04-28",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "analytical-child-claim",
-    "published_at": null,
-    "published_date_source": "unresolved",
-    "published_time_precision": "unresolved",
-    "collected_at": "2026-09-21T03:56:10.705556Z",
-    "actor": "JNIM",
-    "perpetrator": "JNIM",
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [
-      "JNIM"
-    ],
-    "parent_report_id": "c8502d7eafbabd22a67b0d28fbd4ba4985ad87f7",
-    "event_type": "offensive/campaign",
-    "country": "Mali",
-    "city": "Kidal",
-    "lat": 18.4411,
-    "lng": 1.4078,
-    "locations": [
-      {
-        "name": "Kidal",
-        "country": "Mali",
-        "lat": 18.4411,
-        "lng": 1.4078,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "{{currentView.title}} April 28, 2026 Fall of Kidal—What JNIM’s Latest Offensive Means for Mali’s Future: Africa File Special Edition To receive the weekly Africa File or Congo War Security Review via email, please subscribe here.",
-    "summary": "April 28, 2026 Fall of Kidal—What JNIM’s Latest Offensive Means for Mali’s Future: Africa File Special Edition Key Takeaway: Al Qaeda’s Sahelian affiliate Jama’at Nusrat al Islam wa al Muslimeen (JNIM) launched its most coordinated and significant attacks across Mali since at least 2012 in coordination with pro-separatist Tuareg rebels and has taken control of several major towns across northern Mali.",
-    "sources": [
-      "Critical Threats Project - Africa File"
-    ],
-    "languages": [
-      "en"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://www.criticalthreats.org/analysis/fall-of-northern-mali-jnim-fla-offensive-russia-issp-camara"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://www.criticalthreats.org/analysis/fall-of-northern-mali-jnim-fla-offensive-russia-issp-camara",
-        "source": "Critical Threats Project - Africa File",
-        "title": "{{currentView.title}} April 28, 2026 Fall of Kidal—What JNIM’s Latest Offensive Means for Mali’s Future: Africa File Special Edition To receive the weekly Africa File or Congo War Security Review via email, please subscribe here.",
-        "summary": "April 28, 2026 Fall of Kidal—What JNIM’s Latest Offensive Means for Mali’s Future: Africa File Special Edition Key Takeaway: Al Qaeda’s Sahelian affiliate Jama’at Nusrat al Islam wa al Muslimeen (JNIM) launched its most coordinated and significant attacks across Mali since at least 2012 in coordination with pro-separatist Tuareg rebels and has taken control of several major towns across northern Mali.",
-        "summary_basis": "source-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-09-21T03:56:10.705556Z",
-    "updated_at": "2026-09-21T03:56:10.705556Z",
-    "extraction_confidence": "moderate",
-    "victim_categories": [],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-09-21T03:56:10.705556Z",
-        "type": "event_created",
-        "source": "Critical Threats Project - Africa File"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "moderate",
-    "independent_source_domains": [
-      "criticalthreats.org"
     ],
     "independent_source_count": 1,
     "significance": "MAJOR",
