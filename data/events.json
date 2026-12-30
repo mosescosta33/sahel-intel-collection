@@ -1,5 +1,97 @@
 [
   {
+    "id": "2c83879303c8da86463fcbd32184b338634a5bd8",
+    "event_date": "2026-12-30",
+    "event_date_confidence": "publication-proxy",
+    "event_date_source": "jsonld:datePublished",
+    "published_at": "2026-12-30T15:46:11Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-30T16:21:32.312301Z",
+    "actor": "Africa Corps/Wagner",
+    "perpetrator": "Africa Corps/Wagner",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "Africa Corps/Wagner"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": null,
+    "lat": null,
+    "lng": null,
+    "locations": [],
+    "title": "Mali: A camp discovered in the Nara region, with one suspected terrorist killed, according to Africa Corps",
+    "summary": "Mali: A camp discovered in the Nara region, a suspected terrorist killed, according to Africa Corps. The Africa Corps reconnaissance group spotted a camp during search operations in the Nara region. A suspected terrorist was neutralised, according to information reported by Africa Corps.",
+    "sources": [
+      "Malijet"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://malijet.com/flash-info/313498-mali-un-campement-decouvert-dans-la-region-de-nara-un-ter.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://malijet.com/flash-info/313498-mali-un-campement-decouvert-dans-la-region-de-nara-un-ter.html",
+        "source": "Malijet",
+        "title": "Mali: A camp discovered in the Nara region, with one suspected terrorist killed, according to Africa Corps",
+        "summary": "Mali: A camp discovered in the Nara region, a suspected terrorist killed, according to Africa Corps. The Africa Corps reconnaissance group spotted a camp during search operations in the Nara region. A suspected terrorist was neutralised, according to information reported by Africa Corps.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-30T16:21:32.312301Z",
+    "updated_at": "2026-12-30T16:21:32.312301Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-30T16:21:32.312301Z",
+        "type": "event_created",
+        "source": "Malijet"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "malijet.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "ROUTINE",
+    "significance_reasons": [
+      "limited currently observed significance"
+    ]
+  },
+  {
     "id": "5d00b105c4668dd6adaf78f9c0007fb1879c4386",
     "event_date": "2026-12-29",
     "event_date_confidence": "publication-proxy",
@@ -197,6 +289,104 @@
     "significance": "MAJOR",
     "significance_reasons": [
       "strategic/severe event pattern"
+    ]
+  },
+  {
+    "id": "b233849a4ce73fe44a8c1f125d2b58fa1399f766",
+    "event_date": "2026-12-28",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2026-12-30T14:21:40Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-30T16:21:31.771160Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "attack",
+    "country": "Mali",
+    "city": "Djenné",
+    "lat": 13.9061,
+    "lng": -4.555,
+    "locations": [
+      {
+        "name": "Djenné",
+        "country": "Mali",
+        "lat": 13.9061,
+        "lng": -4.555,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Mali: A bus carrying fairground workers attacked between Sofara and Djenné, with the driver killed",
+    "summary": "Mali: A bus carrying market traders attacked between Sofara and Djenné, with the driver killed A bus transporting market traders from Sofara to Djenné was attacked on Monday 28 December in central Mali. The driver was killed and several people were injured, according to local sources. The attackers, described as members of armed terrorist groups (ATGs), set the vehicle on fire.",
+    "sources": [
+      "Malijet"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://malijet.com/les_faits_divers_au_mali/313497-mali-un-bus-de-forains-attaque-entre-sofara-et-djenne-le.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://malijet.com/les_faits_divers_au_mali/313497-mali-un-bus-de-forains-attaque-entre-sofara-et-djenne-le.html",
+        "source": "Malijet",
+        "title": "Mali: A bus carrying fairground workers attacked between Sofara and Djenné, with the driver killed",
+        "summary": "Mali: A bus carrying market traders attacked between Sofara and Djenné, with the driver killed A bus transporting market traders from Sofara to Djenné was attacked on Monday 28 December in central Mali. The driver was killed and several people were injured, according to local sources. The attackers, described as members of armed terrorist groups (ATGs), set the vehicle on fire.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-30T16:21:31.771160Z",
+    "updated_at": "2026-12-30T16:21:31.771160Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-30T16:21:31.771160Z",
+        "type": "event_created",
+        "source": "Malijet"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "malijet.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "ROUTINE",
+    "significance_reasons": [
+      "limited currently observed significance"
     ]
   },
   {
@@ -47978,128 +48168,6 @@
     ]
   },
   {
-    "id": "9da763384f09122cba23cdfb57a898857985a438",
-    "event_date": "2026-09-22",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-calendar-date",
-    "published_at": null,
-    "published_date_source": "unresolved",
-    "published_time_precision": "unresolved",
-    "collected_at": "2026-09-22T14:29:27.016064Z",
-    "actor": "State",
-    "perpetrator": "State",
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [
-      "State"
-    ],
-    "parent_report_id": null,
-    "event_type": "security operation",
-    "country": "Mali",
-    "city": "Sévaré",
-    "lat": 14.5272,
-    "lng": -4.0934,
-    "locations": [
-      {
-        "name": "Sévaré",
-        "country": "Mali",
-        "lat": 14.5272,
-        "lng": -4.0934,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Dioura",
-        "country": "Mali",
-        "lat": 14.82528,
-        "lng": -5.25139,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Tessalit",
-        "country": "Mali",
-        "lat": 20.2,
-        "lng": 1.0,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Bamako",
-        "country": "Mali",
-        "lat": 12.6392,
-        "lng": -8.0029,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "FAMa: Operation Dougoukoloko continues with new strikes in Sévaré, Dioura and Tessalit",
-    "summary": "The FAMa continue the Dougoukoloko operation in Sévaré, Dioura and Tessalit. The General Staff of the Armed Forces reports new surveillance actions and targeted strikes. Sévaré, Dioura, Tessalit: the Malian Armed Forces maintain pressure on armed terrorist groups Bamako, 22 September 2026 – The Malian Armed Forces (FAMa) continue their operations to monitor, control and secure the territory as part of Operation Dougoukoloko.",
-    "sources": [
-      "Bamada"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://bamada.net/fama-loperation-dougoukoloko-se-poursuit-avec-de-nouvelles-frappes-a-sevare-dioura-et-tessalit"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://bamada.net/fama-loperation-dougoukoloko-se-poursuit-avec-de-nouvelles-frappes-a-sevare-dioura-et-tessalit",
-        "source": "Bamada",
-        "title": "FAMa: Operation Dougoukoloko continues with new strikes in Sévaré, Dioura and Tessalit",
-        "summary": "The FAMa continue the Dougoukoloko operation in Sévaré, Dioura and Tessalit. The General Staff of the Armed Forces reports new surveillance actions and targeted strikes. Sévaré, Dioura, Tessalit: the Malian Armed Forces maintain pressure on armed terrorist groups Bamako, 22 September 2026 – The Malian Armed Forces (FAMa) continue their operations to monitor, control and secure the territory as part of Operation Dougoukoloko.",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-09-22T14:29:27.016064Z",
-    "updated_at": "2026-09-22T14:29:27.016064Z",
-    "extraction_confidence": "moderate",
-    "victim_categories": [
-      "armed_group"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-09-22T14:29:27.016064Z",
-        "type": "event_created",
-        "source": "Bamada"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "moderate",
-    "independent_source_domains": [
-      "bamada.net"
-    ],
-    "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "strategic/severe event pattern",
-      "multi-location activity"
-    ]
-  },
-  {
     "id": "e863cb3a205c20effe288703690bf71e03349807",
     "event_date": "2026-09-21",
     "event_date_confidence": "explicit-text",
@@ -48197,414 +48265,6 @@
     "significance": "MAJOR",
     "significance_reasons": [
       "strategic/severe event pattern"
-    ]
-  },
-  {
-    "id": "e8c7d153fab7ade8088e457f0ed475f83cdda1fc",
-    "event_date": "2026-09-21",
-    "event_date_confidence": "publication-proxy",
-    "event_date_source": "feed",
-    "published_at": "2026-09-21T16:17:43Z",
-    "published_date_source": "feed",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-09-21T17:24:40.300675Z",
-    "actor": "State",
-    "perpetrator": "State",
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [
-      "State"
-    ],
-    "parent_report_id": null,
-    "event_type": "security operation",
-    "country": "Mali",
-    "city": "Sévaré",
-    "lat": 14.5272,
-    "lng": -4.0934,
-    "locations": [
-      {
-        "name": "Sévaré",
-        "country": "Mali",
-        "lat": 14.5272,
-        "lng": -4.0934,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Dioura",
-        "country": "Mali",
-        "lat": 14.82528,
-        "lng": -5.25139,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Tessalit",
-        "country": "Mali",
-        "lat": 20.2,
-        "lng": 1.0,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Mali: FAMa targeted in Kassala, Sévaré and Dioura",
-    "summary": "As part of Operation Dougoukoloko, the Malian Armed Forces (FAMa) have stepped up targeted strikes in recent days. Targeting logistical caches and terrorist elements, these actions illustrate the ongoing pressure on armed groups across the country. The Malian army leaves no respite to the armed terrorist groups .",
-    "sources": [
-      "Studio Tamani",
-      "Bamada",
-      "Malijet"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 3,
-    "report_urls": [
-      "https://www.studiotamani.org/208003-mali-attaques-fama-kassela-sevare-dioura-strategie-groupes-armes",
-      "https://bamada.net/mali-les-fama-ciblees-a-kassala-sevare-et-dioura",
-      "https://malijet.com/actualte_dans_les_regions_du_mali/311972-lutte-antiterroriste-nouvelles-frappes-ciblees-des-fama-a.html"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://www.studiotamani.org/208003-mali-attaques-fama-kassela-sevare-dioura-strategie-groupes-armes",
-        "source": "Studio Tamani",
-        "title": "Mali: FAMa targeted in Kassala, Sévaré and Dioura",
-        "summary": "The Malian Armed Forces have been the target of several attacks this weekend, including in Kassala, Sévaré and Dioura. Attacks attributed to armed groups. This upsurge in violence raises questions about the capacities and objectives of these groups For Dr.",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      },
-      {
-        "url": "https://bamada.net/mali-les-fama-ciblees-a-kassala-sevare-et-dioura",
-        "source": "Bamada",
-        "title": "Mali: FAMa targeted in Kassala, Sévaré and Dioura",
-        "summary": "The Malian Armed Forces have been the target of several attacks this weekend, including in Kassala, Sévaré and Dioura. Attacks attributed to armed groups. This upsurge in violence raises questions about the capacities and objectives of these groups For Dr.",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      },
-      {
-        "url": "https://malijet.com/actualte_dans_les_regions_du_mali/311972-lutte-antiterroriste-nouvelles-frappes-ciblees-des-fama-a.html",
-        "source": "Malijet",
-        "title": "Counter-terrorism: new targeted FAMa strikes in Sévaré, Dioura and Tessalit",
-        "summary": "As part of Operation Dougoukoloko, the Malian Armed Forces (FAMa) have stepped up targeted strikes in recent days. Targeting logistical caches and terrorist elements, these actions illustrate the ongoing pressure on armed groups across the country. The Malian army leaves no respite to the armed terrorist groups .",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "security_force",
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-09-21T17:24:40.300675Z",
-    "updated_at": "2026-09-22T13:30:20.996068Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "armed_group",
-      "security_force"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-09-21T17:24:40.300675Z",
-        "type": "event_created",
-        "source": "Studio Tamani"
-      },
-      {
-        "at": "2026-09-21T22:27:00.921705Z",
-        "type": "corroboration_or_geography_update",
-        "source": "Bamada"
-      },
-      {
-        "at": "2026-09-22T13:30:20.996068Z",
-        "type": "corroboration_or_geography_update",
-        "source": "Malijet"
-      }
-    ],
-    "corroboration": "multi-source",
-    "confidence": "moderate-high",
-    "independent_source_domains": [
-      "studiotamani.org",
-      "bamada.net",
-      "malijet.com"
-    ],
-    "independent_source_count": 3,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "multi-source corroboration",
-      "multi-location activity"
-    ]
-  },
-  {
-    "id": "c340bb5acd8ff9a5ff34f320461c2cdc22ec93b6",
-    "event_date": "2026-09-21",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-calendar-date",
-    "published_at": "2026-09-21T17:28:05Z",
-    "published_date_source": "feed",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-09-21T18:29:59.485797Z",
-    "actor": "State",
-    "perpetrator": "State",
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [
-      "State"
-    ],
-    "parent_report_id": null,
-    "event_type": "security operation",
-    "country": "Mali",
-    "city": "Djenné",
-    "lat": 13.9061,
-    "lng": -4.555,
-    "locations": [
-      {
-        "name": "Djenné",
-        "country": "Mali",
-        "lat": 13.9061,
-        "lng": -4.555,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Sévaré",
-        "country": "Mali",
-        "lat": 14.5272,
-        "lng": -4.0934,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Ber",
-        "country": "Mali",
-        "lat": 16.7667,
-        "lng": -3.0167,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Mopti",
-        "country": "Mali",
-        "lat": 14.4843,
-        "lng": -4.1829,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "HUNTING AGAINST ARMED TERRORIST GROUPS IN THE SECTORS OF DJENNÉ, SÉVARÉ AND BER: TERRORIST DEPOTS AND BASES HIT BY AIR VECTORS",
-    "summary": "Security operations continue on several fronts in Mali. In this dynamic, the Malian Armed Forces (FAMa) targeted, on September 17 and 18, 2026, several positions of terrorist armed groups in the sectors of Djenné, Sévaré IN Mopti and Ber (...)By Mahamane TOURE – NOUVEL HORIZONRETROUVE the REST OF YOUR ARTICLE IN the NEW HORIZON OF MONDAY, SEPTEMBER 21, 2026 Follow US ON Facebook, Telegram, WhatsApp TO don't miss anything about Malian news Follow us on Facebook, Telegram, WhatsApp so you don't miss anything about Malian news",
-    "sources": [
-      "Bamada"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://bamada.net/chasse-contre-les-groupes-armes-terroristes-dans-les-secteurs-de-djenne-sevare-et-ber-des-depots-et-bases-terroristes-frappes-par-les-vecteurs-aeriens"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://bamada.net/chasse-contre-les-groupes-armes-terroristes-dans-les-secteurs-de-djenne-sevare-et-ber-des-depots-et-bases-terroristes-frappes-par-les-vecteurs-aeriens",
-        "source": "Bamada",
-        "title": "HUNTING AGAINST ARMED TERRORIST GROUPS IN THE SECTORS OF DJENNÉ, SÉVARÉ AND BER: TERRORIST DEPOTS AND BASES HIT BY AIR VECTORS",
-        "summary": "Security operations continue on several fronts in Mali. In this dynamic, the Malian Armed Forces (FAMa) targeted, on September 17 and 18, 2026, several positions of terrorist armed groups in the sectors of Djenné, Sévaré IN Mopti and Ber (...)By Mahamane TOURE – NOUVEL HORIZONRETROUVE the REST OF YOUR ARTICLE IN the NEW HORIZON OF MONDAY, SEPTEMBER 21, 2026 Follow US ON Facebook, Telegram, WhatsApp TO don't miss anything about Malian news Follow us on Facebook, Telegram, WhatsApp so you don't miss anything about Malian news",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-09-21T18:29:59.485797Z",
-    "updated_at": "2026-09-21T18:29:59.485797Z",
-    "extraction_confidence": "moderate",
-    "victim_categories": [
-      "armed_group"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-09-21T18:29:59.485797Z",
-        "type": "event_created",
-        "source": "Bamada"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "moderate",
-    "independent_source_domains": [
-      "bamada.net"
-    ],
-    "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "strategic/severe event pattern",
-      "multi-location activity"
-    ]
-  },
-  {
-    "id": "0bafe8d9dcaf99063585c5b23f2c739d3b289bb4",
-    "event_date": "2026-09-20",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "relative-weekday",
-    "published_at": "2026-09-22T09:16:31Z",
-    "published_date_source": "jsonld:datePublished",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-09-22T09:28:10.537169Z",
-    "actor": "JNIM",
-    "perpetrator": "JNIM",
-    "target": "State",
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [
-      "JNIM",
-      "State"
-    ],
-    "parent_report_id": null,
-    "event_type": "attack",
-    "country": "Mali",
-    "city": "Dioura",
-    "lat": 14.82528,
-    "lng": -5.25139,
-    "locations": [
-      {
-        "name": "Dioura",
-        "country": "Mali",
-        "lat": 14.82528,
-        "lng": -5.25139,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Sévaré",
-        "country": "Mali",
-        "lat": 14.5272,
-        "lng": -4.0934,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Bamako",
-        "country": "Mali",
-        "lat": 12.6392,
-        "lng": -8.0029,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Mali: 150 dead after several JNIM attacks",
-    "summary": "Mali: 150 dead after multiple JNIM attacks To view this YouTube content, it is necessary to allow audience measurement and advertising cookies. A browser extension appears to be blocking the video player from loading. To be able to watch this content, you must disable or uninstall it .",
-    "sources": [
-      "France 24 Afrique (FR)"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://www.france24.com/fr/%C3%A9missions/le-rendez-vous-afrique/20260922-mali-150-morts-apr%C3%A8s-plusieurs-attaques-du-jnim"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://www.france24.com/fr/%C3%A9missions/le-rendez-vous-afrique/20260922-mali-150-morts-apr%C3%A8s-plusieurs-attaques-du-jnim",
-        "source": "France 24 Afrique (FR)",
-        "title": "Mali: 150 dead after several JNIM attacks",
-        "summary": "Mali: 150 dead after multiple JNIM attacks To view this YouTube content, it is necessary to allow audience measurement and advertising cookies. A browser extension appears to be blocking the video player from loading. To be able to watch this content, you must disable or uninstall it .",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-09-22T09:28:10.537169Z",
-    "updated_at": "2026-09-22T09:28:10.537169Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "armed_group"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-09-22T09:28:10.537169Z",
-        "type": "event_created",
-        "source": "France 24 Afrique (FR)"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "france24.com"
-    ],
-    "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "multi-location activity"
     ]
   },
   {
@@ -49974,6 +49634,102 @@
     "confidence": "low",
     "independent_source_domains": [
       "journaldumali.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "MAJOR",
+    "significance_reasons": [
+      "strategic/severe event pattern"
+    ]
+  },
+  {
+    "id": "d6734bd97ecef8d22737cd7b496ac90365cb3a7b",
+    "event_date": "2026-04-28",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "analytical-child-claim",
+    "published_at": null,
+    "published_date_source": "unresolved",
+    "published_time_precision": "unresolved",
+    "collected_at": "2026-12-30T16:21:32.598174Z",
+    "actor": "JNIM",
+    "perpetrator": "JNIM",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "JNIM"
+    ],
+    "parent_report_id": "c8502d7eafbabd22a67b0d28fbd4ba4985ad87f7",
+    "event_type": "offensive/campaign",
+    "country": "Mali",
+    "city": "Kidal",
+    "lat": 18.4411,
+    "lng": 1.4078,
+    "locations": [
+      {
+        "name": "Kidal",
+        "country": "Mali",
+        "lat": 18.4411,
+        "lng": 1.4078,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "{{currentView.title}} April 28, 2026 Fall of Kidal—What JNIM’s Latest Offensive Means for Mali’s Future: Africa File Special Edition To receive the weekly Africa File or Congo War Security Review via email, please subscribe here.",
+    "summary": "April 28, 2026 Fall of Kidal—What JNIM’s Latest Offensive Means for Mali’s Future: Africa File Special Edition Key Takeaway: Al Qaeda’s Sahelian affiliate Jama’at Nusrat al Islam wa al Muslimeen (JNIM) launched its most coordinated and significant attacks across Mali since at least 2012 in coordination with pro-separatist Tuareg rebels and has taken control of several major towns across northern Mali.",
+    "sources": [
+      "Critical Threats Project - Africa File"
+    ],
+    "languages": [
+      "en"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://www.criticalthreats.org/analysis/fall-of-northern-mali-jnim-fla-offensive-russia-issp-camara"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.criticalthreats.org/analysis/fall-of-northern-mali-jnim-fla-offensive-russia-issp-camara",
+        "source": "Critical Threats Project - Africa File",
+        "title": "{{currentView.title}} April 28, 2026 Fall of Kidal—What JNIM’s Latest Offensive Means for Mali’s Future: Africa File Special Edition To receive the weekly Africa File or Congo War Security Review via email, please subscribe here.",
+        "summary": "April 28, 2026 Fall of Kidal—What JNIM’s Latest Offensive Means for Mali’s Future: Africa File Special Edition Key Takeaway: Al Qaeda’s Sahelian affiliate Jama’at Nusrat al Islam wa al Muslimeen (JNIM) launched its most coordinated and significant attacks across Mali since at least 2012 in coordination with pro-separatist Tuareg rebels and has taken control of several major towns across northern Mali.",
+        "summary_basis": "source-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-30T16:21:32.598174Z",
+    "updated_at": "2026-12-30T16:21:32.598174Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-30T16:21:32.598174Z",
+        "type": "event_created",
+        "source": "Critical Threats Project - Africa File"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "criticalthreats.org"
     ],
     "independent_source_count": 1,
     "significance": "MAJOR",
