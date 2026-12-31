@@ -1,5 +1,105 @@
 [
   {
+    "id": "ae4f51b428b9a857a3278a817e7ffb9702230d45",
+    "event_date": "2026-12-30",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2026-12-30T23:46:54Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-31T06:42:10.384451Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": "State",
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "attack",
+    "country": "Mali",
+    "city": "Kidal",
+    "lat": 18.4411,
+    "lng": 1.4078,
+    "locations": [
+      {
+        "name": "Kidal",
+        "country": "Mali",
+        "lat": 18.4411,
+        "lng": 1.4078,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Drone attack on Nampala: The Malian army announces that it has struck a hideout of the attackers",
+    "summary": ". The Malian army says it carried out three strikes against armed terrorist groups between Tuesday and Wednesday, two near Nampala and one near Kidal. The General Staff of the Armed Forces announced this in a statement dated 30 December 2026.",
+    "sources": [
+      "Malijet"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://malijet.com/actualte_dans_les_regions_du_mali/313503-attaque-de-drones-contre-nampala-larmee-malienne-annonce.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313503-attaque-de-drones-contre-nampala-larmee-malienne-annonce.html",
+        "source": "Malijet",
+        "title": "Drone attack on Nampala: The Malian army announces that it has struck a hideout of the attackers",
+        "summary": ". The Malian army says it carried out three strikes against armed terrorist groups between Tuesday and Wednesday, two near Nampala and one near Kidal. The General Staff of the Armed Forces announced this in a statement dated 30 December 2026.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "armed_group"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2026-12-31T06:42:10.384451Z",
+    "updated_at": "2026-12-31T06:42:10.384451Z",
+    "extraction_confidence": "moderate",
+    "victim_categories": [
+      "armed_group"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-31T06:42:10.384451Z",
+        "type": "event_created",
+        "source": "Malijet"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "malijet.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "SIGNIFICANT",
+    "significance_reasons": [
+      "operational security event"
+    ]
+  },
+  {
     "id": "248d61fba140f7ad52e27f79baa4adc9481e4d11",
     "event_date": "2026-12-30",
     "event_date_confidence": "explicit-text",
@@ -485,6 +585,127 @@
     "significance": "MAJOR",
     "significance_reasons": [
       "strategic/severe event pattern"
+    ]
+  },
+  {
+    "id": "3f778c003996713b79b816d27873757ccae4f00e",
+    "event_date": "2026-12-28",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "relative-weekday",
+    "published_at": "2026-12-30T18:33:14.772694Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2026-12-31T06:42:19.597847Z",
+    "actor": "JNIM",
+    "perpetrator": "JNIM",
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "JNIM"
+    ],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": "Kidal",
+    "lat": 18.4411,
+    "lng": 1.4078,
+    "locations": [
+      {
+        "name": "Kidal",
+        "country": "Mali",
+        "lat": 18.4411,
+        "lng": 1.4078,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "With Russian support, the Malian army escalates its air war in Kidal",
+    "summary": "With the support of the Russian \"African Corps\" forces, the Malian army has intensified its airstrikes on the positions of armed groups in the Kidal region in the north of the country, amid reports of civilian casualties resulting from the shelling near the Algerian border. Radio France Internationale (RFI) reported that since last week, the Malian army has carried out a series of airstrikes targeting the \"Group for the Support of Islam and Muslims\" (GSIM), which is linked to Al-Qaeda, and militants from the National Movement for the Liberation of Azawad (MNLA), who are seeking independence.",
+    "sources": [
+      "إرم نيوز"
+    ],
+    "languages": [
+      "ar"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://www.eremnews.com/news/world/vsv9gci"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.eremnews.com/news/world/vsv9gci",
+        "source": "إرم نيوز",
+        "title": "With Russian support, the Malian army escalates its air war in Kidal",
+        "summary": "With the support of the Russian \"African Corps\" forces, the Malian army has intensified its airstrikes on the positions of armed groups in the Kidal region in the north of the country, amid reports of civilian casualties resulting from the shelling near the Algerian border. Radio France Internationale (RFI) reported that since last week, the Malian army has carried out a series of airstrikes targeting the \"Group for the Support of Islam and Muslims\" (GSIM), which is linked to Al-Qaeda, and militants from the National Movement for the Liberation of Azawad (MNLA), who are seeking independence.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": 5,
+        "fatalities_max": 5,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 5,
+            "victim_text": "civilians",
+            "claimant": "إرم نيوز",
+            "status": "reported",
+            "evidence": "one civilian was killed and others were injured, while local sources reported that between four and five civilians were killed, in addition to the destruction of dozens of shops in the local market. Talahindak is one of the go"
+          }
+        ]
+      }
+    ],
+    "created_at": "2026-12-31T06:42:19.597847Z",
+    "updated_at": "2026-12-31T06:42:19.597847Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": true,
+    "casualty_claims": [
+      {
+        "kind": "fatalities",
+        "count": 5,
+        "victim_text": "civilians",
+        "claimant": "إرم نيوز",
+        "status": "reported",
+        "evidence": "one civilian was killed and others were injured, while local sources reported that between four and five civilians were killed, in addition to the destruction of dozens of shops in the local market. Talahindak is one of the go",
+        "source": "إرم نيوز"
+      }
+    ],
+    "fatalities_min": 5,
+    "fatalities_max": 5,
+    "fatalities_best": 5,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2026-12-31T06:42:19.597847Z",
+        "type": "event_created",
+        "source": "إرم نيوز"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "eremnews.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "SIGNIFICANT",
+    "significance_reasons": [
+      "operational security event"
     ]
   },
   {
@@ -1250,14 +1471,14 @@
     ]
   },
   {
-    "id": "f4773e71c7fe2ed1c292c59222b3746d9ab87fc9",
+    "id": "895b7b568e6da81b3aa38d509a9a56fb1dcb61fd",
     "event_date": "2026-12-27",
     "event_date_confidence": "explicit-text",
     "event_date_source": "explicit-date-no-year",
-    "published_at": "2026-12-29T11:17:52Z",
-    "published_date_source": "opengraph",
+    "published_at": "2026-12-28T21:33:01Z",
+    "published_date_source": "jsonld:datePublished",
     "published_time_precision": "datetime",
-    "collected_at": "2026-12-29T12:46:45.021654Z",
+    "collected_at": "2026-12-29T03:09:19.437665Z",
     "actor": "Other",
     "perpetrator": null,
     "target": null,
@@ -1271,20 +1492,39 @@
     "lat": null,
     "lng": null,
     "locations": [],
-    "title": "Africa: Deadly attack on the Chadian army – Algeria acts as mediator between Niger and Chad",
-    "summary": "Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid Tebboune, du chef de la diplomatie tchadienne Ahmat Kogri, et nigérienne, Bakary Yaou Sangaré.",
+    "title": "Deadly attack on the Chadian army: Algeria acts as mediator between Niger and Chad",
+    "summary": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid…",
     "sources": [
+      "RFI Afrique",
       "AllAfrica (Édition Française)"
     ],
     "languages": [
       "fr"
     ],
     "summary_language": "fr",
-    "source_count": 1,
+    "source_count": 2,
     "report_urls": [
+      "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad",
       "https://fr.allafrica.com/stories/202612290248.html"
     ],
     "report_summaries": [
+      {
+        "url": "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad",
+        "source": "RFI Afrique",
+        "title": "Deadly attack on the Chadian army: Algeria acts as mediator between Niger and Chad",
+        "summary": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid…",
+        "summary_basis": "source-excerpt",
+        "summary_language": "fr",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      },
       {
         "url": "https://fr.allafrica.com/stories/202612290248.html",
         "source": "AllAfrica (Édition Française)",
@@ -1303,7 +1543,7 @@
         "casualty_claims": []
       }
     ],
-    "created_at": "2026-12-29T12:46:45.021654Z",
+    "created_at": "2026-12-29T03:09:19.437665Z",
     "updated_at": "2026-12-29T12:46:45.021654Z",
     "extraction_confidence": "low",
     "victim_categories": [],
@@ -1319,20 +1559,26 @@
     "casualty_disputed": false,
     "revision_history": [
       {
-        "at": "2026-12-29T12:46:45.021654Z",
+        "at": "2026-12-29T03:09:19.437665Z",
         "type": "event_created",
+        "source": "RFI Afrique"
+      },
+      {
+        "at": "2026-12-29T12:46:45.021654Z",
+        "type": "corroboration_or_geography_update",
         "source": "AllAfrica (Édition Française)"
       }
     ],
-    "corroboration": "single-source",
-    "confidence": "low",
+    "corroboration": "limited corroboration",
+    "confidence": "moderate",
     "independent_source_domains": [
+      "rfi.fr",
       "fr.allafrica.com"
     ],
-    "independent_source_count": 1,
-    "significance": "ROUTINE",
+    "independent_source_count": 2,
+    "significance": "SIGNIFICANT",
     "significance_reasons": [
-      "limited currently observed significance"
+      "operational security event"
     ]
   },
   {
@@ -1441,92 +1687,6 @@
     "significance_reasons": [
       "strategic/severe event pattern",
       "multi-location activity"
-    ]
-  },
-  {
-    "id": "895b7b568e6da81b3aa38d509a9a56fb1dcb61fd",
-    "event_date": "2026-12-27",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-date-no-year",
-    "published_at": "2026-12-28T21:33:01Z",
-    "published_date_source": "jsonld:datePublished",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-12-29T03:09:19.437665Z",
-    "actor": "Other",
-    "perpetrator": null,
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [],
-    "parent_report_id": null,
-    "event_type": "attack",
-    "country": "Niger",
-    "city": null,
-    "lat": null,
-    "lng": null,
-    "locations": [],
-    "title": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
-    "summary": "Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid Tebboune, du chef de la diplomatie tchadienne Ahmat Kogri, et nigérienne, Bakary Yaou Sangaré.",
-    "sources": [
-      "RFI Afrique"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "fr",
-    "source_count": 1,
-    "report_urls": [
-      "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad",
-        "source": "RFI Afrique",
-        "title": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
-        "summary": "Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid Tebboune, du chef de la diplomatie tchadienne Ahmat Kogri, et nigérienne, Bakary Yaou Sangaré.",
-        "summary_basis": "source-excerpt",
-        "summary_language": "fr",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-12-29T03:09:19.437665Z",
-    "updated_at": "2026-12-29T03:09:19.437665Z",
-    "extraction_confidence": "low",
-    "victim_categories": [],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-12-29T03:09:19.437665Z",
-        "type": "event_created",
-        "source": "RFI Afrique"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "rfi.fr"
-    ],
-    "independent_source_count": 1,
-    "significance": "ROUTINE",
-    "significance_reasons": [
-      "limited currently observed significance"
     ]
   },
   {
@@ -47875,104 +48035,6 @@
     ]
   },
   {
-    "id": "1a000f1627ed4678b4d5a3a06ca6d6dc1a16b7c8",
-    "event_date": "2026-09-24",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "relative-today",
-    "published_at": "2026-09-24T18:00:36Z",
-    "published_date_source": "feed",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-09-24T17:28:03.775866Z",
-    "actor": "Other",
-    "perpetrator": null,
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [],
-    "parent_report_id": null,
-    "event_type": "security operation",
-    "country": "Burkina Faso",
-    "city": "Dori",
-    "lat": 14.0354,
-    "lng": -0.0345,
-    "locations": [
-      {
-        "name": "Dori",
-        "country": "Burkina Faso",
-        "lat": 14.0354,
-        "lng": -0.0345,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Reporting in Burkina Faso: when jihadist violence destroys the Great Green Wall",
-    "summary": "Abandoned sites, billions promised never arrived... In Burkina Faso, projects to restore degraded lands have stalled. The jihadist violence and the vagueness surrounding donor funding promises got the better of one of Africa's most ambitious ecological projects .",
-    "sources": [
-      "Jeune Afrique"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://www.jeuneafrique.com/1845416/societe/reportage-au-burkina-faso-quand-la-violence-jihadiste-detruit-la-grande-muraille-verte/"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://www.jeuneafrique.com/1845416/societe/reportage-au-burkina-faso-quand-la-violence-jihadiste-detruit-la-grande-muraille-verte/",
-        "source": "Jeune Afrique",
-        "title": "Reporting in Burkina Faso: when jihadist violence destroys the Great Green Wall",
-        "summary": "Abandoned sites, billions promised never arrived... In Burkina Faso, projects to restore degraded lands have stalled. The jihadist violence and the vagueness surrounding donor funding promises got the better of one of Africa's most ambitious ecological projects .",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-09-24T17:28:03.775866Z",
-    "updated_at": "2026-09-24T17:28:03.775866Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "armed_group"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-09-24T17:28:03.775866Z",
-        "type": "event_created",
-        "source": "Jeune Afrique"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "jeuneafrique.com"
-    ],
-    "independent_source_count": 1,
-    "significance": "ROUTINE",
-    "significance_reasons": [
-      "limited currently observed significance"
-    ]
-  },
-  {
     "id": "ef4429417893e117702cfe92a67b5e5dedd6e263",
     "event_date": "2026-09-23",
     "event_date_confidence": "explicit-text",
@@ -48161,106 +48223,6 @@
     "significance": "ROUTINE",
     "significance_reasons": [
       "limited currently observed significance"
-    ]
-  },
-  {
-    "id": "e863cb3a205c20effe288703690bf71e03349807",
-    "event_date": "2026-09-21",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-calendar-date",
-    "published_at": "2026-09-25T16:59:18Z",
-    "published_date_source": "feed",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-09-25T18:31:08.581066Z",
-    "actor": "State",
-    "perpetrator": "State",
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [
-      "State"
-    ],
-    "parent_report_id": null,
-    "event_type": "offensive/campaign",
-    "country": "Mali",
-    "city": "Kidal",
-    "lat": 18.4411,
-    "lng": 1.4078,
-    "locations": [
-      {
-        "name": "Kidal",
-        "country": "Mali",
-        "lat": 18.4411,
-        "lng": 1.4078,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Offensive in Dandougou and Kidal: FAMa pound terrorist hideouts and destroy important war materials",
-    "summary": "The General Staff of the Armed Forces informs the national opinion that the Malian Armed Forces (FAMa), supported by their partners, are continuing the permanent operations of surveillance, control and security of the national territory as part of Operation Dougoukoloko On Monday, September 21, 2026, the exploitation of precise intelligence made it possible to locate, east of the city of Kidal, two areas of withdrawal of armed terrorist groups housing war and logistics equipment.",
-    "sources": [
-      "Bamada"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://bamada.net/offensive-a-dandougou-et-kidal-les-fama-pilonnent-des-repaires-terroristes-et-detruisent-dimportants-materiels-de-guerre"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://bamada.net/offensive-a-dandougou-et-kidal-les-fama-pilonnent-des-repaires-terroristes-et-detruisent-dimportants-materiels-de-guerre",
-        "source": "Bamada",
-        "title": "Offensive in Dandougou and Kidal: FAMa pound terrorist hideouts and destroy important war materials",
-        "summary": "The General Staff of the Armed Forces informs the national opinion that the Malian Armed Forces (FAMa), supported by their partners, are continuing the permanent operations of surveillance, control and security of the national territory as part of Operation Dougoukoloko On Monday, September 21, 2026, the exploitation of precise intelligence made it possible to locate, east of the city of Kidal, two areas of withdrawal of armed terrorist groups housing war and logistics equipment.",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-09-25T18:31:08.581066Z",
-    "updated_at": "2026-09-25T18:31:08.581066Z",
-    "extraction_confidence": "moderate",
-    "victim_categories": [
-      "armed_group"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-09-25T18:31:08.581066Z",
-        "type": "event_created",
-        "source": "Bamada"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "moderate",
-    "independent_source_domains": [
-      "bamada.net"
-    ],
-    "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "strategic/severe event pattern"
     ]
   },
   {

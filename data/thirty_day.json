@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-30T22:25:14.617333Z",
+  "generated_at": "2026-12-31T06:46:29.518281Z",
   "window_days": 30,
-  "cutoff": "2026-11-30",
-  "reports": 886,
-  "incident_reports": 230,
-  "candidate_events": 147,
-  "corroborated_events": 39,
-  "mapped_events": 101,
-  "mapped_locations": 163,
+  "cutoff": "2026-12-01",
+  "reports": 893,
+  "incident_reports": 232,
+  "candidate_events": 144,
+  "corroborated_events": 38,
+  "mapped_events": 99,
+  "mapped_locations": 158,
   "distinct_sources": 144,
   "by_actor": {
-    "State": 84,
-    "Other": 36,
+    "State": 82,
+    "Other": 35,
     "JNIM": 18,
     "IS Sahel": 5,
     "Africa Corps/Wagner": 4
   },
   "by_country": {
-    "Mali": 119,
-    "Niger": 15,
+    "Mali": 117,
+    "Niger": 14,
     "Burkina Faso": 13
   },
   "by_event_type": {
-    "security operation": 56,
+    "security operation": 55,
     "kidnapping": 27,
-    "attack": 25,
+    "attack": 24,
     "clash": 11,
     "civilian targeting": 7,
     "air/drone strike": 6,
-    "raid": 5,
+    "raid": 4,
     "territorial seizure/blockade": 4,
     "IED/explosion": 3,
     "offensive/campaign": 3
   },
   "by_language": {
-    "fr": 681,
-    "en": 116,
-    "ar": 89
+    "fr": 686,
+    "en": 117,
+    "ar": 90
   },
   "by_confidence": {
-    "low": 72,
-    "moderate": 61,
+    "low": 70,
+    "moderate": 60,
     "moderate-high": 10,
     "high": 4
   },
@@ -53,7 +53,7 @@
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 67
+      "count": 68
     },
     {
       "source_code": "SRC-0005",
@@ -81,11 +81,6 @@
       "count": 19
     },
     {
-      "source_code": "SRC-0011",
-      "source": "LeFaso.net",
-      "count": 18
-    },
-    {
       "source_code": "SRC-0014",
       "source": "Agence Nigérienne de Presse",
       "count": 18
@@ -101,6 +96,11 @@
       "count": 17
     },
     {
+      "source_code": "SRC-0011",
+      "source": "LeFaso.net",
+      "count": 17
+    },
+    {
       "source_code": "SRC-0013",
       "source": "Wakat Sera",
       "count": 17
@@ -113,11 +113,11 @@
     },
     {
       "location": "Bamako",
-      "count": 21
+      "count": 19
     },
     {
       "location": "Kidal",
-      "count": 16
+      "count": 18
     },
     {
       "location": "Timbuktu",
@@ -157,11 +157,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-01",
-      "reports": 30,
-      "events": 3
-    },
     {
       "date": "2026-12-02",
       "reports": 21,
@@ -290,25 +285,130 @@
     {
       "date": "2026-12-27",
       "reports": 24,
-      "events": 6
+      "events": 5
     },
     {
       "date": "2026-12-28",
       "reports": 54,
-      "events": 7
+      "events": 8
     },
     {
       "date": "2026-12-29",
-      "reports": 54,
+      "reports": 55,
       "events": 3
     },
     {
       "date": "2026-12-30",
-      "reports": 30,
-      "events": 2
+      "reports": 37,
+      "events": 3
+    },
+    {
+      "date": "2026-12-31",
+      "reports": 2,
+      "events": 0
     }
   ],
   "latest_events": [
+    {
+      "id": "ae4f51b428b9a857a3278a817e7ffb9702230d45",
+      "event_date": "2026-12-30",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2026-12-30T23:46:54Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-31T06:42:10.384451Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": "State",
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "attack",
+      "country": "Mali",
+      "city": "Kidal",
+      "lat": 18.4411,
+      "lng": 1.4078,
+      "locations": [
+        {
+          "name": "Kidal",
+          "country": "Mali",
+          "lat": 18.4411,
+          "lng": 1.4078,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Drone attack on Nampala: The Malian army announces that it has struck a hideout of the attackers",
+      "summary": ". The Malian army says it carried out three strikes against armed terrorist groups between Tuesday and Wednesday, two near Nampala and one near Kidal. The General Staff of the Armed Forces announced this in a statement dated 30 December 2026.",
+      "sources": [
+        "Malijet"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://malijet.com/actualte_dans_les_regions_du_mali/313503-attaque-de-drones-contre-nampala-larmee-malienne-annonce.html"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313503-attaque-de-drones-contre-nampala-larmee-malienne-annonce.html",
+          "source": "Malijet",
+          "title": "Drone attack on Nampala: The Malian army announces that it has struck a hideout of the attackers",
+          "summary": ". The Malian army says it carried out three strikes against armed terrorist groups between Tuesday and Wednesday, two near Nampala and one near Kidal. The General Staff of the Armed Forces announced this in a statement dated 30 December 2026.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2026-12-31T06:42:10.384451Z",
+      "updated_at": "2026-12-31T06:42:10.384451Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-31T06:42:10.384451Z",
+          "type": "event_created",
+          "source": "Malijet"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "malijet.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
+      ]
+    },
     {
       "id": "248d61fba140f7ad52e27f79baa4adc9481e4d11",
       "event_date": "2026-12-30",
@@ -795,6 +895,127 @@
       "significance": "MAJOR",
       "significance_reasons": [
         "strategic/severe event pattern"
+      ]
+    },
+    {
+      "id": "3f778c003996713b79b816d27873757ccae4f00e",
+      "event_date": "2026-12-28",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "relative-weekday",
+      "published_at": "2026-12-30T18:33:14.772694Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-31T06:42:19.597847Z",
+      "actor": "JNIM",
+      "perpetrator": "JNIM",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "JNIM"
+      ],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": "Kidal",
+      "lat": 18.4411,
+      "lng": 1.4078,
+      "locations": [
+        {
+          "name": "Kidal",
+          "country": "Mali",
+          "lat": 18.4411,
+          "lng": 1.4078,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "With Russian support, the Malian army escalates its air war in Kidal",
+      "summary": "With the support of the Russian \"African Corps\" forces, the Malian army has intensified its airstrikes on the positions of armed groups in the Kidal region in the north of the country, amid reports of civilian casualties resulting from the shelling near the Algerian border. Radio France Internationale (RFI) reported that since last week, the Malian army has carried out a series of airstrikes targeting the \"Group for the Support of Islam and Muslims\" (GSIM), which is linked to Al-Qaeda, and militants from the National Movement for the Liberation of Azawad (MNLA), who are seeking independence.",
+      "sources": [
+        "إرم نيوز"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.eremnews.com/news/world/vsv9gci"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.eremnews.com/news/world/vsv9gci",
+          "source": "إرم نيوز",
+          "title": "With Russian support, the Malian army escalates its air war in Kidal",
+          "summary": "With the support of the Russian \"African Corps\" forces, the Malian army has intensified its airstrikes on the positions of armed groups in the Kidal region in the north of the country, amid reports of civilian casualties resulting from the shelling near the Algerian border. Radio France Internationale (RFI) reported that since last week, the Malian army has carried out a series of airstrikes targeting the \"Group for the Support of Islam and Muslims\" (GSIM), which is linked to Al-Qaeda, and militants from the National Movement for the Liberation of Azawad (MNLA), who are seeking independence.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": 5,
+          "fatalities_max": 5,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": true,
+          "casualty_claims": [
+            {
+              "kind": "fatalities",
+              "count": 5,
+              "victim_text": "civilians",
+              "claimant": "إرم نيوز",
+              "status": "reported",
+              "evidence": "one civilian was killed and others were injured, while local sources reported that between four and five civilians were killed, in addition to the destruction of dozens of shops in the local market. Talahindak is one of the go"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-31T06:42:19.597847Z",
+      "updated_at": "2026-12-31T06:42:19.597847Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian",
+        "armed_group"
+      ],
+      "civilian_targeting_flag": true,
+      "casualty_claims": [
+        {
+          "kind": "fatalities",
+          "count": 5,
+          "victim_text": "civilians",
+          "claimant": "إرم نيوز",
+          "status": "reported",
+          "evidence": "one civilian was killed and others were injured, while local sources reported that between four and five civilians were killed, in addition to the destruction of dozens of shops in the local market. Talahindak is one of the go",
+          "source": "إرم نيوز"
+        }
+      ],
+      "fatalities_min": 5,
+      "fatalities_max": 5,
+      "fatalities_best": 5,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2026-12-31T06:42:19.597847Z",
+          "type": "event_created",
+          "source": "إرم نيوز"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "eremnews.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
       ]
     },
     {
@@ -1560,14 +1781,14 @@
       ]
     },
     {
-      "id": "f4773e71c7fe2ed1c292c59222b3746d9ab87fc9",
+      "id": "895b7b568e6da81b3aa38d509a9a56fb1dcb61fd",
       "event_date": "2026-12-27",
       "event_date_confidence": "explicit-text",
       "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-12-29T11:17:52Z",
-      "published_date_source": "opengraph",
+      "published_at": "2026-12-28T21:33:01Z",
+      "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T12:46:45.021654Z",
+      "collected_at": "2026-12-29T03:09:19.437665Z",
       "actor": "Other",
       "perpetrator": null,
       "target": null,
@@ -1581,20 +1802,39 @@
       "lat": null,
       "lng": null,
       "locations": [],
-      "title": "Africa: Deadly attack on the Chadian army – Algeria acts as mediator between Niger and Chad",
-      "summary": "Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid Tebboune, du chef de la diplomatie tchadienne Ahmat Kogri, et nigérienne, Bakary Yaou Sangaré.",
+      "title": "Deadly attack on the Chadian army: Algeria acts as mediator between Niger and Chad",
+      "summary": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid…",
       "sources": [
+        "RFI Afrique",
         "AllAfrica (Édition Française)"
       ],
       "languages": [
         "fr"
       ],
       "summary_language": "fr",
-      "source_count": 1,
+      "source_count": 2,
       "report_urls": [
+        "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad",
         "https://fr.allafrica.com/stories/202612290248.html"
       ],
       "report_summaries": [
+        {
+          "url": "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad",
+          "source": "RFI Afrique",
+          "title": "Deadly attack on the Chadian army: Algeria acts as mediator between Niger and Chad",
+          "summary": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid…",
+          "summary_basis": "source-excerpt",
+          "summary_language": "fr",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
         {
           "url": "https://fr.allafrica.com/stories/202612290248.html",
           "source": "AllAfrica (Édition Française)",
@@ -1613,7 +1853,7 @@
           "casualty_claims": []
         }
       ],
-      "created_at": "2026-12-29T12:46:45.021654Z",
+      "created_at": "2026-12-29T03:09:19.437665Z",
       "updated_at": "2026-12-29T12:46:45.021654Z",
       "extraction_confidence": "low",
       "victim_categories": [],
@@ -1629,20 +1869,26 @@
       "casualty_disputed": false,
       "revision_history": [
         {
-          "at": "2026-12-29T12:46:45.021654Z",
+          "at": "2026-12-29T03:09:19.437665Z",
           "type": "event_created",
+          "source": "RFI Afrique"
+        },
+        {
+          "at": "2026-12-29T12:46:45.021654Z",
+          "type": "corroboration_or_geography_update",
           "source": "AllAfrica (Édition Française)"
         }
       ],
-      "corroboration": "single-source",
-      "confidence": "low",
+      "corroboration": "limited corroboration",
+      "confidence": "moderate",
       "independent_source_domains": [
+        "rfi.fr",
         "fr.allafrica.com"
       ],
-      "independent_source_count": 1,
-      "significance": "ROUTINE",
+      "independent_source_count": 2,
+      "significance": "SIGNIFICANT",
       "significance_reasons": [
-        "limited currently observed significance"
+        "operational security event"
       ]
     },
     {
@@ -1751,92 +1997,6 @@
       "significance_reasons": [
         "strategic/severe event pattern",
         "multi-location activity"
-      ]
-    },
-    {
-      "id": "895b7b568e6da81b3aa38d509a9a56fb1dcb61fd",
-      "event_date": "2026-12-27",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-12-28T21:33:01Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T03:09:19.437665Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "attack",
-      "country": "Niger",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
-      "summary": "Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid Tebboune, du chef de la diplomatie tchadienne Ahmat Kogri, et nigérienne, Bakary Yaou Sangaré.",
-      "sources": [
-        "RFI Afrique"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "fr",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad",
-          "source": "RFI Afrique",
-          "title": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
-          "summary": "Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid Tebboune, du chef de la diplomatie tchadienne Ahmat Kogri, et nigérienne, Bakary Yaou Sangaré.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "fr",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-29T03:09:19.437665Z",
-      "updated_at": "2026-12-29T03:09:19.437665Z",
-      "extraction_confidence": "low",
-      "victim_categories": [],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-29T03:09:19.437665Z",
-          "type": "event_created",
-          "source": "RFI Afrique"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "rfi.fr"
-      ],
-      "independent_source_count": 1,
-      "significance": "ROUTINE",
-      "significance_reasons": [
-        "limited currently observed significance"
       ]
     },
     {
@@ -3698,101 +3858,81 @@
       "significance_reasons": [
         "strategic/severe event pattern"
       ]
-    },
-    {
-      "id": "6f38f8b07a3571f6485b6c15a5cf9d88c1c63be7",
-      "event_date": "2026-12-23",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": "2026-12-24T10:03:00Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-24T11:43:57.368099Z",
-      "actor": "State",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Mali: The army announces two strikes against armed groups near Tinzaouatène and Konna",
-      "summary": ". The report on the military operations from 21 to 23 December 2026 states that three enemy vehicles were neutralised in the north, and that there was a targeted operation against fighters on motorbikes in the centre. The first strike took place on the night of 21–22 December, 45 kilometres south of Tinzaouatène.",
-      "sources": [
-        "Malijet"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://malijet.com/actualte_dans_les_regions_du_mali/313415-mali-larmee-annonce-deux-frappes-contre-des-groupes-armes.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313415-mali-larmee-annonce-deux-frappes-contre-des-groupes-armes.html",
-          "source": "Malijet",
-          "title": "Mali: The army announces two strikes against armed groups near Tinzaouatène and Konna",
-          "summary": ". The report on the military operations from 21 to 23 December 2026 states that three enemy vehicles were neutralised in the north, and that there was a targeted operation against fighters on motorbikes in the centre. The first strike took place on the night of 21–22 December, 45 kilometres south of Tinzaouatène.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-24T11:43:57.368099Z",
-      "updated_at": "2026-12-24T11:43:57.368099Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "security_force",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-24T11:43:57.368099Z",
-          "type": "event_created",
-          "source": "Malijet"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "malijet.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "ROUTINE",
-      "significance_reasons": [
-        "limited currently observed significance"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2026-12-31T06:12:40Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-31T06:42:10.306754Z",
+      "discovered_at": "2026-12-31T06:42:10.306754Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0010",
+      "source": "Burkina24",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": null,
+      "event_type": "abuses/war crimes",
+      "candidate_event": false,
+      "title": "Burkina Faso: 142 people convicted of terrorist offences in 2023",
+      "url": "https://burkina24.com/2026/12/31/burkina-faso-142-personnes-condamnees-pour-des-infractions-terroristes-en-2026/"
+    },
+    {
+      "published_at": "2026-12-31T04:36:33Z",
+      "published_date_source": "opengraph",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-31T06:42:16.790356Z",
+      "discovered_at": "2026-12-31T06:42:16.790356Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0121",
+      "source": "AllAfrica (English Edition)",
+      "language": "en",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Mali: Concerns Mount Over Wave of Arrests By Mali's Intelligence Services",
+      "url": "https://allafrica.com/stories/202612310028.html"
+    },
+    {
+      "published_at": "2026-12-30T23:46:54Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-31T06:42:10.384451Z",
+      "discovered_at": "2026-12-31T06:42:10.384451Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": "Other",
+      "country": "Mali",
+      "city": "Kidal",
+      "event_type": "attack",
+      "candidate_event": true,
+      "title": "Drone attack on Nampala: The Malian army announces that it has struck a hideout of the attackers",
+      "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313503-attaque-de-drones-contre-nampala-larmee-malienne-annonce.html"
+    },
+    {
+      "published_at": "2026-12-30T22:01:11Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-31T06:42:10.712487Z",
+      "discovered_at": "2026-12-31T06:42:10.712487Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": null,
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "Burkina Faso: Over 200 Vehicles to Strengthen the Army's Logistics",
+      "url": "https://bamada.net/burkina-armee-200-vehicules-logistiques"
+    },
     {
       "published_at": "2026-12-30T21:34:06Z",
       "published_date_source": "jsonld:datePublished",
@@ -3810,6 +3950,24 @@
       "candidate_event": true,
       "title": "Operation Dougoukoloko: FAMa strike in Nampala and Kidal and maintain pressure on terrorist groups",
       "url": "https://bamada.net/operation-dougoukoloko-fama-frappes-nampala-kidal"
+    },
+    {
+      "published_at": "2026-12-30T20:48:26Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-31T06:42:17.372527Z",
+      "discovered_at": "2026-12-31T06:42:17.372527Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0188",
+      "source": "Libreinfo.net",
+      "language": "fr",
+      "actor": null,
+      "country": null,
+      "city": null,
+      "event_type": "clash",
+      "candidate_event": false,
+      "title": "Burkina Faso: 8 people sentenced to life imprisonment for terrorism",
+      "url": "https://libreinfo.net/burkina-8-personnes-ecopent-de-la-prison-a-vie-pour-terrorisme/"
     },
     {
       "published_at": "2026-12-30T20:35:29Z",
@@ -3920,6 +4078,24 @@
       "url": "https://www.tsa-algerie.com/terrorisme-au-sahel-lenquete-du-washington-post-qui-accable-lukraine/"
     },
     {
+      "published_at": "2026-12-30T18:33:14.772694Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-31T06:42:19.597847Z",
+      "discovered_at": "2026-12-31T06:42:19.597847Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0215",
+      "source": "إرم نيوز",
+      "language": "ar",
+      "actor": "JNIM",
+      "country": "Mali",
+      "city": "Kidal",
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "With Russian support, the Malian army escalates its air war in Kidal",
+      "url": "https://www.eremnews.com/news/world/vsv9gci"
+    },
+    {
       "published_at": "2026-12-30T18:19:24Z",
       "published_date_source": "feed",
       "published_time_precision": "datetime",
@@ -4026,6 +4202,24 @@
       "candidate_event": false,
       "title": "Second session of CASEM 2026: The Ministry of War and Patriotic Defence takes stock and outlines its outlook for 2027",
       "url": "https://www.sidwaya.info/2026/12/30/deuxieme-session-du-casem-2026-le-ministere-de-la-guerre-et-de-la-defense-patriotique-fait-le-bilan-et-trace-ses-perspectives-pour-2027/"
+    },
+    {
+      "published_at": "2026-12-30T16:12:31Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-31T06:42:12.982747Z",
+      "discovered_at": "2026-12-31T06:42:12.982747Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0188",
+      "source": "Libreinfo.net",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": "law enforcement",
+      "candidate_event": false,
+      "title": "Burkina Faso: Over 25,000 patrols to be carried out by the National Police in 2026",
+      "url": "https://libreinfo.net/burkina-plus-de-25-000-patrouilles-effectuees-par-la-police-nationale-en-2026/"
     },
     {
       "published_at": "2026-12-30T16:02:56Z",
@@ -4136,6 +4330,24 @@
       "url": "https://malijet.com/les_faits_divers_au_mali/313497-mali-un-bus-de-forains-attaque-entre-sofara-et-djenne-le.html"
     },
     {
+      "published_at": "2026-12-30T13:22:28Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-31T06:42:10.651871Z",
+      "discovered_at": "2026-12-31T06:42:10.651871Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0188",
+      "source": "Libreinfo.net",
+      "language": "fr",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Patriotic Support Fund: over 300 billion CFA francs to be raised in 2026",
+      "url": "https://libreinfo.net/fonds-de-soutien-patriotique-plus-de-300-milliards-de-fcfa-mobilises-en-2026/"
+    },
+    {
       "published_at": "2026-12-30T12:51:16Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -4188,6 +4400,24 @@
       "candidate_event": false,
       "title": "Wuru emerges as security flashpoint amid concerns over jihadists infiltration along Ghana-Burkina Faso border",
       "url": "https://www.myjoyonline.com/wuru-emerges-as-security-flashpoint-amid-concerns-over-jihadists-infiltration-along-ghana-burkina-faso-border/"
+    },
+    {
+      "published_at": "2026-12-30T12:18:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2026-12-31T06:42:21.179030Z",
+      "discovered_at": "2026-12-31T06:42:21.179030Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0130",
+      "source": "Modern Ghana",
+      "language": "en",
+      "actor": "JNIM",
+      "country": "Mali",
+      "city": "Gao",
+      "event_type": "air/drone strike",
+      "candidate_event": false,
+      "title": "Death from Above: Mali’s Drone War in December 2026",
+      "url": "https://www.modernghana.com/news/1557790/death-from-above-malis-drone-war-in-december.html"
     },
     {
       "published_at": "2026-12-30T11:55:04Z",
@@ -4350,168 +4580,6 @@
       "candidate_event": false,
       "title": "Strikes on Cuba: China criticises the United States at the UN",
       "url": "https://malijet.com/actualite_internationale/313486-frappes-sur-cuba-la-chine-charge-les-etats-unis-a-lonu.html"
-    },
-    {
-      "published_at": "2026-12-29T23:13:28Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-30T06:45:57.264513Z",
-      "discovered_at": "2026-12-30T06:45:57.264513Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Algeria: Tebboune accuses the secret services of a Maghreb country of wanting to reactivate MUJAO",
-      "url": "https://malijet.com/actualite_internationale/313485-algerie-tebboune-accuse-les-services-secrets-dun-pays-mag.html"
-    },
-    {
-      "published_at": "2026-12-29T21:39:07Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T22:23:49.085067Z",
-      "discovered_at": "2026-12-29T22:23:49.085067Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0013",
-      "source": "Wakat Sera",
-      "language": "fr",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Protection of refugees: reconciling national security imperatives with Burkina Faso's international obligations",
-      "url": "https://www.wakatsera.com/protection-des-refugies-concilier-les-imperatifs-de-securite-nationale-avec-les-obligations-internationales-du-burkina/"
-    },
-    {
-      "published_at": "2026-12-29T21:30:49Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T21:38:20.945570Z",
-      "discovered_at": "2026-12-29T21:38:20.945570Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0215",
-      "source": "Euronews.com",
-      "language": "ar",
-      "actor": "State",
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": "kidnapping",
-      "candidate_event": true,
-      "title": "Tebboune reveals a \"terrorist plot\" to target Algeria in Niger... kidnapping officials and attacking an oil facility",
-      "url": "https://arabic.euronews.com/2026/12/29/bonn-reveals-a-terrorist-plot-to-target-algeria-from-within-niger"
-    },
-    {
-      "published_at": "2026-12-29T21:12:16Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T21:38:18.581712Z",
-      "discovered_at": "2026-12-29T21:38:18.581712Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0038",
-      "source": "APAnews (FR)",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": "Dosso",
-      "event_type": "law enforcement",
-      "candidate_event": false,
-      "title": "Niger: 5.8 kg of cocaine and over 132,000 tablets seized in four days",
-      "url": "https://fr.apanews.net/news/niger-58-kg-de-cocaine-et-plus-de-132-000-comprimes-saisis-en-quatre-jours/"
-    },
-    {
-      "published_at": "2026-12-29T20:00:10Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T21:38:15.072136Z",
-      "discovered_at": "2026-12-29T21:38:15.072136Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Kati",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: a look back at the key events of 2026",
-      "url": "https://bamada.net/mali-retour-sur-des-evenements-marquants-de-2026"
-    },
-    {
-      "published_at": "2026-12-29T18:28:37Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T21:38:13.088112Z",
-      "discovered_at": "2026-12-29T21:38:13.088112Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0064",
-      "source": "Africa Defense Forum (ADF Magazine)",
-      "language": "en",
-      "actor": "Africa Corps/Wagner",
-      "country": "Mali",
-      "city": "Gao",
-      "event_type": "security operation",
-      "candidate_event": true,
-      "title": "Militant Groups’ Drone Attacks Surge in Mali",
-      "url": "https://adf-magazine.com/2026/12/militant-groups-drone-attacks-surge-in-mali/"
-    },
-    {
-      "published_at": "2026-12-29T18:22:50Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T21:38:12.747239Z",
-      "discovered_at": "2026-12-29T21:38:12.747239Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0064",
-      "source": "Africa Defense Forum (ADF Magazine)",
-      "language": "en",
-      "actor": "JNIM",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": "territorial seizure/blockade",
-      "candidate_event": false,
-      "title": "Think Tank Urges Sahel States to Pursue Talks With JNIM",
-      "url": "https://adf-magazine.com/2026/12/think-tank-urges-sahel-states-to-pursue-talks-with-jnim/"
-    },
-    {
-      "published_at": "2026-12-29T17:59:49Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-30T16:22:06.362200Z",
-      "discovered_at": "2026-12-30T16:22:06.362200Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0005",
-      "source": "Maliweb",
-      "language": "fr",
-      "actor": null,
-      "country": null,
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "The United States stands alone before the UN Security Council on Cuba",
-      "url": "https://www.maliweb.net/international/les-etats-unis-isoles-devant-le-conseil-de-securite-de-lonu-sur-cuba-3123331.html"
-    },
-    {
-      "published_at": "2026-12-29T17:38:25Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-29T21:38:18.953798Z",
-      "discovered_at": "2026-12-29T21:38:18.953798Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": null,
-      "country": null,
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "Putin holds talks with Díaz-Canel and reaffirms Moscow’s solidarity with Cuba following US strikes",
-      "url": "https://bamada.net/poutine-sentretient-avec-diaz-canel-et-reaffirme-la-solidarite-de-moscou-avec-cuba-apres-les-frappes-americaines"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
