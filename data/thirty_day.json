@@ -1,33 +1,33 @@
 {
-  "generated_at": "2027-01-01T13:04:23.214707Z",
+  "generated_at": "2027-01-01T22:28:38.100602Z",
   "window_days": 30,
   "cutoff": "2026-12-02",
-  "reports": 896,
-  "incident_reports": 221,
-  "candidate_events": 144,
+  "reports": 898,
+  "incident_reports": 225,
+  "candidate_events": 150,
   "corroborated_events": 38,
-  "mapped_events": 98,
-  "mapped_locations": 157,
+  "mapped_events": 100,
+  "mapped_locations": 159,
   "distinct_sources": 145,
   "by_actor": {
-    "State": 82,
-    "Other": 36,
+    "State": 86,
+    "Other": 38,
     "JNIM": 17,
     "IS Sahel": 5,
     "Africa Corps/Wagner": 4
   },
   "by_country": {
-    "Mali": 115,
+    "Mali": 121,
     "Burkina Faso": 15,
     "Niger": 14
   },
   "by_event_type": {
-    "security operation": 55,
+    "security operation": 60,
     "kidnapping": 27,
     "attack": 24,
     "clash": 12,
+    "air/drone strike": 7,
     "civilian targeting": 7,
-    "air/drone strike": 6,
     "raid": 4,
     "territorial seizure/blockade": 4,
     "IED/explosion": 3,
@@ -36,11 +36,11 @@
   "by_language": {
     "fr": 686,
     "en": 121,
-    "ar": 89
+    "ar": 91
   },
   "by_confidence": {
-    "low": 71,
-    "moderate": 59,
+    "low": 74,
+    "moderate": 62,
     "moderate-high": 10,
     "high": 4
   },
@@ -48,32 +48,32 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 83
+      "count": 86
     },
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 66
+      "count": 67
     },
     {
       "source_code": "SRC-0005",
       "source": "Maliweb",
-      "count": 63
+      "count": 61
     },
     {
       "source_code": "SRC-0092",
       "source": "La Nouvelle Tribune (Bénin)",
-      "count": 37
-    },
-    {
-      "source_code": "SRC-0075",
-      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "count": 25
+      "count": 36
     },
     {
       "source_code": "SRC-0001",
       "source": "RFI Afrique",
-      "count": 23
+      "count": 24
+    },
+    {
+      "source_code": "SRC-0075",
+      "source": "AMAP (Agence Malienne de Presse et de Publicité)",
+      "count": 24
     },
     {
       "source_code": "SRC-0011",
@@ -109,7 +109,7 @@
   "top_locations": [
     {
       "location": "Mali",
-      "count": 39
+      "count": 43
     },
     {
       "location": "Bamako",
@@ -140,6 +140,10 @@
       "count": 7
     },
     {
+      "location": "Ménaka",
+      "count": 7
+    },
+    {
       "location": "Niamey",
       "count": 7
     },
@@ -149,10 +153,6 @@
     },
     {
       "location": "Fada N'Gourma",
-      "count": 6
-    },
-    {
-      "location": "Mopti",
       "count": 6
     }
   ],
@@ -290,21 +290,21 @@
     {
       "date": "2026-12-29",
       "reports": 56,
-      "events": 3
+      "events": 5
     },
     {
       "date": "2026-12-30",
       "reports": 39,
-      "events": 3
+      "events": 5
     },
     {
       "date": "2026-12-31",
       "reports": 30,
-      "events": 1
+      "events": 3
     },
     {
       "date": "2027-01-01",
-      "reports": 10,
+      "reports": 21,
       "events": 1
     }
   ],
@@ -396,6 +396,188 @@
       ]
     },
     {
+      "id": "666147a89585c1c25b2efe11137d3b42ac0fe451",
+      "event_date": "2026-12-31",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2027-01-01T12:43:21Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T22:25:05.547504Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Mali: The army says it has struck fighters hiding in the vegetation in In Tebezas",
+      "summary": "Mali: The army says it struck fighters hiding in the vegetation at In Tebezas. The Malian army claims to have struck three positions of armed terrorist groups on 30 and 31 December 2026. The General Staff of the Armed Forces announced this in a statement on Friday, 1 January.",
+      "sources": [
+        "Malijet"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://malijet.com/actualte_dans_les_regions_du_mali/313517-mali-larmee-dit-avoir-frappe-des-combattants-caches-sous.html"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313517-mali-larmee-dit-avoir-frappe-des-combattants-caches-sous.html",
+          "source": "Malijet",
+          "title": "Mali: The army says it has struck fighters hiding in the vegetation in In Tebezas",
+          "summary": "Mali: The army says it struck fighters hiding in the vegetation at In Tebezas. The Malian army claims to have struck three positions of armed terrorist groups on 30 and 31 December 2026. The General Staff of the Armed Forces announced this in a statement on Friday, 1 January.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2027-01-01T22:25:05.547504Z",
+      "updated_at": "2027-01-01T22:25:05.547504Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2027-01-01T22:25:05.547504Z",
+          "type": "event_created",
+          "source": "Malijet"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "malijet.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "ROUTINE",
+      "significance_reasons": [
+        "limited currently observed significance"
+      ]
+    },
+    {
+      "id": "de58af7c210fa04c5f15849f3f8bdbba238433b2",
+      "event_date": "2026-12-31",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2027-01-01T13:47:29Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T22:25:05.424539Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Gold panning: 662 dredgers and accessories destroyed to save Mali's waterways",
+      "summary": "The Malian authorities destroyed 662 dredgers and accessories in 2026, during 35 joint missions. The Transitional President, Army General Assimi Goïta, gave this report on Thursday, 31 December 2026, in his New Year's message. He reiterated the rule: the law prohibits the extraction of gold by dredging in the country's waterways.",
+      "sources": [
+        "Malijet"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://malijet.com/a_la_une_du_mali/313519-orpaillage-662-dragues-et-accessoires-detruits-pour-sauver.html"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://malijet.com/a_la_une_du_mali/313519-orpaillage-662-dragues-et-accessoires-detruits-pour-sauver.html",
+          "source": "Malijet",
+          "title": "Gold panning: 662 dredgers and accessories destroyed to save Mali's waterways",
+          "summary": "The Malian authorities destroyed 662 dredgers and accessories in 2026, during 35 joint missions. The Transitional President, Army General Assimi Goïta, gave this report on Thursday, 31 December 2026, in his New Year's message. He reiterated the rule: the law prohibits the extraction of gold by dredging in the country's waterways.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2027-01-01T22:25:05.424539Z",
+      "updated_at": "2027-01-01T22:25:05.424539Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2027-01-01T22:25:05.424539Z",
+          "type": "event_created",
+          "source": "Malijet"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "malijet.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "ROUTINE",
+      "significance_reasons": [
+        "limited currently observed significance"
+      ]
+    },
+    {
       "id": "99ba35bea24702740b4b0b5d72362c65451d2829",
       "event_date": "2026-12-31",
       "event_date_confidence": "publication-proxy",
@@ -479,6 +661,188 @@
       "significance": "MAJOR",
       "significance_reasons": [
         "strategic/severe event pattern"
+      ]
+    },
+    {
+      "id": "84978d1742db4db1561287ffd2852ef520c832e6",
+      "event_date": "2026-12-30",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "relative-weekday",
+      "published_at": "2027-01-01T18:37:09Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T22:25:05.812700Z",
+      "actor": "State",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Mali: The army announces the killing of militants in airstrikes in the east of the country",
+      "summary": "The Malian army announced that it had carried out a series of military strikes targeting locations and groups belonging to armed groups as part of Operation Dogokoloko. In a statement on Friday, it explained that on the evening of Wednesday, 30 December, the Malian Armed Forces carried out two strikes in the N'Tebizas sector. The first targeted a group of armed men who were taking cover in vegetation, resulting in the deaths of several of them.",
+      "sources": [
+        "Sahara Medias (صحراء ميديا)"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://saharamedias.net/272580/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://saharamedias.net/272580/",
+          "source": "Sahara Medias (صحراء ميديا)",
+          "title": "Mali: The army announces the killing of militants in airstrikes in the east of the country",
+          "summary": "The Malian army announced that it had carried out a series of military strikes targeting locations and groups belonging to armed groups as part of Operation Dogokoloko. In a statement on Friday, it explained that on the evening of Wednesday, 30 December, the Malian Armed Forces carried out two strikes in the N'Tebizas sector. The first targeted a group of armed men who were taking cover in vegetation, resulting in the deaths of several of them.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2027-01-01T22:25:05.812700Z",
+      "updated_at": "2027-01-01T22:25:05.812700Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2027-01-01T22:25:05.812700Z",
+          "type": "event_created",
+          "source": "Sahara Medias (صحراء ميديا)"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "saharamedias.net"
+      ],
+      "independent_source_count": 1,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
+      ]
+    },
+    {
+      "id": "10fefd93e44024347f8f6696a445500518e3ea40",
+      "event_date": "2026-12-30",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2027-01-01T13:20:57Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T22:25:05.631039Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Securing the territory: FAMa carry out new strikes in In Tebezas and Diabaly",
+      "summary": "The General Staff of the Armed Forces informs the nation that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. On the evening of Wednesday, 30 December 2026, two strikes were carried out in the In Tebezas area. .",
+      "sources": [
+        "Bamada"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://bamada.net/securisation-du-territoire-les-fama-menent-de-nouvelles-frappes-a-in-tebezas-et-diabaly"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://bamada.net/securisation-du-territoire-les-fama-menent-de-nouvelles-frappes-a-in-tebezas-et-diabaly",
+          "source": "Bamada",
+          "title": "Securing the territory: FAMa carry out new strikes in In Tebezas and Diabaly",
+          "summary": "The General Staff of the Armed Forces informs the nation that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. On the evening of Wednesday, 30 December 2026, two strikes were carried out in the In Tebezas area. .",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "armed_group"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2027-01-01T22:25:05.631039Z",
+      "updated_at": "2027-01-01T22:25:05.631039Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "armed_group"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2027-01-01T22:25:05.631039Z",
+          "type": "event_created",
+          "source": "Bamada"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "bamada.net"
+      ],
+      "independent_source_count": 1,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
       ]
     },
     {
@@ -768,6 +1132,226 @@
       "confidence": "low",
       "independent_source_domains": [
         "malijet.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "ROUTINE",
+      "significance_reasons": [
+        "limited currently observed significance"
+      ]
+    },
+    {
+      "id": "e4b5b350f48e35bbb596202f4a30f88230724acb",
+      "event_date": "2026-12-29",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "relative-weekday",
+      "published_at": "2027-01-01T19:02:22Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T22:25:06.441456Z",
+      "actor": "State",
+      "perpetrator": "State",
+      "target": "State",
+      "claimant": null,
+      "supporting_force": "Africa Corps/Wagner",
+      "mentioned_actors": [
+        "State",
+        "Africa Corps/Wagner"
+      ],
+      "parent_report_id": null,
+      "event_type": "air/drone strike",
+      "country": "Mali",
+      "city": "Ménaka",
+      "lat": 15.9182,
+      "lng": 2.4022,
+      "locations": [
+        {
+          "name": "Ménaka",
+          "country": "Mali",
+          "lat": 15.9182,
+          "lng": 2.4022,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Mali: An army drone strike kills 15 civilians in the Ménaka region",
+      "summary": "In Mali, 15 civilians were killed on Tuesday, 29 December, by an army drone strike in the Ménaka region. The General Staff has not commented on this strike, but this is what RFI has been able to verify from numerous local sources. The Ménaka region is largely controlled by jihadists from the Islamic State group.",
+      "sources": [
+        "RFI Afrique"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.rfi.fr/fr/afrique/20270101-mali-une-frappe-de-drone-de-l-arm%C3%A9e-tue-15-civils-dans-la-r%C3%A9gion-de-m%C3%A9naka"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.rfi.fr/fr/afrique/20270101-mali-une-frappe-de-drone-de-l-arm%C3%A9e-tue-15-civils-dans-la-r%C3%A9gion-de-m%C3%A9naka",
+          "source": "RFI Afrique",
+          "title": "Mali: An army drone strike kills 15 civilians in the Ménaka region",
+          "summary": "In Mali, 15 civilians were killed on Tuesday, 29 December, by an army drone strike in the Ménaka region. The General Staff has not commented on this strike, but this is what RFI has been able to verify from numerous local sources. The Ménaka region is largely controlled by jihadists from the Islamic State group.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": 15,
+          "fatalities_max": 15,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": true,
+          "casualty_claims": [
+            {
+              "kind": "fatalities",
+              "count": 15,
+              "victim_text": "civilians",
+              "claimant": "state/official source",
+              "status": "reported",
+              "evidence": "ns in the Ménaka region Mali: An army drone strike kills 15 civilians in the Ménaka region In Mali, 15 civilians were killed on Tuesday, 29 December, by an army drone strike in the Ménaka region. The General Staff has not co"
+            }
+          ]
+        }
+      ],
+      "created_at": "2027-01-01T22:25:06.441456Z",
+      "updated_at": "2027-01-01T22:25:06.441456Z",
+      "extraction_confidence": "moderate",
+      "victim_categories": [
+        "civilian",
+        "armed_group"
+      ],
+      "civilian_targeting_flag": true,
+      "casualty_claims": [
+        {
+          "kind": "fatalities",
+          "count": 15,
+          "victim_text": "civilians",
+          "claimant": "state/official source",
+          "status": "reported",
+          "evidence": "ns in the Ménaka region Mali: An army drone strike kills 15 civilians in the Ménaka region In Mali, 15 civilians were killed on Tuesday, 29 December, by an army drone strike in the Ménaka region. The General Staff has not co",
+          "source": "RFI Afrique"
+        }
+      ],
+      "fatalities_min": 15,
+      "fatalities_max": 15,
+      "fatalities_best": 15,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2027-01-01T22:25:06.441456Z",
+          "type": "event_created",
+          "source": "RFI Afrique"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "rfi.fr"
+      ],
+      "independent_source_count": 1,
+      "significance": "ROUTINE",
+      "significance_reasons": [
+        "limited currently observed significance"
+      ]
+    },
+    {
+      "id": "956ae3619b1530086d11d5dc83588a85ab755b7c",
+      "event_date": "2026-12-29",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "relative-weekday",
+      "published_at": "2027-01-01T21:19:25Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T22:25:05.918367Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": "Ménaka",
+      "lat": 15.9182,
+      "lng": 2.4022,
+      "locations": [
+        {
+          "name": "Ménaka",
+          "country": "Mali",
+          "lat": 15.9182,
+          "lng": 2.4022,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Mali: 15 people killed in a drone strike targeting a camp in Ménaka",
+      "summary": "Fifteen people were killed and three others were injured in a drone strike on Tuesday, 29 December, targeting a gathering of nomadic Bedouin residents in the Menaka region of northeastern Mali. According to Radio France Internationale (RFI), citing multiple local sources, the drone belonged to the Malian army. The radio station reported that the strike occurred while residents of a nomadic camp were gathering to attend a funeral in an area between Talghat and Tessalitine, near Anderamboukane, close to the border with Niger.",
+      "sources": [
+        "Sahara Medias (صحراء ميديا)"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://saharamedias.net/272593/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://saharamedias.net/272593/",
+          "source": "Sahara Medias (صحراء ميديا)",
+          "title": "Mali: 15 people killed in a drone strike targeting a camp in Ménaka",
+          "summary": "Fifteen people were killed and three others were injured in a drone strike on Tuesday, 29 December, targeting a gathering of nomadic Bedouin residents in the Menaka region of northeastern Mali. According to Radio France Internationale (RFI), citing multiple local sources, the drone belonged to the Malian army. The radio station reported that the strike occurred while residents of a nomadic camp were gathering to attend a funeral in an area between Talghat and Tessalitine, near Anderamboukane, close to the border with Niger.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2027-01-01T22:25:05.918367Z",
+      "updated_at": "2027-01-01T22:25:05.918367Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2027-01-01T22:25:05.918367Z",
+          "type": "event_created",
+          "source": "Sahara Medias (صحراء ميديا)"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "saharamedias.net"
       ],
       "independent_source_count": 1,
       "significance": "ROUTINE",
@@ -2065,7 +2649,7 @@
       "lng": null,
       "locations": [],
       "title": "Deadly attack on the Chadian army: Algeria acts as mediator between Niger and Chad",
-      "summary": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid…",
+      "summary": "A few days after clashes between the Chadian army and jihadists from the Boko Haram group in the Lake Chad province, which resulted in 56 deaths among the army's ranks, and the reaction of the Chadian authorities, who then took a tougher stance towards their neighbour Niger, Algeria once again acted as a mediator to ensure that these two Sahel countries maintain good relations by organising, until Sunday, 27 December, consultations, attended in particular by the Head of State Abdelmadjid Tebboune, the Chadian Foreign Minister Ahmat Kogri, and the Nigerien Foreign Minister Bakary Yaou Sangaré.",
       "sources": [
         "RFI Afrique",
         "AllAfrica (Édition Française)"
@@ -2073,7 +2657,7 @@
       "languages": [
         "fr"
       ],
-      "summary_language": "fr",
+      "summary_language": "en",
       "source_count": 2,
       "report_urls": [
         "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad",
@@ -2101,16 +2685,18 @@
           "url": "https://fr.allafrica.com/stories/202612290248.html",
           "source": "AllAfrica (Édition Française)",
           "title": "Africa: Deadly attack on the Chadian army – Algeria acts as mediator between Niger and Chad",
-          "summary": "Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid Tebboune, du chef de la diplomatie tchadienne Ahmat Kogri, et nigérienne, Bakary Yaou Sangaré.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "fr",
+          "summary": "A few days after clashes between the Chadian army and jihadists from the Boko Haram group in the Lake Chad province, which resulted in 56 deaths among the army's ranks, and the reaction of the Chadian authorities, who then took a tougher stance towards their neighbour Niger, Algeria once again acted as a mediator to ensure that these two Sahel countries maintain good relations by organising, until Sunday, 27 December, consultations, attended in particular by the Head of State Abdelmadjid Tebboune, the Chadian Foreign Minister Ahmat Kogri, and the Nigerien Foreign Minister Bakary Yaou Sangaré.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
           "injured_max": null,
           "abducted_min": null,
           "abducted_max": null,
-          "victim_categories": [],
+          "victim_categories": [
+            "armed_group"
+          ],
           "civilian_targeting_flag": false,
           "casualty_claims": []
         }
@@ -2118,7 +2704,9 @@
       "created_at": "2026-12-29T03:09:19.437665Z",
       "updated_at": "2026-12-29T12:46:45.021654Z",
       "extraction_confidence": "low",
-      "victim_categories": [],
+      "victim_categories": [
+        "armed_group"
+      ],
       "civilian_targeting_flag": false,
       "casualty_claims": [],
       "fatalities_min": null,
@@ -2857,840 +3445,207 @@
         "strategic/severe event pattern",
         "multi-location activity"
       ]
-    },
-    {
-      "id": "3ff69b2f702bfb73130d30242a5bbc372f0b9711",
-      "event_date": "2026-12-25",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": "2026-12-27T11:37:48Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-27T14:05:02.768288Z",
-      "actor": "State",
-      "perpetrator": "State",
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [
-        "State"
-      ],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": "Sikasso",
-      "lat": 11.31755,
-      "lng": -5.66654,
-      "locations": [
-        {
-          "name": "Sikasso",
-          "country": "Mali",
-          "lat": 11.31755,
-          "lng": -5.66654,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Nioro du Sahel",
-          "country": "Mali",
-          "lat": 15.23,
-          "lng": -9.59,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Kidal",
-          "country": "Mali",
-          "lat": 18.4411,
-          "lng": 1.4078,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Operation Dougoukoloko: FAMa carry out precision strikes in Sikasso, Nioro du Sahel and Kidal",
-      "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On Friday, 25 December 2026, sixty-five (65) kilometres north-east of Sikasso, the use of precise intelligence made it possible to locate a base of armed terrorist groups housing several individuals and logistical resources.",
-      "sources": [
-        "Bamada"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://bamada.net/operation-dougoukoloko-les-fama-menent-des-frappes-de-precision-a-sikasso-nioro-du-sahel-et-kidal"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://bamada.net/operation-dougoukoloko-les-fama-menent-des-frappes-de-precision-a-sikasso-nioro-du-sahel-et-kidal",
-          "source": "Bamada",
-          "title": "Operation Dougoukoloko: FAMa carry out precision strikes in Sikasso, Nioro du Sahel and Kidal",
-          "summary": "The General Staff of the Armed Forces informs the national public that the Malian Armed Forces (FAMa), supported by their partners, are continuing their ongoing operations to monitor, control and secure the national territory as part of Operation Dougoukoloko. . On Friday, 25 December 2026, sixty-five (65) kilometres north-east of Sikasso, the use of precise intelligence made it possible to locate a base of armed terrorist groups housing several individuals and logistical resources.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-27T14:05:02.768288Z",
-      "updated_at": "2026-12-27T14:05:02.768288Z",
-      "extraction_confidence": "moderate",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-27T14:05:02.768288Z",
-          "type": "event_created",
-          "source": "Bamada"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "bamada.net"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern",
-        "multi-location activity"
-      ]
-    },
-    {
-      "id": "01193fd568d99ad1ca7c758527a36107daa4dbae",
-      "event_date": "2026-12-25",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-12-25T11:20:08Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-25T11:44:22.275125Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "kidnapping",
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "lat": 12.3714,
-      "lng": -1.5197,
-      "locations": [
-        {
-          "name": "Ouagadougou",
-          "country": "Burkina Faso",
-          "lat": 12.3714,
-          "lng": -1.5197,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Burkina Faso: An influential pastor kidnapped by \"armed men\" in Ouagadougou",
-      "summary": "An influential pastor and president of the Assemblies of God in Burkina Faso was abducted in late November in Ouagadougou by \"unidentified armed men\", his community announced in a statement on the evening of Thursday, 25 December. For four years, Burkina Faso has been ruled by the authoritarian junta of Captain Ibrahim Traoré, who claims not to be a democracy and suppresses all critical voices.",
-      "sources": [
-        "La Croix (Afrique)",
-        "TV5MONDE Afrique"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 2,
-      "report_urls": [
-        "https://www.la-croix.com/religion/burkina-faso-un-influent-pasteur-enleve-par-des-hommes-armes-a-ouagadougou-20261225",
-        "https://information.tv5monde.com/afrique/burkina-un-influent-pasteur-enleve-par-des-hommes-armes-ouagadougou-selon-sa-communaute-2850349"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.la-croix.com/religion/burkina-faso-un-influent-pasteur-enleve-par-des-hommes-armes-a-ouagadougou-20261225",
-          "source": "La Croix (Afrique)",
-          "title": "Burkina Faso: An influential pastor kidnapped by \"armed men\" in Ouagadougou",
-          "summary": "An influential pastor and president of the Assemblies of God in Burkina Faso was abducted in late November in Ouagadougou by \"unidentified armed men\", his community announced in a statement on the evening of Thursday, 25 December. For four years, Burkina Faso has been ruled by the authoritarian junta of Captain Ibrahim Traoré, who claims not to be a democracy and suppresses all critical voices.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group",
-            "religious_personnel"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        },
-        {
-          "url": "https://information.tv5monde.com/afrique/burkina-un-influent-pasteur-enleve-par-des-hommes-armes-ouagadougou-selon-sa-communaute-2850349",
-          "source": "TV5MONDE Afrique",
-          "title": "Image Published on 25 December 2026 Africa Burkina Faso: An influential pastor kidnapped by \"armed men\" in Ouagadougou, according to his community An influential pastor and president of the Assemblies of God in Burkina Faso was kidnapped in late November in Ouagadougou by \"unidentified armed men\"...",
-          "summary": "The head of Burkina Faso's military junta, Captain Ibrahim Traoré (centre), on 4 March 2023 in Ouagadougou. An influential pastor and president of the Assemblies of God in Burkina Faso was abducted in late November in Ouagadougou by \"unidentified armed men\", his community announced in a statement on Thursday evening. .",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group",
-            "religious_personnel"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-25T11:44:22.275125Z",
-      "updated_at": "2026-12-25T18:53:08.941893Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "armed_group",
-        "religious_personnel"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-25T11:44:22.275125Z",
-          "type": "event_created",
-          "source": "La Croix (Afrique)"
-        },
-        {
-          "at": "2026-12-25T18:53:08.941893Z",
-          "type": "corroboration_or_geography_update",
-          "source": "TV5MONDE Afrique"
-        }
-      ],
-      "corroboration": "limited corroboration",
-      "confidence": "moderate",
-      "independent_source_domains": [
-        "la-croix.com",
-        "information.tv5monde.com"
-      ],
-      "independent_source_count": 2,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern"
-      ]
-    },
-    {
-      "id": "0065e1ec589aca96f2b7498b9a68da5a23cc7956",
-      "event_date": "2026-12-25",
-      "event_date_confidence": "publication-proxy",
-      "event_date_source": "jsonld:datePublished",
-      "published_at": "2026-12-25T11:29:47Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-25T18:53:08.511158Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "civilian targeting",
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "lat": 12.3714,
-      "lng": -1.5197,
-      "locations": [
-        {
-          "name": "Ouagadougou",
-          "country": "Burkina Faso",
-          "lat": 12.3714,
-          "lng": -1.5197,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Fada N'Gourma",
-          "country": "Burkina Faso",
-          "lat": 12.0616,
-          "lng": 0.3584,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "At least 30 civilians killed in eastern Burkina Faso attack",
-      "summary": "Burkinabe gendarmes patrol near the barracks of the Presidential Security Regiment (RSP) in Ouagadougou, Burkina Faso, on September 29, 2015. /VCG At least 30 civilians, including women and children, were killed in a gun attack in eastern Burkina Faso on Monday, local sources told AFP on Thursday. The attackers, who stormed the villages on motorcycles, rounded up women and children in small groups before opening fire.",
-      "sources": [
-        "CGTN Africa"
-      ],
-      "languages": [
-        "en"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://newsaf.cgtn.com/news/2026-12-25/At-least-30-civilians-killed-in-eastern-Burkina-Faso-attack-1TabovhbO1y/p.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://newsaf.cgtn.com/news/2026-12-25/At-least-30-civilians-killed-in-eastern-Burkina-Faso-attack-1TabovhbO1y/p.html",
-          "source": "CGTN Africa",
-          "title": "At least 30 civilians killed in eastern Burkina Faso attack",
-          "summary": "Burkinabe gendarmes patrol near the barracks of the Presidential Security Regiment (RSP) in Ouagadougou, Burkina Faso, on September 29, 2015. /VCG At least 30 civilians, including women and children, were killed in a gun attack in eastern Burkina Faso on Monday, local sources told AFP on Thursday. The attackers, who stormed the villages on motorcycles, rounded up women and children in small groups before opening fire.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "en",
-          "fatalities_min": 30,
-          "fatalities_max": 30,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "civilian",
-            "security_force"
-          ],
-          "civilian_targeting_flag": true,
-          "casualty_claims": [
-            {
-              "kind": "fatalities",
-              "count": 30,
-              "victim_text": "civilians",
-              "claimant": "CGTN Africa",
-              "status": "reported",
-              "evidence": "At least 30 civilians killed in eastern Burkina Faso attack Burkinabe gendarmes patrol near the barracks of the Presidential Sec"
-            }
-          ]
-        }
-      ],
-      "created_at": "2026-12-25T18:53:08.511158Z",
-      "updated_at": "2026-12-25T18:53:08.511158Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "civilian",
-        "security_force"
-      ],
-      "civilian_targeting_flag": true,
-      "casualty_claims": [
-        {
-          "kind": "fatalities",
-          "count": 30,
-          "victim_text": "civilians",
-          "claimant": "CGTN Africa",
-          "status": "reported",
-          "evidence": "At least 30 civilians killed in eastern Burkina Faso attack Burkinabe gendarmes patrol near the barracks of the Presidential Sec",
-          "source": "CGTN Africa"
-        }
-      ],
-      "fatalities_min": 30,
-      "fatalities_max": 30,
-      "fatalities_best": 30,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-25T18:53:08.511158Z",
-          "type": "event_created",
-          "source": "CGTN Africa"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "newsaf.cgtn.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern",
-        "multi-location activity"
-      ]
-    },
-    {
-      "id": "91dbe3567b22394e63aa30c10e4e1c570e5a9d32",
-      "event_date": "2026-12-24",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "relative-weekday",
-      "published_at": "2026-12-26T04:17:02Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T06:09:36.799842Z",
-      "actor": "State",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "attack",
-      "country": "Niger",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border",
-      "summary": "Chad President Idriss Déby promise revenge afta Boko Haram kpai 56 sojas near Niger border Chad President Mahamat Idriss Déby don vow to continue military operations against Boko Haram, one Islamist insurgency group wey dey operate for northeast Nigeria, but wey dia operations don spread go neighbouring countries. Di president comment dey come afta Boko Haram kill at least 56 sojas afta one attack for di Lake Chad region and injure 145 odas, on Thursday, 24 December.",
-      "sources": [
-        "The Defense Post Africa",
-        "BBC Africa",
-        "TRT Arabi",
-        "Kurdistan24",
-        "Anadolu Africa (EN)"
-      ],
-      "languages": [
-        "en",
-        "ar"
-      ],
-      "summary_language": "en",
-      "source_count": 5,
-      "report_urls": [
-        "https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/",
-        "https://www.bbc.com/news/articles/cm700e9dg8xwo",
-        "https://www.bbc.com/pidgin/articles/cmy44p75kxqgo",
-        "https://www.trtarabi.com/article/bb64d037cc0c",
-        "https://www.kurdistan24.net/ar/story/962856/%D9%85%D9%82%D8%AA%D9%84-24-%D8%AC%D9%86%D8%AF%D9%8A%D8%A7-%D8%AA%D8%B4%D8%A7%D8%AF%D9%8A%D8%A7-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-114-%D9%81%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%84%D9%80%D8%A8%D9%88%D9%83%D9%88-%D8%AD%D8%B1%D8%A7%D9%85-%D9%82%D8%B1%D8%A8-%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1",
-        "https://www.aa.com.tr/en/africa/56-chadian-soldiers-killed-145-wounded-in-boko-haram-attack-near-niger-border/4172027"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/",
-          "source": "The Defense Post Africa",
-          "title": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border",
-          "summary": "Chad’s army has said 56 of its soldiers were killed and 145 wounded when Boko Haram fighters attacked a patrol in the Lake Chad region near the border with Niger. The army also claimed that more than 200 attackers were killed, including four senior leaders, according to the toll the local news site Tchadinfos reported. Three of the wounded soldiers were in serious condition, the army said.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "en",
-          "fatalities_min": 56,
-          "fatalities_max": 56,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": [
-            {
-              "kind": "fatalities",
-              "count": 56,
-              "victim_text": "Soldiers",
-              "claimant": "state/official source",
-              "status": "reported",
-              "evidence": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border Chad’s army has said 56 of its soldiers were killed and 145"
-            }
-          ]
-        },
-        {
-          "url": "https://www.bbc.com/news/articles/cm700e9dg8xwo",
-          "source": "BBC Africa",
-          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations. 6 hrs ago Africa",
-          "summary": "Boko Haram kills 56 Chad soldiers near Niger border, army says Boko Haram has killed 56 Chadian soldiers and injured more than 100 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army. More than 200 Boko Haram members were killed including four senior leaders, Chad's military spokesman Gen Chanane Issakha Acheikha said, adding that a further 79 had been injured.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        },
-        {
-          "url": "https://www.bbc.com/pidgin/articles/cmy44p75kxqgo",
-          "source": "BBC Africa",
-          "title": "Boko Haram kill Chad sojas: 56 sojas die, more dan 100 injure near Niger border afta deadly attack wit insurgents",
-          "summary": "Chad President Idriss Déby promise revenge afta Boko Haram kpai 56 sojas near Niger border Chad President Mahamat Idriss Déby don vow to continue military operations against Boko Haram, one Islamist insurgency group wey dey operate for northeast Nigeria, but wey dia operations don spread go neighbouring countries. Di president comment dey come afta Boko Haram kill at least 56 sojas afta one attack for di Lake Chad region and injure 145 odas, on Thursday, 24 December.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        },
-        {
-          "url": "https://www.trtarabi.com/article/bb64d037cc0c",
-          "source": "TRT Arabi",
-          "title": "Chad: 56 soldiers killed and 145 injured in Boko Haram attack. On Saturday, the Chadian army announced that 56 soldiers were killed and 145 others were injured in an attack carried out by Boko Haram militants on Thursday in the Lake Chad region near the border with Niger.",
-          "summary": "In a statement issued late on Friday, the army said that the attack also resulted in the deaths of 200 militants and the injury of 79 others during the clashes. An earlier statement by the army reported that the clashes lasted for 5 hours and resulted in casualties among the Chadian forces, including the commander of the forces in the region, General Bahruddin Suleiman Ahmed, without specifying the number of casualties at that time.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": 56,
-          "fatalities_max": 56,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": [
-            {
-              "kind": "fatalities",
-              "count": 56,
-              "victim_text": "soldiers",
-              "claimant": "state/official source",
-              "status": "reported",
-              "evidence": "Chad: 56 soldiers killed and 145 injured in Boko Haram attack. On Saturday, the Chadian army announced that 56 soldiers were"
-            }
-          ]
-        },
-        {
-          "url": "https://www.kurdistan24.net/ar/story/962856/%D9%85%D9%82%D8%AA%D9%84-24-%D8%AC%D9%86%D8%AF%D9%8A%D8%A7-%D8%AA%D8%B4%D8%A7%D8%AF%D9%8A%D8%A7-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-114-%D9%81%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%84%D9%80%D8%A8%D9%88%D9%83%D9%88-%D8%AD%D8%B1%D8%A7%D9%85-%D9%82%D8%B1%D8%A8-%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1",
-          "source": "Kurdistan24",
-          "title": "56 Chadian soldiers killed and 145 injured in a Boko Haram attack near the Niger border",
-          "summary": ". Erbil (Kurdistan 24) - At least 56 Chadian soldiers were killed and 145 others injured in an attack by Boko Haram fighters in the Lake Chad region near the border with Niger, according to a military official. While the Chadian army confirmed casualties among its ranks without announcing an official toll, Agence France-Presse quoted other sources as saying that the attack resulted in \"a large number\" or \"dozens\" of deaths.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        },
-        {
-          "url": "https://www.aa.com.tr/en/africa/56-chadian-soldiers-killed-145-wounded-in-boko-haram-attack-near-niger-border/4172027",
-          "source": "Anadolu Africa (EN)",
-          "title": "56 Chadian soldiers killed, 145 wounded in Boko Haram attack near Niger border",
-          "summary": "Chad's army says more than 200 terrorists were killed as security forces pursued group beyond country's borders with support from airstrikes Gizem Nisa Demir 26 December 2026•Update: 26 December 2026 ISTANBUL At least 56 Chadian soldiers were killed and 145 others wounded in an attack by Boko Haram terrorists on a military patrol near the border with Niger in the Lake Chad Province on Thursday, local media reported on Saturday.",
-          "summary_basis": "source-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-26T06:09:36.799842Z",
-      "updated_at": "2026-12-26T20:17:56.486733Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "security_force",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [
-        {
-          "kind": "fatalities",
-          "count": 56,
-          "victim_text": "Soldiers",
-          "claimant": "state/official source",
-          "status": "reported",
-          "evidence": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border Chad’s army has said 56 of its soldiers were killed and 145",
-          "source": "The Defense Post Africa"
-        },
-        {
-          "kind": "fatalities",
-          "count": 56,
-          "victim_text": "soldiers",
-          "claimant": "state/official source",
-          "status": "reported",
-          "evidence": "Chad: 56 soldiers killed and 145 injured in Boko Haram attack. On Saturday, the Chadian army announced that 56 soldiers were",
-          "source": "TRT Arabi"
-        }
-      ],
-      "fatalities_min": 56,
-      "fatalities_max": 56,
-      "fatalities_best": 56,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-26T06:09:36.799842Z",
-          "type": "event_created",
-          "source": "The Defense Post Africa"
-        },
-        {
-          "at": "2026-12-26T15:03:24.809592Z",
-          "type": "corroboration_or_geography_update",
-          "source": "BBC Africa"
-        },
-        {
-          "at": "2026-12-26T15:03:25.454757Z",
-          "type": "corroboration_or_geography_update",
-          "source": "TRT Arabi"
-        },
-        {
-          "at": "2026-12-26T15:03:40.698953Z",
-          "type": "corroboration_or_geography_update",
-          "source": "Kurdistan24"
-        },
-        {
-          "at": "2026-12-26T20:17:56.486733Z",
-          "type": "corroboration_or_geography_update",
-          "source": "Anadolu Africa (EN)"
-        }
-      ],
-      "corroboration": "multi-source, multilingual",
-      "confidence": "high",
-      "independent_source_domains": [
-        "thedefensepost.com",
-        "bbc.com",
-        "trtarabi.com",
-        "kurdistan24.net",
-        "aa.com.tr"
-      ],
-      "independent_source_count": 5,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "multi-source corroboration"
-      ]
-    },
-    {
-      "id": "4bd551aa97bad10d561be59d0239d1acc678bc6d",
-      "event_date": "2026-12-24",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-year-corrected",
-      "published_at": "2026-12-26T09:53:50Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:40.998338Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "kidnapping",
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "lat": 12.3714,
-      "lng": -1.5197,
-      "locations": [
-        {
-          "name": "Ouagadougou",
-          "country": "Burkina Faso",
-          "lat": 12.3714,
-          "lng": -1.5197,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Abduction of Pastor Étienne Zongo in Pousga, Burkina Faso",
-      "summary": "Abduction of Pastor Pousga Étienne Zongo in Burkina Faso In a statement released on 24 December 2023 and circulated on 26 December, the Church of the Assemblies of God of Burkina Faso confirmed the abduction of its president, Pastor Dr Pousga Étienne Zongo, from his home in Ouagadougou at the end of November. . Make a donation before 31 December to benefit from a tax deduction!",
-      "sources": [
-        "Journal Chrétien"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://chretiens.com/chretiens-persecutes/enlevement-du-pasteur-pousga-etienne-zongo-au-burkina-faso/2026/12/26/10/53/"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://chretiens.com/chretiens-persecutes/enlevement-du-pasteur-pousga-etienne-zongo-au-burkina-faso/2026/12/26/10/53/",
-          "source": "Journal Chrétien",
-          "title": "Abduction of Pastor Étienne Zongo in Pousga, Burkina Faso",
-          "summary": "Abduction of Pastor Pousga Étienne Zongo in Burkina Faso In a statement released on 24 December 2023 and circulated on 26 December, the Church of the Assemblies of God of Burkina Faso confirmed the abduction of its president, Pastor Dr Pousga Étienne Zongo, from his home in Ouagadougou at the end of November. . Make a donation before 31 December to benefit from a tax deduction!",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "religious_personnel"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-26T15:03:40.998338Z",
-      "updated_at": "2026-12-26T15:03:40.998338Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "religious_personnel"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-26T15:03:40.998338Z",
-          "type": "event_created",
-          "source": "Journal Chrétien"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "chretiens.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern"
-      ]
-    },
-    {
-      "id": "33b952618ae0f0feebef1f65c197f2d470e6b5c0",
-      "event_date": "2026-12-24",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-date-no-year",
-      "published_at": "2026-12-26T10:13:10Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:28.558013Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "attack",
-      "country": "Niger",
-      "city": "Niamey",
-      "lat": 13.5116,
-      "lng": 2.1254,
-      "locations": [
-        {
-          "name": "Niamey",
-          "country": "Niger",
-          "lat": 13.5116,
-          "lng": 2.1254,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Attack on Ligui in Chad: Niger's absence called into question",
-      "summary": "The Boko Haram attack, which claimed the lives of 56 Chadian soldiers on Thursday, 24 December in Ligui, took place near the border with Niger. Two weeks earlier, the African Union called on Niamey to resume its place in the Multinational Joint Task Force of Lake Chad, which it left in March 2025. .",
-      "sources": [
-        "Afrik.com"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.afrik.com/attaque-de-ligui-au-tchad-l-absence-du-niger-en-question"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.afrik.com/attaque-de-ligui-au-tchad-l-absence-du-niger-en-question",
-          "source": "Afrik.com",
-          "title": "Attack on Ligui in Chad: Niger's absence called into question",
-          "summary": "The Boko Haram attack, which claimed the lives of 56 Chadian soldiers on Thursday, 24 December in Ligui, took place near the border with Niger. Two weeks earlier, the African Union called on Niamey to resume its place in the Multinational Joint Task Force of Lake Chad, which it left in March 2025. .",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-26T15:03:28.558013Z",
-      "updated_at": "2026-12-26T15:03:28.558013Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "security_force",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-26T15:03:28.558013Z",
-          "type": "event_created",
-          "source": "Afrik.com"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "afrik.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2027-01-01T21:23:13Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T22:25:06.870637Z",
+      "discovered_at": "2027-01-01T22:25:06.870637Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0014",
+      "source": "Agence Nigérienne de Presse",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Niamey",
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Second half of December 2026: over 50 mercenaries neutralised in DSF operations",
+      "url": "https://anp.ne/deuxieme-quinzaine-de-decembre-2026-plus-de-50-mercenaires-neutralises-dans-les-operations-des-fds/"
+    },
+    {
+      "published_at": "2027-01-01T21:19:25Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T22:25:05.918367Z",
+      "discovered_at": "2027-01-01T22:25:05.918367Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0160",
+      "source": "Sahara Medias (صحراء ميديا)",
+      "language": "ar",
+      "actor": "Other",
+      "country": "Mali",
+      "city": "Ménaka",
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Mali: 15 people killed in a drone strike targeting a camp in Ménaka",
+      "url": "https://saharamedias.net/272593/"
+    },
+    {
+      "published_at": "2027-01-01T20:20:55Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T22:25:05.668664Z",
+      "discovered_at": "2027-01-01T22:25:05.668664Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Kayes",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Security: The National Police of Kayes neutralise two armed individuals in the Sadiola area",
+      "url": "https://bamada.net/securite-la-police-nationale-de-kayes-met-hors-detat-de-nuire-deux-individus-armes-dans-la-zone-de-sadiola"
+    },
+    {
+      "published_at": "2027-01-01T19:02:26Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T22:25:15.801198Z",
+      "discovered_at": "2027-01-01T22:25:15.801198Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0216",
+      "source": "Le Matin d'Algérie",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Mali: The President of Jeunesse Tabital Pulaaku Arrested by State Security",
+      "url": "https://lematindalgerie.com/mali-le-president-de-la-jeunesse-tabital-pulaaku-arrete-par-la-securite-detat/"
+    },
+    {
+      "published_at": "2027-01-01T19:02:22Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T22:25:06.441456Z",
+      "discovered_at": "2027-01-01T22:25:06.441456Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0001",
+      "source": "RFI Afrique",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": "Ménaka",
+      "event_type": "air/drone strike",
+      "candidate_event": true,
+      "title": "Mali: An army drone strike kills 15 civilians in the Ménaka region",
+      "url": "https://www.rfi.fr/fr/afrique/20270101-mali-une-frappe-de-drone-de-l-arm%C3%A9e-tue-15-civils-dans-la-r%C3%A9gion-de-m%C3%A9naka"
+    },
+    {
+      "published_at": "2027-01-01T18:37:09Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T22:25:05.812700Z",
+      "discovered_at": "2027-01-01T22:25:05.812700Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0160",
+      "source": "Sahara Medias (صحراء ميديا)",
+      "language": "ar",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Mali: The army announces the killing of militants in airstrikes in the east of the country",
+      "url": "https://saharamedias.net/272580/"
+    },
+    {
+      "published_at": "2027-01-01T17:41:14Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T22:25:05.596849Z",
+      "discovered_at": "2027-01-01T22:25:05.596849Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "12th EDITION OF THE DIBI FESTIVAL: an evening of recognition dedicated to the Malian Armed Forces 12th EDITION OF THE DIBI FESTIVAL: an evening of recognition dedicated to the Malian Armed Forces – Main image",
+      "url": "https://bamada.net/12%e1%b5%89-edition-du-festival-dibi-une-soiree-de-reconnaissance-dediee-aux-forces-armees-maliennes-12%e1%b5%89-edition-du-festival-dibi-une-soiree-de-reconnaissance-dediee-aux-forces-armees-malien"
+    },
+    {
+      "published_at": "2027-01-01T13:47:29Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T22:25:05.424539Z",
+      "discovered_at": "2027-01-01T22:25:05.424539Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": "Other",
+      "country": "Mali",
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Gold panning: 662 dredgers and accessories destroyed to save Mali's waterways",
+      "url": "https://malijet.com/a_la_une_du_mali/313519-orpaillage-662-dragues-et-accessoires-detruits-pour-sauver.html"
+    },
+    {
+      "published_at": "2027-01-01T13:38:24Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T22:25:10.789589Z",
+      "discovered_at": "2027-01-01T22:25:10.789589Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": null,
+      "country": null,
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Sébénikoro: Police apprehend two suspected robbers with a homemade weapon",
+      "url": "https://bamada.net/sebenikoro-la-police-met-la-main-sur-deux-presumes-braqueurs-avec-une-arme-artisanale"
+    },
+    {
+      "published_at": "2027-01-01T13:20:57Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T22:25:05.631039Z",
+      "discovered_at": "2027-01-01T22:25:05.631039Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Securing the territory: FAMa carry out new strikes in In Tebezas and Diabaly",
+      "url": "https://bamada.net/securisation-du-territoire-les-fama-menent-de-nouvelles-frappes-a-in-tebezas-et-diabaly"
+    },
+    {
+      "published_at": "2027-01-01T12:43:21Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T22:25:05.547504Z",
+      "discovered_at": "2027-01-01T22:25:05.547504Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0006",
+      "source": "Malijet",
+      "language": "fr",
+      "actor": "State",
+      "country": "Mali",
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Mali: The army says it has struck fighters hiding in the vegetation in In Tebezas",
+      "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313517-mali-larmee-dit-avoir-frappe-des-combattants-caches-sous.html"
+    },
     {
       "published_at": "2027-01-01T12:12:53Z",
       "published_date_source": "jsonld:datePublished",
@@ -4212,204 +4167,6 @@
       "candidate_event": false,
       "title": "Sourou Region: In Tougan, the Government galvanises the combatant forces and commends the resilience of the people",
       "url": "https://www.sidwaya.info/2026/12/31/region-du-sourou-a-tougan-le-gouvernement-galvanise-les-forces-combattantes-et-salue-la-resilience-des-populations/"
-    },
-    {
-      "published_at": "2026-12-31T09:44:00Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T16:35:45.888007Z",
-      "discovered_at": "2026-12-31T16:35:45.888007Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0086",
-      "source": "Dakaractu",
-      "language": "fr",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Child trafficking in Burkina Faso: minors handed over to gold miners for 30,000 CFA francs, 22 people arrested",
-      "url": "https://www.dakaractu.com/Trafic-d-enfants-au-Burkina-Faso-des-mineurs-livres-a-des-orpailleurs-pour-30-000-FCFA-22-personnes-arretees_a279929.html"
-    },
-    {
-      "published_at": "2026-12-31T09:18:01Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T16:35:42.886485Z",
-      "discovered_at": "2026-12-31T16:35:42.886485Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0092",
-      "source": "La Nouvelle Tribune (Bénin)",
-      "language": "fr",
-      "actor": "State",
-      "country": "Burkina Faso",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Burkina Faso: 103 terrorism cases tried in one year, the judicial division's report",
-      "url": "https://lanouvelletribune.info/2026/12/burkina-faso-103-dossiers-de-terrorisme-juges-en-un-an-le-bilan-du-pole-judiciaire/"
-    },
-    {
-      "published_at": "2026-12-31T09:16:13Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T16:35:44.531085Z",
-      "discovered_at": "2026-12-31T16:35:44.531085Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0038",
-      "source": "APAnews (FR)",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "31 December 2023: MINUSMA completes its withdrawal from Mali after ten years of presence",
-      "url": "https://fr.apanews.net/news/31-decembre-2023-la-minusma-acheve-son-retrait-du-mali-apres-dix-ans-de-presence/"
-    },
-    {
-      "published_at": "2026-12-31T08:57:32Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T16:35:37.049897Z",
-      "discovered_at": "2026-12-31T16:35:37.049897Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0171",
-      "source": "Hafryat (حفريات)",
-      "language": "ar",
-      "actor": "Other",
-      "country": "Mali",
-      "city": null,
-      "event_type": "territorial seizure/blockade",
-      "candidate_event": true,
-      "title": "Financial and property blockade... France expands its control over institutions linked to the \"Muslim Brotherhood\"",
-      "url": "https://hafryat.com/ar/blog/%D8%AD%D8%B5%D8%A7%D8%B1-%D9%85%D8%A7%D9%84%D9%8A-%D9%88%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AA%D9%88%D8%B3%D8%B9-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA%D9%87%D8%A7-%D8%B9%D9%84%D9%89-%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D9%85%D8%B1%D8%AA%D8%A8%D8%B7%D8%A9-%D8%A8%D9%80%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A7%D9%86"
-    },
-    {
-      "published_at": "2026-12-31T08:04:09Z",
-      "published_date_source": "opengraph",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T16:35:45.393612Z",
-      "discovered_at": "2026-12-31T16:35:45.393612Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0121",
-      "source": "AllAfrica (English Edition)",
-      "language": "en",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": "law enforcement",
-      "candidate_event": false,
-      "title": "Concerns Grow Over Arrests by Mali's Intelligence Services",
-      "url": "https://allafrica.com/view/group/main/main/id/00099355.html"
-    },
-    {
-      "published_at": "2026-12-31T06:52:35Z",
-      "published_date_source": "opengraph",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T16:35:47.691343Z",
-      "discovered_at": "2026-12-31T16:35:47.691343Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0090",
-      "source": "AllAfrica (Édition Française)",
-      "language": "fr",
-      "actor": null,
-      "country": null,
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "West Africa: Terrorism in the Sahel – What if Trump were finally waging a just war? (L'Observateur Paalga)",
-      "url": "https://fr.allafrica.com/stories/202612310188.html"
-    },
-    {
-      "published_at": "2026-12-31T06:45:00Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2027-01-01T01:34:18.021710Z",
-      "discovered_at": "2027-01-01T01:34:18.021710Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0062",
-      "source": "Al Mayadeen Arabic",
-      "language": "ar",
-      "actor": null,
-      "country": "Niger",
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Niger: 40 armed men neutralised after repelling their attack at the border with Mali",
-      "url": "https://www.almayadeen.net/amp/news/1526148/%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1%3A-%D8%AA%D8%AD%D9%8A%D9%8A%D8%AF-%D9%85%D8%B3%D9%84%D8%AD%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%B5%D8%AF-%D9%87%D8%AC%D9%88%D9%85-%D9%84%D9%87%D9%85-%D8%B9%D9%86%D8%AF-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF-%D9%85%D8%B9-%D9%85%D8%A7%D9%84%D9%8A"
-    },
-    {
-      "published_at": "2026-12-31T06:12:40Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T06:42:10.306754Z",
-      "discovered_at": "2026-12-31T06:42:10.306754Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0010",
-      "source": "Burkina24",
-      "language": "fr",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": null,
-      "event_type": "abuses/war crimes",
-      "candidate_event": false,
-      "title": "Burkina Faso: 142 people convicted of terrorist offences in 2023",
-      "url": "https://burkina24.com/2026/12/31/burkina-faso-142-personnes-condamnees-pour-des-infractions-terroristes-en-2026/"
-    },
-    {
-      "published_at": "2026-12-31T04:36:33Z",
-      "published_date_source": "opengraph",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T06:42:16.790356Z",
-      "discovered_at": "2026-12-31T06:42:16.790356Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0121",
-      "source": "AllAfrica (English Edition)",
-      "language": "en",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: Concerns Mount Over Wave of Arrests By Mali's Intelligence Services",
-      "url": "https://allafrica.com/stories/202612310028.html"
-    },
-    {
-      "published_at": "2026-12-31T00:00:00Z",
-      "published_date_source": "visible-publication-label",
-      "published_time_precision": "date-only",
-      "collected_at": "2027-01-01T01:34:13.992358Z",
-      "discovered_at": "2027-01-01T01:34:13.992358Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0011",
-      "source": "LeFaso.net",
-      "language": "fr",
-      "actor": "State",
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Burkina Faso: Report of the Council of Ministers of Thursday, 31 December 2026",
-      "url": "https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-jeudi-31-decembre-2026"
-    },
-    {
-      "published_at": "2026-12-31T00:00:00Z",
-      "published_date_source": "visible-publication-label",
-      "published_time_precision": "date-only",
-      "collected_at": "2026-12-31T16:35:41.778478Z",
-      "discovered_at": "2026-12-31T16:35:41.778478Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0011",
-      "source": "LeFaso.net",
-      "language": "fr",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": null,
-      "event_type": "clash",
-      "candidate_event": false,
-      "title": "Burkina Faso: 142 people sentenced in 2023 by the Specialised Judicial Unit for the Suppression of Acts of Terrorism",
-      "url": "https://lefaso.net/Burkina-Faso-142-personnes-condamnees-en-2026-par-le-Pole-judiciaire-specialise"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
