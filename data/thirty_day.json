@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-31T16:39:21.079103Z",
+  "generated_at": "2027-01-01T00:03:58.040656Z",
   "window_days": 30,
-  "cutoff": "2026-12-01",
-  "reports": 897,
-  "incident_reports": 226,
-  "candidate_events": 145,
+  "cutoff": "2026-12-02",
+  "reports": 894,
+  "incident_reports": 223,
+  "candidate_events": 142,
   "corroborated_events": 38,
-  "mapped_events": 99,
-  "mapped_locations": 158,
-  "distinct_sources": 146,
+  "mapped_events": 98,
+  "mapped_locations": 157,
+  "distinct_sources": 144,
   "by_actor": {
-    "State": 82,
+    "State": 80,
     "Other": 36,
-    "JNIM": 18,
+    "JNIM": 17,
     "IS Sahel": 5,
     "Africa Corps/Wagner": 4
   },
   "by_country": {
-    "Mali": 118,
+    "Mali": 115,
     "Niger": 14,
     "Burkina Faso": 13
   },
   "by_event_type": {
-    "security operation": 55,
+    "security operation": 54,
     "kidnapping": 27,
     "attack": 24,
     "clash": 11,
     "civilian targeting": 7,
     "air/drone strike": 6,
-    "territorial seizure/blockade": 5,
     "raid": 4,
+    "territorial seizure/blockade": 4,
     "IED/explosion": 3,
-    "offensive/campaign": 3
+    "offensive/campaign": 2
   },
   "by_language": {
-    "fr": 687,
+    "fr": 686,
     "en": 120,
-    "ar": 90
+    "ar": 88
   },
   "by_confidence": {
-    "low": 71,
-    "moderate": 60,
+    "low": 69,
+    "moderate": 59,
     "moderate-high": 10,
     "high": 4
   },
@@ -48,17 +48,17 @@
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 86
+      "count": 84
     },
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 67
+      "count": 66
     },
     {
       "source_code": "SRC-0005",
       "source": "Maliweb",
-      "count": 63
+      "count": 62
     },
     {
       "source_code": "SRC-0092",
@@ -78,7 +78,7 @@
     {
       "source_code": "SRC-0012",
       "source": "Sidwaya",
-      "count": 20
+      "count": 19
     },
     {
       "source_code": "SRC-0011",
@@ -91,25 +91,25 @@
       "count": 18
     },
     {
-      "source_code": "SRC-0014",
-      "source": "Agence Nigérienne de Presse",
-      "count": 17
-    },
-    {
       "source_code": "SRC-0004",
       "source": "Studio Tamani",
-      "count": 16
+      "count": 17
     },
     {
       "source_code": "SRC-0010",
       "source": "Burkina24",
-      "count": 16
+      "count": 17
+    },
+    {
+      "source_code": "SRC-0014",
+      "source": "Agence Nigérienne de Presse",
+      "count": 17
     }
   ],
   "top_locations": [
     {
       "location": "Mali",
-      "count": 41
+      "count": 39
     },
     {
       "location": "Bamako",
@@ -121,7 +121,7 @@
     },
     {
       "location": "Timbuktu",
-      "count": 12
+      "count": 11
     },
     {
       "location": "Gao",
@@ -157,11 +157,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-02",
-      "reports": 21,
-      "events": 2
-    },
     {
       "date": "2026-12-03",
       "reports": 12,
@@ -304,8 +299,13 @@
     },
     {
       "date": "2026-12-31",
-      "reports": 20,
+      "reports": 27,
       "events": 1
+    },
+    {
+      "date": "2027-01-01",
+      "reports": 1,
+      "events": 0
     }
   ],
   "latest_events": [
@@ -3848,6 +3848,150 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2027-01-01T01:00:00Z",
+      "published_date_source": "html:time",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T00:00:32.150425Z",
+      "discovered_at": "2027-01-01T00:00:32.150425Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0017",
+      "source": "Le Sahel",
+      "language": "fr",
+      "actor": null,
+      "country": "Niger",
+      "city": "Dosso",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Dosso/Civic engagement: The Domol Leydi of Defence Zone No. 7 in training",
+      "url": "https://www.lesahel.org/dosso-engagement-citoyen-les-domol-leydi-de-la-zone-de-defense-n-7-en-formation/"
+    },
+    {
+      "published_at": "2026-12-31T23:29:20Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T00:00:32.478851Z",
+      "discovered_at": "2027-01-01T00:00:32.478851Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0118",
+      "source": "Punch Newspapers (Nigeria)",
+      "language": "en",
+      "actor": "State",
+      "country": "Niger",
+      "city": "Diffa",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Expelled Arabs: DHQ bolsters troop presence, raises border alert",
+      "url": "https://punchng.com/expelled-arabs-dhq-bolsters-troop-presence-raises-border-alert/"
+    },
+    {
+      "published_at": "2026-12-31T23:03:44Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T00:00:29.901871Z",
+      "discovered_at": "2027-01-01T00:00:29.901871Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0177",
+      "source": "L'Observateur Paalga",
+      "language": "fr",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Burkina Faso: Minutes of the Council of Ministers meeting of 31 December 2023",
+      "url": "https://www.lobspaalga.com/2027/01/01/burkina-faso-compte-rendu-du-conseil-des-ministres-du-31-decembre-26/"
+    },
+    {
+      "published_at": "2026-12-31T22:44:26Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T00:00:29.101913Z",
+      "discovered_at": "2027-01-01T00:00:29.101913Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0188",
+      "source": "Libreinfo.net",
+      "language": "fr",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Burkina Faso: Report of the Council of Ministers of 31 December 2026",
+      "url": "https://libreinfo.net/burkina-compte-rendu-du-conseil-des-ministres-du-31-decembre-2026/"
+    },
+    {
+      "published_at": "2026-12-31T22:22:17Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T00:00:29.137276Z",
+      "discovered_at": "2027-01-01T00:00:29.137276Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0004",
+      "source": "Studio Tamani",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Mali: Assimi Goïta's major announcements for 2027",
+      "url": "https://www.studiotamani.org/212234-mali-les-grandes-annonces-dassimi-goita-pour-2027"
+    },
+    {
+      "published_at": "2026-12-31T21:28:13Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T00:00:30.147755Z",
+      "discovered_at": "2027-01-01T00:00:30.147755Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0013",
+      "source": "Wakat Sera",
+      "language": "fr",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Burkina Faso: Minutes of the Council of Ministers meeting held on Thursday, 31 December 2020",
+      "url": "https://www.wakatsera.com/burkina-le-compte-rendu-du-conseil-des-ministres-du-jeudi-31-decembre-2026/"
+    },
+    {
+      "published_at": "2026-12-31T20:32:30Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T00:00:29.829734Z",
+      "discovered_at": "2027-01-01T00:00:29.829734Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0010",
+      "source": "Burkina24",
+      "language": "fr",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": "Ouagadougou",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Minutes of the Council of Ministers meeting held on Thursday, 31 December 2026",
+      "url": "https://burkina24.com/2026/12/31/compte-rendu-du-conseil-des-ministres-du-jeudi-31-decembre-2026/"
+    },
+    {
+      "published_at": "2026-12-31T19:34:37Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T00:00:33.420548Z",
+      "discovered_at": "2027-01-01T00:00:33.420548Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0038",
+      "source": "APAnews (FR)",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Kayes",
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Mali: Over 2,700 displaced persons registered in the Kayes region",
+      "url": "https://fr.apanews.net/news/mali-plus-de-2-700-deplaces-recenses-dans-la-region-de-kayes/"
+    },
+    {
       "published_at": "2026-12-31T14:31:30Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -3916,7 +4060,7 @@
       "city": "Bamako",
       "event_type": null,
       "candidate_event": false,
-      "title": "Mali: le président de la Jeunesse Tabital Pulaaku appréhendé à son tour par la sécurité d'État",
+      "title": "Mali: The President of Jeunesse Tabital Pulaaku also arrested by State Security",
       "url": "https://www.rfi.fr/fr/afrique/20261231-mali-le-pr%C3%A9sident-de-la-jeunesse-tabital-pulaaku-appr%C3%A9hend%C3%A9-%C3%A0-son-tour-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat"
     },
     {
@@ -4096,7 +4240,7 @@
       "city": null,
       "event_type": null,
       "candidate_event": false,
-      "title": "31 décembre 2023 : la MINUSMA achève son retrait du Mali après dix ans de présence",
+      "title": "31 December 2023: MINUSMA completes its withdrawal from Mali after ten years of presence",
       "url": "https://fr.apanews.net/news/31-decembre-2023-la-minusma-acheve-son-retrait-du-mali-apres-dix-ans-de-presence/"
     },
     {
@@ -4150,7 +4294,7 @@
       "city": null,
       "event_type": "security operation",
       "candidate_event": false,
-      "title": "Afrique de l'Ouest: Terrorisme au Sahel - Et si Trump menait enfin une guerre juste ! (L'Observateur Paalga)",
+      "title": "West Africa: Terrorism in the Sahel – What if Trump were finally waging a just war? (L'Observateur Paalga)",
       "url": "https://fr.allafrica.com/stories/202612310188.html"
     },
     {
@@ -4422,150 +4566,6 @@
       "candidate_event": true,
       "title": "With Russian support, the Malian army escalates its air war in Kidal",
       "url": "https://www.eremnews.com/news/world/vsv9gci"
-    },
-    {
-      "published_at": "2026-12-30T18:19:24Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-30T22:21:01.947213Z",
-      "discovered_at": "2026-12-30T22:21:01.947213Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0062",
-      "source": "Al Mayadeen Arabic",
-      "language": "ar",
-      "actor": null,
-      "country": "Mali",
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "مالي: الأمم المتحدة تعلن مقتل جندي أردني ضمن قواتها في هجوم لمسلّحين",
-      "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxNWUNyOVVJcnpvWGtNRWxnN2QtejhMQzhVNmo4ZEg2c1BuZ240ZmxnZVYwekRmRHRtSHVPMVVHY1NuQ3RrMzVjMkNuZ29ab3VKQ2p1ZTNSSmU1VGpNQ2dKVnJ1NW9LZ3g0T0d3QlhXc1RDTlRXSlBROWZsRUI2U1RoR2h4UlFBd01LWktmRTVidU9qZzBnY1k1dlZ5M3Q5UHNKMEZfSzJ2aWxtVUpTWlRqT3RpUjQ3WTVRRXhmeU1yUUJVbzRidDNUUnlhN01GbFA3MmxrczBSQWM1cGN6cXVXOUNSaVppUk50UkQ0bEo3Z21rcFlfdDhOZnVVYjYzQWM4aC1wWUh6al9la0lpMVdfaHZkOTcwc0ZkazY2dmtQY2tzMVFYX2hxMlBPeTZTQkJkOTkza1dpNy14bTFlVVZYYkx6c09tc0hUUmFfc01HUFpmR1RmTzZLX3I1MjN6S2RDekM0UkZ5N3V2RG13dFpTVXdJaGZzUFV6OTdoSmUtaEl3Wm85a29KLVlqRkw2Mjc0SzNMMi1VeGU5dDE2NDNnOVlCSXAxSU5zVURWVUhMSUdiNlZxdkJYVDJlbXItMFBFNUZNQWoyck52bnJCdFg1aXZzR0RTdzVSZklyYkxYN0lIWE9CTDRfYw?oc=5"
-    },
-    {
-      "published_at": "2026-12-30T17:29:13Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-30T22:20:48.071105Z",
-      "discovered_at": "2026-12-30T22:20:48.071105Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0013",
-      "source": "Wakat Sera",
-      "language": "fr",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Burkina Faso: Over 200 Vehicles to Strengthen the Operational Capabilities of the Armed Forces",
-      "url": "https://www.wakatsera.com/burkina-plus-de-200-vehicules-pour-renforcer-les-capacites-operationnelles-des-armees/"
-    },
-    {
-      "published_at": "2026-12-30T16:50:13Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-30T22:21:00.150665Z",
-      "discovered_at": "2026-12-30T22:21:00.150665Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0188",
-      "source": "Libreinfo.net",
-      "language": "fr",
-      "actor": "State",
-      "country": "Burkina Faso",
-      "city": "Tougan",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Previous Previous post Security in Sourou: The government calls on the population to support the combat forces",
-      "url": "https://libreinfo.net/securite-au-sourou-le-gouvernement-appelle-les-populations-a-soutenir-les-forces-combattantes/"
-    },
-    {
-      "published_at": "2026-12-30T16:44:17Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-30T22:20:53.801723Z",
-      "discovered_at": "2026-12-30T22:20:53.801723Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0092",
-      "source": "La Nouvelle Tribune (Bénin)",
-      "language": "fr",
-      "actor": "Other",
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": "clash",
-      "candidate_event": true,
-      "title": "Côte d'Ivoire - Mali: An Ivorian general warns of the risk of a clash at the border",
-      "url": "https://lanouvelletribune.info/2026/12/cote-divoire-mali-un-general-ivoirien-alerte-sur-un-risque-daffrontement-a-la-frontiere/"
-    },
-    {
-      "published_at": "2026-12-30T16:44:17Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-30T22:21:01.955252Z",
-      "discovered_at": "2026-12-30T22:21:01.955252Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0092",
-      "source": "La Nouvelle Tribune (Bénin)",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": null,
-      "event_type": "clash",
-      "candidate_event": false,
-      "title": "Côte d’Ivoire – Mali : un général ivoirien alerte sur un risque d’affrontement à la frontière",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZEJkM3lvWldqWG9hMFBJcXN3bE5BMGRuOEx6V2RVZDlHd0tCd2NvbUFnMWZ1QjlPWklfYXE1Vm94VFRuc01wYjFJdjN4MFRFWGFBVkRHaERpbmhsSjQ0ZkJ1a1o2Q0l1TFNJSm1kN3Fnc21ONHVJYnFNUXFfOWlOV1JmbWd0SGFJQU5CLXBxQktwVl9VVkJ0cGs5LS1SeUtVRHhlcV8xa1hfQ2l3MVpNd2VOTEJnZDJ1UTl2SUxNd2pNbVkwamc?oc=5"
-    },
-    {
-      "published_at": "2026-12-30T16:34:47Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-30T22:20:58.735844Z",
-      "discovered_at": "2026-12-30T22:20:58.735844Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0012",
-      "source": "Sidwaya",
-      "language": "fr",
-      "actor": "State",
-      "country": "Burkina Faso",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Second session of CASEM 2026: The Ministry of War and Patriotic Defence takes stock and outlines its outlook for 2027",
-      "url": "https://www.sidwaya.info/2026/12/30/deuxieme-session-du-casem-2026-le-ministere-de-la-guerre-et-de-la-defense-patriotique-fait-le-bilan-et-trace-ses-perspectives-pour-2027/"
-    },
-    {
-      "published_at": "2026-12-30T16:12:31Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T06:42:12.982747Z",
-      "discovered_at": "2026-12-31T06:42:12.982747Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0188",
-      "source": "Libreinfo.net",
-      "language": "fr",
-      "actor": null,
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": "law enforcement",
-      "candidate_event": false,
-      "title": "Burkina Faso: Over 25,000 patrols to be carried out by the National Police in 2026",
-      "url": "https://libreinfo.net/burkina-plus-de-25-000-patrouilles-effectuees-par-la-police-nationale-en-2026/"
-    },
-    {
-      "published_at": "2026-12-30T16:02:56Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-30T16:21:34.522478Z",
-      "discovered_at": "2026-12-30T16:21:34.522478Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0014",
-      "source": "Agence Nigérienne de Presse",
-      "language": "fr",
-      "actor": "State",
-      "country": "Niger",
-      "city": "Niamey",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Defence and security: 2026, continued increase in operational capability and strategic autonomy",
-      "url": "https://anp.ne/defense-et-securite-2026-montee-continue-en-puissance-operationnelle-et-en-autonomie-strategique/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
