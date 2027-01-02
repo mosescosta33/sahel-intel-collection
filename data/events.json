@@ -1344,6 +1344,127 @@
     ]
   },
   {
+    "id": "634453a50a68d3767c4281214a17313ccbf186ef",
+    "event_date": "2026-12-28",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "relative-weekday",
+    "published_at": "2027-01-02T03:52:24Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2027-01-02T06:41:24.262448Z",
+    "actor": "State",
+    "perpetrator": null,
+    "target": "State",
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [
+      "State"
+    ],
+    "parent_report_id": null,
+    "event_type": "civilian targeting",
+    "country": "Burkina Faso",
+    "city": "Ouahigouya",
+    "lat": 13.5769,
+    "lng": -2.41786,
+    "locations": [
+      {
+        "name": "Ouahigouya",
+        "country": "Burkina Faso",
+        "lat": 13.5769,
+        "lng": -2.41786,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Burkina Faso: Around twenty civilians killed by the army in the north of the country",
+    "summary": "In Burkina Faso, around twenty civilians – including several children – were killed by the Burkinabé army on Monday, 28 December in Tataye, in the north of the country, near the Malian border, according to information verified by RFI's Mandinka and Fula news teams. . Published on: Accounts obtained by RFI's Mandenkan and Fulfulde editorial team state that Burkinabé soldiers attacked civilians while they were travelling between Ouahigouya and Tioli.",
+    "sources": [
+      "RFI Afrique"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://www.rfi.fr/fr/afrique/20270102-burkina-faso-une-vingtaine-de-civils-tu%C3%A9s-par-l-arm%C3%A9e-dans-le-nord-du-pays"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.rfi.fr/fr/afrique/20270102-burkina-faso-une-vingtaine-de-civils-tu%C3%A9s-par-l-arm%C3%A9e-dans-le-nord-du-pays",
+        "source": "RFI Afrique",
+        "title": "Burkina Faso: Around twenty civilians killed by the army in the north of the country",
+        "summary": "In Burkina Faso, around twenty civilians – including several children – were killed by the Burkinabé army on Monday, 28 December in Tataye, in the north of the country, near the Malian border, according to information verified by RFI's Mandinka and Fula news teams. . Published on: Accounts obtained by RFI's Mandenkan and Fulfulde editorial team state that Burkinabé soldiers attacked civilians while they were travelling between Ouahigouya and Tioli.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": 20,
+        "fatalities_max": 20,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "security_force"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 20,
+            "victim_text": "civilians",
+            "claimant": "state/official source",
+            "status": "reported",
+            "evidence": "Burkina Faso: Around twenty civilians killed by the army in the north of the country Burkina Faso: Around twenty civilians killed by the army in"
+          }
+        ]
+      }
+    ],
+    "created_at": "2027-01-02T06:41:24.262448Z",
+    "updated_at": "2027-01-02T06:41:24.262448Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian",
+      "security_force"
+    ],
+    "civilian_targeting_flag": true,
+    "casualty_claims": [
+      {
+        "kind": "fatalities",
+        "count": 20,
+        "victim_text": "civilians",
+        "claimant": "state/official source",
+        "status": "reported",
+        "evidence": "Burkina Faso: Around twenty civilians killed by the army in the north of the country Burkina Faso: Around twenty civilians killed by the army in",
+        "source": "RFI Afrique"
+      }
+    ],
+    "fatalities_min": 20,
+    "fatalities_max": 20,
+    "fatalities_best": 20,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2027-01-02T06:41:24.262448Z",
+        "type": "event_created",
+        "source": "RFI Afrique"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "rfi.fr"
+    ],
+    "independent_source_count": 1,
+    "significance": "SIGNIFICANT",
+    "significance_reasons": [
+      "operational security event"
+    ]
+  },
+  {
     "id": "9fe67cb3c0be913f4f08fd198cc2dc2a4c35fc93",
     "event_date": "2026-12-28",
     "event_date_confidence": "explicit-text",
@@ -2358,16 +2479,18 @@
         "url": "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad",
         "source": "RFI Afrique",
         "title": "Deadly attack on the Chadian army: Algeria acts as mediator between Niger and Chad",
-        "summary": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid…",
-        "summary_basis": "source-excerpt",
-        "summary_language": "fr",
+        "summary": "A few days after clashes between the Chadian army and jihadists from the Boko Haram group in the Lake Chad province, which resulted in 56 deaths among the army's ranks, and the reaction of the Chadian authorities, who then raised their tone towards their neighbour Niger, Algeria has once again acted as mediator to ensure that these Two Sahel countries are maintaining good relations by holding talks until Sunday, 27 December, attended in particular by Head of State Abdelmadjid Tebboune, Chadian Foreign Minister Ahmat Kogri, and his Nigerien counterpart, Bakary Yaou Sangaré.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
         "fatalities_min": null,
         "fatalities_max": null,
         "injured_min": null,
         "injured_max": null,
         "abducted_min": null,
         "abducted_max": null,
-        "victim_categories": [],
+        "victim_categories": [
+          "armed_group"
+        ],
         "civilian_targeting_flag": false,
         "casualty_claims": []
       },

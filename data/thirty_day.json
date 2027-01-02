@@ -1,47 +1,47 @@
 {
-  "generated_at": "2027-01-01T22:28:38.100602Z",
+  "generated_at": "2027-01-02T06:44:20.630897Z",
   "window_days": 30,
-  "cutoff": "2026-12-02",
-  "reports": 898,
-  "incident_reports": 225,
-  "candidate_events": 150,
-  "corroborated_events": 38,
-  "mapped_events": 100,
-  "mapped_locations": 159,
+  "cutoff": "2026-12-03",
+  "reports": 895,
+  "incident_reports": 226,
+  "candidate_events": 149,
+  "corroborated_events": 37,
+  "mapped_events": 99,
+  "mapped_locations": 156,
   "distinct_sources": 145,
   "by_actor": {
     "State": 86,
-    "Other": 38,
+    "Other": 37,
     "JNIM": 17,
     "IS Sahel": 5,
     "Africa Corps/Wagner": 4
   },
   "by_country": {
-    "Mali": 121,
-    "Burkina Faso": 15,
+    "Mali": 119,
+    "Burkina Faso": 16,
     "Niger": 14
   },
   "by_event_type": {
-    "security operation": 60,
+    "security operation": 59,
     "kidnapping": 27,
-    "attack": 24,
+    "attack": 23,
     "clash": 12,
+    "civilian targeting": 8,
     "air/drone strike": 7,
-    "civilian targeting": 7,
     "raid": 4,
     "territorial seizure/blockade": 4,
     "IED/explosion": 3,
     "offensive/campaign": 2
   },
   "by_language": {
-    "fr": 686,
-    "en": 121,
+    "fr": 684,
+    "en": 120,
     "ar": 91
   },
   "by_confidence": {
-    "low": 74,
-    "moderate": 62,
-    "moderate-high": 10,
+    "low": 75,
+    "moderate": 61,
+    "moderate-high": 9,
     "high": 4
   },
   "top_sources": [
@@ -68,7 +68,7 @@
     {
       "source_code": "SRC-0001",
       "source": "RFI Afrique",
-      "count": 24
+      "count": 25
     },
     {
       "source_code": "SRC-0075",
@@ -76,18 +76,18 @@
       "count": 24
     },
     {
+      "source_code": "SRC-0010",
+      "source": "Burkina24",
+      "count": 19
+    },
+    {
       "source_code": "SRC-0011",
       "source": "LeFaso.net",
-      "count": 20
+      "count": 19
     },
     {
       "source_code": "SRC-0012",
       "source": "Sidwaya",
-      "count": 20
-    },
-    {
-      "source_code": "SRC-0010",
-      "source": "Burkina24",
       "count": 19
     },
     {
@@ -113,7 +113,7 @@
     },
     {
       "location": "Bamako",
-      "count": 19
+      "count": 18
     },
     {
       "location": "Kidal",
@@ -157,11 +157,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-03",
-      "reports": 12,
-      "events": 6
-    },
     {
       "date": "2026-12-04",
       "reports": 25,
@@ -285,7 +280,7 @@
     {
       "date": "2026-12-28",
       "reports": 55,
-      "events": 9
+      "events": 10
     },
     {
       "date": "2026-12-29",
@@ -306,6 +301,11 @@
       "date": "2027-01-01",
       "reports": 21,
       "events": 1
+    },
+    {
+      "date": "2027-01-02",
+      "reports": 1,
+      "events": 0
     }
   ],
   "latest_events": [
@@ -1654,6 +1654,127 @@
       ]
     },
     {
+      "id": "634453a50a68d3767c4281214a17313ccbf186ef",
+      "event_date": "2026-12-28",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "relative-weekday",
+      "published_at": "2027-01-02T03:52:24Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-02T06:41:24.262448Z",
+      "actor": "State",
+      "perpetrator": null,
+      "target": "State",
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [
+        "State"
+      ],
+      "parent_report_id": null,
+      "event_type": "civilian targeting",
+      "country": "Burkina Faso",
+      "city": "Ouahigouya",
+      "lat": 13.5769,
+      "lng": -2.41786,
+      "locations": [
+        {
+          "name": "Ouahigouya",
+          "country": "Burkina Faso",
+          "lat": 13.5769,
+          "lng": -2.41786,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Burkina Faso: Around twenty civilians killed by the army in the north of the country",
+      "summary": "In Burkina Faso, around twenty civilians – including several children – were killed by the Burkinabé army on Monday, 28 December in Tataye, in the north of the country, near the Malian border, according to information verified by RFI's Mandinka and Fula news teams. . Published on: Accounts obtained by RFI's Mandenkan and Fulfulde editorial team state that Burkinabé soldiers attacked civilians while they were travelling between Ouahigouya and Tioli.",
+      "sources": [
+        "RFI Afrique"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.rfi.fr/fr/afrique/20270102-burkina-faso-une-vingtaine-de-civils-tu%C3%A9s-par-l-arm%C3%A9e-dans-le-nord-du-pays"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.rfi.fr/fr/afrique/20270102-burkina-faso-une-vingtaine-de-civils-tu%C3%A9s-par-l-arm%C3%A9e-dans-le-nord-du-pays",
+          "source": "RFI Afrique",
+          "title": "Burkina Faso: Around twenty civilians killed by the army in the north of the country",
+          "summary": "In Burkina Faso, around twenty civilians – including several children – were killed by the Burkinabé army on Monday, 28 December in Tataye, in the north of the country, near the Malian border, according to information verified by RFI's Mandinka and Fula news teams. . Published on: Accounts obtained by RFI's Mandenkan and Fulfulde editorial team state that Burkinabé soldiers attacked civilians while they were travelling between Ouahigouya and Tioli.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": 20,
+          "fatalities_max": 20,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "security_force"
+          ],
+          "civilian_targeting_flag": true,
+          "casualty_claims": [
+            {
+              "kind": "fatalities",
+              "count": 20,
+              "victim_text": "civilians",
+              "claimant": "state/official source",
+              "status": "reported",
+              "evidence": "Burkina Faso: Around twenty civilians killed by the army in the north of the country Burkina Faso: Around twenty civilians killed by the army in"
+            }
+          ]
+        }
+      ],
+      "created_at": "2027-01-02T06:41:24.262448Z",
+      "updated_at": "2027-01-02T06:41:24.262448Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian",
+        "security_force"
+      ],
+      "civilian_targeting_flag": true,
+      "casualty_claims": [
+        {
+          "kind": "fatalities",
+          "count": 20,
+          "victim_text": "civilians",
+          "claimant": "state/official source",
+          "status": "reported",
+          "evidence": "Burkina Faso: Around twenty civilians killed by the army in the north of the country Burkina Faso: Around twenty civilians killed by the army in",
+          "source": "RFI Afrique"
+        }
+      ],
+      "fatalities_min": 20,
+      "fatalities_max": 20,
+      "fatalities_best": 20,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2027-01-02T06:41:24.262448Z",
+          "type": "event_created",
+          "source": "RFI Afrique"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "rfi.fr"
+      ],
+      "independent_source_count": 1,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
+      ]
+    },
+    {
       "id": "9fe67cb3c0be913f4f08fd198cc2dc2a4c35fc93",
       "event_date": "2026-12-28",
       "event_date_confidence": "explicit-text",
@@ -2668,16 +2789,18 @@
           "url": "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad",
           "source": "RFI Afrique",
           "title": "Deadly attack on the Chadian army: Algeria acts as mediator between Niger and Chad",
-          "summary": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad Quelques jours après des affrontements entre l'armée tchadienne et des jihadistes du groupe Boko Haram dans la province du lac Tchad qui ont fait 56 morts dans les rangs de l'armée, et la réaction des autorités tchadiennes qui avaient alors haussé le ton face à leur voisin nigérien, l'Algérie s'est posée à nouveau en médiatrice pour que ces deux pays du Sahel maintiennent de bonnes relations en organisant jusque dimanche 27 décembre des concertations, en présence notamment du chef de l'État Abdelmadjid…",
-          "summary_basis": "source-excerpt",
-          "summary_language": "fr",
+          "summary": "A few days after clashes between the Chadian army and jihadists from the Boko Haram group in the Lake Chad province, which resulted in 56 deaths among the army's ranks, and the reaction of the Chadian authorities, who then raised their tone towards their neighbour Niger, Algeria has once again acted as mediator to ensure that these Two Sahel countries are maintaining good relations by holding talks until Sunday, 27 December, attended in particular by Head of State Abdelmadjid Tebboune, Chadian Foreign Minister Ahmat Kogri, and his Nigerien counterpart, Bakary Yaou Sangaré.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
           "fatalities_min": null,
           "fatalities_max": null,
           "injured_min": null,
           "injured_max": null,
           "abducted_min": null,
           "abducted_max": null,
-          "victim_categories": [],
+          "victim_categories": [
+            "armed_group"
+          ],
           "civilian_targeting_flag": false,
           "casualty_claims": []
         },
@@ -3332,122 +3455,27 @@
       "significance_reasons": [
         "limited currently observed significance"
       ]
-    },
-    {
-      "id": "c9d8b359e98ef0b7ce7fc251851bda4385b41347",
-      "event_date": "2026-12-25",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": "2026-12-28T09:57:09Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-28T19:17:19.502946Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": "Sikasso",
-      "lat": 11.31755,
-      "lng": -5.66654,
-      "locations": [
-        {
-          "name": "Sikasso",
-          "country": "Mali",
-          "lat": 11.31755,
-          "lng": -5.66654,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Nioro du Sahel",
-          "country": "Mali",
-          "lat": 15.23,
-          "lng": -9.59,
-          "confidence": "explicit-place"
-        },
-        {
-          "name": "Kidal",
-          "country": "Mali",
-          "lat": 18.4411,
-          "lng": 1.4078,
-          "confidence": "explicit-place"
-        }
-      ],
-      "title": "Operation Dougoukoloko: Terrorists neutralised in Sikasso, Nioro du Sahel and Kidal",
-      "summary": "The statement issued yesterday indicates that on Friday, 25 December 2026, 65 kilometres north-east of Sikasso, the use of precise intelligence made it possible to locate a base of armed terrorist groups housing several individuals and logistical resources. After verifying the information gathered, the position was struck with precision. .",
-      "sources": [
-        "L'Essor"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://www.lessor.ml/posts/operation-dougoukoloko-des-terroristes-neutralises-a-sikasso-nioro-du-sahel-et-kidal-6b323275c7eac"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://www.lessor.ml/posts/operation-dougoukoloko-des-terroristes-neutralises-a-sikasso-nioro-du-sahel-et-kidal-6b323275c7eac",
-          "source": "L'Essor",
-          "title": "Operation Dougoukoloko: Terrorists neutralised in Sikasso, Nioro du Sahel and Kidal",
-          "summary": "The statement issued yesterday indicates that on Friday, 25 December 2026, 65 kilometres north-east of Sikasso, the use of precise intelligence made it possible to locate a base of armed terrorist groups housing several individuals and logistical resources. After verifying the information gathered, the position was struck with precision. .",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2026-12-28T19:17:19.502946Z",
-      "updated_at": "2026-12-28T19:17:19.502946Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2026-12-28T19:17:19.502946Z",
-          "type": "event_created",
-          "source": "L'Essor"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "lessor.ml"
-      ],
-      "independent_source_count": 1,
-      "significance": "MAJOR",
-      "significance_reasons": [
-        "strategic/severe event pattern",
-        "multi-location activity"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2027-01-02T03:52:24Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-02T06:41:24.262448Z",
+      "discovered_at": "2027-01-02T06:41:24.262448Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0001",
+      "source": "RFI Afrique",
+      "language": "fr",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": "Ouahigouya",
+      "event_type": "civilian targeting",
+      "candidate_event": true,
+      "title": "Burkina Faso: Around twenty civilians killed by the army in the north of the country",
+      "url": "https://www.rfi.fr/fr/afrique/20270102-burkina-faso-une-vingtaine-de-civils-tu%C3%A9s-par-l-arm%C3%A9e-dans-le-nord-du-pays"
+    },
     {
       "published_at": "2027-01-01T21:23:13Z",
       "published_date_source": "jsonld:datePublished",
@@ -4149,24 +4177,6 @@
       "candidate_event": false,
       "title": "Niger’s Expulsion Deadline Arrives for Thousands of Mahamid Arabs",
       "url": "https://thedefensepost.com/2026/12/31/niger-mahamid-arabs-deadline/"
-    },
-    {
-      "published_at": "2026-12-31T10:03:29Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T16:35:38.192563Z",
-      "discovered_at": "2026-12-31T16:35:38.192563Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0012",
-      "source": "Sidwaya",
-      "language": "fr",
-      "actor": "State",
-      "country": "Burkina Faso",
-      "city": "Tougan",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Sourou Region: In Tougan, the Government galvanises the combatant forces and commends the resilience of the people",
-      "url": "https://www.sidwaya.info/2026/12/31/region-du-sourou-a-tougan-le-gouvernement-galvanise-les-forces-combattantes-et-salue-la-resilience-des-populations/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
