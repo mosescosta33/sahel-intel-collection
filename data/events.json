@@ -229,19 +229,21 @@
     "lng": null,
     "locations": [],
     "title": "Gold panning: 662 dredgers and accessories destroyed to save Mali's waterways",
-    "summary": "The Malian authorities destroyed 662 dredgers and accessories in 2026, during 35 joint missions to combat the illegal mining of gold in rivers, announced the Transitional President, General Assimi Goïta, on Thursday evening. \"The extraction of gold by dredging is prohibited by law on our waterways\", the Head of State reminded the nation in his New Year's message.",
+    "summary": "Les autorités maliennes ont détruit 662 dragues et accessoires en 2026, au cours de 35 missions conjointes de lutte contre l’exploitation illégale de l’or dans les cours d’eau, a annoncé jeudi soir le président de la Transition, le général Assimi Goïta. « Sur nos cours d’eau, l’exploitation de l’or par dragage est interdite par la loi », a rappelé le chef de l’État dans son message de Nouvel An à la nation.",
     "sources": [
       "Malijet",
-      "APAnews (FR)"
+      "APAnews (FR)",
+      "Bamada"
     ],
     "languages": [
       "fr"
     ],
     "summary_language": "en",
-    "source_count": 2,
+    "source_count": 3,
     "report_urls": [
       "https://malijet.com/a_la_une_du_mali/313519-orpaillage-662-dragues-et-accessoires-detruits-pour-sauver.html",
-      "https://fr.apanews.net/security/mali-662-dragues-et-accessoires-detruits-en-2026-dans-la-lutte-contre-lorpaillage-illegal/"
+      "https://fr.apanews.net/security/mali-662-dragues-et-accessoires-detruits-en-2026-dans-la-lutte-contre-lorpaillage-illegal/",
+      "https://bamada.net/mali-662-dragues-et-accessoires-detruits-en-2026-dans-la-lutte-contre-lorpaillage-illegal"
     ],
     "report_summaries": [
       {
@@ -281,10 +283,29 @@
         ],
         "civilian_targeting_flag": false,
         "casualty_claims": []
+      },
+      {
+        "url": "https://bamada.net/mali-662-dragues-et-accessoires-detruits-en-2026-dans-la-lutte-contre-lorpaillage-illegal",
+        "source": "Bamada",
+        "title": "Mali : 662 dragues et accessoires détruits en 2026 dans la lutte contre l’orpaillage illégal",
+        "summary": "Les autorités maliennes ont détruit 662 dragues et accessoires en 2026, au cours de 35 missions conjointes de lutte contre l’exploitation illégale de l’or dans les cours d’eau, a annoncé jeudi soir le président de la Transition, le général Assimi Goïta. « Sur nos cours d’eau, l’exploitation de l’or par dragage est interdite par la loi », a rappelé le chef de l’État dans son message de Nouvel An à la nation.",
+        "summary_basis": "source-excerpt",
+        "summary_language": "fr",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
       }
     ],
     "created_at": "2027-01-01T22:25:05.424539Z",
-    "updated_at": "2027-01-02T15:31:46.464329Z",
+    "updated_at": "2027-01-02T20:54:06.233495Z",
     "extraction_confidence": "low",
     "victim_categories": [
       "civilian",
@@ -310,18 +331,24 @@
         "at": "2027-01-02T15:31:46.464329Z",
         "type": "corroboration_or_geography_update",
         "source": "APAnews (FR)"
+      },
+      {
+        "at": "2027-01-02T20:54:06.233495Z",
+        "type": "corroboration_or_geography_update",
+        "source": "Bamada"
       }
     ],
-    "corroboration": "limited corroboration",
-    "confidence": "moderate",
+    "corroboration": "multi-source",
+    "confidence": "moderate-high",
     "independent_source_domains": [
       "malijet.com",
-      "fr.apanews.net"
+      "fr.apanews.net",
+      "bamada.net"
     ],
-    "independent_source_count": 2,
-    "significance": "SIGNIFICANT",
+    "independent_source_count": 3,
+    "significance": "MAJOR",
     "significance_reasons": [
-      "operational security event"
+      "multi-source corroboration"
     ]
   },
   {
@@ -48051,114 +48078,6 @@
     "confidence": "low",
     "independent_source_domains": [
       "bamada.net"
-    ],
-    "independent_source_count": 1,
-    "significance": "MAJOR",
-    "significance_reasons": [
-      "multi-location activity"
-    ]
-  },
-  {
-    "id": "c6963c0e24500ad3a5231f04a8a06028aa8678da",
-    "event_date": "2026-09-28",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-calendar-date",
-    "published_at": "2026-09-30T09:04:22Z",
-    "published_date_source": "opengraph",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-09-30T23:28:25.648854Z",
-    "actor": "JNIM",
-    "perpetrator": "JNIM",
-    "target": "Africa Corps/Wagner",
-    "claimant": "Africa Corps/Wagner",
-    "supporting_force": null,
-    "mentioned_actors": [
-      "Africa Corps/Wagner",
-      "JNIM"
-    ],
-    "parent_report_id": null,
-    "event_type": "ambush",
-    "country": "Mali",
-    "city": "Niono",
-    "lat": 14.25,
-    "lng": -5.9833,
-    "locations": [
-      {
-        "name": "Niono",
-        "country": "Mali",
-        "lat": 14.25,
-        "lng": -5.9833,
-        "confidence": "explicit-place"
-      },
-      {
-        "name": "Ségou",
-        "country": "Mali",
-        "lat": 13.4317,
-        "lng": -6.2157,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Mali: Towards a stalemate of the Africa Corps?",
-    "summary": "The jihadists of the Support Group for Islam and Muslims (Jnim), linked to al-Qaeda, claimed an ambush on the morning of Monday, September 28, 2026 near Niono, in the Ségou region, against an Africa Corps convoy. The attack occurred between Tiemaba and Wewo, north of Niono. This is an area where the Katiba Macina of Jnim has been particularly well established, for many years Two years after replacing Wagner, the Africa Corps, an expeditionary force of the Russian Ministry of Defense, is paying a heavy price in Mali.",
-    "sources": [
-      "AllAfrica (Édition Française)"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://fr.allafrica.com/stories/202609300164.html"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://fr.allafrica.com/stories/202609300164.html",
-        "source": "AllAfrica (Édition Française)",
-        "title": "Mali: Towards a stalemate of the Africa Corps?",
-        "summary": "The jihadists of the Support Group for Islam and Muslims (Jnim), linked to al-Qaeda, claimed an ambush on the morning of Monday, September 28, 2026 near Niono, in the Ségou region, against an Africa Corps convoy. The attack occurred between Tiemaba and Wewo, north of Niono. This is an area where the Katiba Macina of Jnim has been particularly well established, for many years Two years after replacing Wagner, the Africa Corps, an expeditionary force of the Russian Ministry of Defense, is paying a heavy price in Mali.",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-09-30T23:28:25.648854Z",
-    "updated_at": "2026-09-30T23:28:25.648854Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "armed_group"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": true,
-    "revision_history": [
-      {
-        "at": "2026-09-30T23:28:25.648854Z",
-        "type": "event_created",
-        "source": "AllAfrica (Édition Française)"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
-    "independent_source_domains": [
-      "fr.allafrica.com"
     ],
     "independent_source_count": 1,
     "significance": "MAJOR",

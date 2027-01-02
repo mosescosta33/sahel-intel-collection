@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T15:35:22.695122Z",
+  "generated_at": "2027-01-02T20:55:52.562822Z",
   "window_days": 30,
   "cutoff": "2026-12-03",
-  "reports": 903,
-  "incident_reports": 228,
+  "reports": 904,
+  "incident_reports": 227,
   "candidate_events": 150,
   "corroborated_events": 38,
   "mapped_events": 100,
@@ -34,26 +34,26 @@
     "offensive/campaign": 2
   },
   "by_language": {
-    "fr": 691,
+    "fr": 692,
     "en": 119,
     "ar": 93
   },
   "by_confidence": {
     "low": 75,
-    "moderate": 62,
-    "moderate-high": 9,
+    "moderate": 61,
+    "moderate-high": 10,
     "high": 4
   },
   "top_sources": [
     {
       "source_code": "SRC-0008",
       "source": "Bamada",
-      "count": 86
+      "count": 89
     },
     {
       "source_code": "SRC-0006",
       "source": "Malijet",
-      "count": 67
+      "count": 66
     },
     {
       "source_code": "SRC-0005",
@@ -68,7 +68,7 @@
     {
       "source_code": "SRC-0001",
       "source": "RFI Afrique",
-      "count": 25
+      "count": 26
     },
     {
       "source_code": "SRC-0075",
@@ -81,14 +81,14 @@
       "count": 21
     },
     {
-      "source_code": "SRC-0010",
-      "source": "Burkina24",
-      "count": 19
-    },
-    {
       "source_code": "SRC-0011",
       "source": "LeFaso.net",
       "count": 19
+    },
+    {
+      "source_code": "SRC-0010",
+      "source": "Burkina24",
+      "count": 18
     },
     {
       "source_code": "SRC-0017",
@@ -289,7 +289,7 @@
     },
     {
       "date": "2026-12-30",
-      "reports": 39,
+      "reports": 40,
       "events": 5
     },
     {
@@ -304,7 +304,7 @@
     },
     {
       "date": "2027-01-02",
-      "reports": 11,
+      "reports": 15,
       "events": 0
     }
   ],
@@ -539,19 +539,21 @@
       "lng": null,
       "locations": [],
       "title": "Gold panning: 662 dredgers and accessories destroyed to save Mali's waterways",
-      "summary": "The Malian authorities destroyed 662 dredgers and accessories in 2026, during 35 joint missions to combat the illegal mining of gold in rivers, announced the Transitional President, General Assimi Goïta, on Thursday evening. \"The extraction of gold by dredging is prohibited by law on our waterways\", the Head of State reminded the nation in his New Year's message.",
+      "summary": "Les autorités maliennes ont détruit 662 dragues et accessoires en 2026, au cours de 35 missions conjointes de lutte contre l’exploitation illégale de l’or dans les cours d’eau, a annoncé jeudi soir le président de la Transition, le général Assimi Goïta. « Sur nos cours d’eau, l’exploitation de l’or par dragage est interdite par la loi », a rappelé le chef de l’État dans son message de Nouvel An à la nation.",
       "sources": [
         "Malijet",
-        "APAnews (FR)"
+        "APAnews (FR)",
+        "Bamada"
       ],
       "languages": [
         "fr"
       ],
       "summary_language": "en",
-      "source_count": 2,
+      "source_count": 3,
       "report_urls": [
         "https://malijet.com/a_la_une_du_mali/313519-orpaillage-662-dragues-et-accessoires-detruits-pour-sauver.html",
-        "https://fr.apanews.net/security/mali-662-dragues-et-accessoires-detruits-en-2026-dans-la-lutte-contre-lorpaillage-illegal/"
+        "https://fr.apanews.net/security/mali-662-dragues-et-accessoires-detruits-en-2026-dans-la-lutte-contre-lorpaillage-illegal/",
+        "https://bamada.net/mali-662-dragues-et-accessoires-detruits-en-2026-dans-la-lutte-contre-lorpaillage-illegal"
       ],
       "report_summaries": [
         {
@@ -591,10 +593,29 @@
           ],
           "civilian_targeting_flag": false,
           "casualty_claims": []
+        },
+        {
+          "url": "https://bamada.net/mali-662-dragues-et-accessoires-detruits-en-2026-dans-la-lutte-contre-lorpaillage-illegal",
+          "source": "Bamada",
+          "title": "Mali : 662 dragues et accessoires détruits en 2026 dans la lutte contre l’orpaillage illégal",
+          "summary": "Les autorités maliennes ont détruit 662 dragues et accessoires en 2026, au cours de 35 missions conjointes de lutte contre l’exploitation illégale de l’or dans les cours d’eau, a annoncé jeudi soir le président de la Transition, le général Assimi Goïta. « Sur nos cours d’eau, l’exploitation de l’or par dragage est interdite par la loi », a rappelé le chef de l’État dans son message de Nouvel An à la nation.",
+          "summary_basis": "source-excerpt",
+          "summary_language": "fr",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "security_force"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
         }
       ],
       "created_at": "2027-01-01T22:25:05.424539Z",
-      "updated_at": "2027-01-02T15:31:46.464329Z",
+      "updated_at": "2027-01-02T20:54:06.233495Z",
       "extraction_confidence": "low",
       "victim_categories": [
         "civilian",
@@ -620,18 +641,24 @@
           "at": "2027-01-02T15:31:46.464329Z",
           "type": "corroboration_or_geography_update",
           "source": "APAnews (FR)"
+        },
+        {
+          "at": "2027-01-02T20:54:06.233495Z",
+          "type": "corroboration_or_geography_update",
+          "source": "Bamada"
         }
       ],
-      "corroboration": "limited corroboration",
-      "confidence": "moderate",
+      "corroboration": "multi-source",
+      "confidence": "moderate-high",
       "independent_source_domains": [
         "malijet.com",
-        "fr.apanews.net"
+        "fr.apanews.net",
+        "bamada.net"
       ],
-      "independent_source_count": 2,
-      "significance": "SIGNIFICANT",
+      "independent_source_count": 3,
+      "significance": "MAJOR",
       "significance_reasons": [
-        "operational security event"
+        "multi-source corroboration"
       ]
     },
     {
@@ -3480,6 +3507,42 @@
   ],
   "latest_reports": [
     {
+      "published_at": "2027-01-02T18:45:47Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-02T20:54:06.030829Z",
+      "discovered_at": "2027-01-02T20:54:06.030829Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0001",
+      "source": "RFI Afrique",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": null,
+      "event_type": "kidnapping",
+      "candidate_event": false,
+      "title": "Mali: Mountaga Tall, avocat et défenseur de la démocratie, détenu depuis huit mois sans cadre légal ni motif officiel",
+      "url": "https://www.rfi.fr/fr/afrique/20270102-mali-mountaga-tall-avocat-et-d%C3%A9fenseur-de-la-d%C3%A9mocratie-d%C3%A9tenu-depuis-huit-mois-sans-cadre-l%C3%A9gal-ni-motif-officiel"
+    },
+    {
+      "published_at": "2027-01-02T17:59:34Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-02T20:54:06.468463Z",
+      "discovered_at": "2027-01-02T20:54:06.468463Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": null,
+      "country": "Mali",
+      "city": "Bamako",
+      "event_type": "political/security policy",
+      "candidate_event": false,
+      "title": "NOUVEL AN 2027 : le Chef d’Etat-major de la Garde Nationale accueille la nouvelle année aux côtés des hommes à Kolokani",
+      "url": "https://bamada.net/nouvel-an-2027-le-chef-detat-major-de-la-garde-nationale-accueille-la-nouvelle-annee-aux-cotes-des-hommes-a-kolokani"
+    },
+    {
       "published_at": "2027-01-02T13:33:25Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -3624,6 +3687,24 @@
       "url": "https://www.dakaractu.com/Burkina-Faso-une-vingtaine-de-civils-tues-par-l-armee-dans-le-nord-du-pays_a280016.html"
     },
     {
+      "published_at": "2027-01-02T08:44:28Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-02T20:54:08.813513Z",
+      "discovered_at": "2027-01-02T20:54:08.813513Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": null,
+      "country": null,
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Riyad : deux missiles frappent l’ambassade des États-Unis dans la capitale saoudienne",
+      "url": "https://bamada.net/riyad-deux-missiles-frappent-lambassade-des-etats-unis-dans-la-capitale-saoudienne"
+    },
+    {
       "published_at": "2027-01-02T08:33:24Z",
       "published_date_source": "jsonld:datePublished",
       "published_time_precision": "datetime",
@@ -3640,6 +3721,24 @@
       "candidate_event": false,
       "title": "New Year's Eve in Dédougou: The nation stands by its wounded heroes",
       "url": "https://www.sidwaya.info/2027/01/02/reveillon-du-nouvel-an-a-dedougou-la-nation-reste-aux-cotes-de-ses-heros-blesses/"
+    },
+    {
+      "published_at": "2027-01-02T08:30:32Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-02T20:54:06.233495Z",
+      "discovered_at": "2027-01-02T20:54:06.233495Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0008",
+      "source": "Bamada",
+      "language": "fr",
+      "actor": "Other",
+      "country": "Mali",
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Mali : 662 dragues et accessoires détruits en 2026 dans la lutte contre l’orpaillage illégal",
+      "url": "https://bamada.net/mali-662-dragues-et-accessoires-detruits-en-2026-dans-la-lutte-contre-lorpaillage-illegal"
     },
     {
       "published_at": "2027-01-02T06:54:28Z",
@@ -4126,78 +4225,6 @@
       "candidate_event": false,
       "title": "Burkina Faso: Report of the Council of Ministers of 31 December 2026",
       "url": "https://libreinfo.net/burkina-compte-rendu-du-conseil-des-ministres-du-31-decembre-2026/"
-    },
-    {
-      "published_at": "2026-12-31T22:22:17Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2027-01-01T00:00:29.137276Z",
-      "discovered_at": "2027-01-01T00:00:29.137276Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0004",
-      "source": "Studio Tamani",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: Assimi Goïta's major announcements for 2027",
-      "url": "https://www.studiotamani.org/212234-mali-les-grandes-annonces-dassimi-goita-pour-2027"
-    },
-    {
-      "published_at": "2026-12-31T21:28:13Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2027-01-01T00:00:30.147755Z",
-      "discovered_at": "2027-01-01T00:00:30.147755Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0013",
-      "source": "Wakat Sera",
-      "language": "fr",
-      "actor": "State",
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Burkina Faso: Minutes of the Council of Ministers meeting held on Thursday, 31 December 2020",
-      "url": "https://www.wakatsera.com/burkina-le-compte-rendu-du-conseil-des-ministres-du-jeudi-31-decembre-2026/"
-    },
-    {
-      "published_at": "2026-12-31T20:32:30Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2027-01-01T00:00:29.829734Z",
-      "discovered_at": "2027-01-01T00:00:29.829734Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0010",
-      "source": "Burkina24",
-      "language": "fr",
-      "actor": "State",
-      "country": "Burkina Faso",
-      "city": "Ouagadougou",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Minutes of the Council of Ministers meeting held on Thursday, 31 December 2026",
-      "url": "https://burkina24.com/2026/12/31/compte-rendu-du-conseil-des-ministres-du-jeudi-31-decembre-2026/"
-    },
-    {
-      "published_at": "2026-12-31T19:34:37Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2027-01-01T00:00:33.420548Z",
-      "discovered_at": "2027-01-01T00:00:33.420548Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0038",
-      "source": "APAnews (FR)",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Kayes",
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Mali: Over 2,700 displaced persons registered in the Kayes region",
-      "url": "https://fr.apanews.net/news/mali-plus-de-2-700-deplaces-recenses-dans-la-region-de-kayes/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."
