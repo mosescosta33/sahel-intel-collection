@@ -1,24 +1,24 @@
 {
-  "generated_at": "2027-01-02T06:44:20.630897Z",
+  "generated_at": "2027-01-02T15:35:22.695122Z",
   "window_days": 30,
   "cutoff": "2026-12-03",
-  "reports": 895,
-  "incident_reports": 226,
-  "candidate_events": 149,
-  "corroborated_events": 37,
-  "mapped_events": 99,
-  "mapped_locations": 156,
-  "distinct_sources": 145,
+  "reports": 903,
+  "incident_reports": 228,
+  "candidate_events": 150,
+  "corroborated_events": 38,
+  "mapped_events": 100,
+  "mapped_locations": 157,
+  "distinct_sources": 146,
   "by_actor": {
     "State": 86,
-    "Other": 37,
+    "Other": 38,
     "JNIM": 17,
     "IS Sahel": 5,
     "Africa Corps/Wagner": 4
   },
   "by_country": {
     "Mali": 119,
-    "Burkina Faso": 16,
+    "Burkina Faso": 17,
     "Niger": 14
   },
   "by_event_type": {
@@ -26,7 +26,7 @@
     "kidnapping": 27,
     "attack": 23,
     "clash": 12,
-    "civilian targeting": 8,
+    "civilian targeting": 9,
     "air/drone strike": 7,
     "raid": 4,
     "territorial seizure/blockade": 4,
@@ -34,13 +34,13 @@
     "offensive/campaign": 2
   },
   "by_language": {
-    "fr": 684,
-    "en": 120,
-    "ar": 91
+    "fr": 691,
+    "en": 119,
+    "ar": 93
   },
   "by_confidence": {
     "low": 75,
-    "moderate": 61,
+    "moderate": 62,
     "moderate-high": 9,
     "high": 4
   },
@@ -58,12 +58,12 @@
     {
       "source_code": "SRC-0005",
       "source": "Maliweb",
-      "count": 61
+      "count": 63
     },
     {
       "source_code": "SRC-0092",
       "source": "La Nouvelle Tribune (Bénin)",
-      "count": 36
+      "count": 37
     },
     {
       "source_code": "SRC-0001",
@@ -73,7 +73,12 @@
     {
       "source_code": "SRC-0075",
       "source": "AMAP (Agence Malienne de Presse et de Publicité)",
-      "count": 24
+      "count": 23
+    },
+    {
+      "source_code": "SRC-0012",
+      "source": "Sidwaya",
+      "count": 21
     },
     {
       "source_code": "SRC-0010",
@@ -83,11 +88,6 @@
     {
       "source_code": "SRC-0011",
       "source": "LeFaso.net",
-      "count": 19
-    },
-    {
-      "source_code": "SRC-0012",
-      "source": "Sidwaya",
       "count": 19
     },
     {
@@ -101,9 +101,9 @@
       "count": 17
     },
     {
-      "source_code": "SRC-0004",
-      "source": "Studio Tamani",
-      "count": 16
+      "source_code": "SRC-0038",
+      "source": "APAnews (FR)",
+      "count": 17
     }
   ],
   "top_locations": [
@@ -279,7 +279,7 @@
     },
     {
       "date": "2026-12-28",
-      "reports": 55,
+      "reports": 56,
       "events": 10
     },
     {
@@ -299,16 +299,137 @@
     },
     {
       "date": "2027-01-01",
-      "reports": 21,
-      "events": 1
+      "reports": 22,
+      "events": 2
     },
     {
       "date": "2027-01-02",
-      "reports": 1,
+      "reports": 11,
       "events": 0
     }
   ],
   "latest_events": [
+    {
+      "id": "fdaa27e91a376eec7325ab4712f95e9f993acec4",
+      "event_date": "2027-01-01",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-date-no-year",
+      "published_at": "2027-01-02T09:24:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-02T15:31:47.522200Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "civilian targeting",
+      "country": "Burkina Faso",
+      "city": "Ouahigouya",
+      "lat": 13.5769,
+      "lng": -2.41786,
+      "locations": [
+        {
+          "name": "Ouahigouya",
+          "country": "Burkina Faso",
+          "lat": 13.5769,
+          "lng": -2.41786,
+          "confidence": "explicit-place"
+        }
+      ],
+      "title": "Burkina Faso: Around twenty civilians killed by the army in the north of the country",
+      "summary": "The testimonies obtained by RFI's Mandenkan and Fulfulde editorial team state that Burkinabé soldiers attacked civilians while they were travelling between Ouahigouya and Tioli. According to numerous local sources, at least 21 people – including nine children, women and elderly people – were killed and several others were injured in Tataye, in the commune of Tioli.",
+      "sources": [
+        "Dakaractu"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 1,
+      "report_urls": [
+        "https://www.dakaractu.com/Burkina-Faso-une-vingtaine-de-civils-tues-par-l-armee-dans-le-nord-du-pays_a280016.html"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://www.dakaractu.com/Burkina-Faso-une-vingtaine-de-civils-tues-par-l-armee-dans-le-nord-du-pays_a280016.html",
+          "source": "Dakaractu",
+          "title": "Burkina Faso: Around twenty civilians killed by the army in the north of the country",
+          "summary": "The testimonies obtained by RFI's Mandenkan and Fulfulde editorial team state that Burkinabé soldiers attacked civilians while they were travelling between Ouahigouya and Tioli. According to numerous local sources, at least 21 people – including nine children, women and elderly people – were killed and several others were injured in Tataye, in the commune of Tioli.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": 20,
+          "fatalities_max": 20,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian",
+            "security_force",
+            "armed_group"
+          ],
+          "civilian_targeting_flag": true,
+          "casualty_claims": [
+            {
+              "kind": "fatalities",
+              "count": 20,
+              "victim_text": "civilians",
+              "claimant": "state/official source",
+              "status": "reported",
+              "evidence": "Burkina Faso: Around twenty civilians killed by the army in the north of the country The testimonies obtained by RFI's Mandenkan and Fulfulde ed"
+            }
+          ]
+        }
+      ],
+      "created_at": "2027-01-02T15:31:47.522200Z",
+      "updated_at": "2027-01-02T15:31:47.522200Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian",
+        "security_force",
+        "armed_group"
+      ],
+      "civilian_targeting_flag": true,
+      "casualty_claims": [
+        {
+          "kind": "fatalities",
+          "count": 20,
+          "victim_text": "civilians",
+          "claimant": "state/official source",
+          "status": "reported",
+          "evidence": "Burkina Faso: Around twenty civilians killed by the army in the north of the country The testimonies obtained by RFI's Mandenkan and Fulfulde ed",
+          "source": "Dakaractu"
+        }
+      ],
+      "fatalities_min": 20,
+      "fatalities_max": 20,
+      "fatalities_best": 20,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2027-01-02T15:31:47.522200Z",
+          "type": "event_created",
+          "source": "Dakaractu"
+        }
+      ],
+      "corroboration": "single-source",
+      "confidence": "low",
+      "independent_source_domains": [
+        "dakaractu.com"
+      ],
+      "independent_source_count": 1,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
+      ]
+    },
     {
       "id": "43e08f927ab119c1c91271d0a33089330cb53e61",
       "event_date": "2027-01-01",
@@ -396,6 +517,124 @@
       ]
     },
     {
+      "id": "de58af7c210fa04c5f15849f3f8bdbba238433b2",
+      "event_date": "2026-12-31",
+      "event_date_confidence": "explicit-text",
+      "event_date_source": "explicit-calendar-date",
+      "published_at": "2027-01-01T13:47:29Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-01T22:25:05.424539Z",
+      "actor": "Other",
+      "perpetrator": null,
+      "target": null,
+      "claimant": null,
+      "supporting_force": null,
+      "mentioned_actors": [],
+      "parent_report_id": null,
+      "event_type": "security operation",
+      "country": "Mali",
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "locations": [],
+      "title": "Gold panning: 662 dredgers and accessories destroyed to save Mali's waterways",
+      "summary": "The Malian authorities destroyed 662 dredgers and accessories in 2026, during 35 joint missions to combat the illegal mining of gold in rivers, announced the Transitional President, General Assimi Goïta, on Thursday evening. \"The extraction of gold by dredging is prohibited by law on our waterways\", the Head of State reminded the nation in his New Year's message.",
+      "sources": [
+        "Malijet",
+        "APAnews (FR)"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "summary_language": "en",
+      "source_count": 2,
+      "report_urls": [
+        "https://malijet.com/a_la_une_du_mali/313519-orpaillage-662-dragues-et-accessoires-detruits-pour-sauver.html",
+        "https://fr.apanews.net/security/mali-662-dragues-et-accessoires-detruits-en-2026-dans-la-lutte-contre-lorpaillage-illegal/"
+      ],
+      "report_summaries": [
+        {
+          "url": "https://malijet.com/a_la_une_du_mali/313519-orpaillage-662-dragues-et-accessoires-detruits-pour-sauver.html",
+          "source": "Malijet",
+          "title": "Gold panning: 662 dredgers and accessories destroyed to save Mali's waterways",
+          "summary": "The Malian authorities destroyed 662 dredgers and accessories in 2026, during 35 joint missions. The Transitional President, Army General Assimi Goïta, gave this report on Thursday, 31 December 2026, in his New Year's message. He reiterated the rule: the law prohibits the extraction of gold by dredging in the country's waterways.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "civilian"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        },
+        {
+          "url": "https://fr.apanews.net/security/mali-662-dragues-et-accessoires-detruits-en-2026-dans-la-lutte-contre-lorpaillage-illegal/",
+          "source": "APAnews (FR)",
+          "title": "Mali: 662 dredgers and accessories destroyed in 2023 in the fight against illegal gold mining",
+          "summary": "The Malian authorities destroyed 662 dredgers and accessories in 2026, during 35 joint missions to combat the illegal mining of gold in rivers, announced the Transitional President, General Assimi Goïta, on Thursday evening. \"The extraction of gold by dredging is prohibited by law on our waterways\", the Head of State reminded the nation in his New Year's message.",
+          "summary_basis": "translated-excerpt",
+          "summary_language": "en",
+          "fatalities_min": null,
+          "fatalities_max": null,
+          "injured_min": null,
+          "injured_max": null,
+          "abducted_min": null,
+          "abducted_max": null,
+          "victim_categories": [
+            "security_force"
+          ],
+          "civilian_targeting_flag": false,
+          "casualty_claims": []
+        }
+      ],
+      "created_at": "2027-01-01T22:25:05.424539Z",
+      "updated_at": "2027-01-02T15:31:46.464329Z",
+      "extraction_confidence": "low",
+      "victim_categories": [
+        "civilian",
+        "security_force"
+      ],
+      "civilian_targeting_flag": false,
+      "casualty_claims": [],
+      "fatalities_min": null,
+      "fatalities_max": null,
+      "fatalities_best": null,
+      "injured_min": null,
+      "injured_max": null,
+      "abducted_min": null,
+      "abducted_max": null,
+      "casualty_disputed": false,
+      "revision_history": [
+        {
+          "at": "2027-01-01T22:25:05.424539Z",
+          "type": "event_created",
+          "source": "Malijet"
+        },
+        {
+          "at": "2027-01-02T15:31:46.464329Z",
+          "type": "corroboration_or_geography_update",
+          "source": "APAnews (FR)"
+        }
+      ],
+      "corroboration": "limited corroboration",
+      "confidence": "moderate",
+      "independent_source_domains": [
+        "malijet.com",
+        "fr.apanews.net"
+      ],
+      "independent_source_count": 2,
+      "significance": "SIGNIFICANT",
+      "significance_reasons": [
+        "operational security event"
+      ]
+    },
+    {
       "id": "666147a89585c1c25b2efe11137d3b42ac0fe451",
       "event_date": "2026-12-31",
       "event_date_confidence": "explicit-text",
@@ -478,96 +717,6 @@
       ],
       "corroboration": "single-source",
       "confidence": "moderate",
-      "independent_source_domains": [
-        "malijet.com"
-      ],
-      "independent_source_count": 1,
-      "significance": "ROUTINE",
-      "significance_reasons": [
-        "limited currently observed significance"
-      ]
-    },
-    {
-      "id": "de58af7c210fa04c5f15849f3f8bdbba238433b2",
-      "event_date": "2026-12-31",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "explicit-calendar-date",
-      "published_at": "2027-01-01T13:47:29Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2027-01-01T22:25:05.424539Z",
-      "actor": "Other",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "security operation",
-      "country": "Mali",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Gold panning: 662 dredgers and accessories destroyed to save Mali's waterways",
-      "summary": "The Malian authorities destroyed 662 dredgers and accessories in 2026, during 35 joint missions. The Transitional President, Army General Assimi Goïta, gave this report on Thursday, 31 December 2026, in his New Year's message. He reiterated the rule: the law prohibits the extraction of gold by dredging in the country's waterways.",
-      "sources": [
-        "Malijet"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://malijet.com/a_la_une_du_mali/313519-orpaillage-662-dragues-et-accessoires-detruits-pour-sauver.html"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://malijet.com/a_la_une_du_mali/313519-orpaillage-662-dragues-et-accessoires-detruits-pour-sauver.html",
-          "source": "Malijet",
-          "title": "Gold panning: 662 dredgers and accessories destroyed to save Mali's waterways",
-          "summary": "The Malian authorities destroyed 662 dredgers and accessories in 2026, during 35 joint missions. The Transitional President, Army General Assimi Goïta, gave this report on Thursday, 31 December 2026, in his New Year's message. He reiterated the rule: the law prohibits the extraction of gold by dredging in the country's waterways.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": null,
-          "fatalities_max": null,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "civilian"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": []
-        }
-      ],
-      "created_at": "2027-01-01T22:25:05.424539Z",
-      "updated_at": "2027-01-01T22:25:05.424539Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "civilian"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [],
-      "fatalities_min": null,
-      "fatalities_max": null,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": false,
-      "revision_history": [
-        {
-          "at": "2027-01-01T22:25:05.424539Z",
-          "type": "event_created",
-          "source": "Malijet"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
       "independent_source_domains": [
         "malijet.com"
       ],
@@ -3327,137 +3476,189 @@
         "strategic/severe event pattern",
         "multi-location activity"
       ]
-    },
-    {
-      "id": "44e3920a444b4f55c62fabdd628e87bb4812166a",
-      "event_date": "2026-12-26",
-      "event_date_confidence": "explicit-text",
-      "event_date_source": "relative-today",
-      "published_at": "2026-12-26T08:16:31Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-26T15:03:32.798000Z",
-      "actor": "State",
-      "perpetrator": null,
-      "target": null,
-      "claimant": null,
-      "supporting_force": null,
-      "mentioned_actors": [],
-      "parent_report_id": null,
-      "event_type": "clash",
-      "country": "Niger",
-      "city": null,
-      "lat": null,
-      "lng": null,
-      "locations": [],
-      "title": "Chadian Army: 56 soldiers killed in clashes with armed men near the border with Niger",
-      "summary": "N'Djamena-Sana: The Chadian Armed Forces announced the death of 56 soldiers and the injury of 145 others in clashes with Boko Haram fighters in the Lake Chad region near the border with Niger, noting that more than 200 Boko Haram fighters were killed. In a statement posted on X today, Saturday, the General Staff of the Chadian Armed Forces said that the clashes resulted in the deaths of 56 soldiers and injuries to 145 others, three of whom are in critical condition, while more than 200 militants were killed and others were injured, according to the casualty figures it announced.",
-      "sources": [
-        "سانا"
-      ],
-      "languages": [
-        "ar"
-      ],
-      "summary_language": "en",
-      "source_count": 1,
-      "report_urls": [
-        "https://sana.sy/international/2675449/"
-      ],
-      "report_summaries": [
-        {
-          "url": "https://sana.sy/international/2675449/",
-          "source": "سانا",
-          "title": "Chadian Army: 56 soldiers killed in clashes with armed men near the border with Niger",
-          "summary": "N'Djamena-Sana: The Chadian Armed Forces announced the death of 56 soldiers and the injury of 145 others in clashes with Boko Haram fighters in the Lake Chad region near the border with Niger, noting that more than 200 Boko Haram fighters were killed. In a statement posted on X today, Saturday, the General Staff of the Chadian Armed Forces said that the clashes resulted in the deaths of 56 soldiers and injuries to 145 others, three of whom are in critical condition, while more than 200 militants were killed and others were injured, according to the casualty figures it announced.",
-          "summary_basis": "translated-excerpt",
-          "summary_language": "en",
-          "fatalities_min": 56,
-          "fatalities_max": 200,
-          "injured_min": null,
-          "injured_max": null,
-          "abducted_min": null,
-          "abducted_max": null,
-          "victim_categories": [
-            "security_force",
-            "armed_group"
-          ],
-          "civilian_targeting_flag": false,
-          "casualty_claims": [
-            {
-              "kind": "fatalities",
-              "count": 56,
-              "victim_text": "soldiers",
-              "claimant": "state/official source",
-              "status": "reported",
-              "evidence": "Chadian Army: 56 soldiers killed in clashes with armed men near the border with Niger N'Djamena-Sana: The Chadian Armed Forces annou"
-            },
-            {
-              "kind": "fatalities",
-              "count": 200,
-              "victim_text": "militants",
-              "claimant": "سانا",
-              "status": "reported",
-              "evidence": "of 56 soldiers and injuries to 145 others, three of whom are in critical condition, while more than 200 militants were killed and others were injured, according to the casualty figures it announced. Earlier today, a Chadian m"
-            }
-          ]
-        }
-      ],
-      "created_at": "2026-12-26T15:03:32.798000Z",
-      "updated_at": "2026-12-26T15:03:32.798000Z",
-      "extraction_confidence": "low",
-      "victim_categories": [
-        "security_force",
-        "armed_group"
-      ],
-      "civilian_targeting_flag": false,
-      "casualty_claims": [
-        {
-          "kind": "fatalities",
-          "count": 56,
-          "victim_text": "soldiers",
-          "claimant": "state/official source",
-          "status": "reported",
-          "evidence": "Chadian Army: 56 soldiers killed in clashes with armed men near the border with Niger N'Djamena-Sana: The Chadian Armed Forces annou",
-          "source": "سانا"
-        },
-        {
-          "kind": "fatalities",
-          "count": 200,
-          "victim_text": "militants",
-          "claimant": "سانا",
-          "status": "reported",
-          "evidence": "of 56 soldiers and injuries to 145 others, three of whom are in critical condition, while more than 200 militants were killed and others were injured, according to the casualty figures it announced. Earlier today, a Chadian m",
-          "source": "سانا"
-        }
-      ],
-      "fatalities_min": 56,
-      "fatalities_max": 200,
-      "fatalities_best": null,
-      "injured_min": null,
-      "injured_max": null,
-      "abducted_min": null,
-      "abducted_max": null,
-      "casualty_disputed": true,
-      "revision_history": [
-        {
-          "at": "2026-12-26T15:03:32.798000Z",
-          "type": "event_created",
-          "source": "سانا"
-        }
-      ],
-      "corroboration": "single-source",
-      "confidence": "low",
-      "independent_source_domains": [
-        "sana.sy"
-      ],
-      "independent_source_count": 1,
-      "significance": "ROUTINE",
-      "significance_reasons": [
-        "limited currently observed significance"
-      ]
     }
   ],
   "latest_reports": [
+    {
+      "published_at": "2027-01-02T13:33:25Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-02T15:31:52.452251Z",
+      "discovered_at": "2027-01-02T15:31:52.452251Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": null,
+      "country": null,
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Ukraine: Resumption of Russian strikes...",
+      "url": "https://www.maliweb.net/international/ukraine-reprise-des-frappes-russes-apres-une-fragile-treve-du-nouvel-3123472.html"
+    },
+    {
+      "published_at": "2027-01-02T13:12:21Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-02T15:31:46.562369Z",
+      "discovered_at": "2027-01-02T15:31:46.562369Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0188",
+      "source": "Libreinfo.net",
+      "language": "fr",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Burkinabe Army: Working dogs and horses will now have a status",
+      "url": "https://libreinfo.net/armee-burkinabe-les-chiens-et-chevaux-operationnels-auront-desormais-un-statut/"
+    },
+    {
+      "published_at": "2027-01-02T13:09:22Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-02T15:31:47.880094Z",
+      "discovered_at": "2027-01-02T15:31:47.880094Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0012",
+      "source": "Sidwaya",
+      "language": "fr",
+      "actor": "State",
+      "country": "Burkina Faso",
+      "city": "Ouahigouya",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Security for 'Operation Kogologo 3': The Defence and Security Forces mobilised to ensure safe end-of-year celebrations in Ouahigouya",
+      "url": "https://www.sidwaya.info/2027/01/02/securite-operation-kogologo-3-les-fds-mobilisees-pour-les-fetes-de-fin-dannee-securisee-a-ouahigouya/"
+    },
+    {
+      "published_at": "2027-01-02T10:29:36Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-02T15:31:53.437755Z",
+      "discovered_at": "2027-01-02T15:31:53.437755Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0038",
+      "source": "APAnews (FR)",
+      "language": "fr",
+      "actor": null,
+      "country": null,
+      "city": null,
+      "event_type": "clash",
+      "candidate_event": false,
+      "title": "Sahel: Seidik Abba calls for a comprehensive understanding of the crisis",
+      "url": "https://fr.apanews.net/tv/sahel-seidik-abba-appelle-a-une-lecture-globale-de-la-crise/"
+    },
+    {
+      "published_at": "2027-01-02T10:10:14Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-02T15:31:49.574712Z",
+      "discovered_at": "2027-01-02T15:31:49.574712Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0092",
+      "source": "La Nouvelle Tribune (Bénin)",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": null,
+      "event_type": "law enforcement",
+      "candidate_event": false,
+      "title": "Burkina Faso: A minister explains how the country manages to finance its infrastructure",
+      "url": "https://lanouvelletribune.info/2027/01/burkina-un-ministre-explique-comment-le-pays-arrive-a-financer-ses-infrastructures/"
+    },
+    {
+      "published_at": "2027-01-02T09:33:07Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-02T15:31:54.450889Z",
+      "discovered_at": "2027-01-02T15:31:54.450889Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0005",
+      "source": "Maliweb",
+      "language": "fr",
+      "actor": null,
+      "country": null,
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": false,
+      "title": "Riyadh: Two missiles hit the embassy...",
+      "url": "https://www.maliweb.net/international/riyad-deux-missiles-frappent-lambassade-des-etats-unis-dans-la-3123462.html"
+    },
+    {
+      "published_at": "2027-01-02T09:26:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-02T15:31:51.775482Z",
+      "discovered_at": "2027-01-02T15:31:51.775482Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0086",
+      "source": "Dakaractu",
+      "language": "fr",
+      "actor": "JNIM",
+      "country": "Mali",
+      "city": null,
+      "event_type": null,
+      "candidate_event": false,
+      "title": "Mali: Assimi Goïta announces consultations with political parties for the second time",
+      "url": "https://www.dakaractu.com/Mali-Assimi-Goita-annonce-pour-la-seconde-fois-des-concertations-sur-les-partis-politiques_a280017.html"
+    },
+    {
+      "published_at": "2027-01-02T09:24:00Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-02T15:31:47.522200Z",
+      "discovered_at": "2027-01-02T15:31:47.522200Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0086",
+      "source": "Dakaractu",
+      "language": "fr",
+      "actor": "Other",
+      "country": "Burkina Faso",
+      "city": "Ouahigouya",
+      "event_type": "civilian targeting",
+      "candidate_event": true,
+      "title": "Burkina Faso: Around twenty civilians killed by the army in the north of the country",
+      "url": "https://www.dakaractu.com/Burkina-Faso-une-vingtaine-de-civils-tues-par-l-armee-dans-le-nord-du-pays_a280016.html"
+    },
+    {
+      "published_at": "2027-01-02T08:33:24Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-02T15:31:47.466483Z",
+      "discovered_at": "2027-01-02T15:31:47.466483Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0012",
+      "source": "Sidwaya",
+      "language": "fr",
+      "actor": null,
+      "country": "Burkina Faso",
+      "city": "Dédougou",
+      "event_type": null,
+      "candidate_event": false,
+      "title": "New Year's Eve in Dédougou: The nation stands by its wounded heroes",
+      "url": "https://www.sidwaya.info/2027/01/02/reveillon-du-nouvel-an-a-dedougou-la-nation-reste-aux-cotes-de-ses-heros-blesses/"
+    },
+    {
+      "published_at": "2027-01-02T06:54:28Z",
+      "published_date_source": "jsonld:datePublished",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-02T15:31:46.464329Z",
+      "discovered_at": "2027-01-02T15:31:46.464329Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0038",
+      "source": "APAnews (FR)",
+      "language": "fr",
+      "actor": "Other",
+      "country": "Mali",
+      "city": null,
+      "event_type": "security operation",
+      "candidate_event": true,
+      "title": "Mali: 662 dredgers and accessories destroyed in 2023 in the fight against illegal gold mining",
+      "url": "https://fr.apanews.net/security/mali-662-dragues-et-accessoires-detruits-en-2026-dans-la-lutte-contre-lorpaillage-illegal/"
+    },
     {
       "published_at": "2027-01-02T03:52:24Z",
       "published_date_source": "jsonld:datePublished",
@@ -3529,6 +3730,24 @@
       "candidate_event": false,
       "title": "Security: The National Police of Kayes neutralise two armed individuals in the Sadiola area",
       "url": "https://bamada.net/securite-la-police-nationale-de-kayes-met-hors-detat-de-nuire-deux-individus-armes-dans-la-zone-de-sadiola"
+    },
+    {
+      "published_at": "2027-01-01T20:06:30Z",
+      "published_date_source": "feed",
+      "published_time_precision": "datetime",
+      "collected_at": "2027-01-02T15:31:53.307996Z",
+      "discovered_at": "2027-01-02T15:31:53.307996Z",
+      "timestamp_integrity": "complete",
+      "source_code": "SRC-0062",
+      "source": "Al Mayadeen Arabic",
+      "language": "ar",
+      "actor": "Other",
+      "country": "Burkina Faso",
+      "city": null,
+      "event_type": "attack",
+      "candidate_event": false,
+      "title": "Burkina Faso: Seven people, including soldiers, killed in an armed attack",
+      "url": "https://www.almayadeen.net/news/politics/%D8%A8%D9%88%D8%B1%D9%83%D9%8A%D9%86%D8%A7-%D9%81%D8%A7%D8%B3%D9%88%3A-%D9%85%D9%82%D8%AA%D9%84-7-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D9%88%D9%86-%D9%81%D9%8A-%D8%A5%D8%AB%D8%B1-%D9%87%D8%AC%D9%88%D9%85-%D9%85%D8%B3%D9%84%D8%AD"
     },
     {
       "published_at": "2027-01-01T19:02:26Z",
@@ -3979,204 +4198,6 @@
       "candidate_event": false,
       "title": "Mali: Over 2,700 displaced persons registered in the Kayes region",
       "url": "https://fr.apanews.net/news/mali-plus-de-2-700-deplaces-recenses-dans-la-region-de-kayes/"
-    },
-    {
-      "published_at": "2026-12-31T14:31:30Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T16:35:41.567342Z",
-      "discovered_at": "2026-12-31T16:35:41.567342Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0160",
-      "source": "Sahara Medias (صحراء ميديا)",
-      "language": "ar",
-      "actor": "State",
-      "country": "Niger",
-      "city": null,
-      "event_type": "attack",
-      "candidate_event": false,
-      "title": "Chad is considering closing its border with Niger amid rising tensions between the two countries",
-      "url": "https://saharamedias.net/272519/"
-    },
-    {
-      "published_at": "2026-12-31T14:26:57Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T16:35:37.775110Z",
-      "discovered_at": "2026-12-31T16:35:37.775110Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0007",
-      "source": "Journal du Mali",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Army: Colonel Major Nouhoum Dabitao removed from the ranks",
-      "url": "https://journaldumali.com/armee-le-colonel-major-nouhoum-dabitao-radie-des-effectifs/"
-    },
-    {
-      "published_at": "2026-12-31T12:45:39Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T16:35:46.754787Z",
-      "discovered_at": "2026-12-31T16:35:46.754787Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0005",
-      "source": "Maliweb",
-      "language": "fr",
-      "actor": null,
-      "country": null,
-      "city": null,
-      "event_type": "security operation",
-      "candidate_event": false,
-      "title": "Trump is reportedly considering further strikes...",
-      "url": "https://www.maliweb.net/international/trump-envisagerait-de-nouvelles-frappes-contre-liran-selon-les-medias-3123396.html"
-    },
-    {
-      "published_at": "2026-12-31T12:35:50Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T16:35:40.833555Z",
-      "discovered_at": "2026-12-31T16:35:40.833555Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0001",
-      "source": "RFI Afrique",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: The President of Jeunesse Tabital Pulaaku also arrested by State Security",
-      "url": "https://www.rfi.fr/fr/afrique/20261231-mali-le-pr%C3%A9sident-de-la-jeunesse-tabital-pulaaku-appr%C3%A9hend%C3%A9-%C3%A0-son-tour-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat"
-    },
-    {
-      "published_at": "2026-12-31T11:51:55Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T16:35:41.177256Z",
-      "discovered_at": "2026-12-31T16:35:41.177256Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0003",
-      "source": "Jeune Afrique",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": "Bamako",
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Attempted coup in Benin: arrests in Bamako and Lomé, discussions on the fate of Tigri",
-      "url": "https://www.jeuneafrique.com/1874755/politique/tentative-de-coup-detat-au-benin-des-arrestations-a-bamako-et-a-lome-des-discussions-sur-le-sort-de-tigri/"
-    },
-    {
-      "published_at": "2026-12-31T11:49:48Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T16:35:38.014515Z",
-      "discovered_at": "2026-12-31T16:35:38.014515Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0005",
-      "source": "Maliweb",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Mali: Sentenced to seven years in prison, Colonel Major Nouhoum Dabitao dismissed from the FAMa",
-      "url": "https://www.maliweb.net/armee/mali-condamne-a-sept-ans-de-prison-le-colonel-major-nouhoum-dabitao-3123386.html"
-    },
-    {
-      "published_at": "2026-12-31T11:37:25Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T16:35:37.248220Z",
-      "discovered_at": "2026-12-31T16:35:37.248220Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0008",
-      "source": "Bamada",
-      "language": "fr",
-      "actor": "State",
-      "country": "Mali",
-      "city": "Mopti",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Fuel in Mopti: on New Year's Eve, the government is keeping things on track",
-      "url": "https://bamada.net/mali-carburant-59-citernes-mopti"
-    },
-    {
-      "published_at": "2026-12-31T11:34:24Z",
-      "published_date_source": "feed",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T16:35:37.592875Z",
-      "discovered_at": "2026-12-31T16:35:37.592875Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0007",
-      "source": "Journal du Mali",
-      "language": "fr",
-      "actor": null,
-      "country": "Mali",
-      "city": null,
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Guterres leaves the UN: from the withdrawal of MINUSMA to continued cooperation in Mali",
-      "url": "https://journaldumali.com/guterres-quitte-lonu-du-retrait-de-la-minusma-a-la-cooperation-maintenue-au-mali/"
-    },
-    {
-      "published_at": "2026-12-31T11:27:00Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2027-01-01T01:34:16.517741Z",
-      "discovered_at": "2027-01-01T01:34:16.517741Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0086",
-      "source": "Dakaractu",
-      "language": "fr",
-      "actor": null,
-      "country": "Niger",
-      "city": null,
-      "event_type": "law enforcement",
-      "candidate_event": false,
-      "title": "Niger: Four months without news of Moussa Kaka; Sadibou Marong of RSF denounces an “enforced disappearance”",
-      "url": "https://www.dakaractu.com/Niger-Quatre-mois-sans-nouvelles-de-Moussa-Kaka-Sadibou-Marong-de-RSF-denonce-une-disparition-forcee_a279945.html"
-    },
-    {
-      "published_at": "2026-12-31T10:59:36Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T16:35:37.505939Z",
-      "discovered_at": "2026-12-31T16:35:37.505939Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0006",
-      "source": "Malijet",
-      "language": "fr",
-      "actor": "State",
-      "country": "Burkina Faso",
-      "city": null,
-      "event_type": "political/security policy",
-      "candidate_event": false,
-      "title": "Burkina Faso: Over 200 vehicles to strengthen the army's logistics",
-      "url": "https://malijet.com/actualite-sur-afrique/313507-burkina-faso-plus-de-200-vehicules-pour-renforcer-la-logis.html"
-    },
-    {
-      "published_at": "2026-12-31T10:06:38Z",
-      "published_date_source": "jsonld:datePublished",
-      "published_time_precision": "datetime",
-      "collected_at": "2026-12-31T16:35:42.732605Z",
-      "discovered_at": "2026-12-31T16:35:42.732605Z",
-      "timestamp_integrity": "complete",
-      "source_code": "SRC-0028",
-      "source": "The Defense Post Africa",
-      "language": "en",
-      "actor": "State",
-      "country": "Niger",
-      "city": "Diffa",
-      "event_type": null,
-      "candidate_event": false,
-      "title": "Niger’s Expulsion Deadline Arrives for Thousands of Mahamid Arabs",
-      "url": "https://thedefensepost.com/2026/12/31/niger-mahamid-arabs-deadline/"
     }
   ],
   "method_note": "30-day reporting volume and fused candidate-event activity are shown separately. Candidate events are extracted from monitored open-source reporting and are not independently verified incident counts."

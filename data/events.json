@@ -1,5 +1,126 @@
 [
   {
+    "id": "fdaa27e91a376eec7325ab4712f95e9f993acec4",
+    "event_date": "2027-01-01",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-date-no-year",
+    "published_at": "2027-01-02T09:24:00Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2027-01-02T15:31:47.522200Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "civilian targeting",
+    "country": "Burkina Faso",
+    "city": "Ouahigouya",
+    "lat": 13.5769,
+    "lng": -2.41786,
+    "locations": [
+      {
+        "name": "Ouahigouya",
+        "country": "Burkina Faso",
+        "lat": 13.5769,
+        "lng": -2.41786,
+        "confidence": "explicit-place"
+      }
+    ],
+    "title": "Burkina Faso: Around twenty civilians killed by the army in the north of the country",
+    "summary": "The testimonies obtained by RFI's Mandenkan and Fulfulde editorial team state that Burkinabé soldiers attacked civilians while they were travelling between Ouahigouya and Tioli. According to numerous local sources, at least 21 people – including nine children, women and elderly people – were killed and several others were injured in Tataye, in the commune of Tioli.",
+    "sources": [
+      "Dakaractu"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 1,
+    "report_urls": [
+      "https://www.dakaractu.com/Burkina-Faso-une-vingtaine-de-civils-tues-par-l-armee-dans-le-nord-du-pays_a280016.html"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://www.dakaractu.com/Burkina-Faso-une-vingtaine-de-civils-tues-par-l-armee-dans-le-nord-du-pays_a280016.html",
+        "source": "Dakaractu",
+        "title": "Burkina Faso: Around twenty civilians killed by the army in the north of the country",
+        "summary": "The testimonies obtained by RFI's Mandenkan and Fulfulde editorial team state that Burkinabé soldiers attacked civilians while they were travelling between Ouahigouya and Tioli. According to numerous local sources, at least 21 people – including nine children, women and elderly people – were killed and several others were injured in Tataye, in the commune of Tioli.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": 20,
+        "fatalities_max": 20,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian",
+          "security_force",
+          "armed_group"
+        ],
+        "civilian_targeting_flag": true,
+        "casualty_claims": [
+          {
+            "kind": "fatalities",
+            "count": 20,
+            "victim_text": "civilians",
+            "claimant": "state/official source",
+            "status": "reported",
+            "evidence": "Burkina Faso: Around twenty civilians killed by the army in the north of the country The testimonies obtained by RFI's Mandenkan and Fulfulde ed"
+          }
+        ]
+      }
+    ],
+    "created_at": "2027-01-02T15:31:47.522200Z",
+    "updated_at": "2027-01-02T15:31:47.522200Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian",
+      "security_force",
+      "armed_group"
+    ],
+    "civilian_targeting_flag": true,
+    "casualty_claims": [
+      {
+        "kind": "fatalities",
+        "count": 20,
+        "victim_text": "civilians",
+        "claimant": "state/official source",
+        "status": "reported",
+        "evidence": "Burkina Faso: Around twenty civilians killed by the army in the north of the country The testimonies obtained by RFI's Mandenkan and Fulfulde ed",
+        "source": "Dakaractu"
+      }
+    ],
+    "fatalities_min": 20,
+    "fatalities_max": 20,
+    "fatalities_best": 20,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2027-01-02T15:31:47.522200Z",
+        "type": "event_created",
+        "source": "Dakaractu"
+      }
+    ],
+    "corroboration": "single-source",
+    "confidence": "low",
+    "independent_source_domains": [
+      "dakaractu.com"
+    ],
+    "independent_source_count": 1,
+    "significance": "SIGNIFICANT",
+    "significance_reasons": [
+      "operational security event"
+    ]
+  },
+  {
     "id": "43e08f927ab119c1c91271d0a33089330cb53e61",
     "event_date": "2027-01-01",
     "event_date_confidence": "publication-proxy",
@@ -86,6 +207,124 @@
     ]
   },
   {
+    "id": "de58af7c210fa04c5f15849f3f8bdbba238433b2",
+    "event_date": "2026-12-31",
+    "event_date_confidence": "explicit-text",
+    "event_date_source": "explicit-calendar-date",
+    "published_at": "2027-01-01T13:47:29Z",
+    "published_date_source": "jsonld:datePublished",
+    "published_time_precision": "datetime",
+    "collected_at": "2027-01-01T22:25:05.424539Z",
+    "actor": "Other",
+    "perpetrator": null,
+    "target": null,
+    "claimant": null,
+    "supporting_force": null,
+    "mentioned_actors": [],
+    "parent_report_id": null,
+    "event_type": "security operation",
+    "country": "Mali",
+    "city": null,
+    "lat": null,
+    "lng": null,
+    "locations": [],
+    "title": "Gold panning: 662 dredgers and accessories destroyed to save Mali's waterways",
+    "summary": "The Malian authorities destroyed 662 dredgers and accessories in 2026, during 35 joint missions to combat the illegal mining of gold in rivers, announced the Transitional President, General Assimi Goïta, on Thursday evening. \"The extraction of gold by dredging is prohibited by law on our waterways\", the Head of State reminded the nation in his New Year's message.",
+    "sources": [
+      "Malijet",
+      "APAnews (FR)"
+    ],
+    "languages": [
+      "fr"
+    ],
+    "summary_language": "en",
+    "source_count": 2,
+    "report_urls": [
+      "https://malijet.com/a_la_une_du_mali/313519-orpaillage-662-dragues-et-accessoires-detruits-pour-sauver.html",
+      "https://fr.apanews.net/security/mali-662-dragues-et-accessoires-detruits-en-2026-dans-la-lutte-contre-lorpaillage-illegal/"
+    ],
+    "report_summaries": [
+      {
+        "url": "https://malijet.com/a_la_une_du_mali/313519-orpaillage-662-dragues-et-accessoires-detruits-pour-sauver.html",
+        "source": "Malijet",
+        "title": "Gold panning: 662 dredgers and accessories destroyed to save Mali's waterways",
+        "summary": "The Malian authorities destroyed 662 dredgers and accessories in 2026, during 35 joint missions. The Transitional President, Army General Assimi Goïta, gave this report on Thursday, 31 December 2026, in his New Year's message. He reiterated the rule: the law prohibits the extraction of gold by dredging in the country's waterways.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "civilian"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      },
+      {
+        "url": "https://fr.apanews.net/security/mali-662-dragues-et-accessoires-detruits-en-2026-dans-la-lutte-contre-lorpaillage-illegal/",
+        "source": "APAnews (FR)",
+        "title": "Mali: 662 dredgers and accessories destroyed in 2023 in the fight against illegal gold mining",
+        "summary": "The Malian authorities destroyed 662 dredgers and accessories in 2026, during 35 joint missions to combat the illegal mining of gold in rivers, announced the Transitional President, General Assimi Goïta, on Thursday evening. \"The extraction of gold by dredging is prohibited by law on our waterways\", the Head of State reminded the nation in his New Year's message.",
+        "summary_basis": "translated-excerpt",
+        "summary_language": "en",
+        "fatalities_min": null,
+        "fatalities_max": null,
+        "injured_min": null,
+        "injured_max": null,
+        "abducted_min": null,
+        "abducted_max": null,
+        "victim_categories": [
+          "security_force"
+        ],
+        "civilian_targeting_flag": false,
+        "casualty_claims": []
+      }
+    ],
+    "created_at": "2027-01-01T22:25:05.424539Z",
+    "updated_at": "2027-01-02T15:31:46.464329Z",
+    "extraction_confidence": "low",
+    "victim_categories": [
+      "civilian",
+      "security_force"
+    ],
+    "civilian_targeting_flag": false,
+    "casualty_claims": [],
+    "fatalities_min": null,
+    "fatalities_max": null,
+    "fatalities_best": null,
+    "injured_min": null,
+    "injured_max": null,
+    "abducted_min": null,
+    "abducted_max": null,
+    "casualty_disputed": false,
+    "revision_history": [
+      {
+        "at": "2027-01-01T22:25:05.424539Z",
+        "type": "event_created",
+        "source": "Malijet"
+      },
+      {
+        "at": "2027-01-02T15:31:46.464329Z",
+        "type": "corroboration_or_geography_update",
+        "source": "APAnews (FR)"
+      }
+    ],
+    "corroboration": "limited corroboration",
+    "confidence": "moderate",
+    "independent_source_domains": [
+      "malijet.com",
+      "fr.apanews.net"
+    ],
+    "independent_source_count": 2,
+    "significance": "SIGNIFICANT",
+    "significance_reasons": [
+      "operational security event"
+    ]
+  },
+  {
     "id": "666147a89585c1c25b2efe11137d3b42ac0fe451",
     "event_date": "2026-12-31",
     "event_date_confidence": "explicit-text",
@@ -168,96 +407,6 @@
     ],
     "corroboration": "single-source",
     "confidence": "moderate",
-    "independent_source_domains": [
-      "malijet.com"
-    ],
-    "independent_source_count": 1,
-    "significance": "ROUTINE",
-    "significance_reasons": [
-      "limited currently observed significance"
-    ]
-  },
-  {
-    "id": "de58af7c210fa04c5f15849f3f8bdbba238433b2",
-    "event_date": "2026-12-31",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-calendar-date",
-    "published_at": "2027-01-01T13:47:29Z",
-    "published_date_source": "jsonld:datePublished",
-    "published_time_precision": "datetime",
-    "collected_at": "2027-01-01T22:25:05.424539Z",
-    "actor": "Other",
-    "perpetrator": null,
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [],
-    "parent_report_id": null,
-    "event_type": "security operation",
-    "country": "Mali",
-    "city": null,
-    "lat": null,
-    "lng": null,
-    "locations": [],
-    "title": "Gold panning: 662 dredgers and accessories destroyed to save Mali's waterways",
-    "summary": "The Malian authorities destroyed 662 dredgers and accessories in 2026, during 35 joint missions. The Transitional President, Army General Assimi Goïta, gave this report on Thursday, 31 December 2026, in his New Year's message. He reiterated the rule: the law prohibits the extraction of gold by dredging in the country's waterways.",
-    "sources": [
-      "Malijet"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://malijet.com/a_la_une_du_mali/313519-orpaillage-662-dragues-et-accessoires-detruits-pour-sauver.html"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://malijet.com/a_la_une_du_mali/313519-orpaillage-662-dragues-et-accessoires-detruits-pour-sauver.html",
-        "source": "Malijet",
-        "title": "Gold panning: 662 dredgers and accessories destroyed to save Mali's waterways",
-        "summary": "The Malian authorities destroyed 662 dredgers and accessories in 2026, during 35 joint missions. The Transitional President, Army General Assimi Goïta, gave this report on Thursday, 31 December 2026, in his New Year's message. He reiterated the rule: the law prohibits the extraction of gold by dredging in the country's waterways.",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "civilian"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2027-01-01T22:25:05.424539Z",
-    "updated_at": "2027-01-01T22:25:05.424539Z",
-    "extraction_confidence": "low",
-    "victim_categories": [
-      "civilian"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2027-01-01T22:25:05.424539Z",
-        "type": "event_created",
-        "source": "Malijet"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "low",
     "independent_source_domains": [
       "malijet.com"
     ],
@@ -48015,106 +48164,6 @@
     "significance": "MAJOR",
     "significance_reasons": [
       "multi-location activity"
-    ]
-  },
-  {
-    "id": "cd2d89a39a22cb9f96a7a69113497e78d7326be2",
-    "event_date": "2026-09-28",
-    "event_date_confidence": "explicit-text",
-    "event_date_source": "explicit-calendar-date",
-    "published_at": "2026-09-29T20:56:37Z",
-    "published_date_source": "feed",
-    "published_time_precision": "datetime",
-    "collected_at": "2026-09-29T21:29:08.061402Z",
-    "actor": "State",
-    "perpetrator": "State",
-    "target": null,
-    "claimant": null,
-    "supporting_force": null,
-    "mentioned_actors": [
-      "State"
-    ],
-    "parent_report_id": null,
-    "event_type": "security operation",
-    "country": "Mali",
-    "city": "Kidal",
-    "lat": 18.4411,
-    "lng": 1.4078,
-    "locations": [
-      {
-        "name": "Kidal",
-        "country": "Mali",
-        "lat": 18.4411,
-        "lng": 1.4078,
-        "confidence": "explicit-place"
-      }
-    ],
-    "title": "Terrorist tracking: The FAMa neutralize several armed groups east of Boghasa and southeast of Sofara",
-    "summary": "The General Staff of the Armed Forces informs the national opinion that the Malian Armed Forces (FAMa), supported by their partners, are continuing the permanent operations of surveillance, control and security of the national territory as part of Operation Dougoukoloko . On Monday, September 28, 2026, the exploitation of precise information made it possible to locate, east of the village of Boghassa, Kidal region, a group of terrorist elements preparing to bivouac for the night.",
-    "sources": [
-      "Bamada"
-    ],
-    "languages": [
-      "fr"
-    ],
-    "summary_language": "en",
-    "source_count": 1,
-    "report_urls": [
-      "https://bamada.net/traque-terroriste-les-fama-neutralisent-plusieurs-regroupements-armes-a-lest-de-boghassa-et-au-sud-est-de-sofara"
-    ],
-    "report_summaries": [
-      {
-        "url": "https://bamada.net/traque-terroriste-les-fama-neutralisent-plusieurs-regroupements-armes-a-lest-de-boghassa-et-au-sud-est-de-sofara",
-        "source": "Bamada",
-        "title": "Terrorist tracking: The FAMa neutralize several armed groups east of Boghasa and southeast of Sofara",
-        "summary": "The General Staff of the Armed Forces informs the national opinion that the Malian Armed Forces (FAMa), supported by their partners, are continuing the permanent operations of surveillance, control and security of the national territory as part of Operation Dougoukoloko . On Monday, September 28, 2026, the exploitation of precise information made it possible to locate, east of the village of Boghassa, Kidal region, a group of terrorist elements preparing to bivouac for the night.",
-        "summary_basis": "translated-excerpt",
-        "summary_language": "en",
-        "fatalities_min": null,
-        "fatalities_max": null,
-        "injured_min": null,
-        "injured_max": null,
-        "abducted_min": null,
-        "abducted_max": null,
-        "victim_categories": [
-          "armed_group"
-        ],
-        "civilian_targeting_flag": false,
-        "casualty_claims": []
-      }
-    ],
-    "created_at": "2026-09-29T21:29:08.061402Z",
-    "updated_at": "2026-09-29T21:29:08.061402Z",
-    "extraction_confidence": "moderate",
-    "victim_categories": [
-      "armed_group"
-    ],
-    "civilian_targeting_flag": false,
-    "casualty_claims": [],
-    "fatalities_min": null,
-    "fatalities_max": null,
-    "fatalities_best": null,
-    "injured_min": null,
-    "injured_max": null,
-    "abducted_min": null,
-    "abducted_max": null,
-    "casualty_disputed": false,
-    "revision_history": [
-      {
-        "at": "2026-09-29T21:29:08.061402Z",
-        "type": "event_created",
-        "source": "Bamada"
-      }
-    ],
-    "corroboration": "single-source",
-    "confidence": "moderate",
-    "independent_source_domains": [
-      "bamada.net"
-    ],
-    "independent_source_count": 1,
-    "significance": "ROUTINE",
-    "significance_reasons": [
-      "limited currently observed significance"
     ]
   },
   {
